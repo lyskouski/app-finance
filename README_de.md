@@ -57,6 +57,7 @@ zurückgelassen wird.
   - Filterung
   - Annahme/Prognose zur Budgetkategorie
   - Rechnung aufteilen
+  - Freie Tags mit Filterung und der Seite „Suche nach Tags“
 - Ziele Definition
 - Wechselkurse, Standardwährung für Zusammenfassung
 - Metriken:

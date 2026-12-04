@@ -56,6 +56,7 @@ That empowers users to effortlessly manage their finances while ensuring that no
   - Filtering
   - Budget Category assumption / prediction
   - Split a Bill
+  - Free-form Tags with filtering and the "Search by Tags" page
 - Goals Definition
 - Exchange rates, Default Currency for Summary
 - Metrics:
