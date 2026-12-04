@@ -37,7 +37,7 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-11-27 20:15:11</td>
+            <td class="headerValue">2026-12-04 17:46:07</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">-</td>
@@ -87,8 +87,8 @@
 <span id="L25"><span class="lineNum">      25</span> <span class="tlaGNC">           2 :     double initialDetails = initial?.details ?? 0.0;</span></span>
 <span id="L26"><span class="lineNum">      26</span> <span class="tlaGNC">           8 :     double delta = change.hidden ? 0.0 : change.details;</span></span>
 <span id="L27"><span class="lineNum">      27</span>              :     if (isBudget) {</span>
-<span id="L28"><span class="lineNum">      28</span> <span class="tlaGNC">           4 :       initialDetails *= initial?.exchangeCategory ?? 1.0;</span></span>
-<span id="L29"><span class="lineNum">      29</span> <span class="tlaGNC">           6 :       delta *= change.exchangeCategory;</span></span>
+<span id="L28"><span class="lineNum">      28</span> <span class="tlaGNC">           2 :       initialDetails *= initial?.exchangeCategory ?? 1.0;</span></span>
+<span id="L29"><span class="lineNum">      29</span> <span class="tlaGNC">           3 :       delta *= change.exchangeCategory;</span></span>
 <span id="L30"><span class="lineNum">      30</span>              :     } else {</span>
 <span id="L31"><span class="lineNum">      31</span> <span class="tlaGNC">           4 :       initialDetails *= initial?.exchangeAccount ?? 1.0;</span></span>
 <span id="L32"><span class="lineNum">      32</span> <span class="tlaGNC">           6 :       delta *= change.exchangeAccount;</span></span>
@@ -125,9 +125,9 @@
 <span id="L63"><span class="lineNum">      63</span> <span class="tlaUNC">           0 :       budgetInitial.amount -= prevDelta;</span></span>
 <span id="L64"><span class="lineNum">      64</span>              :     }</span>
 <span id="L65"><span class="lineNum">      65</span> <span class="tlaGNC">           8 :     if (!budgetChange.getDateBoundary().isAfter(change.createdAt)) {</span></span>
-<span id="L66"><span class="lineNum">      66</span> <span class="tlaGNC">           2 :       double delta = getStateDelta(budgetInitial, budgetChange, true);</span></span>
-<span id="L67"><span class="lineNum">      67</span> <span class="tlaGNC">           8 :       budgetChange.progress = getProgress(budgetChange.amountLimit, budgetChange.progress, delta);</span></span>
-<span id="L68"><span class="lineNum">      68</span> <span class="tlaGNC">           4 :       budgetChange.amount += delta;</span></span>
+<span id="L66"><span class="lineNum">      66</span> <span class="tlaGNC">           1 :       double delta = getStateDelta(budgetInitial, budgetChange, true);</span></span>
+<span id="L67"><span class="lineNum">      67</span> <span class="tlaGNC">           4 :       budgetChange.progress = getProgress(budgetChange.amountLimit, budgetChange.progress, delta);</span></span>
+<span id="L68"><span class="lineNum">      68</span> <span class="tlaGNC">           2 :       budgetChange.amount += delta;</span></span>
 <span id="L69"><span class="lineNum">      69</span>              :     }</span>
 <span id="L70"><span class="lineNum">      70</span>              :     return this;</span>
 <span id="L71"><span class="lineNum">      71</span>              :   }</span>

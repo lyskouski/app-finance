@@ -5,6 +5,11 @@ Ilova foydali bo‘lgan bo‘lsa, uni baholashni unutmang:
 
 _Yangilanishlarning toʻliq roʻyxatini “Maslahat” tugmasidagi “Haqida” navigatsiya bandi orqali koʻrish mumkin._
 
+### 8.6.0
+- Teglar qo'shildi: xarajatlar, daromadlar va o'tkazmalar uchun erkin belgilar, Enter yoki vergul bilan qo'shiladi
+- "Teglar bo'yicha qidirish" sahifasi qo'shildi: tanlangan teglar bilan belgilangan xarajatlar va daromadlar
+- Xarajatlar, daromadlar va o'tkazmalarni qidirishda teglar bo'yicha filtrlash
+
 ### 8.5.0
 - Teller (US) qo'shildi: o'z Teller ilovangiz bilan (sertifikat asosida) AQSh banklari va karta emitentlarining qoldiqlari va tranzaksiyalarini import qilish
 - Investec Programmable Banking (Janubiy Afrika) qo'shildi: o'z API kalitlaringiz bilan Private Banking hisoblarining qoldiqlari va tranzaksiyalarini import qilish

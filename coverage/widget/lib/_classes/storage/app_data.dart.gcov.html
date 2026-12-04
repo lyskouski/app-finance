@@ -37,7 +37,7 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-11-27 20:15:11</td>
+            <td class="headerValue">2026-12-04 17:46:07</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">-</td>
@@ -219,7 +219,7 @@
 <span id="L157"><span class="lineNum">     157</span> <span class="tlaUNC">           0 :         _updateGoal(initial as GoalAppData?, change as GoalAppData);</span></span>
 <span id="L158"><span class="lineNum">     158</span>              :         break;</span>
 <span id="L159"><span class="lineNum">     159</span> <span class="tlaGNC">           2 :       case AppDataType.currencies:</span></span>
-<span id="L160"><span class="lineNum">     160</span> <span class="tlaGNC">           2 :         _updateCurrency(initial as CurrencyAppData?, change as CurrencyAppData);</span></span>
+<span id="L160"><span class="lineNum">     160</span> <span class="tlaGNC">           1 :         _updateCurrency(initial as CurrencyAppData?, change as CurrencyAppData);</span></span>
 <span id="L161"><span class="lineNum">     161</span>              :         break;</span>
 <span id="L162"><span class="lineNum">     162</span> <span class="tlaGNC">           2 :       case AppDataType.invoice:</span></span>
 <span id="L163"><span class="lineNum">     163</span> <span class="tlaGNC">           2 :         (change as InvoiceAppData).setState(this);</span></span>
@@ -324,9 +324,9 @@
 <span id="L262"><span class="lineNum">     262</span>              :     }</span>
 <span id="L263"><span class="lineNum">     263</span>              :   }</span>
 <span id="L264"><span class="lineNum">     264</span>              : </span>
-<span id="L265"><span class="lineNum">     265</span> <span class="tlaGNC">           2 :   void _updateCurrency(CurrencyAppData? initial, CurrencyAppData change) {</span></span>
-<span id="L266"><span class="lineNum">     266</span> <span class="tlaGNC">           2 :     _set(AppDataType.currencies, change);</span></span>
-<span id="L267"><span class="lineNum">     267</span> <span class="tlaGNC">           2 :     if (!isLoading) {</span></span>
+<span id="L265"><span class="lineNum">     265</span> <span class="tlaGNC">           1 :   void _updateCurrency(CurrencyAppData? initial, CurrencyAppData change) {</span></span>
+<span id="L266"><span class="lineNum">     266</span> <span class="tlaGNC">           1 :     _set(AppDataType.currencies, change);</span></span>
+<span id="L267"><span class="lineNum">     267</span> <span class="tlaGNC">           1 :     if (!isLoading) {</span></span>
 <span id="L268"><span class="lineNum">     268</span> <span class="tlaGNC">           1 :       updateTotals(AppDataType.values);</span></span>
 <span id="L269"><span class="lineNum">     269</span>              :     }</span>
 <span id="L270"><span class="lineNum">     270</span>              :   }</span>

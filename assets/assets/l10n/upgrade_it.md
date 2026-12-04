@@ -6,6 +6,11 @@ Se l’app ti è stata utile, non dimenticare di valutarla:
 _L'elenco completo degli aggiornamenti può essere consultato tramite la voce di navigazione “Informazioni” del
 pulsante “Suggerimenti”._
 
+### 8.6.0
+- Aggiunti i Tag: etichette libere per spese, entrate e trasferimenti, aggiunte con Invio o una virgola
+- Aggiunta la pagina "Cerca per tag": spese ed entrate contrassegnate dai tag selezionati
+- Filtro per tag nella ricerca di spese, entrate e trasferimenti
+
 ### 8.5.0
 - Aggiunto Teller (US): saldi e importazione dei movimenti di banche ed emittenti di carte statunitensi con la propria applicazione Teller (basata su certificato)
 - Aggiunto Investec Programmable Banking (Sudafrica): saldi e importazione dei movimenti dei conti Private Banking con le proprie chiavi API

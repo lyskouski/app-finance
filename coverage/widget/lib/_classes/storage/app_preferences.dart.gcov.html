@@ -37,7 +37,7 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-11-27 20:15:11</td>
+            <td class="headerValue">2026-12-04 17:46:07</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">-</td>
@@ -123,7 +123,7 @@
 <span id="L61"><span class="lineNum">      61</span>              :   static const String isActive = 'true';</span>
 <span id="L62"><span class="lineNum">      62</span>              :   static const String isInactive = 'false';</span>
 <span id="L63"><span class="lineNum">      63</span>              : </span>
-<span id="L64"><span class="lineNum">      64</span> <span class="tlaGNC">           7 :   static late SharedPreferences pref;</span></span>
+<span id="L64"><span class="lineNum">      64</span> <span class="tlaGNC">           8 :   static late SharedPreferences pref;</span></span>
 <span id="L65"><span class="lineNum">      65</span>              : </span>
 <span id="L66"><span class="lineNum">      66</span> <span class="tlaGNC">           6 :   static Future&lt;void&gt; set(String key, String value) async {</span></span>
 <span id="L67"><span class="lineNum">      67</span> <span class="tlaGNC">          12 :     await pref.setString(key, value);</span></span>
@@ -133,8 +133,8 @@
 <span id="L71"><span class="lineNum">      71</span> <span class="tlaGNC">           2 :     await pref.remove(key);</span></span>
 <span id="L72"><span class="lineNum">      72</span>              :   }</span>
 <span id="L73"><span class="lineNum">      73</span>              : </span>
-<span id="L74"><span class="lineNum">      74</span> <span class="tlaGNC">           7 :   static String? get(String key) {</span></span>
-<span id="L75"><span class="lineNum">      75</span> <span class="tlaGNC">          14 :     return pref.getString(key);</span></span>
+<span id="L74"><span class="lineNum">      74</span> <span class="tlaGNC">           8 :   static String? get(String key) {</span></span>
+<span id="L75"><span class="lineNum">      75</span> <span class="tlaGNC">          16 :     return pref.getString(key);</span></span>
 <span id="L76"><span class="lineNum">      76</span>              :   }</span>
 <span id="L77"><span class="lineNum">      77</span>              : }</span>
         </pre>

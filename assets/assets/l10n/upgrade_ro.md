@@ -5,6 +5,11 @@ Dacă aplicația vi s-a părut utilă, nu uitați să o evaluați:
 
 _Lista completă a actualizărilor poate fi vizualizată prin intermediul elementului de navigare „Despre” de pe butonul „Sugestii”._
 
+### 8.6.0
+- Adăugat Etichete: marcaje libere pentru cheltuieli, venituri și transferuri, adăugate cu Enter sau virgulă
+- Adăugat pagina "Căutare după etichete": cheltuieli și venituri marcate cu etichetele selectate
+- Filtrare după etichete la căutarea cheltuielilor, veniturilor și transferurilor
+
 ### 8.5.0
 - Adăugat Teller (US): solduri și import de tranzacții de la băncile și emitenții de carduri din SUA cu propria aplicație Teller (pe bază de certificat)
 - Adăugat Investec Programmable Banking (Africa de Sud): solduri și import de tranzacții ale conturilor Private Banking cu propriile chei API

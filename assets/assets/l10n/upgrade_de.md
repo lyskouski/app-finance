@@ -5,6 +5,11 @@ Wenn Ihnen die App gefällt, vergessen Sie nicht, sie zu bewerten:
 
 _Die vollständige Liste der Updates kann über den Navigationspunkt "Über" auf der Schaltfläche "Hinweise" eingesehen werden._
 
+### 8.6.0
+- Tags hinzugefügt: freie Markierungen für Ausgaben, Einnahmen und Überweisungen, hinzugefügt per Enter oder Komma
+- Seite "Suche nach Tags" hinzugefügt: Ausgaben und Einnahmen mit den ausgewählten Tags
+- Filterung nach Tags bei der Suche nach Ausgaben, Einnahmen und Überweisungen
+
 ### 8.5.0
 - Teller (US) hinzugefügt: Salden und Import von Umsätzen von US-Banken und Kartenanbietern mit eigener Teller-Anwendung (zertifikatsbasiert)
 - Investec Programmable Banking (Südafrika) hinzugefügt: Salden und Import von Umsätzen von Private-Banking-Konten mit eigenen API-Schlüsseln

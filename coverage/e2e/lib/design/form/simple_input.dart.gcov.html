@@ -37,7 +37,7 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-11-27 20:17:36</td>
+            <td class="headerValue">2026-12-04 17:49:46</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">-</td>
@@ -138,12 +138,12 @@
 <span id="L76"><span class="lineNum">      76</span> <span class="tlaGNC">           1 :           obscureText: obscure,</span></span>
 <span id="L77"><span class="lineNum">      77</span>              :           obscuringCharacter: '*',</span>
 <span id="L78"><span class="lineNum">      78</span> <span class="tlaGNC">           1 :           keyboardType: type,</span></span>
-<span id="L79"><span class="lineNum">      79</span> <span class="tlaGNC">           3 :           focusNode: focusController?.bind(this, context: context, value: controller.text),</span></span>
-<span id="L80"><span class="lineNum">      80</span> <span class="tlaGNC">           1 :           textInputAction: focusController?.getAction(this),</span></span>
-<span id="L81"><span class="lineNum">      81</span> <span class="tlaGNC">           2 :           onTap: () =&gt; focusController?.onFocus(this),</span></span>
-<span id="L82"><span class="lineNum">      82</span> <span class="tlaUNC">           0 :           onEditingComplete: () =&gt; focusController?.onEditingComplete(this),</span></span>
+<span id="L79"><span class="lineNum">      79</span> <span class="tlaGNC">           4 :           focusNode: focusController?.bind(controller, context: context, value: controller.text),</span></span>
+<span id="L80"><span class="lineNum">      80</span> <span class="tlaGNC">           2 :           textInputAction: focusController?.getAction(controller),</span></span>
+<span id="L81"><span class="lineNum">      81</span> <span class="tlaGNC">           3 :           onTap: () =&gt; focusController?.onFocus(controller),</span></span>
+<span id="L82"><span class="lineNum">      82</span> <span class="tlaUNC">           0 :           onEditingComplete: () =&gt; focusController?.onEditingComplete(controller),</span></span>
 <span id="L83"><span class="lineNum">      83</span> <span class="tlaGNC">           1 :           onFieldSubmitted: onFieldSubmitted,</span></span>
-<span id="L84"><span class="lineNum">      84</span> <span class="tlaGNC">           3 :           autofocus: forceFocus ? forceFocus : focusController?.isFocused(this) ?? false,</span></span>
+<span id="L84"><span class="lineNum">      84</span> <span class="tlaGNC">           4 :           autofocus: forceFocus ? forceFocus : focusController?.isFocused(controller) ?? false,</span></span>
 <span id="L85"><span class="lineNum">      85</span> <span class="tlaGNC">           1 :           decoration: InputDecoration(</span></span>
 <span id="L86"><span class="lineNum">      86</span>              :             filled: true,</span>
 <span id="L87"><span class="lineNum">      87</span>              :             border: InputBorder.none,</span>

@@ -5,6 +5,11 @@ Tətbiqi faydalı hesab etdinizsə, onu qiymətləndirməyi unutmayın:
 
 _Yeniləmələrin tam siyahısına "İpucu" düyməsindəki "Haqqında" naviqasiya elementi vasitəsilə baxmaq olar._
 
+### 8.6.0
+- Teqlər əlavə edildi: xərclər, gəlirlər və köçürmələr üçün sərbəst etiketlər, Enter və ya vergüllə əlavə olunur
+- "Teqlər üzrə axtarış" səhifəsi əlavə edildi: seçilmiş teqlərlə işarələnmiş xərclər və gəlirlər
+- Xərclər, gəlirlər və köçürmələrin axtarışında teqlər üzrə filtrləmə
+
 ### 8.5.0
 - Teller (US) əlavə edildi: öz Teller tətbiqinizlə ABŞ bankları və kart emitentlərindən qalıqlar və əməliyyatların idxalı (sertifikat əsasında)
 - Investec Programmable Banking (Cənubi Afrika) əlavə edildi: öz API açarlarınızla Private Banking hesablarının qalıqları və əməliyyatlarının idxalı

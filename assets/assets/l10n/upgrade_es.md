@@ -5,6 +5,11 @@ Si la aplicación te ha resultado útil, no olvides valorarla:
 
 _La lista completa de actualizaciones puede consultarse en el menú "Acerca de" del botón "Sugerencias"._
 
+### 8.6.0
+- Se añaden Etiquetas: marcas libres para gastos, ingresos y transferencias, añadidas con Enter o una coma
+- Se añade la página "Buscar por etiquetas": gastos e ingresos marcados con las etiquetas seleccionadas
+- Filtrado por etiquetas en la búsqueda de gastos, ingresos y transferencias
+
 ### 8.5.0
 - Se añade Teller (US): saldos e importación de movimientos de bancos y emisores de tarjetas de EE. UU. con tu propia aplicación de Teller (basada en certificado)
 - Se añade Investec Programmable Banking (Sudáfrica): saldos e importación de movimientos de cuentas de Private Banking con tus propias claves de API
