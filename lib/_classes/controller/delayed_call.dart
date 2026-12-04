@@ -24,6 +24,11 @@ class DelayedCall {
     });
   }
 
+  void abort() {
+    _action = null;
+    _timer?.cancel();
+  }
+
   void cancel() {
     _action?.call();
     _timer?.cancel();

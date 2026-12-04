@@ -1,0 +1,69 @@
+// Copyright 2026 The terCAD team. All rights reserved.
+// Use of this source code is governed by a CC BY-NC-ND 4.0 license that can be found in the LICENSE file.
+
+import 'package:app_finance/_classes/controller/focus_controller.dart';
+import 'package:app_finance/_classes/storage/app_preferences.dart';
+import 'package:app_finance/design/form/simple_input.dart';
+import 'package:app_finance/design/wrapper/single_scroll_wrapper.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+import '../../pump_main.dart';
+
+void main() {
+  setUp(() async {
+    SharedPreferences.setMockInitialValues({});
+    AppPreferences.pref = await SharedPreferences.getInstance();
+  });
+
+  testWidgets('switches focus from the auto-focused input to another one', (tester) async {
+    await PumpMain.initFonts(tester);
+    FocusController.force = false;
+    final focus = FocusController();
+    final title = TextEditingController(text: 'title');
+    final amount = TextEditingController();
+    final description = TextEditingController();
+    final rebuild = ValueNotifier(0);
+
+    await tester.pumpWidget(MaterialApp(
+      home: Scaffold(
+        body: ValueListenableBuilder(
+          valueListenable: rebuild,
+          builder: (_, __, ___) => SingleScrollWrapper(
+            controller: focus,
+            child: Column(children: [
+              SimpleInput(controller: title, tooltip: 'Title'),
+              SimpleInput(controller: amount, tooltip: 'Amount'),
+              SimpleInput(controller: description, tooltip: 'Description'),
+            ]),
+          ),
+        ),
+      ),
+    ));
+    await tester.pump(const Duration(milliseconds: 400));
+    EditableTextState field(int idx) => tester.stateList<EditableTextState>(find.byType(EditableText)).elementAt(idx);
+    expect(field(1).widget.focusNode.hasPrimaryFocus, isTrue);
+
+    final node = field(1).widget.focusNode;
+    rebuild.value++;
+    await tester.pump();
+    expect(field(1).widget.focusNode, same(node));
+
+    await tester.tap(find.byType(TextField).at(2));
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 400));
+    rebuild.value++;
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 400));
+    expect(field(2).widget.focusNode.hasPrimaryFocus, isTrue);
+    expect(field(1).widget.focusNode.hasFocus, isFalse);
+    for (var i = 0; i < 4; i++) {
+      await tester.pump(const Duration(milliseconds: 260));
+      expect(field(1).renderEditable.showCursor.value, isFalse);
+    }
+
+    await tester.pumpAndSettle();
+    focus.dispose();
+  });
+}

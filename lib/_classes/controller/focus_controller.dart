@@ -84,7 +84,12 @@ class FocusController {
     }
   }
 
+  bool get hasFocus => scope.values.any((node) => node.hasFocus);
+
   void onEditingComplete([dynamic item]) {
+    if (item == null && hasFocus) {
+      return;
+    }
     int? targetKey = item == null ? focus ?? order.values.firstOrNull : null;
     int? idx;
     force = false;
@@ -113,6 +118,9 @@ class FocusController {
   void blur() => scope.forEach((_, value) => value.unfocus());
 
   void onFocus(dynamic item, [int? idx, bool isForced = true]) {
+    if (isForced) {
+      _focus.abort();
+    }
     idx ??= key(item);
     focus = idx;
     if ((order.containsValue(idx) || idx == idButton) &&
