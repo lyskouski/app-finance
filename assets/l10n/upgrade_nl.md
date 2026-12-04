@@ -5,6 +5,11 @@ Vind je de app nuttig? Vergeet hem dan niet te beoordelen:
 
 _De volledige lijst met updates kan worden bekeken via het navigatie-item “Over” op de knop “Hints”._
 
+### 8.6.0
+- Tags toegevoegd: vrije labels voor uitgaven, inkomsten en overboekingen, toegevoegd met Enter of een komma
+- Pagina "Zoeken op tags" toegevoegd: uitgaven en inkomsten met de geselecteerde tags
+- Filteren op tags bij het zoeken naar uitgaven, inkomsten en overboekingen
+
 ### 8.5.0
 - Teller (US) toegevoegd: saldi en import van transacties van Amerikaanse banken en kaartuitgevers met uw eigen Teller-applicatie (op basis van een certificaat)
 - Investec Programmable Banking (Zuid-Afrika) toegevoegd: saldi en import van transacties van Private Banking-rekeningen met uw eigen API-sleutels

@@ -5,6 +5,11 @@ Se o aplicativo foi útil para você, não se esqueça de avaliá-lo:
 
 _A lista completa de atualizações pode ser visualizada no item de navegação "Sobre" no botão "Dicas"._
 
+### 8.6.0
+- Adicionadas as Tags: marcadores livres para despesas, receitas e transferências, adicionados com Enter ou uma vírgula
+- Adicionada a página "Pesquisar por tags": despesas e receitas marcadas com as tags selecionadas
+- Filtragem por tags na pesquisa de despesas, receitas e transferências
+
 ### 8.5.0
 - Adicionado o Teller (US): saldos e importação de transações de bancos e emissores de cartões dos EUA com seu próprio aplicativo Teller (baseado em certificado)
 - Adicionado o Investec Programmable Banking (África do Sul): saldos e importação de transações de contas Private Banking com suas próprias chaves de API

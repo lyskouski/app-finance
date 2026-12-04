@@ -5,6 +5,11 @@ Kali prahrama akazałasia karysnaj, nie zabudźciesia jaje acanić:
 
 _Poŭny spis abnaŭlieńniaŭ možna prahliadzieć u navihacyjnym punkcie «Ab Dadatku» na knopcy «Padkazki»._
 
+### 8.6.0
+- Dadadzieny Tehi: adviolnyja mietki dla vydatkaŭ, dachodaŭ i pieravodaŭ, dadajucca pa Enter abo praz kosku
+- Dadadziena staronka "Pošuk pa tehach": vydatki i dachody, paznačanyja abranymi tehami
+- Filtracyja pa tehach pry pošuku vydatkaŭ, dachodaŭ i pieravodaŭ
+
 ### 8.5.0
 - Dadadzieny Teller (US): reštki i impart aperacyj bankaŭ i emitentaŭ kartak ZŠA z ułasnaj prahramaj Teller (z sertyfikatam)
 - Dadadzieny Investec Programmable Banking (Paŭdniovaja Afryka): reštki i impart aperacyj rachunkaŭ Private Banking z ułasnymi API-klučami

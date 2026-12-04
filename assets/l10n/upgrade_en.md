@@ -5,6 +5,11 @@ If you've found the app useful, don't forget to rate it:
 
 _The full list of updates can be viewed via the "About" navigation item on the "Hints" button._
 
+### 8.6.0
+- Adding Tags: free-form labels for Bills, Invoices and Transfers, added by Enter or a comma
+- Adding "Search by Tags" page: Bills and Invoices marked by the selected tags
+- Filtering by Tags on search of Bills, Invoices and Transfers
+
 ### 8.5.0
 - Adding Teller (US): balances and import of transactions from US banks and card issuers with your own Teller application (certificate-based)
 - Adding Investec Programmable Banking (South Africa): balances and import of transactions of Private Banking accounts with your own API keys

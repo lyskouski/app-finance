@@ -5,6 +5,11 @@ Jeśli aplikacja okazała się przydatna, nie zapomnij jej ocenić:
 
 _Pełną listę aktualizacji można wyświetlić za pomocą elementu nawigacyjnego "O aplikacji" na przycisku "Wskazówki"._
 
+### 8.6.0
+- Dodano Tagi: dowolne etykiety dla wydatków, przychodów i przelewów, dodawane klawiszem Enter lub przecinkiem
+- Dodano stronę "Szukaj po tagach": wydatki i przychody oznaczone wybranymi tagami
+- Filtrowanie po tagach podczas wyszukiwania wydatków, przychodów i przelewów
+
 ### 8.5.0
 - Dodano Teller (US): salda i import transakcji z amerykańskich banków i od wydawców kart z własną aplikacją Teller (na podstawie certyfikatu)
 - Dodano Investec Programmable Banking (Republika Południowej Afryki): salda i import transakcji kont Private Banking z własnymi kluczami API

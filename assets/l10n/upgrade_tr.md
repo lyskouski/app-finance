@@ -5,6 +5,11 @@ Uygulamayı faydalı bulduysanız, puan vermeyi unutmayın:
 
 _Güncellemelerin tam listesi “İpuçları” düğmesindeki “Hakkında” gezinti öğesi aracılığıyla görüntülenebilir._
 
+### 8.6.0
+- Etiketler eklendi: giderler, gelirler ve transferler için serbest etiketler, Enter veya virgülle eklenir
+- "Etiketlere göre ara" sayfası eklendi: seçilen etiketlerle işaretlenmiş giderler ve gelirler
+- Gider, gelir ve transfer aramalarında etiketlere göre filtreleme
+
 ### 8.5.0
 - Teller (US) eklendi: kendi Teller uygulamanızla (sertifika tabanlı) ABD bankaları ve kart sağlayıcılarının bakiyeleri ve işlemlerinin içe aktarılması
 - Investec Programmable Banking (Güney Afrika) eklendi: kendi API anahtarlarınızla Private Banking hesaplarının bakiyeleri ve işlemlerinin içe aktarılması

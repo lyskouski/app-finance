@@ -5,6 +5,11 @@ Jika aplikasi ini bermanfaat, jangan lupa memberikan penilaian:
 
 _Daftar lengkap pembaruan dapat dilihat melalui item navigasi "Tentang" pada tombol "Petunjuk"._
 
+### 8.6.0
+- Menambahkan Tag: label bebas untuk pengeluaran, pemasukan, dan transfer, ditambahkan dengan Enter atau koma
+- Menambahkan halaman "Cari berdasarkan Tag": pengeluaran dan pemasukan yang ditandai dengan tag terpilih
+- Penyaringan berdasarkan Tag pada pencarian pengeluaran, pemasukan, dan transfer
+
 ### 8.5.0
 - Menambahkan Teller (US): saldo dan impor transaksi dari bank dan penerbit kartu AS dengan aplikasi Teller Anda sendiri (berbasis sertifikat)
 - Menambahkan Investec Programmable Banking (Afrika Selatan): saldo dan impor transaksi rekening Private Banking dengan kunci API Anda sendiri

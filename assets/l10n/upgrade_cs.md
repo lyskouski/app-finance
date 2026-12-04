@@ -5,6 +5,11 @@ Pokud je pro vás aplikace užitečná, nezapomeňte ji ohodnotit:
 
 _Úplný seznam aktualizací si můžete prohlédnout v navigační položce „O aplikaci“ na tlačítku „Tipy“._
 
+### 8.6.0
+- Přidány Štítky: volné značky pro výdaje, příjmy a převody, přidávané klávesou Enter nebo čárkou
+- Přidána stránka "Hledat podle štítků": výdaje a příjmy označené vybranými štítky
+- Filtrování podle štítků při hledání výdajů, příjmů a převodů
+
 ### 8.5.0
 - Přidán Teller (US): zůstatky a import transakcí amerických bank a vydavatelů karet s vlastní aplikací Teller (na základě certifikátu)
 - Přidáno Investec Programmable Banking (Jihoafrická republika): zůstatky a import transakcí účtů Private Banking s vlastními klíči API
