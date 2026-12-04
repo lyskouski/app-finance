@@ -1,8 +1,11 @@
 // Copyright 2026 The terCAD team. All rights reserved.
 // Use of this source code is governed by a CC BY-NC-ND 4.0 license that can be found in the LICENSE file.
 
+import 'package:app_finance/_classes/controller/focus_controller.dart';
 import 'package:app_finance/_classes/storage/app_preferences.dart';
+import 'package:app_finance/design/form/simple_input.dart';
 import 'package:app_finance/design/form/tags_input.dart';
+import 'package:app_finance/design/wrapper/single_scroll_wrapper.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -59,5 +62,51 @@ void main() {
     await tester.pump();
     expect(controller.value, ['balance', 'limit']);
     await tester.pumpAndSettle();
+  });
+
+  testWidgets('keeps focus within a form with an empty input', (tester) async {
+    await PumpMain.initFonts(tester);
+    FocusController.force = false;
+    final focus = FocusController();
+    final amount = TextEditingController(text: '10');
+    final description = TextEditingController();
+    final rebuild = ValueNotifier(0);
+    controller = ValueNotifier([]);
+    // Form is rebuilt on any change (keyboard appearance, setState of the page)
+    await tester.pumpWidget(MaterialApp(
+      home: Scaffold(
+        body: ValueListenableBuilder(
+          valueListenable: rebuild,
+          builder: (_, value, __) => SingleScrollWrapper(
+            controller: focus,
+            child: Column(children: [
+              SimpleInput(controller: amount, tooltip: 'Amount'),
+              SimpleInput(key: ValueKey('description$value'), controller: description, tooltip: 'Description'),
+              TagsInput(title: 'Tags', controller: controller),
+            ]),
+          ),
+        ),
+      ),
+    ));
+    await tester.pump(const Duration(milliseconds: 400));
+
+    final tags = find.descendant(of: find.byType(TagsInput), matching: find.byType(TextField));
+    await tester.tap(tags);
+    await tester.pump();
+    rebuild.value++;
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 400));
+    expect(tester.widget<TextField>(tags).focusNode!.hasFocus, isTrue);
+
+    await tester.enterText(tags, 'travel');
+    await tester.testTextInput.receiveAction(TextInputAction.done);
+    rebuild.value++;
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 400));
+    expect(controller.value, ['travel']);
+    expect(tester.widget<TextField>(tags).focusNode!.hasFocus, isTrue);
+
+    await tester.pumpAndSettle();
+    focus.dispose();
   });
 }

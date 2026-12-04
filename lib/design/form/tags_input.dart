@@ -1,22 +1,22 @@
 // Copyright 2026 The terCAD team. All rights reserved.
 // Use of this source code is governed by a CC BY-NC-ND 4.0 license that can be found in the LICENSE file.
 
+import 'package:app_finance/_classes/controller/focus_controller.dart';
 import 'package:app_finance/_classes/herald/app_design.dart';
 import 'package:app_finance/_classes/herald/app_locale.dart';
 import 'package:app_finance/_configs/custom_color_scheme.dart';
 import 'package:app_finance/_configs/custom_text_theme.dart';
 import 'package:app_finance/_configs/theme_helper.dart';
 import 'package:app_finance/_ext/build_context_ext.dart';
+import 'package:app_finance/design/wrapper/focus_wrapper.dart';
 import 'package:app_finance/design/wrapper/text_wrapper.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 
-// List of tags: a tag is added by Enter (or comma), removed by its icon or Backspace in the empty input
 class TagsInput extends StatefulWidget {
   final String title;
   final String? tooltip;
   final ValueNotifier<List<String>> controller;
-  // Restores the initial list of tags when differs from the current one
   final List<String>? defaults;
   final String Function(String value) normalize;
 
@@ -37,16 +37,26 @@ class TagsInput extends StatefulWidget {
 
 class TagsInputState extends State<TagsInput> {
   final input = TextEditingController();
-  late final focus = FocusNode(onKeyEvent: _onKey);
+  late final _focus = FocusNode(onKeyEvent: _onKey);
+  FocusController? _controller;
+  late FocusNode focus = _focus;
 
   List<String> get tags => widget.controller.value;
 
   @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _controller = FocusWrapper.of(context);
+  }
+
+  @override
   void dispose() {
     input.dispose();
-    focus.dispose();
+    _focus.dispose();
     super.dispose();
   }
+
+  void requestFocus() => _controller != null ? _controller!.onFocus(this) : focus.requestFocus();
 
   void add(String value) {
     final scope = value.split(',').map(widget.normalize).where((e) => e.isNotEmpty && !tags.contains(e)).toSet();
@@ -54,7 +64,7 @@ class TagsInputState extends State<TagsInput> {
       widget.controller.value = [...tags, ...scope];
     }
     input.clear();
-    focus.requestFocus();
+    requestFocus();
   }
 
   void remove(String value) => widget.controller.value = tags.where((e) => e != value).toList();
@@ -79,6 +89,8 @@ class TagsInputState extends State<TagsInput> {
 
   Widget buildInput(BuildContext context) {
     final textTheme = context.textTheme;
+    focus = _controller?.bind(this, context: context, value: input.text) ?? _focus;
+    focus.onKeyEvent = _onKey;
     return ConstrainedBox(
       constraints: const BoxConstraints(minWidth: 120, maxWidth: 240),
       child: IntrinsicWidth(
@@ -88,6 +100,7 @@ class TagsInputState extends State<TagsInput> {
           style: textTheme.numberMedium,
           keyboardAppearance: context.colorScheme.brightness,
           textInputAction: TextInputAction.done,
+          onTap: requestFocus,
           onChanged: (value) => value.contains(',') ? add(value) : null,
           onSubmitted: add,
           decoration: InputDecoration(
@@ -122,7 +135,7 @@ class TagsInputState extends State<TagsInput> {
           ThemeHelper.hIndent05,
           GestureDetector(
             behavior: HitTestBehavior.opaque,
-            onTap: focus.requestFocus,
+            onTap: requestFocus,
             child: Container(
               width: double.infinity,
               color: context.colorScheme.fieldBackground,
