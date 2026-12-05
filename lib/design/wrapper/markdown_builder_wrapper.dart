@@ -2,11 +2,11 @@
 // Use of this source code is governed by a CC BY-NC-ND 4.0 license that can be found in the LICENSE file.
 
 import 'package:app_finance/_classes/herald/app_design.dart';
-import 'package:app_finance/_mixins/launcher_mixin.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_markdown_plus/flutter_markdown_plus.dart';
+import 'package:url_launcher/url_launcher.dart';
 
-class MarkdownBuilderWrapper extends StatelessWidget with LauncherMixin {
+class MarkdownBuilderWrapper extends StatelessWidget {
   final String url;
   final Widget Function(BuildContext, AsyncSnapshot<String>)? builder;
   final Function(String, String?, String)? onTapLink;
@@ -18,9 +18,9 @@ class MarkdownBuilderWrapper extends StatelessWidget with LauncherMixin {
     this.onTapLink,
   });
 
-  _openURL(_, url, __) {
+  static void openLink(String _, String? url, String __) {
     if (url != null && (url.contains('https://') || url.contains('mailto:'))) {
-      openURL(url);
+      launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication);
     }
   }
 
@@ -35,7 +35,7 @@ class MarkdownBuilderWrapper extends StatelessWidget with LauncherMixin {
                 textDirection: AppDesign.getAlignment<TextDirection>(),
                 child: Markdown(
                     data: (snapshot.data ?? '').replaceAll('../images', 'resource:assets/images'),
-                    onTapLink: onTapLink ?? _openURL),
+                    onTapLink: onTapLink ?? openLink),
               );
             }
             return Container();

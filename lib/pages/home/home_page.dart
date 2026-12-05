@@ -27,6 +27,7 @@ import 'package:app_finance/pages/home/widgets/security_bio_tab.dart';
 import 'package:app_finance/pages/home/widgets/security_tab.dart';
 import 'package:app_finance/pages/start/start_page.dart';
 import 'package:app_finance/design/wrapper/grid_layer.dart';
+import 'package:app_finance/design/wrapper/markdown_builder_wrapper.dart';
 import 'package:app_finance/pages/home/widgets/init_tab.dart';
 import 'package:app_finance/design/button/toolbar_button_widget.dart';
 import 'package:app_finance/components/widgets/account_widget.dart';
@@ -87,7 +88,7 @@ class HomePageState extends AbstractPageState<HomePage> {
             }
             return Directionality(
               textDirection: AppDesign.getAlignment<TextDirection>(),
-              child: Markdown(data: data),
+              child: Markdown(data: data, onTapLink: MarkdownBuilderWrapper.openLink),
             );
           }
           return Container();
