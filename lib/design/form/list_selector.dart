@@ -51,11 +51,11 @@ class ListSelectorState<T extends ListSelector, K extends ListSelectorItem> exte
   FntSelectorCallback? getItemBuilder() => null;
 
   void onTap(BuildContext context) async {
-    focusController.blur();
     FocusController.force = true;
     final result = await Navigator.push(
       context,
       MaterialPageRoute(
+        requestFocus: false,
         builder: (context) => ListSelectorPage(
           options: widget.options,
           result: widget.value,

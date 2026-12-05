@@ -60,9 +60,13 @@ void main() {
     EditableTextState field(int idx) => tester.stateList<EditableTextState>(find.byType(EditableText)).elementAt(idx);
     expect(field(0).widget.focusNode.hasPrimaryFocus, isTrue);
 
+    tester.testTextInput.log.clear();
     await tester.tap(find.text('Type'));
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 50));
+    // Keyboard is not hidden while switching to the search input
+    expect(tester.testTextInput.log.map((e) => e.method), isNot(contains('TextInput.hide')));
+    expect(tester.testTextInput.isVisible, isTrue);
     // Keyboard requests sent during the route transition might be dropped by the platform
     tester.testTextInput.log.clear();
     await tester.pumpAndSettle();
