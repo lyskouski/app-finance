@@ -58,6 +58,22 @@ class TagsInputState extends State<TagsInput> {
 
   void requestFocus() => _controller != null ? _controller!.onFocus(this) : focus.requestFocus();
 
+  void submit(String value) {
+    if (value.split(',').map(widget.normalize).every((e) => e.isEmpty)) {
+      input.clear();
+      return next();
+    }
+    add(value);
+  }
+
+  void next() {
+    if (_controller != null) {
+      _controller!.onEditingComplete(this);
+    } else {
+      focus.nextFocus();
+    }
+  }
+
   void add(String value) {
     final scope = value.split(',').map(widget.normalize).where((e) => e.isNotEmpty && !tags.contains(e)).toSet();
     if (scope.isNotEmpty) {
@@ -102,7 +118,7 @@ class TagsInputState extends State<TagsInput> {
           textInputAction: TextInputAction.done,
           onTap: requestFocus,
           onChanged: (value) => value.contains(',') ? add(value) : null,
-          onSubmitted: add,
+          onSubmitted: submit,
           decoration: InputDecoration(
             isDense: true,
             border: InputBorder.none,

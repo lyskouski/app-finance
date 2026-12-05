@@ -109,4 +109,41 @@ void main() {
     await tester.pumpAndSettle();
     focus.dispose();
   });
+
+  testWidgets('jumps to the next element by Enter in the empty input', (tester) async {
+    await PumpMain.initFonts(tester);
+    FocusController.force = false;
+    final focus = FocusController();
+    final description = TextEditingController();
+    controller = ValueNotifier(['travel']);
+    await tester.pumpWidget(MaterialApp(
+      home: Scaffold(
+        body: SingleScrollWrapper(
+          controller: focus,
+          child: Column(children: [
+            TagsInput(title: 'Tags', controller: controller),
+            SimpleInput(controller: description, tooltip: 'Description'),
+          ]),
+        ),
+      ),
+    ));
+    await tester.pump(const Duration(milliseconds: 400));
+
+    final tags = find.descendant(of: find.byType(TagsInput), matching: find.byType(TextField));
+    await tester.tap(tags);
+    await tester.pump();
+    expect(tester.widget<TextField>(tags).focusNode!.hasFocus, isTrue);
+
+    await tester.enterText(tags, ' ');
+    await tester.testTextInput.receiveAction(TextInputAction.done);
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 400));
+    expect(controller.value, ['travel']);
+    final next =
+        tester.widget<TextField>(find.descendant(of: find.byType(SimpleInput), matching: find.byType(TextField)));
+    expect(next.focusNode!.hasPrimaryFocus, isTrue);
+
+    await tester.pumpAndSettle();
+    focus.dispose();
+  });
 }
