@@ -414,7 +414,6 @@ digraph G {
   wrapper -> _ext_ [color="#0000FF50"];
   wrapper -> wrapper [color="#0000FF50"];
   wrapper -> herald [color="#0000FF50"];
-  wrapper -> _mixins_ [color="#0000FF50"];
   wrapper -> herald [color="#0000FF50"];
   wrapper -> wrapper [color="#0000FF50"];
   wrapper -> controller [color="#0000FF50"];

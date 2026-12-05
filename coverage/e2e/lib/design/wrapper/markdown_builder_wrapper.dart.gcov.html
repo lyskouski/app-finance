@@ -37,7 +37,7 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-12-05 10:05:11</td>
+            <td class="headerValue">2026-12-05 10:54:13</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">-</td>
@@ -64,11 +64,11 @@
 <span id="L2"><span class="lineNum">       2</span>              : // Use of this source code is governed by a CC BY-NC-ND 4.0 license that can be found in the LICENSE file.</span>
 <span id="L3"><span class="lineNum">       3</span>              : </span>
 <span id="L4"><span class="lineNum">       4</span>              : import 'package:app_finance/_classes/herald/app_design.dart';</span>
-<span id="L5"><span class="lineNum">       5</span>              : import 'package:app_finance/_mixins/launcher_mixin.dart';</span>
-<span id="L6"><span class="lineNum">       6</span>              : import 'package:material_ui/material_ui.dart';</span>
-<span id="L7"><span class="lineNum">       7</span>              : import 'package:flutter_markdown_plus/flutter_markdown_plus.dart';</span>
+<span id="L5"><span class="lineNum">       5</span>              : import 'package:material_ui/material_ui.dart';</span>
+<span id="L6"><span class="lineNum">       6</span>              : import 'package:flutter_markdown_plus/flutter_markdown_plus.dart';</span>
+<span id="L7"><span class="lineNum">       7</span>              : import 'package:url_launcher/url_launcher.dart';</span>
 <span id="L8"><span class="lineNum">       8</span>              : </span>
-<span id="L9"><span class="lineNum">       9</span>              : class MarkdownBuilderWrapper extends StatelessWidget with LauncherMixin {</span>
+<span id="L9"><span class="lineNum">       9</span>              : class MarkdownBuilderWrapper extends StatelessWidget {</span>
 <span id="L10"><span class="lineNum">      10</span>              :   final String url;</span>
 <span id="L11"><span class="lineNum">      11</span>              :   final Widget Function(BuildContext, AsyncSnapshot&lt;String&gt;)? builder;</span>
 <span id="L12"><span class="lineNum">      12</span>              :   final Function(String, String?, String)? onTapLink;</span>
@@ -80,9 +80,9 @@
 <span id="L18"><span class="lineNum">      18</span>              :     this.onTapLink,</span>
 <span id="L19"><span class="lineNum">      19</span>              :   });</span>
 <span id="L20"><span class="lineNum">      20</span>              : </span>
-<span id="L21"><span class="lineNum">      21</span> <span class="tlaUNC">           0 :   _openURL(_, url, __) {</span></span>
+<span id="L21"><span class="lineNum">      21</span> <span class="tlaUNC">           0 :   static void openLink(String _, String? url, String __) {</span></span>
 <span id="L22"><span class="lineNum">      22</span> <span class="tlaUNC">           0 :     if (url != null &amp;&amp; (url.contains('https://') || url.contains('mailto:'))) {</span></span>
-<span id="L23"><span class="lineNum">      23</span> <span class="tlaUNC">           0 :       openURL(url);</span></span>
+<span id="L23"><span class="lineNum">      23</span> <span class="tlaUNC">           0 :       launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication);</span></span>
 <span id="L24"><span class="lineNum">      24</span>              :     }</span>
 <span id="L25"><span class="lineNum">      25</span>              :   }</span>
 <span id="L26"><span class="lineNum">      26</span>              : </span>
@@ -97,7 +97,7 @@
 <span id="L35"><span class="lineNum">      35</span> <span class="tlaGNC">           1 :                 textDirection: AppDesign.getAlignment&lt;TextDirection&gt;(),</span></span>
 <span id="L36"><span class="lineNum">      36</span> <span class="tlaGNC">           1 :                 child: Markdown(</span></span>
 <span id="L37"><span class="lineNum">      37</span> <span class="tlaGNC">           2 :                     data: (snapshot.data ?? '').replaceAll('../images', 'resource:assets/images'),</span></span>
-<span id="L38"><span class="lineNum">      38</span> <span class="tlaGNC">           2 :                     onTapLink: onTapLink ?? _openURL),</span></span>
+<span id="L38"><span class="lineNum">      38</span> <span class="tlaGNC">           1 :                     onTapLink: onTapLink ?? openLink),</span></span>
 <span id="L39"><span class="lineNum">      39</span>              :               );</span>
 <span id="L40"><span class="lineNum">      40</span>              :             }</span>
 <span id="L41"><span class="lineNum">      41</span> <span class="tlaGNC">           1 :             return Container();</span></span>
