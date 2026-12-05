@@ -66,4 +66,43 @@ void main() {
     await tester.pumpAndSettle();
     focus.dispose();
   });
+
+  testWidgets('does not re-run auto-focus on rebuilds after the focus is lost', (tester) async {
+    await PumpMain.initFonts(tester);
+    FocusController.force = false;
+    final focus = FocusController();
+    final amount = TextEditingController();
+    final description = TextEditingController();
+    final rebuild = ValueNotifier(0);
+
+    await tester.pumpWidget(MaterialApp(
+      home: Scaffold(
+        body: ValueListenableBuilder(
+          valueListenable: rebuild,
+          builder: (_, __, ___) => SingleScrollWrapper(
+            controller: focus,
+            child: Column(children: [
+              SimpleInput(controller: amount, tooltip: 'Amount'),
+              SimpleInput(controller: description, tooltip: 'Description'),
+            ]),
+          ),
+        ),
+      ),
+    ));
+    await tester.pump(const Duration(milliseconds: 400));
+    EditableTextState field(int idx) => tester.stateList<EditableTextState>(find.byType(EditableText)).elementAt(idx);
+    expect(field(1).widget.focusNode.hasPrimaryFocus, isTrue);
+
+    for (var i = 0; i < 3; i++) {
+      FocusManager.instance.primaryFocus?.unfocus();
+      rebuild.value++;
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 400));
+      expect(field(0).widget.focusNode.hasFocus, isFalse);
+      expect(field(1).widget.focusNode.hasFocus, isFalse);
+    }
+
+    await tester.pumpAndSettle();
+    focus.dispose();
+  });
 }

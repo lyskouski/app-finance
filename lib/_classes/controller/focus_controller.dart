@@ -18,6 +18,7 @@ class FocusController {
   final order = SplayTreeMap<int, int?>();
   int? focus;
   int? idButton;
+  bool _isInitialized = false;
   static bool force = false;
 
   FocusController();
@@ -43,7 +44,7 @@ class FocusController {
     }
     scope[id] ??= FocusNode();
     values[id] = value;
-    if (!force) {
+    if (!force && !_isInitialized) {
       _focus.run(onEditingComplete);
     }
     return scope[id]!;
@@ -87,8 +88,14 @@ class FocusController {
   bool get hasFocus => scope.values.any((node) => node.hasFocus);
 
   void onEditingComplete([dynamic item]) {
-    if (item == null && hasFocus) {
-      return;
+    if (item == null) {
+      if (_isInitialized) {
+        return;
+      }
+      _isInitialized = true;
+      if (hasFocus) {
+        return;
+      }
     }
     int? targetKey = item == null ? focus ?? order.values.firstOrNull : null;
     int? idx;
@@ -137,6 +144,8 @@ class FocusController {
   }
 
   void dispose() {
+    _focus.abort();
+    _scrollTo.abort();
     scope.forEach((_, node) => node.dispose());
     scope.clear();
     values.clear();
