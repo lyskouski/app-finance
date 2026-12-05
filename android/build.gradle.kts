@@ -4,11 +4,11 @@ buildscript {
         mavenCentral()
     }
     dependencies {
-        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:2.3.20")
-        classpath("org.jetbrains.kotlin:kotlin-serialization:2.3.20")
+        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:2.4.20")
+        classpath("org.jetbrains.kotlin:kotlin-serialization:2.4.20")
         classpath("com.google.gms:google-services:4.4.4")
         classpath("com.google.firebase:firebase-crashlytics-gradle:3.0.8")
-        classpath("com.android.tools.build:gradle:9.1.1")
+        classpath("com.android.tools.build:gradle:9.3.1")
     }
 }
 
