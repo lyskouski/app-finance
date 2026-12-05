@@ -84,7 +84,7 @@ class DateInputState<T extends DateInput> extends AbstractSelectorState<T> {
                 : TextWrapper(formatDate(widget.value!), style: style)
             : TextWrapper(AppLocale.labels.dateTooltip, style: hintStyle),
         focusNode: focus,
-        autofocus: focusController.isFocused(this),
+        autofocus: focusController.isFocused(this, context),
         onTap: () => onTap(context),
       ),
     );

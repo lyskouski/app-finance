@@ -81,7 +81,7 @@ class ListSelectorState<T extends ListSelector, K extends ListSelectorItem> exte
     K? item = widget.value != null ? widget.options.cast().where((e) => e.equal(widget.value?.id)).firstOrNull : null;
 
     return InkWell(
-      autofocus: focusController.isFocused(this),
+      autofocus: focusController.isFocused(this, context),
       focusNode: focusController.bind(this, context: context, value: widget.value),
       child: TapWidget(
         tooltip: widget.tooltip ?? '',

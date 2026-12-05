@@ -10,6 +10,7 @@ import 'package:app_finance/_ext/build_context_ext.dart';
 import 'package:app_finance/_ext/color_ext.dart';
 import 'package:app_finance/design/form/simple_input.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_grid_layout/flutter_grid_layout.dart';
 import 'package:provider/provider.dart';
 
@@ -40,6 +41,8 @@ class ListSelectorPage<T extends Object?> extends StatefulWidget {
 
 class ListSelectorPageState<T extends Object?> extends State<ListSelectorPage<T>> {
   final controller = TextEditingController();
+  final focus = FocusNode();
+  Animation<double>? _animation;
   late NavigatorState nav;
   dynamic result;
   List<ListSelectorItem> options = [];
@@ -51,12 +54,45 @@ class ListSelectorPageState<T extends Object?> extends State<ListSelectorPage<T>
     options = widget.options;
     controller.addListener(() => controller.text.isEmpty && value.isEmpty ? () {} : setState(filter));
     super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) => _waitForTransition());
   }
 
   @override
   void dispose() {
+    _animation?.removeStatusListener(_onTransition);
     controller.dispose();
+    focus.dispose();
     super.dispose();
+  }
+
+  void _waitForTransition() {
+    if (!mounted) {
+      return;
+    }
+    _animation = ModalRoute.of(context)?.animation;
+    if (_animation == null || _animation!.isCompleted) {
+      _showKeyboard();
+    } else {
+      _animation!.addStatusListener(_onTransition);
+    }
+  }
+
+  void _onTransition(AnimationStatus status) {
+    if (status.isCompleted) {
+      _animation?.removeStatusListener(_onTransition);
+      _showKeyboard();
+    }
+  }
+
+  void _showKeyboard() {
+    if (!mounted) {
+      return;
+    }
+    if (focus.hasFocus) {
+      SystemChannels.textInput.invokeMethod('TextInput.show');
+    } else {
+      focus.requestFocus();
+    }
   }
 
   void filter() {
@@ -143,6 +179,7 @@ class ListSelectorPageState<T extends Object?> extends State<ListSelectorPage<T>
                       end: const Size(2, 1),
                       child: SimpleInput(
                         controller: controller,
+                        focusNode: focus,
                         tooltip: widget.tooltip,
                         withLabel: true,
                         forceFocus: true,

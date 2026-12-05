@@ -120,7 +120,8 @@ class FocusController {
     }
   }
 
-  bool isFocused(dynamic item) => key(item) == focus;
+  bool isFocused(dynamic item, [BuildContext? context]) =>
+      key(item) == focus && (context == null || (ModalRoute.isCurrentOf(context) ?? true));
 
   void blur() => scope.forEach((_, value) => value.unfocus());
 

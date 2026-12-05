@@ -29,6 +29,7 @@ class SimpleInput extends StatelessWidget {
   final String? tooltip;
   final TextInputType type;
   final FocusController? focusController;
+  final FocusNode? focusNode;
   final List<TextInputFormatter>? formatter;
   final TextEditingController controller;
   final bool obscure;
@@ -42,6 +43,7 @@ class SimpleInput extends StatelessWidget {
     required this.controller,
     this.onFieldSubmitted,
     this.focusController,
+    this.focusNode,
     this.setState,
     this.tooltip,
     this.formatter,
@@ -76,12 +78,12 @@ class SimpleInput extends StatelessWidget {
           obscureText: obscure,
           obscuringCharacter: '*',
           keyboardType: type,
-          focusNode: focusController?.bind(controller, context: context, value: controller.text),
+          focusNode: focusNode ?? focusController?.bind(controller, context: context, value: controller.text),
           textInputAction: focusController?.getAction(controller),
           onTap: () => focusController?.onFocus(controller),
           onEditingComplete: () => focusController?.onEditingComplete(controller),
           onFieldSubmitted: onFieldSubmitted,
-          autofocus: forceFocus ? forceFocus : focusController?.isFocused(controller) ?? false,
+          autofocus: forceFocus ? forceFocus : focusController?.isFocused(controller, context) ?? false,
           decoration: InputDecoration(
             filled: true,
             border: InputBorder.none,

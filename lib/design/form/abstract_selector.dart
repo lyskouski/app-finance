@@ -31,7 +31,7 @@ abstract class AbstractSelectorState<T extends AbstractSelector> extends State<T
     focusController = FocusWrapper.of(context) ?? FocusController();
     focus = focusController.bind(this, context: context, value: widget.value);
     return Focus(
-      autofocus: mounted && focusController.isFocused(this) && widget.value == null,
+      autofocus: mounted && focusController.isFocused(this, context) && widget.value == null,
       child: buildContent(context),
     );
   }

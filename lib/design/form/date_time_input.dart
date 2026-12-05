@@ -172,7 +172,7 @@ class DateTimeInputState extends AbstractSelectorState<DateTimeInput> {
             color: context.colorScheme.fieldBackground,
             child: ListTile(
               focusNode: focus,
-              autofocus: focusController.isFocused(this),
+              autofocus: focusController.isFocused(this, context),
               title: Text(
                 formatterTime.format(widget.value),
                 overflow: TextOverflow.ellipsis,

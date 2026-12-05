@@ -29,24 +29,28 @@ void main() {
     final description = TextEditingController();
     final options = [ListSelectorItem(id: 'a', name: 'Alpha'), ListSelectorItem(id: 'b', name: 'Beta')];
     ListSelectorItem? value;
+    final rebuild = ValueNotifier(0);
 
     await tester.pumpWidget(ChangeNotifierProvider(
       create: (_) => AppDesign(),
       child: MaterialApp(
         home: Scaffold(
           body: StatefulBuilder(
-            builder: (context, setState) => SingleScrollWrapper(
-              controller: focus,
-              child: Column(children: [
-                ListSelector(
-                  options: options,
-                  value: value,
-                  hintText: 'Type',
-                  setState: (v) => setState(() => value = v),
-                ),
-                SimpleInput(controller: title, tooltip: 'Title'),
-                SimpleInput(controller: description, tooltip: 'Description'),
-              ]),
+            builder: (context, setState) => ValueListenableBuilder(
+              valueListenable: rebuild,
+              builder: (_, __, ___) => SingleScrollWrapper(
+                controller: focus,
+                child: Column(key: ValueKey(rebuild.value), children: [
+                  ListSelector(
+                    options: options,
+                    value: value,
+                    hintText: 'Type',
+                    setState: (v) => setState(() => value = v),
+                  ),
+                  SimpleInput(controller: title, tooltip: 'Title'),
+                  SimpleInput(controller: description, tooltip: 'Description'),
+                ]),
+              ),
             ),
           ),
         ),
@@ -57,7 +61,21 @@ void main() {
     expect(field(0).widget.focusNode.hasPrimaryFocus, isTrue);
 
     await tester.tap(find.text('Type'));
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 50));
+    // Keyboard requests sent during the route transition might be dropped by the platform
+    tester.testTextInput.log.clear();
     await tester.pumpAndSettle();
+    expect(tester.testTextInput.log.map((e) => e.method), contains('TextInput.show'));
+    final search = tester.state<EditableTextState>(find.byType(EditableText));
+    expect(search.widget.controller, isNot(same(title)));
+    expect(search.widget.focusNode.hasPrimaryFocus, isTrue);
+    expect(FocusManager.instance.primaryFocus, same(search.widget.focusNode));
+    expect(tester.testTextInput.isVisible, isTrue);
+    rebuild.value++;
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 400));
+    expect(FocusManager.instance.primaryFocus, same(search.widget.focusNode));
     await tester.tap(find.text('Beta'));
     await tester.pumpAndSettle();
     expect(value?.id, 'b');
