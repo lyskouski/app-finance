@@ -14,6 +14,8 @@ Scheduled to 1st November 2023
   - https://play.google.com/store/books/details?id=FkqIEQAAQBAJ&pli=1 (free)
 - **Apple Books**
   - https://books.apple.com/us/book/from-zero-to-market-with-flutter/id6470395206
+- **Leanpub**
+  - https://leanpub.com/to-market-with-flutter (set your price)
 - **draft2digital**
   - https://www.smashwords.com/books/view/1471129
   - https://www.everand.com/book/680105554/From-Zero-to-Market-with-Flutter
