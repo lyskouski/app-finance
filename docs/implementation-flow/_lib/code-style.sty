@@ -93,6 +93,12 @@ mixin,async,await,enum,sealed,deferred,num},
 
 % switch to key style at EOL
 \lst@AddToHook{EveryLine}{\ifx\lst@language\language@yaml\YAMLkeystyle\fi}
+% listings >=1.11 calls EveryLine inside \discretionary's post-break \llap:
+% keep \color's reset whatsit inside the box (whatsits are improper in discretionary lists)
+\AtBeginDocument{%
+  \ifdefined\lst@@discretionary
+    \xpatchcmd\lst@@discretionary{\lsthk@EveryLine}{{\lsthk@EveryLine}}{}{}%
+  \fi}
 \newcommand\ProcessThreeDashes{\llap{\color{cyan}\mdseries-{-}-}}
 
 % Define Cucumber Support
