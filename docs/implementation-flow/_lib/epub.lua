@@ -53,8 +53,16 @@ function Link(link)
   return link
 end
 
+-- Inline code (`\q{...}`) comes as `<span style="color: purple"><code>...</code></span>`, and some readers don't show
+-- a code element nested into a coloured span. The colour is moved to the code element itself.
 function Span(span)
   span.attributes['label'] = nil
+  local style = span.attributes['style']
+  if style and style:match('^color:') and #span.content == 1 and span.content[1].t == 'Code' then
+    local code = span.content[1]
+    code.attributes['style'] = style
+    return code
+  end
   return span
 end
 
