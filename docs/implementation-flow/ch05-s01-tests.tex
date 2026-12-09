@@ -148,31 +148,30 @@ jobs:
 
       - name: Create and boot iOS simulator
         run: |
-          RUNTIME=$(xcrun simctl list runtimes -j | python3 -c '
+          read -r RUNTIME DEVICE_TYPE < <(
+            xcrun simctl list runtimes -j | python3 -c '
           import json, sys
+          preferred = ("iPhone 16 Pro", "iPhone 15 Pro", "iPhone 14 Pro")
           runtimes = [
               runtime for runtime in json.load(sys.stdin)["runtimes"]
               if runtime["isAvailable"] and runtime["name"].startswith("iOS ")
           ]
-          if not runtimes:
-              raise SystemExit("No available iOS simulator runtime found")
-          print(sorted(runtimes, key=lambda runtime: runtime["version"], reverse=True)[0]["identifier"])
-          ')
-          DEVICE_TYPE=$(xcrun simctl list devicetypes -j | python3 -c '
-          import json, sys
-          devices = json.load(sys.stdin)["devicetypes"]
-          preferred = ("iPhone 16 Pro", "iPhone 15 Pro", "iPhone 14 Pro")
-          by_name = {device["name"]: device["identifier"] for device in devices}
-          for name in preferred:
-              if name in by_name:
-                  print(by_name[name])
-                  break
-          else:
-              available = [device for device in devices if device["name"].startswith("iPhone")]
-              if not available:
-                  raise SystemExit("No iPhone simulator device type found")
-              print(available[-1]["identifier"])
-          ')
+          for runtime in sorted(runtimes, key=lambda item: item["version"], reverse=True):
+              devices = {
+                  device["name"]: device["identifier"]
+                  for device in runtime.get("supportedDeviceTypes", [])
+                  if device["name"].startswith("iPhone")
+              }
+              for name in preferred:
+                  if name in devices:
+                      print(runtime["identifier"], devices[name])
+                      raise SystemExit
+              if devices:
+                  print(runtime["identifier"], next(iter(devices.values())))
+                  raise SystemExit
+          raise SystemExit("No available iOS runtime with a compatible iPhone device found")
+          '
+          )
           SIMULATOR_UDID=$(xcrun simctl create "Fingrom smoke test" "$DEVICE_TYPE" "$RUNTIME")
           echo "SIMULATOR_UDID=$SIMULATOR_UDID" >> "$GITHUB_ENV"
           xcrun simctl boot "$SIMULATOR_UDID"
@@ -242,11 +241,14 @@ stable channel and dependency cache, and \q{flutter pub get} prepares the native
 provisioning profile, or signing secret is required because the workflow builds and runs on a simulator rather than
 creating an App Store artifact.
 
-Simulator identifiers are deliberately discovered instead of hard-coded. The first \q{python3} query selects the
-newest available iOS runtime; the second chooses a supported iPhone model, preferring recent Pro devices and falling
-back to another available iPhone type. This avoids coupling the workflow to a runtime name that can disappear when
-GitHub updates the Xcode image. The resulting runtime and device type create a fresh simulator, whose unique identifier
-is exported through \q{GITHUB\_ENV}. The workflow waits for \q{simctl bootstatus} to finish before invoking Flutter.
+Simulator identifiers are deliberately discovered instead of hard-coded. A single \q{python3} query iterates through
+available iOS runtimes from newest to oldest, but it selects a device only from each runtime's
+\q{supportedDeviceTypes}-list. This paired selection is essential: an iPhone type and an iOS runtime can both be
+installed while still being incompatible, which makes \q{simctl create} fail with \q{SimError 403}. Recent Pro models
+are preferred when supported; otherwise, the workflow falls back to another compatible iPhone type. This avoids both
+incompatible combinations and coupling to a runtime or device name that can disappear when GitHub updates the Xcode
+image. The resulting runtime and device type create a fresh simulator, whose unique identifier is exported through
+\q{GITHUB\_ENV}. The workflow waits for \q{simctl bootstatus} to finish before invoking Flutter.
 
 The iOS \q{flutter drive} command runs the same driver and integration target as Android, with the simulator identifier
 passed through \q{--device-id}. Its output and exit-code handling are equivalent to the Android command.

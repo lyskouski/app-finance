@@ -102,31 +102,30 @@ jobs:
 
       - name: Create and boot iOS simulator
         run: |
-          RUNTIME=$(xcrun simctl list runtimes -j | python3 -c '
+          read -r RUNTIME DEVICE_TYPE < <(
+            xcrun simctl list runtimes -j | python3 -c '
           import json, sys
+          preferred = ("iPhone 16 Pro", "iPhone 15 Pro", "iPhone 14 Pro")
           runtimes = [
               runtime for runtime in json.load(sys.stdin)["runtimes"]
               if runtime["isAvailable"] and runtime["name"].startswith("iOS ")
           ]
-          if not runtimes:
-              raise SystemExit("No available iOS simulator runtime found")
-          print(sorted(runtimes, key=lambda runtime: runtime["version"], reverse=True)[0]["identifier"])
-          ')
-          DEVICE_TYPE=$(xcrun simctl list devicetypes -j | python3 -c '
-          import json, sys
-          devices = json.load(sys.stdin)["devicetypes"]
-          preferred = ("iPhone 16 Pro", "iPhone 15 Pro", "iPhone 14 Pro")
-          by_name = {device["name"]: device["identifier"] for device in devices}
-          for name in preferred:
-              if name in by_name:
-                  print(by_name[name])
-                  break
-          else:
-              available = [device for device in devices if device["name"].startswith("iPhone")]
-              if not available:
-                  raise SystemExit("No iPhone simulator device type found")
-              print(available[-1]["identifier"])
-          ')
+          for runtime in sorted(runtimes, key=lambda item: item["version"], reverse=True):
+              devices = {
+                  device["name"]: device["identifier"]
+                  for device in runtime.get("supportedDeviceTypes", [])
+                  if device["name"].startswith("iPhone")
+              }
+              for name in preferred:
+                  if name in devices:
+                      print(runtime["identifier"], devices[name])
+                      raise SystemExit
+              if devices:
+                  print(runtime["identifier"], next(iter(devices.values())))
+                  raise SystemExit
+          raise SystemExit("No available iOS runtime with a compatible iPhone device found")
+          '
+          )
           SIMULATOR_UDID=$(xcrun simctl create "Fingrom smoke test" "$DEVICE_TYPE" "$RUNTIME")
           echo "SIMULATOR_UDID=$SIMULATOR_UDID" >> "$GITHUB_ENV"
           xcrun simctl boot "$SIMULATOR_UDID"
