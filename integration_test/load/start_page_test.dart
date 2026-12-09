@@ -1,6 +1,7 @@
 // Copyright 2023 The terCAD team. All rights reserved.
 // Use of this source code is governed by a CC BY-NC-ND 4.0 license that can be found in the LICENSE file.
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter_gherkin_wrapper/flutter_gherkin_wrapper.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
@@ -8,6 +9,18 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../test/e2e/e2e_test.list.dart';
 import '../../test/pump_main.dart';
+
+class FlutterReporter extends FileReporter {
+  @override
+  void printMessageLine(String message, [String? colour]) {
+    debugPrint(message.replaceAll(RegExp(r'\x1B\[[0-?]*[ -/]*[@-~]'), ''));
+  }
+
+  @override
+  void printMessage(String message, [String? colour]) {
+    debugPrint(message.replaceAll(RegExp(r'\x1B\[[0-?]*[ -/]*[@-~]'), ''));
+  }
+}
 
 void main() {
   final binding = IntegrationTestWidgetsFlutterBinding.ensureInitialized();
@@ -22,7 +35,7 @@ void main() {
         final pref = await SharedPreferences.getInstance();
         await pref.clear();
         await PumpMain.init(tester, true);
-        final reporter = FileReporter();
+        final reporter = FlutterReporter();
         final step = await FileReader().getFromString('''
         @start
         Feature: Verify Initial Flow
@@ -54,9 +67,6 @@ void main() {
         ''', reporter);
         final runner = FileRunner(tester, reporter);
         final result = await runner.run(step);
-        if (!result) {
-          reporter.publish();
-        }
         expectSync(result, true);
       },
       reportKey: 'timeline',
