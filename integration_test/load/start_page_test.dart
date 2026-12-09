@@ -61,6 +61,7 @@ void main() {
         Feature: Verify Initial Flow
           Scenario: Applying basic configuration through the start pages
             Given I am firstly opened the app
+            When I tap "Close" button
             Then I can see "Initial Setup" component
             When I tap "Go Next" button
             Then I can see "Acknowledge (Go Next)" button

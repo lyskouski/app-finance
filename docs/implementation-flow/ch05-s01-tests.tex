@@ -256,7 +256,12 @@ have valid defaults. After the first acknowledgment it acknowledges the second i
 USD currency while creating the account, and selects EUR while creating the budget. These transitions are significant
 on a real mobile renderer because the currency selectors are interactive overlays rather than widget-test-only state.
 The device run intentionally continues using real \q{SharedPreferences}; only host tests replace preferences with
-generated mocks. The final checks verify the account and budget names as well as the \q{Accounts, total}-page. The mobile
+generated mocks. Clearing those preferences causes the home page to show its normal version-release bottom sheet. The
+scenario therefore operates that real UI state instead of suppressing it by pre-seeding \q{prefVersion}: immediately
+after the first-run step it taps the floating \q{Close} button, whose tooltip and icon dismiss the sheet through
+\q{Navigator.pop}. This keeps the smoke test representative of an installed application's upgrade experience. The
+final checks verify the account and budget names as well as the
+\q{Accounts, total}-page. The mobile
 target overrides the reporter's message methods with Flutter's \q{debugPrint}. This is required for device execution:
 the package's default reporter buffers text for the host's \q{stdout}, which is not guaranteed to appear in the
 \q{I/flutter} stream returned by \q{flutter drive}. Emitting each Gherkin step through Flutter's logger makes the exact
