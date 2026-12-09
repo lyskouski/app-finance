@@ -11,10 +11,15 @@ import 'package:integration_test/integration_test.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../../test/e2e/e2e_test.list.dart';
 import '../../test/pump_main.dart';
 
 void main() {
   IntegrationTestWidgetsFlutterBinding.ensureInitialized();
+
+  setUpAll(() {
+    ExecutableStepIterator.inject(classList);
+  });
 
   Future<void> cleanUp() async {
     AppPreferences.pref = await SharedPreferences.getInstance();

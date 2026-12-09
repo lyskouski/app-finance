@@ -218,10 +218,13 @@ The \q{android-emulator}-job provides a complete Android toolchain around the Fl
 the current Android Gradle project and its plugins target a modern Java runtime. The stable Flutter SDK is cached between
 runs, and \q{flutter pub get} resolves both application and \q{integration\_test}-dependencies before a device is
 started. The smoke target imports the shared \q{test/pump\_main.dart}-helper, which in turn imports generated Mockito and
-method-setter wrapper files. These \q{*.mocks.dart} and \q{*.wrapper.dart} files are intentionally ignored by Git, so a
-clean checkout must create them before Flutter compiles the application for a device. The repository's
+method-setter wrapper files. The Gherkin scenarios additionally depend on a generated \q{e2e\_test.list.dart}-registry
+that enumerates every custom step class. These generated files are intentionally ignored by Git, so a clean checkout
+must create them before Flutter compiles the application for a device. The repository's
 \q{dart run grinder mock}-task performs the established sequence: remove stale generated outputs, run
-\q{build\_runner build --delete-conflicting-outputs}, and format the resulting Dart files. The explicit check for
+\q{build\_runner build --delete-conflicting-outputs}, and format the resulting Dart files. The integration target then
+injects the generated \q{classList} into \q{ExecutableStepIterator}; without this registration, phrases such as
+\q{Given I am firstly opened the app} are valid scenario text but cannot be matched to an executable step. The explicit check for
 \q{/dev/kvm} fails early when hardware acceleration is unavailable; waiting for a
 software-rendered emulator would otherwise make this quality gate slow and unstable. The runner then grants the current
 user access to KVM.

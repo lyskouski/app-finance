@@ -6,10 +6,15 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../../test/e2e/e2e_test.list.dart';
 import '../../test/pump_main.dart';
 
 void main() {
   final binding = IntegrationTestWidgetsFlutterBinding.ensureInitialized();
+
+  setUpAll(() {
+    ExecutableStepIterator.inject(classList);
+  });
 
   testWidgets('Cover Starting Page', (WidgetTester tester) async {
     await binding.traceAction(
