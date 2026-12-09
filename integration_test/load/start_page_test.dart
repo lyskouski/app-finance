@@ -6,9 +6,12 @@ import 'package:flutter_gherkin_wrapper/flutter_gherkin_wrapper.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+// ignore: depend_on_referenced_packages
+import 'package:gherkin/gherkin.dart';
 
 import '../../test/e2e/e2e_test.list.dart';
 import '../../test/pump_main.dart';
+import '../../test/screen_capture.dart';
 
 class FlutterReporter extends FileReporter {
   @override
@@ -20,12 +23,29 @@ class FlutterReporter extends FileReporter {
   void printMessage(String message, [String? colour]) {
     debugPrint(message.replaceAll(RegExp(r'\x1B\[[0-?]*[ -/]*[@-~]'), ''));
   }
+
+  @override
+  Future<void> onStepStarted(StartedMessage message) async {
+    await FileRunner.tester.pump();
+    await ScreenCapture.seize(message.name);
+  }
 }
 
 void main() {
   final binding = IntegrationTestWidgetsFlutterBinding.ensureInitialized();
 
   setUpAll(() {
+    ScreenCapture.enableScreenCapture(false, (name, imageData) async {
+      binding.reportData ??= <String, dynamic>{};
+      final captures = binding.reportData!.putIfAbsent(
+        'screen_captures',
+        () => <Map<String, dynamic>>[],
+      ) as List<dynamic>;
+      captures.add(<String, dynamic>{
+        'name': name,
+        'bytes': imageData,
+      });
+    });
     ExecutableStepIterator.inject(classList);
   });
 

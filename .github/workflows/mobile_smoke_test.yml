@@ -73,6 +73,7 @@ jobs:
           path: |
             ${{ runner.temp }}/fingrom_android_smoke.log
             ${{ runner.temp }}/fingrom_android_smoke.png
+            coverage/images
           if-no-files-found: ignore
 
   ios-simulator:
@@ -160,4 +161,5 @@ jobs:
           path: |
             ${{ runner.temp }}/fingrom_ios_smoke.log
             ${{ runner.temp }}/fingrom_ios_smoke.png
+            coverage/images
           if-no-files-found: ignore

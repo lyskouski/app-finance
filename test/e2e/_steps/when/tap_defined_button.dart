@@ -16,6 +16,9 @@ class TapDefinedButton extends When1WithWorld<String, World> {
   Future<void> executeStep(String name) async {
     ScreenCapture.seize(runtimeType.toString());
     final btn = find.byTooltip(name);
+    for (var attempt = 0; attempt < 50 && btn.evaluate().isEmpty; attempt++) {
+      await FileRunner.tester.pump(const Duration(milliseconds: 100));
+    }
     expectSync(btn, findsOneWidget);
     await FileRunner.tester.ensureVisible(btn);
     await FileRunner.tester.tap(btn, warnIfMissed: false);

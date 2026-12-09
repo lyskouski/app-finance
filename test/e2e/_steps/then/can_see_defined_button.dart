@@ -5,6 +5,7 @@ import 'package:flutter_test/flutter_test.dart';
 // ignore: depend_on_referenced_packages
 import 'package:gherkin/gherkin.dart';
 
+import 'package:flutter_gherkin_wrapper/flutter_gherkin_wrapper.dart';
 import '../../../screen_capture.dart';
 
 class CanSeeDefinedButton extends When1WithWorld<String, World> {
@@ -15,6 +16,9 @@ class CanSeeDefinedButton extends When1WithWorld<String, World> {
   Future<void> executeStep(String name) async {
     ScreenCapture.seize(runtimeType.toString());
     final btn = find.byTooltip(name);
+    for (var attempt = 0; attempt < 50 && btn.evaluate().isEmpty; attempt++) {
+      await FileRunner.tester.pump(const Duration(milliseconds: 100));
+    }
     expectSync(btn, findsWidgets);
   }
 }

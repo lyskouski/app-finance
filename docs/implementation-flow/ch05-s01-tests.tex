@@ -119,6 +119,7 @@ jobs:
           path: |
             ${{ runner.temp }}/fingrom_android_smoke.log
             ${{ runner.temp }}/fingrom_android_smoke.png
+            coverage/images
           if-no-files-found: ignore
 
   ios-simulator:
@@ -206,6 +207,7 @@ jobs:
           path: |
             ${{ runner.temp }}/fingrom_ios_smoke.log
             ${{ runner.temp }}/fingrom_ios_smoke.png
+            coverage/images
           if-no-files-found: ignore
 \end{lstlisting}
 
@@ -258,7 +260,13 @@ generated mocks. The final checks verify the account and budget names as well as
 target overrides the reporter's message methods with Flutter's \q{debugPrint}. This is required for device execution:
 the package's default reporter buffers text for the host's \q{stdout}, which is not guaranteed to appear in the
 \q{I/flutter} stream returned by \q{flutter drive}. Emitting each Gherkin step through Flutter's logger makes the exact
-failed interaction visible when the final Boolean assertion is reported.
+failed interaction visible when the final Boolean assertion is reported. Button navigation assertions and interactions
+also poll for up to five seconds before evaluating a button finder. This shared step behavior applies identically to
+Android emulators and iOS simulators. Mobile devices can commit the tap and asynchronously schedule the next
+start-page tab after the current \q{pumpAndSettle}; an immediate finder assertion can therefore observe a valid
+intermediate frame with no button. Polling remains bounded and retains the strict final matcher, while allowing the
+emulator or simulator to render the post-frame \q{setButton}-callback. The tap step uses the same wait because some
+scenario transitions, such as \q{Save (Go Next)}, are tapped immediately without a separate visibility statement.
 
 The entire command is passed to \q{bash -c} as one operation. The emulator action processes each non-empty
 \q{script}-line independently, so a YAML shell continuation can otherwise split \q{flutter drive} from its arguments.
@@ -291,6 +299,20 @@ passed through \q{--device-id}. It also disables DDS for the same direct VM Serv
 exit-code handling are otherwise equivalent to the Android command.
 \q{simctl io ... screenshot} records the last simulator frame, but is followed by \q{|| true}: screenshot collection is
 diagnostic and must not replace a successful or failed test result.
+
+The final device screenshots alone are insufficient to identify which Gherkin transition rendered incorrectly.
+\q{ScreenCapture} is therefore enabled in the integration target as well. The custom Gherkin reporter's
+\q{onStepStarted} callback pumps the current frame and captures the repaint boundary before every step. Direct file
+creation cannot be used for these images because the target runs inside the mobile application's sandbox, where its
+current directory may be read-only and is not the checkout directory used by GitHub Actions.
+
+For host widget tests, \q{ScreenCapture} retains its original behavior and writes PNG files beneath \q{coverage/images}.
+For integration tests, \q{enableScreenCapture} receives a callback that stores each image as a JSON-serializable byte
+array in the binding's \q{reportData}. The host-side \q{test\_driver/warm\_up.dart} receives this data through the
+integration protocol, writes the images into the host checkout's \q{coverage/images}-directory, and runs on both
+success and failure via \q{writeResponseOnFailure: true}. Filenames include a monotonically increasing step number and
+a sanitized step name, so artifact viewers can reconstruct the exact screen order. Both platform artifact steps upload
+this directory in addition to the final emulator/simulator screenshot and Flutter Drive log.
 
 Finally, both jobs upload their command logs and screenshots with \q{if: always()}. Diagnostic artifacts therefore remain
 available after failed setup, failed compilation, test assertions, or other runtime errors. Missing files are allowed so
