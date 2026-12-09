@@ -249,6 +249,15 @@ useful for local diagnostics. Integration tests instead create their isolated st
 \q{Directory.systemTemp}, which resolves to the sandbox's writable temporary directory on Android and iOS. This avoids
 attempting to create a \q{./coverage}-folder inside a read-only application bundle.
 
+The smoke scenario follows the current canonical first-run feature rather than assuming that account and budget forms
+have valid defaults. After the first acknowledgment it acknowledges the second information page, selects an explicit
+USD currency while creating the account, and selects EUR while creating the budget. These transitions are significant
+on a real mobile renderer because the currency selectors are interactive overlays rather than widget-test-only state.
+The device run intentionally continues using real \q{SharedPreferences}; only host tests replace preferences with
+generated mocks. The final checks verify the account and budget names as well as the \q{Accounts, total}-page. If any
+Gherkin step fails, \q{FileReporter.publish} prints the failed step before the Boolean result assertion fails the test,
+so the Actions log identifies the actual interaction instead of showing only an opaque false assertion.
+
 The entire command is passed to \q{bash -c} as one operation. The emulator action processes each non-empty
 \q{script}-line independently, so a YAML shell continuation can otherwise split \q{flutter drive} from its arguments.
 Running one explicit Bash command also makes \q{PIPESTATUS[0]} available: this is a Bash feature and is not guaranteed by
