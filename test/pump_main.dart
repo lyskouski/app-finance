@@ -47,7 +47,8 @@ class PumpMain {
 
   static Future<void> init(WidgetTester tester, [bool isIntegration = false]) async {
     final pumpMain = PumpMain();
-    final tmp = '$path/${UniqueKey()}';
+    final basePath = isIntegration ? '${io.Directory.systemTemp.path}/fingrom-tests' : path;
+    final tmp = '$basePath/${UniqueKey()}';
     wrapProvider(tester, 'plugins.flutter.io/path_provider', tmp);
     io.File('$tmp/${AbstractStorage.filePath}').createSync(recursive: true);
     await initFonts(tester);

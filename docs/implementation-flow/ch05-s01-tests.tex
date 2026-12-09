@@ -240,7 +240,11 @@ complete its basic first-run workflow on Android. The \q{--no-dds}-option disabl
 this mobile drive session and connects integration tooling directly to the device VM Service. DDS adds an intermediate
 proxy, and a CI emulator's port forwarding can make that proxy unreachable even though the application itself started.
 Without DDS, the timeline capture requested by \q{traceAction} remains available through the VM Service and avoids this
-additional connection failure.
+additional connection failure. The shared \q{PumpMain}-helper also distinguishes host widget tests from device
+integration tests. Widget tests retain the project-relative \q{coverage/data}-directory because it is writable and
+useful for local diagnostics. Integration tests instead create their isolated storage beneath
+\q{Directory.systemTemp}, which resolves to the sandbox's writable temporary directory on Android and iOS. This avoids
+attempting to create a \q{./coverage}-folder inside a read-only application bundle.
 
 The entire command is passed to \q{bash -c} as one operation. The emulator action processes each non-empty
 \q{script}-line independently, so a YAML shell continuation can otherwise split \q{flutter drive} from its arguments.
