@@ -4,24 +4,24 @@
 \subsection{Benchmarking Prototype} \label{benchmark}
 \markboth{Unleashing}{Benchmarking Prototype}
 
-Before adding muscle functionality to the created prototype skeleton, we must verify its reliability. Restructuring the 
-application's fundamental concepts in the future would pose considerable challenges and entail substantial effort and 
+Before adding muscle functionality to the created prototype skeleton, we must verify its reliability. Restructuring the
+application's fundamental concepts in the future would pose considerable challenges and entail substantial effort and
 potential complications.
 
 
 \subsubsection{Providing Integration Tests} \label{int-tests}
 
-Unit (\ref{ut-unit}) and widget (\ref{widget-tests}) tests are valuable tools for assessing isolated classes, functions, 
-or widgets. However, they cannot address all problems. Integration tests identify systemic flaws, such as data 
-corruption, concurrency problems, and miscommunication between services, that might not be evident in unit tests. They 
-do this by verifying the synergy of individual assets. Integration tests validate the application as a whole. They are 
-designed to reflect the real-time performance of an application on an actual device or platform. In conclusion, they 
-provide a vital link in the testing hierarchy by validating the collaboration of various components within an 
-application. In this way, integration tests simulate the end-to-end user workflows we implemented and discussed earlier 
+Unit (\ref{ut-unit}) and widget (\ref{widget-tests}) tests are valuable tools for assessing isolated classes, functions,
+or widgets. However, they cannot address all problems. Integration tests identify systemic flaws, such as data
+corruption, concurrency problems, and miscommunication between services, that might not be evident in unit tests. They
+do this by verifying the synergy of individual assets. Integration tests validate the application as a whole. They are
+designed to reflect the real-time performance of an application on an actual device or platform. In conclusion, they
+provide a vital link in the testing hierarchy by validating the collaboration of various components within an
+application. In this way, integration tests simulate the end-to-end user workflows we implemented and discussed earlier
 (see \ref{t-gherkin}).
 
-Flutter integration tests can be written using the \q{integration\_test}-package. In addition, the \q{flutter\_driver} 
-package helps us evaluate tests on real or virtual devices and environments, and track the timeline of test execution. 
+Flutter integration tests can be written using the \q{integration\_test}-package. In addition, the \q{flutter\_driver}
+package helps us evaluate tests on real or virtual devices and environments, and track the timeline of test execution.
 Both packages are provided by the SDK.
 
 \begin{lstlisting}[language=yaml]
@@ -29,11 +29,11 @@ Both packages are provided by the SDK.
 dev_dependencies:
   integration_test:
     sdk: flutter
-  flutter_driver: 
+  flutter_driver:
     sdk: flutter
 \end{lstlisting}
 
-\noindent The implementation differs from a widget test in its use of the following code line, which enables test 
+\noindent The implementation differs from a widget test in its use of the following code line, which enables test
 execution on a physical device or platform:
 
 \begin{lstlisting}
@@ -43,86 +43,261 @@ IntegrationTestWidgetsFlutterBinding.ensureInitialized();
 \noindent \q{Firebase Test Lab} and \q{BrowserStack} are cloud-powered testing platforms that enable evaluation of integration tests across an extensive spectrum of devices and configurations. Also, it is possible to add a native Integration Tests evaluation into the Quality Gates pipeline on GitHub:
 
 \begin{lstlisting}[language=yaml]
-## ./.github/workflows/general_checks.yml
-integration-android:
-  image: cirrusci/flutter:3.7.3
-  variables:
-    apiLevel: "27"
-    target: "google_apis"
-    arch: "x86"
-    deviceName: "android_emulator"
-    deviceType: "pixel"
-  artifacts:
-    when: always
-    paths:
-      - e2e_output.log
-  script: |
-    # Set up the emulator
-    sdkmanager "platform-tools" "platforms;android-${apiLevel}"
-    sdkmanager --install "system-images;android-${apiLevel};${target};${arch}"
-    sdkmanager --update
-    echo "y" | sdkmanager --licenses
-    sdkmanager --list
-    echo "no" | avdmanager -v create avd --force --name "${deviceName}" --package "system-images;android-${apiLevel};${target};${arch}" --tag "${target}" --sdcard 128M --device "${deviceType}"
-    emulator -avd "${deviceName}" -no-audio -no-window -no-snapstorage -no-snapshot -gpu swiftshader_indirect -no-boot-anim -no-accel -wipe-data -skip-adb-auth &
-    adb wait-for-device shell 'while [[ -z $(getprop sys.boot_completed) ]]; do sleep 1; done; input keyevent 82'
-    # Run Integration Tests (by ignoring failures due to uninstall app)
-    set +e
-    (flutter drive --driver=test_driver/integration_test.dart --target=integration_test/main.dart || true) > e2e_output.log 2>&1 | (grep -q "Failed to uninstall app" && (echo "Failed to uninstall app." && exit 0))
-    set -e
-    cat e2e_output.log | grep -q "Some tests failed." && (echo "Some tests failed. Exiting with error code." >&2 && exit 1)
+## ./.github/workflows/mobile_smoke_test.yml
+name: Mobile Platform Smoke Tests
 
-integration-ios:
-  tags:
-    - shared-macos-amd64
-  image: macos-12-xcode-13
-  script: |
-    # Set up the simulator
-    xcrun simctl list runtimes
-    xcrun simctl create "e2e test" "iPhone 12" "com.apple.CoreSimulator.SimRuntime.iOS-15-5"
-    xcrun xctrace list devices
-    UDID=$(xcrun xctrace list devices | grep "^iPhone 12 Simulator(15.5)" | awk '{gsub(/[()]/,""); print $NF}')
-    echo $UDID
-    xcrun simctl boot "${UDID:?No Simulator with this name found}"
-    # Run Integration Tests
-    flutter drive --driver=test_driver/integration_test.dart --target=integration_test/main.dart
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  android-emulator:
+    name: Run Android smoke test
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: gradle
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2.16.0
+        with:
+          channel: stable
+          cache: true
+
+      - name: Install dependencies
+        run: flutter pub get
+
+      - name: Verify Android hardware acceleration
+        run: |
+          if [ ! -e /dev/kvm ]; then
+            echo "::error::KVM is unavailable; the Android emulator cannot start reliably"
+            exit 1
+          fi
+          sudo chown "$USER":"$USER" /dev/kvm
+          sudo chmod 0660 /dev/kvm
+          ls -l /dev/kvm
+
+      - name: Start Android emulator and run smoke test
+        timeout-minutes: 30
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          avd-name: fingrom_api35
+          api-level: 35
+          target: google_apis
+          arch: x86_64
+          profile: pixel_7
+          cores: 4
+          ram-size: 4096
+          disk-size: 4096
+          channel: stable
+          force-avd-create: true
+          disable-animations: true
+          script: |
+            set +e
+            set -o pipefail
+            flutter drive \
+              --driver=test_driver/warm_up.dart \
+              --target=integration_test/load/start_page_test.dart \
+              2>&1 | tee "$RUNNER_TEMP/fingrom_android_smoke.log"
+            status=${PIPESTATUS[0]}
+            adb exec-out screencap -p > "$RUNNER_TEMP/fingrom_android_smoke.png"
+            exit "$status"
+
+      - name: Upload Android smoke-test diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: android-emulator-smoke-diagnostics
+          path: |
+            ${{ runner.temp }}/fingrom_android_smoke.log
+            ${{ runner.temp }}/fingrom_android_smoke.png
+          if-no-files-found: ignore
+
+  ios-simulator:
+    name: Run iOS smoke test
+    runs-on: xcode-27
+    timeout-minutes: 45
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Select Xcode and verify iOS SDK
+        run: |
+          LATEST_XCODE=$(ls -d /Applications/Xcode*.app 2>/dev/null | sort -V | tail -1)
+          if [ -z "$LATEST_XCODE" ]; then
+            echo "::error::No Xcode installation found on the runner"
+            exit 1
+          fi
+          sudo xcode-select -s "$LATEST_XCODE/Contents/Developer"
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-version
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2.16.0
+        with:
+          channel: stable
+          cache: true
+
+      - name: Install dependencies
+        run: flutter pub get
+
+      - name: Create and boot iOS simulator
+        run: |
+          RUNTIME=$(xcrun simctl list runtimes -j | python3 -c '
+          import json, sys
+          runtimes = [
+              runtime for runtime in json.load(sys.stdin)["runtimes"]
+              if runtime["isAvailable"] and runtime["name"].startswith("iOS ")
+          ]
+          if not runtimes:
+              raise SystemExit("No available iOS simulator runtime found")
+          print(sorted(runtimes, key=lambda runtime: runtime["version"], reverse=True)[0]["identifier"])
+          ')
+          DEVICE_TYPE=$(xcrun simctl list devicetypes -j | python3 -c '
+          import json, sys
+          devices = json.load(sys.stdin)["devicetypes"]
+          preferred = ("iPhone 16 Pro", "iPhone 15 Pro", "iPhone 14 Pro")
+          by_name = {device["name"]: device["identifier"] for device in devices}
+          for name in preferred:
+              if name in by_name:
+                  print(by_name[name])
+                  break
+          else:
+              available = [device for device in devices if device["name"].startswith("iPhone")]
+              if not available:
+                  raise SystemExit("No iPhone simulator device type found")
+              print(available[-1]["identifier"])
+          ')
+          SIMULATOR_UDID=$(xcrun simctl create "Fingrom smoke test" "$DEVICE_TYPE" "$RUNTIME")
+          echo "SIMULATOR_UDID=$SIMULATOR_UDID" >> "$GITHUB_ENV"
+          xcrun simctl boot "$SIMULATOR_UDID"
+          xcrun simctl bootstatus "$SIMULATOR_UDID" -b
+
+      - name: Run iOS smoke test
+        run: |
+          set +e
+          set -o pipefail
+          flutter drive \
+            --driver=test_driver/warm_up.dart \
+            --target=integration_test/load/start_page_test.dart \
+            --device-id="$SIMULATOR_UDID" \
+            2>&1 | tee "$RUNNER_TEMP/fingrom_ios_smoke.log"
+          status=${PIPESTATUS[0]}
+          xcrun simctl io "$SIMULATOR_UDID" screenshot \
+            "$RUNNER_TEMP/fingrom_ios_smoke.png" || true
+          exit "$status"
+
+      - name: Upload iOS smoke-test diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ios-simulator-smoke-diagnostics
+          path: |
+            ${{ runner.temp }}/fingrom_ios_smoke.log
+            ${{ runner.temp }}/fingrom_ios_smoke.png
+          if-no-files-found: ignore
 \end{lstlisting}
 
-Note that Just-In-Time (JIT) and Ahead-of-Time (AOT) compilers (see \ref{dart}) may produce different results. What 
-works flawlessly in development mode (JIT) may not work as well in release mode (AOT), as demonstrated by the following 
+\noindent The workflow is intentionally small from a permissions perspective: \q{contents: read} is sufficient because
+the jobs only check out source code and evaluate it. Pushes to the \q{main}-branch run the workflow automatically, while
+\q{workflow\_dispatch} allows the same checks to be started manually for troubleshooting without exposing another
+execution trigger or granting write access.
+
+The \q{android-emulator}-job provides a complete Android toolchain around the Flutter test. Java 21 is installed because
+the current Android Gradle project and its plugins target a modern Java runtime. The stable Flutter SDK is cached between
+runs, and \q{flutter pub get} resolves both application and \q{integration\_test}-dependencies before a device is
+started. The explicit check for \q{/dev/kvm} fails early when hardware acceleration is unavailable; waiting for a
+software-rendered emulator would otherwise make this quality gate slow and unstable. The runner then grants the current
+user access to KVM.
+
+The \q{reactivecircus/android-emulator-runner} action creates an isolated Pixel 7 AVD with Android API 35. Its
+\q{x86\_64} architecture matches the GitHub-hosted virtual machine, while the \q{google\_apis} system image includes
+the Google API implementation used by common application plugins. Four CPU cores and 4 GiB of RAM and disk storage keep
+build and launch behavior practical in CI. A forced AVD creation, stable image channel, and disabled animations make the
+environment repeatable and remove animation timing as a source of flaky tests.
+
+Inside the emulator, \q{flutter drive} uses \q{test\_driver/warm\_up.dart} as the host-side integration driver and
+\q{integration\_test/load/start\_page\_test.dart} as the application-side test target. This target verifies the initial
+configuration journey rather than executing the longer endurance, stress, or screenshot suites. Consequently, the job
+acts as a smoke gate: it establishes that the application can compile, install, launch, interact with UI controls, and
+complete its basic first-run workflow on Android.
+
+The command is wrapped with \q{set +e}, \q{set -o pipefail}, and an explicit capture of \q{PIPESTATUS[0]}. This is important
+because \q{tee} streams the Flutter output to the Actions log and stores it in a file at the same time. Without
+\q{pipefail} and the preserved first status, a failing Flutter process could be hidden by a successful \q{tee} command.
+After the test exits, \q{adb} captures the final emulator frame. The original Flutter status is then returned so that
+test failures still fail the job.
+
+The \q{ios-simulator}-job follows the same principle on macOS. It first selects the newest Xcode installation supplied by
+the dedicated \q{xcode-27} runner and prints its selected iOS SDK for traceability. Flutter is configured with the same
+stable channel and dependency cache, and \q{flutter pub get} prepares the native build. No distribution certificate,
+provisioning profile, or signing secret is required because the workflow builds and runs on a simulator rather than
+creating an App Store artifact.
+
+Simulator identifiers are deliberately discovered instead of hard-coded. The first \q{python3} query selects the
+newest available iOS runtime; the second chooses a supported iPhone model, preferring recent Pro devices and falling
+back to another available iPhone type. This avoids coupling the workflow to a runtime name that can disappear when
+GitHub updates the Xcode image. The resulting runtime and device type create a fresh simulator, whose unique identifier
+is exported through \q{GITHUB\_ENV}. The workflow waits for \q{simctl bootstatus} to finish before invoking Flutter.
+
+The iOS \q{flutter drive} command runs the same driver and integration target as Android, with the simulator identifier
+passed through \q{--device-id}. Its output and exit-code handling are equivalent to the Android command.
+\q{simctl io ... screenshot} records the last simulator frame, but is followed by \q{|| true}: screenshot collection is
+diagnostic and must not replace a successful or failed test result.
+
+Finally, both jobs upload their command logs and screenshots with \q{if: always()}. Diagnostic artifacts therefore remain
+available after failed setup, failed compilation, test assertions, or other runtime errors. Missing files are allowed so
+that an early failure can still be inspected through the Actions log and does not generate a secondary artifact-upload
+failure.
+
+Note that Just-In-Time (JIT) and Ahead-of-Time (AOT) compilers (see \ref{dart}) may produce different results. What
+works flawlessly in development mode (JIT) may not work as well in release mode (AOT), as demonstrated by the following
 image \cref{img:compilation-err}. This is why integration tests are valuable in the automated verification process.
 
 \img{features/compilation-err}{Deviation between JIT (left) and AOT (right) compilations}{img:compilation-err}
 
 \subsubsection{Doing Performance Testing}
 
-Performance testing is a type of software testing that evaluates an application's speed, responsiveness, stability, and 
-overall performance under different conditions. It involves subjecting the application to simulated workloads and stress 
-scenarios to evaluate its behavior in terms of speed, scalability, and resource usage. Through performance testing, 
+Performance testing is a type of software testing that evaluates an application's speed, responsiveness, stability, and
+overall performance under different conditions. It involves subjecting the application to simulated workloads and stress
+scenarios to evaluate its behavior in terms of speed, scalability, and resource usage. Through performance testing,
 developers can ensure that the software can handle the expected load without experiencing a degradation in performance.
 
-Performance testing simulates different levels of user traffic to help determine an application's scalability. It does 
-this by assessing resource utilization (CPU, memory, network bandwidth, etc.) and identifying performance bottlenecks, 
-such as slow database queries, inefficient code, or network latency. Addressing these issues before they impact users is 
+Performance testing simulates different levels of user traffic to help determine an application's scalability. It does
+this by assessing resource utilization (CPU, memory, network bandwidth, etc.) and identifying performance bottlenecks,
+such as slow database queries, inefficient code, or network latency. Addressing these issues before they impact users is
 crucial.
 
 Detailed information about performance testing can be found in the International Software Testing Qualifications Board (ISTQB) or the Software Engineering Institute (SEI) publications. Here, we will only highlight their definitions
 (\cite{Ian15}, \cite{Sag16}, \cite{Sag23}):
 \begin{itemize}
-  \item Load Testing: Evaluates how an application performs under expected load conditions. It helps determine the 
+  \item Load Testing: Evaluates how an application performs under expected load conditions. It helps determine the
   application's response time, resource utilization, and overall stability.
 
-  \item Stress Testing: Pushes the application to its limits by subjecting it to extreme conditions, such as excessive 
-  user loads or resource scarcity. It aims to identify the breaking point and understand how the application recovers 
+  \item Stress Testing: Pushes the application to its limits by subjecting it to extreme conditions, such as excessive
+  user loads or resource scarcity. It aims to identify the breaking point and understand how the application recovers
   from failures.
 
-  \item Endurance Testing: Assesses the application's performance over an extended period to identify issues related to 
+  \item Endurance Testing: Assesses the application's performance over an extended period to identify issues related to
   memory leaks, resource exhaustion, or gradual degradation in performance.
 
   \item Spike Testing: Simulates sudden spikes in user traffic to assess how the application responds to rapid changes
   in load. This helps uncover bottlenecks and issues related to sudden surges in demand.
 
-  \item Volume Testing: Focuses on testing the application's performance with large volumes of data, such as a high 
+  \item Volume Testing: Focuses on testing the application's performance with large volumes of data, such as a high
   number of records in a database. It helps identify scalability and performance issues associated with data volume.
 \end{itemize}
 
@@ -138,10 +313,10 @@ flutter drive \
   --profile
 \end{lstlisting}
 
-\noindent The \q{--profile}-option enables application compilation in "profile mode," which helps benchmark results 
-reflect the experience of end users. When running on a mobile device or emulator, it is recommended to use the 
-\q{--no-dds}-parameter, which disables the inaccessible Dart Development Service (DDS). The \q{--target}-option declares 
-the scope of test executions, and the \q{--driver}-option tracks the outcomes. The driver configuration can be found at 
+\noindent The \q{--profile}-option enables application compilation in "profile mode," which helps benchmark results
+reflect the experience of end users. When running on a mobile device or emulator, it is recommended to use the
+\q{--no-dds}-parameter, which disables the inaccessible Dart Development Service (DDS). The \q{--target}-option declares
+the scope of test executions, and the \q{--driver}-option tracks the outcomes. The driver configuration can be found at
 \href{https://docs.flutter.dev/cookbook/testing/integration/profiling}{https://docs.flutter.dev/cookbook/testing/integration/profiling}:
 
 \begin{lstlisting}
@@ -167,7 +342,7 @@ Future<void> main() {
 }
 \end{lstlisting}
 
-\noindent Since it's a Widget Tests-based approach (\ref{widget-tests}, \ref{t-gherkin}), we'll focus only on using the 
+\noindent Since it's a Widget Tests-based approach (\ref{widget-tests}, \ref{t-gherkin}), we'll focus only on using the
 \q{traceAction}-method to store time-based metrics:
 
 \begin{lstlisting}
@@ -179,7 +354,7 @@ void main() {
     await binding.traceAction(() async {
         // ... other steps
         final amountField = find.byWidgetPredicate((widget) {
-          return widget is TextField && 
+          return widget is TextField &&
               widget.decoration?.hintText == 'Set Balance';
         });
         await tester.ensureVisible(amountField);
@@ -198,16 +373,16 @@ void main() {
 }
 \end{lstlisting}
 
-\noindent Generated \q{timeline.timeline.json}-file can be traced by \q{chrome://tracing/} in Google Chrome browser 
+\noindent Generated \q{timeline.timeline.json}-file can be traced by \q{chrome://tracing/} in Google Chrome browser
 (\cref{img:perf-chrome-tracing}):
 
 \img{features/perf-chrome-tracing}{Google Chrome -- performance trace}{img:perf-chrome-tracing}
 
-\noindent The \q{timeline.timeline\_summary.json}-file is a native \q{JSON}-file that can be opened in an IDE for manual 
-inspection. However, it is mostly used in CI/CD to fail the build if any defined parameter is outside the specified 
-range. For example, the recommended value for the \q{average\_frame\_build\_time\_millis}-parameter is below 16 
-milliseconds to ensure the app runs at 60 frames per second without glitches. Other parameters are described in detail 
-on the page 
+\noindent The \q{timeline.timeline\_summary.json}-file is a native \q{JSON}-file that can be opened in an IDE for manual
+inspection. However, it is mostly used in CI/CD to fail the build if any defined parameter is outside the specified
+range. For example, the recommended value for the \q{average\_frame\_build\_time\_millis}-parameter is below 16
+milliseconds to ensure the app runs at 60 frames per second without glitches. Other parameters are described in detail
+on the page
 \href{https://api.flutter.dev/flutter/flutter\_driver/TimelineSummary/summaryJson.html}{https://api.flutter.dev/flutter/flutter\_driver/TimelineSummary}.
 
 
@@ -238,7 +413,7 @@ Feature: Verify Initial Flow
     Then I can see "Accounts, total" component
 \end{lstlisting}
 
-\noindent From executions (see \cref{tb:frame-build}), we've identified a degraded frame build parameter that affects 
+\noindent From executions (see \cref{tb:frame-build}), we've identified a degraded frame build parameter that affects
 our frames per second (FPS) by generating only 37 frames instead of 60:\\
 
 \begin{table}[h!]
@@ -258,9 +433,9 @@ our frames per second (FPS) by generating only 37 frames instead of 60:\\
 
 \img{features/perf-slow-frame}{Performance Monitor in Visual Studio Code}{img:perf-slow-frame}
 
-\noindent This issue (see figure \cref{img:perf-slow-frame}) relates to janky animations caused by shader calculations. 
-Shaders are code snippets executed on a graphics processing unit (GPU) to render a sequence of draw commands. The 
-pre-compilation strategy mitigates disruptions related to compilation during subsequent animations and improves 
+\noindent This issue (see figure \cref{img:perf-slow-frame}) relates to janky animations caused by shader calculations.
+Shaders are code snippets executed on a graphics processing unit (GPU) to render a sequence of draw commands. The
+pre-compilation strategy mitigates disruptions related to compilation during subsequent animations and improves
 rendering of frames per second. To run the app with \q{--cache-sksl} turned on to capture shaders in SkSL:
 
 \begin{lstlisting}[language=terminal]
@@ -298,20 +473,20 @@ Future<void> main() async {
   });
 \end{lstlisting}
 
-\noindent We've achieved an average of 56 FPS through SkSL caching alone, but there are many other factors that 
+\noindent We've achieved an average of 56 FPS through SkSL caching alone, but there are many other factors that
 contribute to responsiveness optimization.
 
-Further enhancements can be achieved by optimizing listeners like \q{MediaQuery.of(content)}. This is because its usage 
-can inadvertently result in extensive rebuilds, especially when the keyboard is toggled between the shown and hidden 
-states. This is due to the intrinsic behavior of the \q{.of(context)} listeners, which react to any change, including 
-updates to the MediaQuery's \q{viewInsets} property. This can trigger all the \q{.of(context)} listeners, even if they 
-don't use the aforementioned property, which ultimately affects performance. The solution is partial listening in 
-Flutter: \q{MediaQuery.platformBrightnessOf} for brightness and \q{MediaQuery.sizeOf} to track height and width. This 
+Further enhancements can be achieved by optimizing listeners like \q{MediaQuery.of(content)}. This is because its usage
+can inadvertently result in extensive rebuilds, especially when the keyboard is toggled between the shown and hidden
+states. This is due to the intrinsic behavior of the \q{.of(context)} listeners, which react to any change, including
+updates to the MediaQuery's \q{viewInsets} property. This can trigger all the \q{.of(context)} listeners, even if they
+don't use the aforementioned property, which ultimately affects performance. The solution is partial listening in
+Flutter: \q{MediaQuery.platformBrightnessOf} for brightness and \q{MediaQuery.sizeOf} to track height and width. This
 simple tweak provides substantial benefits to application performance.
 
-Another avenue for enhancement lies in converting functions involving widget generation into native widgets. This aims 
-to optimize resource consumption and caching mechanisms. Flutter's tendency to preload all UI components and then feed 
-data to existing widgets during runtime makes this approach beneficial. This approach circumvents the need to rebuild 
+Another avenue for enhancement lies in converting functions involving widget generation into native widgets. This aims
+to optimize resource consumption and caching mechanisms. Flutter's tendency to preload all UI components and then feed
+data to existing widgets during runtime makes this approach beneficial. This approach circumvents the need to rebuild
 the entire dynamic UI from scratch in a single frame as necessitated by function callbacks:
 
 \begin{lstlisting}
@@ -329,16 +504,16 @@ ListView.builder(
 );
 \end{lstlisting}
 
-\noindent Optimizing the use of \q{StatefulWidget} has the potential to improve performance, primarily because fewer 
+\noindent Optimizing the use of \q{StatefulWidget} has the potential to improve performance, primarily because fewer
 widgets control the lifecycle. This streamlined approach translates to faster response times.
 
-The \q{RepaintBoundary}-widget can be used for render decoupling, which isolates parts that need to be repainted from 
-the rest of the tree. The child widget will then be rendered independently of its parent widget. Constantly animated 
-widgets, for example, can be wrapped by a \q{RepaintBoundary}-widget to prevent the rest of the UI from being 
+The \q{RepaintBoundary}-widget can be used for render decoupling, which isolates parts that need to be repainted from
+the rest of the tree. The child widget will then be rendered independently of its parent widget. Constantly animated
+widgets, for example, can be wrapped by a \q{RepaintBoundary}-widget to prevent the rest of the UI from being
 unnecessarily repainted.
 
-The \q{AutomaticKeepAliveClientMixin}-mixin is another solution for retaining the state of expensive widgets or widgets 
-that come in and out of view, such as \q{ListView} and \q{GridView}, by preserving the state of nested 
+The \q{AutomaticKeepAliveClientMixin}-mixin is another solution for retaining the state of expensive widgets or widgets
+that come in and out of view, such as \q{ListView} and \q{GridView}, by preserving the state of nested
 \q{StatefulWidget}s.
 
 \begin{lstlisting}
@@ -346,37 +521,37 @@ that come in and out of view, such as \q{ListView} and \q{GridView}, by preservi
 bool get wantKeepAlive => true;
 \end{lstlisting}
 
-\noindent The same flow can almost be achieved by using the \q{Offstage}-widget, which toggles the visibility of its 
+\noindent The same flow can almost be achieved by using the \q{Offstage}-widget, which toggles the visibility of its
 children without removing them from the widget tree (and mostly without losing their state or triggering a rebuild).
 
-It is not obvious, but it can be acknowledged that the Flutter upgrade procedure (for example, upgrading to Flutter 3.10 
-can triple the frame rate if the background color of the \q{FlutterViews} is changed to a non-nil value, as cited in 
-\cite{Chis23}). Conversely, the upgrade itself can lead to outages due to broken dependencies and missing package 
+It is not obvious, but it can be acknowledged that the Flutter upgrade procedure (for example, upgrading to Flutter 3.10
+can triple the frame rate if the background color of the \q{FlutterViews} is changed to a non-nil value, as cited in
+\cite{Chis23}). Conversely, the upgrade itself can lead to outages due to broken dependencies and missing package
 support:
 
 \begin{lstlisting}[language=terminal]
-[!] CocoaPods could not find compatible versions for 
+[!] CocoaPods could not find compatible versions for
   pod "flutter_webrtc"
 
-[!] `<XCBuildConfiguration name=`Debug` UUID=`...`>` attempted to 
-  initialize an object with an unknown UUID `...` for attribute: 
-  `base_configuration_reference`. This can be the result of a 
+[!] `<XCBuildConfiguration name=`Debug` UUID=`...`>` attempted to
+  initialize an object with an unknown UUID `...` for attribute:
+  `base_configuration_reference`. This can be the result of a
   merge and the unknown UUID is being discarded.
 \end{lstlisting}
 
 
 \subsubsection{Anticipating Churn Rate}
 
-\paragraph{Volume Testing} Check the initial load, which is the amount of time before the interaction is enabled, with a 
+\paragraph{Volume Testing} Check the initial load, which is the amount of time before the interaction is enabled, with a
 huge transaction log history (32 MB, 128 MB, 512 MB, or 2 GB).
 
-In this test, our main goal is to accurately measure how long it takes for the main page to become fully accessible to 
-users. To achieve this, we will continuously monitor the application's state, focusing particularly on the disappearance 
-of the "Project Initialization" header. This monitoring process enables us to identify the moment when the application 
-becomes responsive and ready for user interaction. 
+In this test, our main goal is to accurately measure how long it takes for the main page to become fully accessible to
+users. To achieve this, we will continuously monitor the application's state, focusing particularly on the disappearance
+of the "Project Initialization" header. This monitoring process enables us to identify the moment when the application
+becomes responsive and ready for user interaction.
 
-To gain a comprehensive perspective, we supplement the elapsed time measurement with an analysis of the transaction log 
-history. By correlating loading time with log size, we can identify potential performance bottlenecks or issues related 
+To gain a comprehensive perspective, we supplement the elapsed time measurement with an analysis of the transaction log
+history. By correlating loading time with log size, we can identify potential performance bottlenecks or issues related
 to the application's initialization process.
 
 \begin{lstlisting}
@@ -418,13 +593,13 @@ class FirstRun extends Given with SharedPreferencesMixin {
     legend pos=north west,
     ymajorgrids=true,
     grid style=dashed,
-  ] 
+  ]
   \addplot[
     color=blue,
     mark=square,
     ]
     coordinates {
-      (0, 863) (4, 935) (8, 887) (16, 937) (32, 931) (64, 932) (128, 957) (256, 1014) (512, 1025) (1024, 1069) 
+      (0, 863) (4, 935) (8, 887) (16, 937) (32, 931) (64, 932) (128, 957) (256, 1014) (512, 1025) (1024, 1069)
       (2048, 1169) (4096, 1358) (8192, 1664) (16384, 2221) (32768, 3351) (65536, 5515) (73659, 7064) (146444, 12687)
       (292888, 24353) (585776, 47693) (4686208, 351456)
     };
@@ -434,29 +609,29 @@ class FirstRun extends Given with SharedPreferencesMixin {
 \caption{Stress Testing: Loading Time vs. Number of Items} \label{t-stress}
 \end{figure}
 
-\noindent The results (see \cref{t-stress}) have shown that the time required for a cold start varies from 863 
-milliseconds with zero items to 5.85 minutes to load a 2.53 GB log file containing 4.7 million items. This is far from 
-our assertion of less than two seconds for the current solution with an 8.20 MB file size and 16,400 items. This implies 
-that after consistent usage for one and a half to five years, our customers may encounter a situation in which opening 
-the application takes longer than two seconds. Based on the retrieved data, we must optimize initialization by 
+\noindent The results (see \cref{t-stress}) have shown that the time required for a cold start varies from 863
+milliseconds with zero items to 5.85 minutes to load a 2.53 GB log file containing 4.7 million items. This is far from
+our assertion of less than two seconds for the current solution with an 8.20 MB file size and 16,400 items. This implies
+that after consistent usage for one and a half to five years, our customers may encounter a situation in which opening
+the application takes longer than two seconds. Based on the retrieved data, we must optimize initialization by
 implementing a warm-up caching strategy, also known as hot, warm, and cold caches \cite{Tom17}.
 
 
 \paragraph{Endurance Testing}
 
-Check the response time and resource utilization by adding different types of data over different time periods (15 
+Check the response time and resource utilization by adding different types of data over different time periods (15
 minutes, one hour, four hours, and eight hours).
 
-For that test, we would like to debug memory issues using DevTools. DevTools is a suite of performance and debugging 
-tools for Dart and Flutter. It can be started from an IDE with the necessary extensions installed by pressing \key{F1} 
+For that test, we would like to debug memory issues using DevTools. DevTools is a suite of performance and debugging
+tools for Dart and Flutter. It can be started from an IDE with the necessary extensions installed by pressing \key{F1}
 and typing \q{devtools}.
 
-Detecting memory leaks involves analyzing the heap snapshot from the Memory View tab. These snapshots 
-(\cref{img:memory-snapshot}) provide a means of comparing heap growth and identifying objects that might increase in 
-number unexpectedly. Although images and media can contribute substantially to memory consumption, they are often not 
-the root cause of memory leaks. Instead, attention should be directed toward addressing the incomplete rebound 
-phenomenon (see \cref{img:memory-leak}) for resident set size (RSS), which is the program's memory currently loaded into 
-RAM and available for immediate use. One example of a large, short-lived object that could inadvertently enter a 
+Detecting memory leaks involves analyzing the heap snapshot from the Memory View tab. These snapshots
+(\cref{img:memory-snapshot}) provide a means of comparing heap growth and identifying objects that might increase in
+number unexpectedly. Although images and media can contribute substantially to memory consumption, they are often not
+the root cause of memory leaks. Instead, attention should be directed toward addressing the incomplete rebound
+phenomenon (see \cref{img:memory-leak}) for resident set size (RSS), which is the program's memory currently loaded into
+RAM and available for immediate use. One example of a large, short-lived object that could inadvertently enter a
 long-lived area and lead to leaks is the \q{context}-parameter transmitted to Flutter's build method:
 
 \begin{lstlisting}
@@ -481,18 +656,18 @@ Widget build(BuildContext context) {
 \img{features/memory-leak}{Incomplete rebound phenomenon for RSS}{img:memory-leak}
 \img{features/devtools-connection}{DevTools: Connect to the running instance}{img:devtools-connection}
 
-\noindent To track the CPU and memory heap, we'll run DevTools separately and connect it 
+\noindent To track the CPU and memory heap, we'll run DevTools separately and connect it
 (\cref{img:devtools-connection}) to the process via the URL provided in the output of the integration tests:
 
 \begin{lstlisting}[language=terminal]
 Building Windows application...           13.1s
 V  Built build\windows\runner\Debug\Fingrom.exe.
-VMServiceFlutterDriver: Connecting to Flutter application at 
+VMServiceFlutterDriver: Connecting to Flutter application at
     http://127.0.0.1:52135/VDm4NX0QVr4=/
 \end{lstlisting}
 
-\noindent The test itself will simulate a user behavior by randomly creating bills (90\%), budget categories (10\%), 
-and accounts (5\%): 
+\noindent The test itself will simulate a user behavior by randomly creating bills (90\%), budget categories (10\%),
+and accounts (5\%):
 
 \begin{lstlisting}
 testWidgets('Imitate User Activities', (WidgetTester tester) async {
@@ -531,9 +706,9 @@ Running scenario: Create new Bill # :2
 RangeError (index): Invalid value: Valid value range is empty: -1
 \end{lstlisting}
 
-\noindent The problem is linked to a guarded function conflict (the first method had not finished executing when the 
-second one was called), as well as a \q{tap}-action on buttons that leads to \q{Navigator.pop} or \q{Navigator.push} 
-execution. It can be "easily" resolved by adding a duration freeze and making assertions synchronous (changing 
+\noindent The problem is linked to a guarded function conflict (the first method had not finished executing when the
+second one was called), as well as a \q{tap}-action on buttons that leads to \q{Navigator.pop} or \q{Navigator.push}
+execution. It can be "easily" resolved by adding a duration freeze and making assertions synchronous (changing
 \q{expect} to \q{expectSync}):
 
 \begin{lstlisting}
@@ -545,37 +720,37 @@ await FileRunner.tester.tap(btn);
 await FileRunner.tester.pumpAndSettle(Duration(milliseconds: 400));
 \end{lstlisting}
 
-\noindent As a result of investigating that case, a couple of problems have been noticed. One of them relates to a 
+\noindent As a result of investigating that case, a couple of problems have been noticed. One of them relates to a
 missing initial record in the transaction logs:
 
 \begin{lstlisting}[language=terminal]
 FormatException: Invalid length, must be multiple of four
 \end{lstlisting}
 
-\noindent The problem is that the transaction log file was created with a BOM as the first character on a line, which is 
-why encryption is failing. Good catch! Let's insert a new line when the file is created and proceed. Additionally, there 
+\noindent The problem is that the transaction log file was created with a BOM as the first character on a line, which is
+why encryption is failing. Good catch! Let's insert a new line when the file is created and proceed. Additionally, there
 was a problem with \q{FloatingActionButton}-buttons:
 
 \begin{lstlisting}[language=terminal]
 The following assertion was thrown during a scheduler callback:
   There are multiple heroes that share the same tag within a subtree.
-  Within each subtree for which heroes are to be animated (i.e. a 
+  Within each subtree for which heroes are to be animated (i.e. a
   PageRoute subtree), each Hero must have a unique non-null tag.
-  In this case, multiple heroes had the following tag: 
+  In this case, multiple heroes had the following tag:
     <default FloatingActionButton tag>
 \end{lstlisting}
 
-\noindent The error indicates that there are multiple \q{Hero}-widgets (\q{FloatingActionButton}-buttons, in our case) 
-with the same tag within a subtree. In Flutter, Heroes are used to create smooth animations when transitioning between 
-screens or widgets. Each Hero widget must have a unique, non-null tag to properly manage animation between source and 
+\noindent The error indicates that there are multiple \q{Hero}-widgets (\q{FloatingActionButton}-buttons, in our case)
+with the same tag within a subtree. In Flutter, Heroes are used to create smooth animations when transitioning between
+screens or widgets. Each Hero widget must have a unique, non-null tag to properly manage animation between source and
 destination widgets. Therefore, we must make them unique by adding a \q{heroTag}-property to each \issue{130}{b4369fc}.
 
-Lastly, our exhaustive endurance testing revealed memory leaks during intensive application usage, as shown in 
-\cref{img:memory-profiler}. In short, each new interaction with the application impacts its responsiveness, resulting in 
-noticeable performance degradation after a few minutes, as shown in \cref{gr:taken-cycle} "Initial State". This fix must 
-be implemented before any other changes, as ignorance would result in a loss of users who would have a negative first 
-impression. By analyzing DevTools traces, we identified the source of the problem. The fix resulted in a 1 ms gain at 
-the start without any significant forecast degradation over time (see \cref{img:m-profiler-after} and 
+Lastly, our exhaustive endurance testing revealed memory leaks during intensive application usage, as shown in
+\cref{img:memory-profiler}. In short, each new interaction with the application impacts its responsiveness, resulting in
+noticeable performance degradation after a few minutes, as shown in \cref{gr:taken-cycle} "Initial State". This fix must
+be implemented before any other changes, as ignorance would result in a loss of users who would have a negative first
+impression. By analyzing DevTools traces, we identified the source of the problem. The fix resulted in a 1 ms gain at
+the start without any significant forecast degradation over time (see \cref{img:m-profiler-after} and
 \cref{gr:taken-cycle} "Adjusted").
 
 \img{features/memory-profiler}{Flutter DevTools: Memory Profiler Results}{img:memory-profiler}
@@ -601,7 +776,7 @@ the start without any significant forecast degradation over time (see \cref{img:
     (1, 833) (2, 917) (3, 1016) (4, 1633) (5, 3368)
     };
     \addlegendentry{Initial State}
-  
+
     \addplot[
       color=red,
       mark=triangle,

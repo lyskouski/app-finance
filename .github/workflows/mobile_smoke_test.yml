@@ -1,0 +1,165 @@
+name: Mobile Platform Smoke Tests
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  android-emulator:
+    name: Run Android smoke test
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: gradle
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2.16.0
+        with:
+          channel: stable
+          cache: true
+
+      - name: Install dependencies
+        run: flutter pub get
+
+      - name: Verify Android hardware acceleration
+        run: |
+          if [ ! -e /dev/kvm ]; then
+            echo "::error::KVM is unavailable; the Android emulator cannot start reliably"
+            exit 1
+          fi
+          sudo chown "$USER":"$USER" /dev/kvm
+          sudo chmod 0660 /dev/kvm
+          ls -l /dev/kvm
+
+      - name: Start Android emulator and run smoke test
+        timeout-minutes: 30
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          avd-name: fingrom_api35
+          api-level: 35
+          target: google_apis
+          arch: x86_64
+          profile: pixel_7
+          cores: 4
+          ram-size: 4096
+          disk-size: 4096
+          channel: stable
+          force-avd-create: true
+          disable-animations: true
+          script: |
+            set +e
+            set -o pipefail
+            flutter drive \
+              --driver=test_driver/warm_up.dart \
+              --target=integration_test/load/start_page_test.dart \
+              2>&1 | tee "$RUNNER_TEMP/fingrom_android_smoke.log"
+            status=${PIPESTATUS[0]}
+            adb exec-out screencap -p > "$RUNNER_TEMP/fingrom_android_smoke.png"
+            exit "$status"
+
+      - name: Upload Android smoke-test diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: android-emulator-smoke-diagnostics
+          path: |
+            ${{ runner.temp }}/fingrom_android_smoke.log
+            ${{ runner.temp }}/fingrom_android_smoke.png
+          if-no-files-found: ignore
+
+  ios-simulator:
+    name: Run iOS smoke test
+    runs-on: xcode-27
+    timeout-minutes: 45
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Select Xcode and verify iOS SDK
+        run: |
+          LATEST_XCODE=$(ls -d /Applications/Xcode*.app 2>/dev/null | sort -V | tail -1)
+          if [ -z "$LATEST_XCODE" ]; then
+            echo "::error::No Xcode installation found on the runner"
+            exit 1
+          fi
+          sudo xcode-select -s "$LATEST_XCODE/Contents/Developer"
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-version
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2.16.0
+        with:
+          channel: stable
+          cache: true
+
+      - name: Install dependencies
+        run: flutter pub get
+
+      - name: Create and boot iOS simulator
+        run: |
+          RUNTIME=$(xcrun simctl list runtimes -j | python3 -c '
+          import json, sys
+          runtimes = [
+              runtime for runtime in json.load(sys.stdin)["runtimes"]
+              if runtime["isAvailable"] and runtime["name"].startswith("iOS ")
+          ]
+          if not runtimes:
+              raise SystemExit("No available iOS simulator runtime found")
+          print(sorted(runtimes, key=lambda runtime: runtime["version"], reverse=True)[0]["identifier"])
+          ')
+          DEVICE_TYPE=$(xcrun simctl list devicetypes -j | python3 -c '
+          import json, sys
+          devices = json.load(sys.stdin)["devicetypes"]
+          preferred = ("iPhone 16 Pro", "iPhone 15 Pro", "iPhone 14 Pro")
+          by_name = {device["name"]: device["identifier"] for device in devices}
+          for name in preferred:
+              if name in by_name:
+                  print(by_name[name])
+                  break
+          else:
+              available = [device for device in devices if device["name"].startswith("iPhone")]
+              if not available:
+                  raise SystemExit("No iPhone simulator device type found")
+              print(available[-1]["identifier"])
+          ')
+          SIMULATOR_UDID=$(xcrun simctl create "Fingrom smoke test" "$DEVICE_TYPE" "$RUNTIME")
+          echo "SIMULATOR_UDID=$SIMULATOR_UDID" >> "$GITHUB_ENV"
+          xcrun simctl boot "$SIMULATOR_UDID"
+          xcrun simctl bootstatus "$SIMULATOR_UDID" -b
+
+      - name: Run iOS smoke test
+        run: |
+          set +e
+          set -o pipefail
+          flutter drive \
+            --driver=test_driver/warm_up.dart \
+            --target=integration_test/load/start_page_test.dart \
+            --device-id="$SIMULATOR_UDID" \
+            2>&1 | tee "$RUNNER_TEMP/fingrom_ios_smoke.log"
+          status=${PIPESTATUS[0]}
+          xcrun simctl io "$SIMULATOR_UDID" screenshot \
+            "$RUNNER_TEMP/fingrom_ios_smoke.png" || true
+          exit "$status"
+
+      - name: Upload iOS smoke-test diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ios-simulator-smoke-diagnostics
+          path: |
+            ${{ runner.temp }}/fingrom_ios_smoke.log
+            ${{ runner.temp }}/fingrom_ios_smoke.png
+          if-no-files-found: ignore
