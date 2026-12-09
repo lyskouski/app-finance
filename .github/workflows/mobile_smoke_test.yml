@@ -63,7 +63,7 @@ jobs:
           force-avd-creation: true
           disable-animations: true
           script: |
-            bash -c 'set -o pipefail; flutter drive --driver=test_driver/warm_up.dart --target=integration_test/load/start_page_test.dart 2>&1 | tee "$RUNNER_TEMP/fingrom_android_smoke.log"; status=${PIPESTATUS[0]}; adb exec-out screencap -p > "$RUNNER_TEMP/fingrom_android_smoke.png"; exit "$status"'
+            bash -c 'set -o pipefail; flutter drive --driver=test_driver/warm_up.dart --target=integration_test/load/start_page_test.dart --no-dds 2>&1 | tee "$RUNNER_TEMP/fingrom_android_smoke.log"; status=${PIPESTATUS[0]}; adb exec-out screencap -p > "$RUNNER_TEMP/fingrom_android_smoke.png"; exit "$status"'
 
       - name: Upload Android smoke-test diagnostics
         if: always()
@@ -144,6 +144,7 @@ jobs:
           flutter drive \
             --driver=test_driver/warm_up.dart \
             --target=integration_test/load/start_page_test.dart \
+            --no-dds \
             --device-id="$SIMULATOR_UDID" \
             2>&1 | tee "$RUNNER_TEMP/fingrom_ios_smoke.log"
           status=${PIPESTATUS[0]}

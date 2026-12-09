@@ -109,7 +109,7 @@ jobs:
           force-avd-creation: true
           disable-animations: true
           script: |
-            bash -c 'set -o pipefail; flutter drive --driver=test_driver/warm_up.dart --target=integration_test/load/start_page_test.dart 2>&1 | tee "$RUNNER_TEMP/fingrom_android_smoke.log"; status=${PIPESTATUS[0]}; adb exec-out screencap -p > "$RUNNER_TEMP/fingrom_android_smoke.png"; exit "$status"'
+            bash -c 'set -o pipefail; flutter drive --driver=test_driver/warm_up.dart --target=integration_test/load/start_page_test.dart --no-dds 2>&1 | tee "$RUNNER_TEMP/fingrom_android_smoke.log"; status=${PIPESTATUS[0]}; adb exec-out screencap -p > "$RUNNER_TEMP/fingrom_android_smoke.png"; exit "$status"'
 
       - name: Upload Android smoke-test diagnostics
         if: always()
@@ -190,6 +190,7 @@ jobs:
           flutter drive \
             --driver=test_driver/warm_up.dart \
             --target=integration_test/load/start_page_test.dart \
+            --no-dds \
             --device-id="$SIMULATOR_UDID" \
             2>&1 | tee "$RUNNER_TEMP/fingrom_ios_smoke.log"
           status=${PIPESTATUS[0]}
@@ -235,7 +236,11 @@ Inside the emulator, \q{flutter drive} uses \q{test\_driver/warm\_up.dart} as th
 \q{integration\_test/load/start\_page\_test.dart} as the application-side test target. This target verifies the initial
 configuration journey rather than executing the longer endurance, stress, or screenshot suites. Consequently, the job
 acts as a smoke gate: it establishes that the application can compile, install, launch, interact with UI controls, and
-complete its basic first-run workflow on Android.
+complete its basic first-run workflow on Android. The \q{--no-dds}-option disables the Dart Development Service for
+this mobile drive session and connects integration tooling directly to the device VM Service. DDS adds an intermediate
+proxy, and a CI emulator's port forwarding can make that proxy unreachable even though the application itself started.
+Without DDS, the timeline capture requested by \q{traceAction} remains available through the VM Service and avoids this
+additional connection failure.
 
 The entire command is passed to \q{bash -c} as one operation. The emulator action processes each non-empty
 \q{script}-line independently, so a YAML shell continuation can otherwise split \q{flutter drive} from its arguments.
@@ -264,7 +269,8 @@ image. The resulting runtime and device type create a fresh simulator, whose uni
 \q{GITHUB\_ENV}. The workflow waits for \q{simctl bootstatus} to finish before invoking Flutter.
 
 The iOS \q{flutter drive} command runs the same driver and integration target as Android, with the simulator identifier
-passed through \q{--device-id}. Its output and exit-code handling are equivalent to the Android command.
+passed through \q{--device-id}. It also disables DDS for the same direct VM Service connectivity reason; the output and
+exit-code handling are otherwise equivalent to the Android command.
 \q{simctl io ... screenshot} records the last simulator frame, but is followed by \q{|| true}: screenshot collection is
 diagnostic and must not replace a successful or failed test result.
 
