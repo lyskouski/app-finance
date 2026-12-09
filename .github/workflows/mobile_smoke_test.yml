@@ -34,6 +34,9 @@ jobs:
       - name: Install dependencies
         run: flutter pub get
 
+      - name: Generate test mocks
+        run: dart run grinder mock
+
       - name: Verify Android hardware acceleration
         run: |
           if [ ! -e /dev/kvm ]; then
@@ -99,6 +102,9 @@ jobs:
 
       - name: Install dependencies
         run: flutter pub get
+
+      - name: Generate test mocks
+        run: dart run grinder mock
 
       - name: Create and boot iOS simulator
         run: |

@@ -80,6 +80,9 @@ jobs:
       - name: Install dependencies
         run: flutter pub get
 
+      - name: Generate test mocks
+        run: dart run grinder mock
+
       - name: Verify Android hardware acceleration
         run: |
           if [ ! -e /dev/kvm ]; then
@@ -146,6 +149,9 @@ jobs:
       - name: Install dependencies
         run: flutter pub get
 
+      - name: Generate test mocks
+        run: dart run grinder mock
+
       - name: Create and boot iOS simulator
         run: |
           read -r RUNTIME DEVICE_TYPE < <(
@@ -210,7 +216,12 @@ execution trigger or granting write access.
 The \q{android-emulator}-job provides a complete Android toolchain around the Flutter test. Java 21 is installed because
 the current Android Gradle project and its plugins target a modern Java runtime. The stable Flutter SDK is cached between
 runs, and \q{flutter pub get} resolves both application and \q{integration\_test}-dependencies before a device is
-started. The explicit check for \q{/dev/kvm} fails early when hardware acceleration is unavailable; waiting for a
+started. The smoke target imports the shared \q{test/pump\_main.dart}-helper, which in turn imports generated Mockito and
+method-setter wrapper files. These \q{*.mocks.dart} and \q{*.wrapper.dart} files are intentionally ignored by Git, so a
+clean checkout must create them before Flutter compiles the application for a device. The repository's
+\q{dart run grinder mock}-task performs the established sequence: remove stale generated outputs, run
+\q{build\_runner build --delete-conflicting-outputs}, and format the resulting Dart files. The explicit check for
+\q{/dev/kvm} fails early when hardware acceleration is unavailable; waiting for a
 software-rendered emulator would otherwise make this quality gate slow and unstable. The runner then grants the current
 user access to KVM.
 
@@ -237,9 +248,11 @@ original Flutter status is then returned so that test failures still fail the jo
 
 The \q{ios-simulator}-job follows the same principle on macOS. It first selects the newest Xcode installation supplied by
 the dedicated \q{xcode-27} runner and prints its selected iOS SDK for traceability. Flutter is configured with the same
-stable channel and dependency cache, and \q{flutter pub get} prepares the native build. No distribution certificate,
-provisioning profile, or signing secret is required because the workflow builds and runs on a simulator rather than
-creating an App Store artifact.
+stable channel and dependency cache, and \q{flutter pub get} prepares the native build. The generated test mocks are
+then recreated in the same way as in the Android job; otherwise, a clean macOS runner would fail while compiling the
+shared integration-test helper even before the simulator launches. No distribution certificate, provisioning profile,
+or signing secret is required because the workflow builds and runs on a simulator rather than creating an App Store
+artifact.
 
 Simulator identifiers are deliberately discovered instead of hard-coded. A single \q{python3} query iterates through
 available iOS runtimes from newest to oldest, but it selects a device only from each runtime's
