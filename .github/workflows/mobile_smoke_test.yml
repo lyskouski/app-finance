@@ -57,18 +57,10 @@ jobs:
           ram-size: 4096
           disk-size: 4096
           channel: stable
-          force-avd-create: true
+          force-avd-creation: true
           disable-animations: true
           script: |
-            set +e
-            set -o pipefail
-            flutter drive \
-              --driver=test_driver/warm_up.dart \
-              --target=integration_test/load/start_page_test.dart \
-              2>&1 | tee "$RUNNER_TEMP/fingrom_android_smoke.log"
-            status=${PIPESTATUS[0]}
-            adb exec-out screencap -p > "$RUNNER_TEMP/fingrom_android_smoke.png"
-            exit "$status"
+            bash -c 'set -o pipefail; flutter drive --driver=test_driver/warm_up.dart --target=integration_test/load/start_page_test.dart 2>&1 | tee "$RUNNER_TEMP/fingrom_android_smoke.log"; status=${PIPESTATUS[0]}; adb exec-out screencap -p > "$RUNNER_TEMP/fingrom_android_smoke.png"; exit "$status"'
 
       - name: Upload Android smoke-test diagnostics
         if: always()

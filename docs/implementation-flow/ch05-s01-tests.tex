@@ -103,18 +103,10 @@ jobs:
           ram-size: 4096
           disk-size: 4096
           channel: stable
-          force-avd-create: true
+          force-avd-creation: true
           disable-animations: true
           script: |
-            set +e
-            set -o pipefail
-            flutter drive \
-              --driver=test_driver/warm_up.dart \
-              --target=integration_test/load/start_page_test.dart \
-              2>&1 | tee "$RUNNER_TEMP/fingrom_android_smoke.log"
-            status=${PIPESTATUS[0]}
-            adb exec-out screencap -p > "$RUNNER_TEMP/fingrom_android_smoke.png"
-            exit "$status"
+            bash -c 'set -o pipefail; flutter drive --driver=test_driver/warm_up.dart --target=integration_test/load/start_page_test.dart 2>&1 | tee "$RUNNER_TEMP/fingrom_android_smoke.log"; status=${PIPESTATUS[0]}; adb exec-out screencap -p > "$RUNNER_TEMP/fingrom_android_smoke.png"; exit "$status"'
 
       - name: Upload Android smoke-test diagnostics
         if: always()
@@ -235,11 +227,14 @@ configuration journey rather than executing the longer endurance, stress, or scr
 acts as a smoke gate: it establishes that the application can compile, install, launch, interact with UI controls, and
 complete its basic first-run workflow on Android.
 
-The command is wrapped with \q{set +e}, \q{set -o pipefail}, and an explicit capture of \q{PIPESTATUS[0]}. This is important
-because \q{tee} streams the Flutter output to the Actions log and stores it in a file at the same time. Without
-\q{pipefail} and the preserved first status, a failing Flutter process could be hidden by a successful \q{tee} command.
-After the test exits, \q{adb} captures the final emulator frame. The original Flutter status is then returned so that
-test failures still fail the job.
+The entire command is passed to \q{bash -c} as one operation. The emulator action processes each non-empty
+\q{script}-line independently, so a YAML shell continuation can otherwise split \q{flutter drive} from its arguments.
+Running one explicit Bash command also makes \q{PIPESTATUS[0]} available: this is a Bash feature and is not guaranteed by
+the action's default \q{/bin/sh}. The \q{pipefail} option and the preserved first status are important because \q{tee}
+streams Flutter output to the Actions log and stores it in a file at the same time. Without them, a successful \q{tee}
+command could hide a failing Flutter process. After the test exits, \q{adb} captures the final emulator frame. The
+original Flutter status is then returned so that test failures still fail the job. The action's supported
+\q{force-avd-creation} input is used to recreate the AVD cleanly for every run.
 
 The \q{ios-simulator}-job follows the same principle on macOS. It first selects the newest Xcode installation supplied by
 the dedicated \q{xcode-27} runner and prints its selected iOS SDK for traceability. Flutter is configured with the same
