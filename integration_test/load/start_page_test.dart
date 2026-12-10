@@ -27,7 +27,7 @@ class FlutterReporter extends FileReporter {
   @override
   Future<void> onStepStarted(StartedMessage message) async {
     await FileRunner.tester.pump();
-    await ScreenCapture.seize(message.name);
+    ScreenCapture.seize(message.name);
   }
 }
 
@@ -88,6 +88,8 @@ void main() {
         ''', reporter);
         final runner = FileRunner(tester, reporter);
         final result = await runner.run(step);
+        await tester.runAsync(() => Future<void>.delayed(const Duration(seconds: 10)));
+        await tester.pump();
         expectSync(result, true);
       },
       reportKey: 'timeline',

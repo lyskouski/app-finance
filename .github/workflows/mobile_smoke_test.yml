@@ -142,6 +142,11 @@ jobs:
         run: |
           set +e
           set -o pipefail
+          xcrun simctl spawn "$SIMULATOR_UDID" log stream \
+            --style compact \
+            --predicate 'process == "Runner"' \
+            > "$RUNNER_TEMP/fingrom_ios_smoke.console.log" 2>&1 &
+          LOG_PID=$!
           flutter drive \
             --driver=test_driver/warm_up.dart \
             --target=integration_test/load/start_page_test.dart \
@@ -149,7 +154,10 @@ jobs:
             --device-id="$SIMULATOR_UDID" \
             2>&1 | tee "$RUNNER_TEMP/fingrom_ios_smoke.log"
           status=${PIPESTATUS[0]}
-          xcrun simctl io "$SIMULATOR_UDID" screenshot \
+          kill "$LOG_PID" 2>/dev/null || true
+          wait "$LOG_PID" 2>/dev/null || true
+          cat "$RUNNER_TEMP/fingrom_ios_smoke.console.log"
+          xcrun simctl io "$SIMULATOR_UDID" screenshot --display=1 \
             "$RUNNER_TEMP/fingrom_ios_smoke.png" || true
           exit "$status"
 
@@ -160,6 +168,7 @@ jobs:
           name: ios-simulator-smoke-diagnostics
           path: |
             ${{ runner.temp }}/fingrom_ios_smoke.log
+            ${{ runner.temp }}/fingrom_ios_smoke.console.log
             ${{ runner.temp }}/fingrom_ios_smoke.png
             coverage/images
           if-no-files-found: ignore

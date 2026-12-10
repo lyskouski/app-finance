@@ -188,6 +188,11 @@ jobs:
         run: |
           set +e
           set -o pipefail
+          xcrun simctl spawn "$SIMULATOR_UDID" log stream \
+            --style compact \
+            --predicate 'process == "Runner"' \
+            > "$RUNNER_TEMP/fingrom_ios_smoke.console.log" 2>&1 &
+          LOG_PID=$!
           flutter drive \
             --driver=test_driver/warm_up.dart \
             --target=integration_test/load/start_page_test.dart \
@@ -195,7 +200,10 @@ jobs:
             --device-id="$SIMULATOR_UDID" \
             2>&1 | tee "$RUNNER_TEMP/fingrom_ios_smoke.log"
           status=${PIPESTATUS[0]}
-          xcrun simctl io "$SIMULATOR_UDID" screenshot \
+          kill "$LOG_PID" 2>/dev/null || true
+          wait "$LOG_PID" 2>/dev/null || true
+          cat "$RUNNER_TEMP/fingrom_ios_smoke.console.log"
+          xcrun simctl io "$SIMULATOR_UDID" screenshot --display=1 \
             "$RUNNER_TEMP/fingrom_ios_smoke.png" || true
           exit "$status"
 
@@ -206,6 +214,7 @@ jobs:
           name: ios-simulator-smoke-diagnostics
           path: |
             ${{ runner.temp }}/fingrom_ios_smoke.log
+            ${{ runner.temp }}/fingrom_ios_smoke.console.log
             ${{ runner.temp }}/fingrom_ios_smoke.png
             coverage/images
           if-no-files-found: ignore
@@ -301,23 +310,29 @@ image. The resulting runtime and device type create a fresh simulator, whose uni
 
 The iOS \q{flutter drive} command runs the same driver and integration target as Android, with the simulator identifier
 passed through \q{--device-id}. It also disables DDS for the same direct VM Service connectivity reason; the output and
-exit-code handling are otherwise equivalent to the Android command.
-\q{simctl io ... screenshot} records the last simulator frame, but is followed by \q{|| true}: screenshot collection is
-diagnostic and must not replace a successful or failed test result.
+exit-code handling are otherwise equivalent to the Android command. While the test runs, \q{simctl log stream} follows
+the \q{Runner} process into a separate console log. Unlike Android's log forwarding, \q{flutter drive} does not
+reliably include iOS application logs in its stdout, so the stream is stopped by its exact process identifier and printed
+afterward to expose each Gherkin step in the Actions log. The same console file is uploaded with the other diagnostics.
+\q{simctl io ... screenshot --display=1} records the last simulator frame from the primary display. Recent iOS
+simulators can expose multiple displays, in which case an unqualified screenshot command fails with
+\q{NSPOSIXErrorDomain 22}. Screenshot collection is followed by \q{|| true}: it is diagnostic and must not replace a
+successful or failed test result.
 
 The final device screenshots alone are insufficient to identify which Gherkin transition rendered incorrectly.
-\q{ScreenCapture} is therefore enabled in the integration target as well. The custom Gherkin reporter's
-\q{onStepStarted} callback pumps the current frame and captures the repaint boundary before every step. Direct file
-creation cannot be used for these images because the target runs inside the mobile application's sandbox, where its
-current directory may be read-only and is not the checkout directory used by GitHub Actions.
+\q{ScreenCapture} is therefore enabled in the integration target as well. The custom Gherkin reporter starts a capture
+before every step, while the existing widget and E2E step implementations retain their asynchronous capture behavior.
+At the end of the scenario the integration test performs a short real-time drain and one final pump before the test
+binding serializes its response. This gives the asynchronous image conversions time to append all bytes without
+changing \q{ScreenCapture} or blocking the synthetic widget-test binding.
 
 For host widget tests, \q{ScreenCapture} retains its original behavior and writes PNG files beneath \q{coverage/images}.
-For integration tests, \q{enableScreenCapture} receives a callback that stores each image as a JSON-serializable byte
-array in the binding's \q{reportData}. The host-side \q{test\_driver/warm\_up.dart} receives this data through the
-integration protocol, writes the images into the host checkout's \q{coverage/images}-directory, and runs on both
-success and failure via \q{writeResponseOnFailure: true}. Filenames include a monotonically increasing step number and
-a sanitized step name, so artifact viewers can reconstruct the exact screen order. Both platform artifact steps upload
-this directory in addition to the final emulator/simulator screenshot and Flutter Drive log.
+For integration tests, its callback stores each image as a JSON-serializable byte array in the binding's
+\q{reportData}. The host-side \q{test\_driver/warm\_up.dart} receives this data through the integration protocol, writes
+the images into the host checkout's \q{coverage/images}-directory, and runs on both success and failure via
+\q{writeResponseOnFailure: true}. Filenames include a monotonically increasing step number and a sanitized step name, so
+artifact viewers can reconstruct the exact screen order. Both platform artifact steps upload this directory in addition
+to the final device screenshot and logs.
 
 Finally, both jobs upload their command logs and screenshots with \q{if: always()}. Diagnostic artifacts therefore remain
 available after failed setup, failed compilation, test assertions, or other runtime errors. Missing files are allowed so
