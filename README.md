@@ -3,11 +3,13 @@
 # <img src="./docs/design-flow/logo/logo.svg" alt="Fingrom Logo" width="28" /> Fingrom: Financial Accounting Application
 [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC_BY--NC--ND_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 [![Check Status](https://github.com/lyskouski/app-finance/actions/workflows/push_to_main.yml/badge.svg?branch=main)](https://github.com/lyskouski/app-finance/actions/workflows/push_to_main.yml)
-[![Build Status](https://github.com/lyskouski/app-finance/actions/workflows/build.yml/badge.svg)](https://github.com/lyskouski/app-finance/actions/workflows/build.yml)
+[![Mobile Platform Smoke Tests](https://github.com/lyskouski/app-finance/actions/workflows/mobile_smoke_test.yml/badge.svg)](https://github.com/lyskouski/app-finance/actions/workflows/mobile_smoke_test.yml)
 
 [![Unit Tests Coverage](https://lyskouski.github.io/app-finance/coverage/unit_coverage_badge.svg)](https://lyskouski.github.io/app-finance/coverage/unit/index.html)
 [![Widget Tests Coverage](https://lyskouski.github.io/app-finance/coverage/widget_coverage_badge.svg)](https://lyskouski.github.io/app-finance/coverage/widget/index.html)
 [![End-To-End Coverage](https://lyskouski.github.io/app-finance/coverage/e2e_coverage_badge.svg)](https://lyskouski.github.io/app-finance/coverage/e2e/index.html)
+
+[![Build Status](https://github.com/lyskouski/app-finance/actions/workflows/build.yml/badge.svg)](https://github.com/lyskouski/app-finance/actions/workflows/build.yml)
 
 **Fingrom** -- open-source cross-platform financial accounting application without Ads and limitations.
 The goal of the solution is to create a financial accounting application that is intuitive, efficient, and inclusive.
