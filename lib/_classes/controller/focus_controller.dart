@@ -135,8 +135,10 @@ class FocusController {
         scope[idx] != null &&
         scope[idx]!.context != null &&
         scope[idx]!.context!.mounted) {
-      blur();
-      scope[idx]?.requestFocus();
+      if (!scope[idx]!.hasPrimaryFocus) {
+        blur();
+      }
+      scope[idx]!.requestFocus();
       if (item != null) {
         _scrollTo.run(() => scrollToFocusedElement(item, idx));
       }

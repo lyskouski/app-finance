@@ -102,6 +102,14 @@ class InputControllerWrapperState extends State<InputControllerWrapper> {
     }
   }
 
+  FocusNode _bindFocus() {
+    final primary = FocusManager.instance.primaryFocus;
+    if (!FocusController.force && (primary == null || primary is FocusScopeNode)) {
+      focus.requestFocus();
+    }
+    return focus;
+  }
+
   @override
   Widget build(BuildContext context) {
     zoom = Provider.of<AppZoom>(context, listen: false);
@@ -111,7 +119,7 @@ class InputControllerWrapperState extends State<InputControllerWrapper> {
     return Listener(
       onPointerSignal: onPointerSignal,
       child: KeyboardListener(
-        focusNode: FocusController.force ? focus : (focus..requestFocus()),
+        focusNode: _bindFocus(),
         onKeyEvent: onKeyEvent,
         child: widget.child,
       ),
