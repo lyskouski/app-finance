@@ -74,20 +74,21 @@
 - همگام سازی بین دستگاه ها (P2P)
 - بازیابی از طریق WebDav یا یک فایل مستقیم
 - وارد کردن از فایل‌های «CSV»، «QIF»، «OFX»، «MT940»، «camt.053» برای صورت‌حساب‌ها و فاکتورها
-- یکپارچه‌سازی‌ها
-  - Financial Transaction Services (FinTS 4.1): وارد کردن موجودی‌ها و تراکنش‌ها از بانک‌های آلمانی (PIN/TAN)
-  - SimpleFIN Bridge (US): وارد کردن موجودی‌ها و تراکنش‌ها از بانک‌ها و صادرکنندگان کارت آمریکایی
-  - Teller (US): وارد کردن موجودی‌ها و تراکنش‌ها از بانک‌ها و صادرکنندگان کارت آمریکایی (برنامه Teller شخصی با گواهی)
-  - Enable Banking (EU): وارد کردن موجودی‌ها و تراکنش‌ها از بانک‌های اروپایی (PSD2)
-  - Wise API (Global): وارد کردن موجودی‌ها و تراکنش‌های حساب‌های چندارزی Wise (توکن API شخصی)
-  - Investec Programmable Banking (آفریقای جنوبی): وارد کردن موجودی‌ها و تراکنش‌های حساب‌های Private Banking (کلیدهای API شخصی)
-  - Monzo Developer API (بریتانیا): وارد کردن موجودی‌ها و تراکنش‌ها (کلاینت OAuth شخصی برای استفاده شخصی)
-  - Starling Bank Personal Access (بریتانیا): وارد کردن موجودی‌ها و تراکنش‌ها (توکن دسترسی شخصی)
-  - Akahu Personal App (نیوزیلند): وارد کردن موجودی‌ها و تراکنش‌های بانک‌های نیوزیلند (برنامه شخصی خود)
-  - Up Banking API (استرالیا): وارد کردن موجودی‌ها و تراکنش‌های حساب‌های هزینه و پس‌انداز (توکن دسترسی شخصی)
-  - PrivatBank Autoclient (اوکراین): وارد کردن موجودی‌ها و تراکنش‌های حساب‌های تجاری Privat24 for Business (توکن Autoclient)
-  - monobank Personal API (اوکراین): وارد کردن موجودی‌ها و تراکنش‌های کارت‌ها و قلک‌های monobank (توکن شخصی)
-  - تجزیه کننده اطلاعیه ها (Android): تراکنش‌ها از اعلان‌های برنامه‌های بانکی و پرداخت
+- یکپارچه‌سازی‌های عمومی
+  - Financial Transaction Services (FinTS 4.1)
+  - SimpleFIN Bridge (US)
+  - Enable Banking (EU)
+- یکپارچه‌سازی‌های مستقیم
+  - Teller (US)
+  - Wise API (Global)
+  - Investec Programmable Banking (آفریقای جنوبی)
+  - Monzo Developer API (بریتانیا)
+  - Starling Bank Personal Access (بریتانیا)
+  - Akahu Personal App (نیوزیلند)
+  - Up Banking API (استرالیا)
+  - PrivatBank Autoclient (اوکراین)
+  - monobank Personal API (اوکراین)
+- تجزیه کننده اطلاعیه ها (Android): تراکنش‌ها از اعلان‌های برنامه‌های بانکی و پرداخت
 - صادرات به فایل "XLSX" اکسل
 - رمزگذاری داده ها
 - بومی سازی

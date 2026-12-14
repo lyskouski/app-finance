@@ -11,15 +11,16 @@ _Daftar lengkap pembaruan dapat dilihat melalui item navigasi "Tentang" pada tom
 - Penyaringan berdasarkan Tag pada pencarian pengeluaran, pemasukan, dan transfer
 
 ### 8.5.0
-- Menambahkan Teller (US): saldo dan impor transaksi dari bank dan penerbit kartu AS dengan aplikasi Teller Anda sendiri (berbasis sertifikat)
-- Menambahkan Investec Programmable Banking (Afrika Selatan): saldo dan impor transaksi rekening Private Banking dengan kunci API Anda sendiri
-- Menambahkan Monzo Developer API (Britania Raya): saldo dan impor transaksi dengan klien OAuth Anda sendiri, disetujui di aplikasi Monzo
-- Menambahkan Starling Bank Personal Access (Britania Raya): saldo dan impor transaksi dengan Token Akses Pribadi
-- Menambahkan Akahu Personal App (Selandia Baru): saldo dan impor transaksi bank Selandia Baru yang terhubung ke Akahu
-- Menambahkan Up Banking API (Australia): saldo dan impor transaksi rekening pengeluaran dan tabungan, transfer di antaranya sebagai transfer
-- Menambahkan Wise API (Global): saldo dan impor transaksi akun multi-mata uang Wise, konversi sebagai transfer
-- Menambahkan PrivatBank Autoclient (Ukraina): saldo dan impor transaksi rekening bisnis berdasarkan IBAN
-- Menambahkan monobank Personal API (Ukraina): saldo dan impor transaksi kartu dan celengan, pembuatan akun tertaut
+- Menambahkan Integrasi Langsung
+  - Teller (US)
+  - Wise API (Global)
+  - Investec Programmable Banking (Afrika Selatan)
+  - Monzo Developer API (Britania Raya)
+  - Starling Bank Personal Access (Britania Raya)
+  - Akahu Personal App (Selandia Baru)
+  - Up Banking API (Australia)
+  - PrivatBank Autoclient (Ukraina)
+  - monobank Personal API (Ukraina)
 - Menambahkan Pengurai Notifikasi (Android): transaksi dari notifikasi aplikasi perbankan dan pembayaran, dikenali secara otomatis atau dengan pola khusus
 - Prediksi Kategori Anggaran untuk Tagihan yang diimpor tanpa kategori di file
 

@@ -11,15 +11,16 @@ _La liste complète des mises à jour peut être consultée via l'élément de n
 - Filtrage par étiquettes lors de la recherche de dépenses, revenus et virements
 
 ### 8.5.0
-- Ajout de Teller (US) : soldes et importation des opérations des banques et émetteurs de cartes américains avec votre propre application Teller (par certificat)
-- Ajout de Investec Programmable Banking (Afrique du Sud) : soldes et importation des opérations des comptes Private Banking avec vos propres clés d'API
-- Ajout de Monzo Developer API (Royaume-Uni) : soldes et importation des opérations avec votre propre client OAuth, approuvé dans l'application Monzo
-- Ajout de Starling Bank Personal Access (Royaume-Uni) : soldes et importation des opérations avec un jeton d'accès personnel
-- Ajout d'Akahu Personal App (Nouvelle-Zélande) : soldes et importation des opérations des banques néo-zélandaises connectées à Akahu
-- Ajout d'Up Banking API (Australie) : soldes et importation des opérations des comptes de dépenses et d'épargne, virements entre eux en virements
-- Ajout de Wise API (Global) : soldes et importation des opérations des comptes multidevises Wise, conversions en virements
-- Ajout de PrivatBank Autoclient (Ukraine) : soldes et import des transactions des comptes professionnels par IBAN
-- Ajout de monobank Personal API (Ukraine) : soldes et import des transactions des cartes et des tirelires, création des comptes liés
+- Ajout d'intégrations directes
+  - Teller (US)
+  - Wise API (Global)
+  - Investec Programmable Banking (Afrique du Sud)
+  - Monzo Developer API (Royaume-Uni)
+  - Starling Bank Personal Access (Royaume-Uni)
+  - Akahu Personal App (Nouvelle-Zélande)
+  - Up Banking API (Australie)
+  - PrivatBank Autoclient (Ukraine)
+  - monobank Personal API (Ukraine)
 - Ajout de Analyseur de notifications (Android) : opérations à partir des notifications des applications bancaires et de paiement, reconnues automatiquement ou par un modèle personnalisé
 - Prédiction de la catégorie de budget pour les factures importées sans catégorie dans le fichier
 

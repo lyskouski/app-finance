@@ -11,15 +11,16 @@ _Úplný seznam aktualizací si můžete prohlédnout v navigační položce „
 - Filtrování podle štítků při hledání výdajů, příjmů a převodů
 
 ### 8.5.0
-- Přidán Teller (US): zůstatky a import transakcí amerických bank a vydavatelů karet s vlastní aplikací Teller (na základě certifikátu)
-- Přidáno Investec Programmable Banking (Jihoafrická republika): zůstatky a import transakcí účtů Private Banking s vlastními klíči API
-- Přidáno Monzo Developer API (Spojené království): zůstatky a import transakcí s vlastním klientem OAuth schváleným v aplikaci Monzo
-- Přidáno Starling Bank Personal Access (Spojené království): zůstatky a import transakcí s osobním přístupovým tokenem
-- Přidáno Akahu Personal App (Nový Zéland): zůstatky a import transakcí novozélandských bank připojených k Akahu
-- Přidáno Up Banking API (Austrálie): zůstatky a import transakcí výdajových a spořicích účtů, převody mezi nimi jako převody
-- Přidáno Wise API (Global): zůstatky a import transakcí víceměnových účtů Wise, převody měn jako převody
-- Přidán PrivatBank Autoclient (Ukrajina): zůstatky a import transakcí podnikatelských účtů podle IBAN
-- Přidán monobank Personal API (Ukrajina): zůstatky a import transakcí karet a pokladniček, vytváření propojených účtů
+- Přidány přímé integrace
+  - Teller (US)
+  - Wise API (Global)
+  - Investec Programmable Banking (Jihoafrická republika)
+  - Monzo Developer API (Spojené království)
+  - Starling Bank Personal Access (Spojené království)
+  - Akahu Personal App (Nový Zéland)
+  - Up Banking API (Austrálie)
+  - PrivatBank Autoclient (Ukrajina)
+  - monobank Personal API (Ukrajina)
 - Přidán Parser oznámení (Android): transakce z oznámení bankovních a platebních aplikací, rozpoznané automaticky nebo podle vlastního vzoru
 - Předpověď rozpočtové kategorie pro importované účty bez kategorie v souboru
 

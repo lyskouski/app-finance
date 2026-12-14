@@ -73,20 +73,21 @@ Che permetta agli utenti di gestire le proprie finanze senza sforzo, garantendo 
 - Sincronizzazione tra dispositivi (P2P)
 - Recupero tramite WebDav o file diretto
 - Importazione da file `CSV`, `QIF`, `OFX`, `MT940`, `camt.053` per fatture e bollette
-- Integrazioni
-  - Financial Transaction Services (FinTS 4.1): importazione di saldi e movimenti dalle banche tedesche (PIN/TAN)
-  - SimpleFIN Bridge (US): importazione di saldi e movimenti di banche ed emittenti di carte statunitensi
-  - Teller (US): importazione di saldi e movimenti di banche ed emittenti di carte statunitensi (applicazione Teller propria con certificato)
-  - Enable Banking (EU): importazione di saldi e movimenti delle banche europee (PSD2)
-  - Wise API (Global): importazione di saldi e movimenti dei conti multivaluta Wise (token API personale)
-  - Investec Programmable Banking (Sudafrica): importazione di saldi e movimenti dei conti Private Banking (chiavi API proprie)
-  - Monzo Developer API (Regno Unito): importazione di saldi e movimenti (client OAuth proprio per uso personale)
-  - Starling Bank Personal Access (Regno Unito): importazione di saldi e movimenti (token di accesso personale)
-  - Akahu Personal App (Nuova Zelanda): importazione di saldi e movimenti delle banche neozelandesi (app personale propria)
-  - Up Banking API (Australia): importazione di saldi e movimenti dei conti di spesa e di risparmio (token di accesso personale)
-  - PrivatBank Autoclient (Ucraina): importazione di saldi e transazioni dei conti aziendali di Privat24 for Business (token Autoclient)
-  - monobank Personal API (Ucraina): importazione di saldi e transazioni di carte e salvadanai monobank (token personale)
-  - Parser delle notifiche (Android): movimenti dalle notifiche delle app bancarie e di pagamento
+- Integrazioni generiche
+  - Financial Transaction Services (FinTS 4.1)
+  - SimpleFIN Bridge (US)
+  - Enable Banking (EU)
+- Integrazioni dirette
+  - Teller (US)
+  - Wise API (Global)
+  - Investec Programmable Banking (Sudafrica)
+  - Monzo Developer API (Regno Unito)
+  - Starling Bank Personal Access (Regno Unito)
+  - Akahu Personal App (Nuova Zelanda)
+  - Up Banking API (Australia)
+  - PrivatBank Autoclient (Ucraina)
+  - monobank Personal API (Ucraina)
+- Parser delle notifiche (Android): movimenti dalle notifiche delle app bancarie e di pagamento
 - Esportazione in file Excel `XLSX`
 - Cifratura dei dati
 - Localizzazione

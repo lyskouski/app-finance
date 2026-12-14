@@ -11,15 +11,16 @@ _Die vollständige Liste der Updates kann über den Navigationspunkt "Über" auf
 - Filterung nach Tags bei der Suche nach Ausgaben, Einnahmen und Überweisungen
 
 ### 8.5.0
-- Teller (US) hinzugefügt: Salden und Import von Umsätzen von US-Banken und Kartenanbietern mit eigener Teller-Anwendung (zertifikatsbasiert)
-- Investec Programmable Banking (Südafrika) hinzugefügt: Salden und Import von Umsätzen von Private-Banking-Konten mit eigenen API-Schlüsseln
-- Monzo Developer API (Vereinigtes Königreich) hinzugefügt: Salden und Import von Umsätzen mit eigenem OAuth-Client, bestätigt in der Monzo-App
-- Starling Bank Personal Access (Vereinigtes Königreich) hinzugefügt: Salden und Import von Umsätzen mit persönlichem Zugriffstoken
-- Akahu Personal App (Neuseeland) hinzugefügt: Salden und Import von Umsätzen neuseeländischer Banken, die mit Akahu verbunden sind
-- Up Banking API (Australien) hinzugefügt: Salden und Import von Umsätzen von Ausgaben- und Sparkonten, Überweisungen zwischen ihnen als Überweisungen
-- Wise API (Global) hinzugefügt: Salden und Import von Umsätzen von Wise-Mehrwährungskonten, Umrechnungen als Überweisungen
-- PrivatBank Autoclient (Ukraine) hinzugefügt: Salden und Import von Umsätzen von Geschäftskonten per IBAN
-- monobank Personal API (Ukraine) hinzugefügt: Salden und Import von Umsätzen der Karten und Sparbüchsen, Anlegen verknüpfter Konten
+- Direkte Integrationen hinzugefügt
+  - Teller (US)
+  - Wise API (Global)
+  - Investec Programmable Banking (Südafrika)
+  - Monzo Developer API (Vereinigtes Königreich)
+  - Starling Bank Personal Access (Vereinigtes Königreich)
+  - Akahu Personal App (Neuseeland)
+  - Up Banking API (Australien)
+  - PrivatBank Autoclient (Ukraine)
+  - monobank Personal API (Ukraine)
 - Benachrichtigungen Parser (Android) hinzugefügt: Umsätze aus Benachrichtigungen von Banking- und Zahlungs-Apps, automatisch oder über ein eigenes Muster erkannt
 - Vorhersage der Budgetkategorie für importierte Rechnungen ohne Kategorie in der Datei
 

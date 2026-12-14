@@ -73,20 +73,21 @@ Bu, kullanıcıların mali durumlarını zahmetsizce yönetmelerini sağlarken k
 - Cihazlar arasında senkronizasyon (P2P)
 - WebDav veya doğrudan bir Dosya aracılığıyla kurtarma
 - Faturalar için `CSV`, `QIF`, `OFX`, `MT940`, `camt.053` dosyalarından içe aktarma
-- Entegrasyonlar
-  - Financial Transaction Services (FinTS 4.1): Alman bankalarından bakiye ve işlemlerin içe aktarılması (PIN/TAN)
-  - SimpleFIN Bridge (US): ABD bankaları ve kart sağlayıcılarından bakiye ve işlemlerin içe aktarılması
-  - Teller (US): ABD bankaları ve kart sağlayıcılarından bakiye ve işlemlerin içe aktarılması (sertifikalı kendi Teller uygulamanız)
-  - Enable Banking (EU): Avrupa bankalarından bakiye ve işlemlerin içe aktarılması (PSD2)
-  - Wise API (Global): Wise çoklu para birimi hesaplarının bakiye ve işlemlerinin içe aktarılması (kişisel API anahtarı)
-  - Investec Programmable Banking (Güney Afrika): Private Banking hesaplarının bakiye ve işlemlerinin içe aktarılması (kendi API anahtarlarınız)
-  - Monzo Developer API (Birleşik Krallık): bakiye ve işlemlerin içe aktarılması (kişisel kullanım için kendi OAuth istemciniz)
-  - Starling Bank Personal Access (Birleşik Krallık): bakiye ve işlemlerin içe aktarılması (kişisel erişim anahtarı)
-  - Akahu Personal App (Yeni Zelanda): Yeni Zelanda bankalarının bakiye ve işlemlerinin içe aktarılması (kendi kişisel uygulamanız)
-  - Up Banking API (Avustralya): harcama ve birikim hesaplarının bakiye ve işlemlerinin içe aktarılması (kişisel erişim anahtarı)
-  - PrivatBank Autoclient (Ukrayna): Privat24 for Business ticari hesaplarının bakiye ve işlemlerinin içe aktarımı (Autoclient belirteci)
-  - monobank Personal API (Ukrayna): monobank kartlarının ve kumbaralarının bakiye ve işlemlerinin içe aktarımı (kişisel token)
-  - Bildirim Ayrıştırıcı (Android): bankacılık ve ödeme uygulamalarının bildirimlerinden işlemler
+- Genel Entegrasyonlar
+  - Financial Transaction Services (FinTS 4.1)
+  - SimpleFIN Bridge (US)
+  - Enable Banking (EU)
+- Doğrudan Entegrasyonlar
+  - Teller (US)
+  - Wise API (Global)
+  - Investec Programmable Banking (Güney Afrika)
+  - Monzo Developer API (Birleşik Krallık)
+  - Starling Bank Personal Access (Birleşik Krallık)
+  - Akahu Personal App (Yeni Zelanda)
+  - Up Banking API (Avustralya)
+  - PrivatBank Autoclient (Ukrayna)
+  - monobank Personal API (Ukrayna)
+- Bildirim Ayrıştırıcı (Android): bankacılık ve ödeme uygulamalarının bildirimlerinden işlemler
 - Excel `XLSX` dosyasına aktarın
 - Veri şifreleme
 - Yerelleştirme

@@ -11,15 +11,16 @@ _A lista completa de atualizações pode ser visualizada no item de navegação 
 - Filtragem por tags na pesquisa de despesas, receitas e transferências
 
 ### 8.5.0
-- Adicionado o Teller (US): saldos e importação de transações de bancos e emissores de cartões dos EUA com seu próprio aplicativo Teller (baseado em certificado)
-- Adicionado o Investec Programmable Banking (África do Sul): saldos e importação de transações de contas Private Banking com suas próprias chaves de API
-- Adicionado o Monzo Developer API (Reino Unido): saldos e importação de transações com seu próprio cliente OAuth, aprovado no aplicativo Monzo
-- Adicionado o Starling Bank Personal Access (Reino Unido): saldos e importação de transações com um token de acesso pessoal
-- Adicionado o Akahu Personal App (Nova Zelândia): saldos e importação de transações de bancos da Nova Zelândia conectados ao Akahu
-- Adicionado o Up Banking API (Austrália): saldos e importação de transações de contas de gastos e poupança, transferências entre elas como transferências
-- Adicionado o Wise API (Global): saldos e importação de transações de contas multimoeda Wise, conversões como transferências
-- Adicionado PrivatBank Autoclient (Ucrânia): saldos e importação de transações de contas empresariais por IBAN
-- Adicionado monobank Personal API (Ucrânia): saldos e importação de transações de cartões e cofrinhos, criação de contas vinculadas
+- Adicionadas integrações diretas
+  - Teller (US)
+  - Wise API (Global)
+  - Investec Programmable Banking (África do Sul)
+  - Monzo Developer API (Reino Unido)
+  - Starling Bank Personal Access (Reino Unido)
+  - Akahu Personal App (Nova Zelândia)
+  - Up Banking API (Austrália)
+  - PrivatBank Autoclient (Ucrânia)
+  - monobank Personal API (Ucrânia)
 - Adicionado o Analisador de notificações (Android): transações a partir de notificações de aplicativos bancários e de pagamento, reconhecidas automaticamente ou por um padrão personalizado
 - Previsão da categoria de orçamento para contas importadas sem categoria no arquivo
 

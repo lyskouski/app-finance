@@ -73,20 +73,21 @@ Yang memberdayakan pengguna untuk mengelola keuangan mereka dengan mudah sambil 
 - Sinkronisasi antarperangkat (P2P)
 - Pemulihan melalui WebDav atau File langsung
 - Impor dari file `CSV`, `QIF`, `OFX`, `MT940`, `camt.053` untuk Tagihan dan Faktur
-- Integrasi
-  - Financial Transaction Services (FinTS 4.1): impor saldo dan transaksi dari bank Jerman (PIN/TAN)
-  - SimpleFIN Bridge (US): impor saldo dan transaksi dari bank dan penerbit kartu AS
-  - Teller (US): impor saldo dan transaksi dari bank dan penerbit kartu AS (aplikasi Teller sendiri dengan sertifikat)
-  - Enable Banking (EU): impor saldo dan transaksi dari bank Eropa (PSD2)
-  - Wise API (Global): impor saldo dan transaksi akun multi-mata uang Wise (Token API Pribadi)
-  - Investec Programmable Banking (Afrika Selatan): impor saldo dan transaksi rekening Private Banking (kunci API sendiri)
-  - Monzo Developer API (Britania Raya): impor saldo dan transaksi (klien OAuth sendiri untuk penggunaan pribadi)
-  - Starling Bank Personal Access (Britania Raya): impor saldo dan transaksi (Token Akses Pribadi)
-  - Akahu Personal App (Selandia Baru): impor saldo dan transaksi bank Selandia Baru (aplikasi pribadi sendiri)
-  - Up Banking API (Australia): impor saldo dan transaksi rekening pengeluaran dan tabungan (Token Akses Pribadi)
-  - PrivatBank Autoclient (Ukraina): impor saldo dan transaksi rekening bisnis dari Privat24 for Business (token Autoclient)
-  - monobank Personal API (Ukraina): impor saldo dan transaksi kartu dan celengan monobank (token pribadi)
-  - Pengurai Notifikasi (Android): transaksi dari notifikasi aplikasi perbankan dan pembayaran
+- Integrasi Umum
+  - Financial Transaction Services (FinTS 4.1)
+  - SimpleFIN Bridge (US)
+  - Enable Banking (EU)
+- Integrasi Langsung
+  - Teller (US)
+  - Wise API (Global)
+  - Investec Programmable Banking (Afrika Selatan)
+  - Monzo Developer API (Britania Raya)
+  - Starling Bank Personal Access (Britania Raya)
+  - Akahu Personal App (Selandia Baru)
+  - Up Banking API (Australia)
+  - PrivatBank Autoclient (Ukraina)
+  - monobank Personal API (Ukraina)
+- Pengurai Notifikasi (Android): transaksi dari notifikasi aplikasi perbankan dan pembayaran
 - Ekspor ke file Excel `XLSX`
 - Enkripsi data
 - Lokalisasi

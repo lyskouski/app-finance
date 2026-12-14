@@ -11,15 +11,16 @@ _Yangilanishlarning toʻliq roʻyxatini “Maslahat” tugmasidagi “Haqida” 
 - Xarajatlar, daromadlar va o'tkazmalarni qidirishda teglar bo'yicha filtrlash
 
 ### 8.5.0
-- Teller (US) qo'shildi: o'z Teller ilovangiz bilan (sertifikat asosida) AQSh banklari va karta emitentlarining qoldiqlari va tranzaksiyalarini import qilish
-- Investec Programmable Banking (Janubiy Afrika) qo'shildi: o'z API kalitlaringiz bilan Private Banking hisoblarining qoldiqlari va tranzaksiyalarini import qilish
-- Monzo Developer API (Buyuk Britaniya) qo'shildi: Monzo ilovasida tasdiqlangan o'z OAuth mijozingiz bilan qoldiqlar va tranzaksiyalarni import qilish
-- Starling Bank Personal Access (Buyuk Britaniya) qo'shildi: shaxsiy kirish tokeni bilan qoldiqlar va tranzaksiyalarni import qilish
-- Akahu Personal App (Yangi Zelandiya) qo'shildi: Akahu'ga ulangan Yangi Zelandiya banklarining qoldiqlari va tranzaksiyalarini import qilish
-- Up Banking API (Avstraliya) qo'shildi: xarajat va jamg'arma hisoblarining qoldiqlari va tranzaksiyalarini import qilish, ular orasidagi o'tkazmalar o'tkazma sifatida
-- Wise API (Global) qo'shildi: Wise ko'p valyutali hisoblarining qoldiqlari va tranzaksiyalarini import qilish, konvertatsiyalar o'tkazma sifatida
-- PrivatBank Autoclient (Ukraina) qo'shildi: IBAN bo'yicha biznes hisoblari qoldiqlari va tranzaksiyalarini import qilish
-- monobank Personal API (Ukraina) qo'shildi: kartalar va jamg'arma bankalari qoldiqlari va tranzaksiyalarini import qilish, bog'langan hisoblarni yaratish
+- To'g'ridan-to'g'ri integratsiyalar qo'shildi
+  - Teller (US)
+  - Wise API (Global)
+  - Investec Programmable Banking (Janubiy Afrika)
+  - Monzo Developer API (Buyuk Britaniya)
+  - Starling Bank Personal Access (Buyuk Britaniya)
+  - Akahu Personal App (Yangi Zelandiya)
+  - Up Banking API (Avstraliya)
+  - PrivatBank Autoclient (Ukraina)
+  - monobank Personal API (Ukraina)
 - Bildirishnomalarni tahlil qilish (Android) qo'shildi: bank va to'lov ilovalari bildirishnomalaridan avtomatik yoki maxsus shablon bo'yicha aniqlangan tranzaksiyalar
 - Faylda toifasi bo'lmagan import qilingan hisoblar uchun byudjet toifasini bashorat qilish
 

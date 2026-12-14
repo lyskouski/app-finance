@@ -73,20 +73,21 @@
 - المزامنة بين الأجهزة (P2P)
 - الاسترداد عبر WebDav أو ملف مباشر
 - الاستيراد من ملفات ”CSV“ و”QIF“ و”OFX“ و”MT940“ و”camt.053“ للفواتير والفواتير
-- التكاملات
-  - Financial Transaction Services (FinTS 4.1): استيراد الأرصدة والمعاملات من البنوك الألمانية (PIN/TAN)
-  - SimpleFIN Bridge (US): استيراد الأرصدة والمعاملات من البنوك وجهات إصدار البطاقات الأمريكية
-  - Teller (US): استيراد الأرصدة والمعاملات من البنوك وجهات إصدار البطاقات الأمريكية (تطبيق Teller خاص مع شهادة)
-  - Enable Banking (EU): استيراد الأرصدة والمعاملات من البنوك الأوروبية (PSD2)
-  - Wise API (Global): استيراد الأرصدة والمعاملات لحسابات Wise متعددة العملات (رمز API شخصي)
-  - Investec Programmable Banking (جنوب أفريقيا): استيراد الأرصدة والمعاملات لحسابات Private Banking (مفاتيح API خاصة)
-  - Monzo Developer API (المملكة المتحدة): استيراد الأرصدة والمعاملات (عميل OAuth خاص للاستخدام الشخصي)
-  - Starling Bank Personal Access (المملكة المتحدة): استيراد الأرصدة والمعاملات (رمز الوصول الشخصي)
-  - Akahu Personal App (نيوزيلندا): استيراد الأرصدة والمعاملات لبنوك نيوزيلندا (تطبيق شخصي خاص)
-  - Up Banking API (أستراليا): استيراد الأرصدة والمعاملات لحسابات الإنفاق والادخار (رمز الوصول الشخصي)
-  - PrivatBank Autoclient (أوكرانيا): استيراد أرصدة ومعاملات حسابات الأعمال في Privat24 for Business (رمز Autoclient)
-  - monobank Personal API (أوكرانيا): استيراد أرصدة ومعاملات بطاقات وحصالات monobank (رمز شخصي)
-  - محلل الإخطارات (Android): معاملات من إشعارات تطبيقات البنوك والدفع
+- التكاملات العامة
+  - Financial Transaction Services (FinTS 4.1)
+  - SimpleFIN Bridge (US)
+  - Enable Banking (EU)
+- التكاملات المباشرة
+  - Teller (US)
+  - Wise API (Global)
+  - Investec Programmable Banking (جنوب أفريقيا)
+  - Monzo Developer API (المملكة المتحدة)
+  - Starling Bank Personal Access (المملكة المتحدة)
+  - Akahu Personal App (نيوزيلندا)
+  - Up Banking API (أستراليا)
+  - PrivatBank Autoclient (أوكرانيا)
+  - monobank Personal API (أوكرانيا)
+- محلل الإخطارات (Android): معاملات من إشعارات تطبيقات البنوك والدفع
 - التصدير إلى ملف Excel 'XLSX'
 - تشفير البيانات
 - التوطين

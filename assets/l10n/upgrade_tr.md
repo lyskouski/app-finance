@@ -11,15 +11,16 @@ _Güncellemelerin tam listesi “İpuçları” düğmesindeki “Hakkında” g
 - Gider, gelir ve transfer aramalarında etiketlere göre filtreleme
 
 ### 8.5.0
-- Teller (US) eklendi: kendi Teller uygulamanızla (sertifika tabanlı) ABD bankaları ve kart sağlayıcılarının bakiyeleri ve işlemlerinin içe aktarılması
-- Investec Programmable Banking (Güney Afrika) eklendi: kendi API anahtarlarınızla Private Banking hesaplarının bakiyeleri ve işlemlerinin içe aktarılması
-- Monzo Developer API (Birleşik Krallık) eklendi: Monzo uygulamasında onaylanan kendi OAuth istemcinizle bakiyeler ve işlemlerin içe aktarılması
-- Starling Bank Personal Access (Birleşik Krallık) eklendi: kişisel erişim anahtarıyla bakiyeler ve işlemlerin içe aktarılması
-- Akahu Personal App (Yeni Zelanda) eklendi: Akahu'ya bağlı Yeni Zelanda bankalarının bakiyeleri ve işlemlerinin içe aktarılması
-- Up Banking API (Avustralya) eklendi: harcama ve birikim hesaplarının bakiyeleri ve işlemlerinin içe aktarılması, aralarındaki transferler transfer olarak
-- Wise API (Global) eklendi: Wise çoklu para birimi hesaplarının bakiyeleri ve işlemlerinin içe aktarılması, dönüşümler transfer olarak
-- PrivatBank Autoclient (Ukrayna) eklendi: IBAN ile ticari hesapların bakiyeleri ve işlemlerinin içe aktarımı
-- monobank Personal API (Ukrayna) eklendi: kartların ve kumbaraların bakiyeleri ve işlemlerinin içe aktarımı, bağlı hesapların oluşturulması
+- Doğrudan Entegrasyonlar eklendi
+  - Teller (US)
+  - Wise API (Global)
+  - Investec Programmable Banking (Güney Afrika)
+  - Monzo Developer API (Birleşik Krallık)
+  - Starling Bank Personal Access (Birleşik Krallık)
+  - Akahu Personal App (Yeni Zelanda)
+  - Up Banking API (Avustralya)
+  - PrivatBank Autoclient (Ukrayna)
+  - monobank Personal API (Ukrayna)
 - Bildirim Ayrıştırıcı (Android) eklendi: bankacılık ve ödeme uygulamalarının bildirimlerinden otomatik olarak veya özel bir kalıpla tanınan işlemler
 - Dosyada kategorisi olmayan içe aktarılan faturalar için bütçe kategorisi tahmini
 
