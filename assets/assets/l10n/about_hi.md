@@ -73,20 +73,21 @@
 - उपकरणों (P2P) के बीच सिंक्रनाइज़ेशन
 - WebDav या प्रत्यक्ष फ़ाइल के माध्यम से पुनर्प्राप्ति
 - बिल और चालान के लिए `CSV`, `QIF`, `OFX`, `MT940`, `camt.053` फ़ाइलों से आयात
-- एकीकरण
-  - Financial Transaction Services (FinTS 4.1): जर्मन बैंकों से शेष राशि और लेनदेन का आयात (PIN/TAN)
-  - SimpleFIN Bridge (US): अमेरिकी बैंकों और कार्ड जारीकर्ताओं से शेष राशि और लेनदेन का आयात
-  - Teller (US): अमेरिकी बैंकों और कार्ड जारीकर्ताओं से शेष राशि और लेनदेन का आयात (प्रमाणपत्र के साथ अपना Teller ऐप्लिकेशन)
-  - Enable Banking (EU): यूरोपीय बैंकों से शेष राशि और लेनदेन का आयात (PSD2)
-  - Wise API (Global): Wise मल्टी-करेंसी खातों की शेष राशि और लेनदेन का आयात (व्यक्तिगत API टोकन)
-  - Investec Programmable Banking (दक्षिण अफ्रीका): Private Banking खातों की शेष राशि और लेनदेन का आयात (अपनी API कुंजियाँ)
-  - Monzo Developer API (यूनाइटेड किंगडम): शेष राशि और लेनदेन का आयात (व्यक्तिगत उपयोग के लिए अपना OAuth क्लाइंट)
-  - Starling Bank Personal Access (यूनाइटेड किंगडम): शेष राशि और लेनदेन का आयात (व्यक्तिगत एक्सेस टोकन)
-  - Akahu Personal App (न्यूज़ीलैंड): न्यूज़ीलैंड के बैंकों की शेष राशि और लेनदेन का आयात (अपना व्यक्तिगत ऐप)
-  - Up Banking API (ऑस्ट्रेलिया): खर्च और बचत खातों की शेष राशि और लेनदेन का आयात (व्यक्तिगत एक्सेस टोकन)
-  - PrivatBank Autoclient (यूक्रेन): Privat24 for Business के व्यावसायिक खातों के बैलेंस और लेनदेन का आयात (Autoclient टोकन)
-  - monobank Personal API (यूक्रेन): monobank कार्डों और जार के बैलेंस और लेनदेन का आयात (व्यक्तिगत टोकन)
-  - सूचनाएं पार्सर (Android): बैंकिंग और भुगतान ऐप्स की सूचनाओं से लेनदेन
+- सामान्य एकीकरण
+  - Financial Transaction Services (FinTS 4.1)
+  - SimpleFIN Bridge (US)
+  - Enable Banking (EU)
+- प्रत्यक्ष एकीकरण
+  - Teller (US)
+  - Wise API (Global)
+  - Investec Programmable Banking (दक्षिण अफ्रीका)
+  - Monzo Developer API (यूनाइटेड किंगडम)
+  - Starling Bank Personal Access (यूनाइटेड किंगडम)
+  - Akahu Personal App (न्यूज़ीलैंड)
+  - Up Banking API (ऑस्ट्रेलिया)
+  - PrivatBank Autoclient (यूक्रेन)
+  - monobank Personal API (यूक्रेन)
+- सूचनाएं पार्सर (Android): बैंकिंग और भुगतान ऐप्स की सूचनाओं से लेनदेन
 - Excel `XLSX` फ़ाइल में निर्यात करें
 - डेटा एन्क्रिप्शन
 - स्थानीयकरण

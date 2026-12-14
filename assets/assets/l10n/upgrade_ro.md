@@ -11,15 +11,16 @@ _Lista completă a actualizărilor poate fi vizualizată prin intermediul elemen
 - Filtrare după etichete la căutarea cheltuielilor, veniturilor și transferurilor
 
 ### 8.5.0
-- Adăugat Teller (US): solduri și import de tranzacții de la băncile și emitenții de carduri din SUA cu propria aplicație Teller (pe bază de certificat)
-- Adăugat Investec Programmable Banking (Africa de Sud): solduri și import de tranzacții ale conturilor Private Banking cu propriile chei API
-- Adăugat Monzo Developer API (Regatul Unit): solduri și import de tranzacții cu propriul client OAuth, aprobat în aplicația Monzo
-- Adăugat Starling Bank Personal Access (Regatul Unit): solduri și import de tranzacții cu un token de acces personal
-- Adăugat Akahu Personal App (Noua Zeelandă): solduri și import de tranzacții ale băncilor din Noua Zeelandă conectate la Akahu
-- Adăugat Up Banking API (Australia): solduri și import de tranzacții ale conturilor de cheltuieli și de economii, transferuri între ele ca transferuri
-- Adăugat Wise API (Global): solduri și import de tranzacții ale conturilor multivalută Wise, conversii ca transferuri
-- Adăugat PrivatBank Autoclient (Ucraina): solduri și importul tranzacțiilor conturilor de afaceri după IBAN
-- Adăugat monobank Personal API (Ucraina): solduri și importul tranzacțiilor cardurilor și pușculițelor, crearea conturilor asociate
+- Adăugate integrări directe
+  - Teller (US)
+  - Wise API (Global)
+  - Investec Programmable Banking (Africa de Sud)
+  - Monzo Developer API (Regatul Unit)
+  - Starling Bank Personal Access (Regatul Unit)
+  - Akahu Personal App (Noua Zeelandă)
+  - Up Banking API (Australia)
+  - PrivatBank Autoclient (Ucraina)
+  - monobank Personal API (Ucraina)
 - Adăugat Notificări Parser (Android): tranzacții din notificările aplicațiilor bancare și de plată, recunoscute automat sau printr-un model personalizat
 - Predicția categoriei de buget pentru facturile importate fără categorie în fișier
 

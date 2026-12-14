@@ -73,20 +73,21 @@ That empowers users to effortlessly manage their finances while ensuring that no
 - Synchronization between devices (P2P)
 - Recovery via WebDav or a direct File
 - Import from `CSV`, `QIF`, `OFX`, `MT940`, `camt.053` files for Bills and Invoices
-- Integrations
-  - Financial Transaction Services (FinTS 4.1): import of balances and transactions from German banks (PIN/TAN)
-  - SimpleFIN Bridge (US): import of balances and transactions from US banks and card issuers
-  - Teller (US): import of balances and transactions from US banks and card issuers (own Teller application with a certificate)
-  - Enable Banking (EU): import of balances and transactions from European banks (PSD2)
-  - Wise API (Global): import of balances and transactions of Wise multi-currency accounts (Personal API Token)
-  - Investec Programmable Banking (South Africa): import of balances and transactions of Private Banking accounts (own API keys)
-  - Monzo Developer API (United Kingdom): import of balances and transactions (own OAuth client for personal use)
-  - Starling Bank Personal Access (United Kingdom): import of balances and transactions (Personal Access Token)
-  - Akahu Personal App (New Zealand): import of balances and transactions of New Zealand banks (own personal app)
-  - Up Banking API (Australia): import of balances and transactions of spending and saver accounts (Personal Access Token)
-  - PrivatBank Autoclient (Ukraine): import of balances and transactions of business accounts of Privat24 for Business (Autoclient token)
-  - Monobank Personal API (Ukraine): import of balances and transactions of Monobank cards and jars (personal token)
-  - Notifications Parser (Android): transactions from notifications of banking and payment apps
+- Generic Integrations
+  - Financial Transaction Services (FinTS 4.1)
+  - SimpleFIN Bridge (US)
+  - Enable Banking (EU)
+- Direct Integrations
+  - Teller (US)
+  - Wise API (Global)
+  - Investec Programmable Banking (South Africa)
+  - Monzo Developer API (United Kingdom)
+  - Starling Bank Personal Access (United Kingdom)
+  - Akahu Personal App (New Zealand)
+  - Up Banking API (Australia)
+  - PrivatBank Autoclient (Ukraine)
+  - Monobank Personal API (Ukraine)
+- Notifications Parser (Android): transactions from notifications of banking and payment apps
 - Export to Excel `XLSX` file
 - Data encryption
 - Localization

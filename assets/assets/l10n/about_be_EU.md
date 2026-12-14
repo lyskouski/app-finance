@@ -73,20 +73,21 @@ zastaniecca ŭ baku.
 - Sinchranizacyja pamiž pryladami (P2P)
 - Adnaŭlieńnie praz WebDav abo fajl
 - Impart z fajlaŭ `CSV`, `QIF`, `OFX`, `MT940`, `camt.053` dlia rachunkaŭ i rachunkaŭ-faktur
-- Intehracyi
-  - Financial Transaction Services (FinTS 4.1): impart reštkaŭ i aperacyj z niamieckich bankaŭ (PIN/TAN)
-  - SimpleFIN Bridge (US): impart reštkaŭ i aperacyj bankaŭ i emitentaŭ kartak ZŠA
-  - Teller (US): impart reštkaŭ i aperacyj bankaŭ i emitentaŭ kartak ZŠA (ułasnaja prahrama Teller z sertyfikatam)
-  - Enable Banking (EU): impart reštkaŭ i aperacyj jeŭrapiejskich bankaŭ (PSD2)
-  - Wise API (Global): impart reštkaŭ i aperacyj šmatvalutnych rachunkaŭ Wise (persanaĺny API-tokien)
-  - Investec Programmable Banking (Paŭdniovaja Afryka): impart reštkaŭ i aperacyj rachunkaŭ Private Banking (ułasnyja API-klučy)
-  - Monzo Developer API (Vialikabrytanija): impart reštkaŭ i aperacyj (ułasny OAuth-klijent dla asabistaha vykarystannia)
-  - Starling Bank Personal Access (Vialikabrytanija): impart reštkaŭ i aperacyj (persanaĺny tokien dostupu)
-  - Akahu Personal App (Novaja Zielandyja): impart reštkaŭ i aperacyj bankaŭ Novaj Zielandyi (ułasnaja persanaĺnaja prahrama)
-  - Up Banking API (Aŭstralija): impart reštkaŭ i aperacyj raschodnych i nazapašvaĺnych rachunkaŭ (persanaĺny tokien dostupu)
-  - PryvatBank Aŭtaklijent (Ukraina): impart reštak i aperacyj biznes-rachunkaŭ Privat24 dla biznesu (tokien Aŭtaklijenta)
-  - monobank Personal API (Ukraina): impart reštak i aperacyj kartak i słoikaŭ monobank (piersanaĺny tokien)
-  - Apracoŭščyk Apaviaščeńniaŭ (Android): aperacyi z apaviaščeńniaŭ bankaŭskich i placiožnych prahram
+- Ahuĺnyja intehracyi
+  - Financial Transaction Services (FinTS 4.1)
+  - SimpleFIN Bridge (US)
+  - Enable Banking (EU)
+- Pramyja intehracyi
+  - Teller (US)
+  - Wise API (Global)
+  - Investec Programmable Banking (Paŭdniovaja Afryka)
+  - Monzo Developer API (Vialikabrytanija)
+  - Starling Bank Personal Access (Vialikabrytanija)
+  - Akahu Personal App (Novaja Zielandyja)
+  - Up Banking API (Aŭstralija)
+  - PryvatBank Aŭtaklijent (Ukraina)
+  - monobank Personal API (Ukraina)
+- Apracoŭščyk Apaviaščeńniaŭ (Android): aperacyi z apaviaščeńniaŭ bankaŭskich i placiožnych prahram
 - Ekspart u fajl Excel `XLSX`
 - Šyfravańnie dadzienych
 - Lakalizacyja

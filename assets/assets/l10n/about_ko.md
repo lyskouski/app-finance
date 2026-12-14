@@ -73,20 +73,21 @@
 - 장치 간 동기화(P2P)
 - WebDav 또는 직접 파일을 통한 복구
 - 청구서 및 송장에 대해 `CSV`, `QIF`, `OFX`, `MT940`, `camt.053` 파일에서 가져 오기
-- 통합
-  - Financial Transaction Services (FinTS 4.1): 독일 은행의 잔액 및 거래 내역 가져오기 (PIN/TAN)
-  - SimpleFIN Bridge (US): 미국 은행 및 카드 발급사의 잔액 및 거래 내역 가져오기
-  - Teller (US): 미국 은행 및 카드 발급사의 잔액 및 거래 내역 가져오기 (인증서를 사용하는 자체 Teller 애플리케이션)
-  - Enable Banking (EU): 유럽 은행의 잔액 및 거래 내역 가져오기 (PSD2)
-  - Wise API (Global): Wise 다중 통화 계좌의 잔액 및 거래 내역 가져오기 (개인 API 토큰)
-  - Investec Programmable Banking (남아프리카 공화국): Private Banking 계좌의 잔액 및 거래 내역 가져오기 (자체 API 키)
-  - Monzo Developer API (영국): 잔액 및 거래 내역 가져오기 (개인 용도의 자체 OAuth 클라이언트)
-  - Starling Bank Personal Access (영국): 잔액 및 거래 내역 가져오기 (개인 액세스 토큰)
-  - Akahu Personal App (뉴질랜드): 뉴질랜드 은행의 잔액 및 거래 내역 가져오기 (본인의 개인 앱)
-  - Up Banking API (호주): 지출 및 저축 계좌의 잔액 및 거래 내역 가져오기 (개인 액세스 토큰)
-  - PrivatBank Autoclient (우크라이나): Privat24 for Business 사업자 계좌의 잔액 및 거래 내역 가져오기 (Autoclient 토큰)
-  - monobank Personal API (우크라이나): monobank 카드 및 저금통의 잔액과 거래 내역 가져오기 (개인 토큰)
-  - 알림 파서 (Android): 은행 및 결제 앱 알림에서 거래 생성
+- 일반 통합
+  - Financial Transaction Services (FinTS 4.1)
+  - SimpleFIN Bridge (US)
+  - Enable Banking (EU)
+- 직접 통합
+  - Teller (US)
+  - Wise API (Global)
+  - Investec Programmable Banking (남아프리카 공화국)
+  - Monzo Developer API (영국)
+  - Starling Bank Personal Access (영국)
+  - Akahu Personal App (뉴질랜드)
+  - Up Banking API (호주)
+  - PrivatBank Autoclient (우크라이나)
+  - monobank Personal API (우크라이나)
+- 알림 파서 (Android): 은행 및 결제 앱 알림에서 거래 생성
 - Excel `XLSX` 파일로 내보내기
 - 데이터 암호화
 - 로컬라이제이션

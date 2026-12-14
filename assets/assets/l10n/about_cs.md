@@ -73,20 +73,21 @@ Která uživatelům umožní bez námahy spravovat své finance a zároveň zaji
 - Synchronizace mezi zařízeními (P2P)
 - Obnovení prostřednictvím WebDav nebo přímo souboru
 - Import ze souborů `CSV`, `QIF`, `OFX`, `MT940`, `camt.053` pro účty a faktury
-- Integrace
-  - Financial Transaction Services (FinTS 4.1): import zůstatků a transakcí z německých bank (PIN/TAN)
-  - SimpleFIN Bridge (US): import zůstatků a transakcí amerických bank a vydavatelů karet
-  - Teller (US): import zůstatků a transakcí amerických bank a vydavatelů karet (vlastní aplikace Teller s certifikátem)
-  - Enable Banking (EU): import zůstatků a transakcí evropských bank (PSD2)
-  - Wise API (Global): import zůstatků a transakcí víceměnových účtů Wise (osobní token API)
-  - Investec Programmable Banking (Jihoafrická republika): import zůstatků a transakcí účtů Private Banking (vlastní klíče API)
-  - Monzo Developer API (Spojené království): import zůstatků a transakcí (vlastní klient OAuth pro osobní použití)
-  - Starling Bank Personal Access (Spojené království): import zůstatků a transakcí (osobní přístupový token)
-  - Akahu Personal App (Nový Zéland): import zůstatků a transakcí novozélandských bank (vlastní osobní aplikace)
-  - Up Banking API (Austrálie): import zůstatků a transakcí výdajových a spořicích účtů (osobní přístupový token)
-  - PrivatBank Autoclient (Ukrajina): import zůstatků a transakcí podnikatelských účtů z Privat24 for Business (token Autoclient)
-  - monobank Personal API (Ukrajina): import zůstatků a transakcí karet a pokladniček monobank (osobní token)
-  - Parser oznámení (Android): transakce z oznámení bankovních a platebních aplikací
+- Obecné integrace
+  - Financial Transaction Services (FinTS 4.1)
+  - SimpleFIN Bridge (US)
+  - Enable Banking (EU)
+- Přímé integrace
+  - Teller (US)
+  - Wise API (Global)
+  - Investec Programmable Banking (Jihoafrická republika)
+  - Monzo Developer API (Spojené království)
+  - Starling Bank Personal Access (Spojené království)
+  - Akahu Personal App (Nový Zéland)
+  - Up Banking API (Austrálie)
+  - PrivatBank Autoclient (Ukrajina)
+  - monobank Personal API (Ukrajina)
+- Parser oznámení (Android): transakce z oznámení bankovních a platebních aplikací
 - Export do souboru `XLSX` aplikace Excel
 - Šifrování dat
 - Lokalizace

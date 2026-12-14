@@ -11,15 +11,16 @@ _更新的完整列表可通过 "提示 "按钮上的 "关于 "导航项查看�
 - 在支出、收入和转账的搜索中按标签筛选
 
 ### 8.5.0
-- 新增 Teller (US)：使用您自己的 Teller 应用（基于证书）导入美国银行和发卡机构的余额及交易
-- 新增 Investec Programmable Banking（南非）：使用您自己的 API 密钥导入 Private Banking 账户的余额及交易
-- 新增 Monzo Developer API（英国）：使用您自己的 OAuth 客户端（在 Monzo 应用中批准）导入余额及交易
-- 新增 Starling Bank Personal Access（英国）：使用个人访问令牌导入余额及交易
-- 新增 Akahu Personal App（新西兰）：导入已连接到 Akahu 的新西兰银行的余额及交易
-- 新增 Up Banking API（澳大利亚）：导入支出账户和储蓄账户的余额及交易，账户之间的转账作为转账
-- 新增 Wise API (Global)：Wise 多币种账户的余额及交易导入，换汇作为转账
-- 新增 PrivatBank Autoclient（乌克兰）：按 IBAN 导入企业账户的余额和交易
-- 新增 monobank Personal API（乌克兰）：银行卡和储蓄罐的余额及交易导入，创建关联账户
+- 新增直接集成
+  - Teller (US)
+  - Wise API (Global)
+  - Investec Programmable Banking（南非）
+  - Monzo Developer API（英国）
+  - Starling Bank Personal Access（英国）
+  - Akahu Personal App（新西兰）
+  - Up Banking API（澳大利亚）
+  - PrivatBank Autoclient（乌克兰）
+  - monobank Personal API（乌克兰）
 - 新增 通知解析器 (Android)：根据银行和支付应用的通知创建交易，自动识别或通过自定义模式识别
 - 为文件中没有类别的导入账单预测预算类别
 

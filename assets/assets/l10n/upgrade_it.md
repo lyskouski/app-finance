@@ -12,15 +12,16 @@ pulsante “Suggerimenti”._
 - Filtro per tag nella ricerca di spese, entrate e trasferimenti
 
 ### 8.5.0
-- Aggiunto Teller (US): saldi e importazione dei movimenti di banche ed emittenti di carte statunitensi con la propria applicazione Teller (basata su certificato)
-- Aggiunto Investec Programmable Banking (Sudafrica): saldi e importazione dei movimenti dei conti Private Banking con le proprie chiavi API
-- Aggiunto Monzo Developer API (Regno Unito): saldi e importazione dei movimenti con il proprio client OAuth, approvato nell'app Monzo
-- Aggiunto Starling Bank Personal Access (Regno Unito): saldi e importazione dei movimenti con un token di accesso personale
-- Aggiunto Akahu Personal App (Nuova Zelanda): saldi e importazione dei movimenti delle banche neozelandesi collegate ad Akahu
-- Aggiunto Up Banking API (Australia): saldi e importazione dei movimenti dei conti di spesa e di risparmio, trasferimenti tra di essi come trasferimenti
-- Aggiunto Wise API (Global): saldi e importazione dei movimenti dei conti multivaluta Wise, conversioni come trasferimenti
-- Aggiunto PrivatBank Autoclient (Ucraina): saldi e importazione delle transazioni dei conti aziendali tramite IBAN
-- Aggiunto monobank Personal API (Ucraina): saldi e importazione delle transazioni di carte e salvadanai, creazione di conti collegati
+- Aggiunte integrazioni dirette
+  - Teller (US)
+  - Wise API (Global)
+  - Investec Programmable Banking (Sudafrica)
+  - Monzo Developer API (Regno Unito)
+  - Starling Bank Personal Access (Regno Unito)
+  - Akahu Personal App (Nuova Zelanda)
+  - Up Banking API (Australia)
+  - PrivatBank Autoclient (Ucraina)
+  - monobank Personal API (Ucraina)
 - Aggiunto Parser delle notifiche (Android): movimenti dalle notifiche delle app bancarie e di pagamento, riconosciuti automaticamente o tramite un modello personalizzato
 - Previsione della categoria di budget per le fatture importate senza categoria nel file
 
