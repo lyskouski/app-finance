@@ -25206,6 +25206,10 @@
       _.callback = t10;
       _.key = t11;
     },
+    BaseWidget_buildFull_closure: function BaseWidget_buildFull_closure(t0, t1) {
+      this.$this = t0;
+      this.header = t1;
+    },
     EmptyWidget: function EmptyWidget(t0) {
       this.key = t0;
     },
@@ -102047,7 +102051,7 @@
       $._fontChangeScheduled = false;
       $.$get$EnginePlatformDispatcher__instance().invokeOnPlatformMessage$3("flutter/system", $.$get$_fontChangeMessage(), new A.sendFontChangeMessage__closure());
     },
-    $signature: 70
+    $signature: 71
   };
   A.sendFontChangeMessage__closure.prototype = {
     call$1(__wc1_formal) {
@@ -102842,7 +102846,7 @@
         t1._isRenderingFrame = false;
       }
     },
-    $signature: 70
+    $signature: 71
   };
   A.FrameService_scheduleWarmUpFrame_closure.prototype = {
     call$0() {
@@ -105742,7 +105746,7 @@
       $event.initEvent("flutter-first-frame", true, true);
       t2.dispatchEvent($event);
     },
-    $signature: 70
+    $signature: 71
   };
   A.EnginePlatformDispatcher__addLocaleChangedListener_closure.prototype = {
     call$1(__wc0_formal) {
@@ -113191,7 +113195,7 @@
         deltaY = t7._readLocal$0().y - (t4 + (t5 - t6) / 2);
       return deltaX * deltaX + deltaY * deltaY < 1;
     },
-    $signature: 997
+    $signature: 1040
   };
   A.MobileSemanticsEnabler_tryEnableSemantics_closure0.prototype = {
     call$0() {
@@ -115879,7 +115883,7 @@
         $.$get$EnginePlatformDispatcher__instance().invokeOnPlatformMessage$3(_s17_, B.C_JSONMethodCodec.encodeMethodCall$1(new A.MethodCall("TextInputClient.updateEditingState", [t1, editingState.toFlutter$0()])), A._engine___emptyCallback$closure());
       }
     },
-    $signature: 979
+    $signature: 987
   };
   A.HybridTextEditing__startEditing_closure.prototype = {
     call$1(inputAction) {
@@ -116214,7 +116218,7 @@
     call$1(__wc0_formal) {
       this.$this._onResizeStreamController.add$1(0, null);
     },
-    $signature: 70
+    $signature: 71
   };
   A.CustomElementDimensionsProvider_closure0.prototype = {
     call$2(entries, __wc1_formal) {
@@ -139354,27 +139358,27 @@
     call$1(p) {
       return this.second.call$1(this.first.call$1(p));
     },
-    $signature: 153
+    $signature: 141
   };
   A._Transform_makeTranslate_closure.prototype = {
     call$1(p) {
       var t1 = this.offset;
       return new A.Offset(p._dx + t1._dx, p._dy + t1._dy);
     },
-    $signature: 153
+    $signature: 141
   };
   A._Transform_makeScale_closure.prototype = {
     call$1(p) {
       var t1 = this.scale;
       return new A.Offset(p._dx * t1._dx, p._dy * t1._dy);
     },
-    $signature: 153
+    $signature: 141
   };
   A._Transform_kFlip_closure.prototype = {
     call$1(p) {
       return new A.Offset(p._dy, p._dx);
     },
-    $signature: 153
+    $signature: 141
   };
   A._ConicParam.prototype = {};
   A._RSuperellipseOctant.prototype = {
@@ -142957,7 +142961,7 @@
     call$2(key, value) {
       return new A.MapEntry(key, A.DateTime_parse(J.toString$0$(value)), type$.MapEntry_String_DateTime);
     },
-    $signature: 71
+    $signature: 72
   };
   A.FinTsImporter_getTitle_closure.prototype = {
     call$1(e) {
@@ -142996,7 +143000,7 @@
     call$2(key, value) {
       return new A.MapEntry(key, A.DateTime_parse(J.toString$0$(value)), type$.MapEntry_String_DateTime);
     },
-    $signature: 71
+    $signature: 72
   };
   A.InvestecException.prototype = {
     toString$0(_) {
@@ -143349,7 +143353,7 @@
     call$2(key, value) {
       return new A.MapEntry(key, A.DateTime_parse(J.toString$0$(value)), type$.MapEntry_String_DateTime);
     },
-    $signature: 71
+    $signature: 72
   };
   A.AppDataSource.prototype = {};
   A.MonobankException.prototype = {
@@ -143892,7 +143896,7 @@
     call$2(key, value) {
       return new A.MapEntry(key, A.DateTime_parse(J.toString$0$(value)), type$.MapEntry_String_DateTime);
     },
-    $signature: 71
+    $signature: 72
   };
   A.MonzoException.prototype = {
     toString$0(_) {
@@ -144368,7 +144372,7 @@
     call$2(key, value) {
       return new A.MapEntry(key, A.DateTime_parse(J.toString$0$(value)), type$.MapEntry_String_DateTime);
     },
-    $signature: 71
+    $signature: 72
   };
   A.NotificationRecord.prototype = {
     get$title(receiver) {
@@ -144642,7 +144646,7 @@
     call$2(value, uuid) {
       return A.TransactionLog_save(this.state.add$2(0, value, uuid));
     },
-    $signature: 72
+    $signature: 73
   };
   A.NotificationController_importApp_closure.prototype = {
     call$1(e) {
@@ -145264,7 +145268,7 @@
     call$2(key, value) {
       return new A.MapEntry(key, A.DateTime_parse(J.toString$0$(value)), type$.MapEntry_String_DateTime);
     },
-    $signature: 71
+    $signature: 72
   };
   A.SimpleFinException.prototype = {
     toString$0(_) {
@@ -145481,7 +145485,7 @@
     call$2(key, value) {
       return new A.MapEntry(key, A.DateTime_parse(J.toString$0$(value)), type$.MapEntry_String_DateTime);
     },
-    $signature: 71
+    $signature: 72
   };
   A.WiseException.prototype = {
     toString$0(_) {
@@ -145816,7 +145820,7 @@
     call$2(key, value) {
       return new A.MapEntry(key, A.DateTime_parse(J.toString$0$(value)), type$.MapEntry_String_DateTime);
     },
-    $signature: 71
+    $signature: 72
   };
   A.AbstractRecalculation.prototype = {
     get$exchange() {
@@ -146753,7 +146757,7 @@
       });
       return A._asyncStartSync($async$call$1, $async$completer);
     },
-    $signature: 68
+    $signature: 69
   };
   A.AppData_closure0.prototype = {
     call$1(_) {
@@ -148598,13 +148602,13 @@
     call$2(_, value) {
       return !value;
     },
-    $signature: 306
+    $signature: 307
   };
   A.ThemeHelper_getHeightCount_closure.prototype = {
     call$2(_, value) {
       return !value;
     },
-    $signature: 306
+    $signature: 307
   };
   A.MapExt__wrap_closure.prototype = {
     call$1(match) {
@@ -150257,7 +150261,7 @@
     },
     "call*": "call$3",
     $requiredArgCount: 3,
-    $signature: 69
+    $signature: 70
   };
   A.ComponentRecent_build__closure.prototype = {
     call$2(context, constraints) {
@@ -150689,7 +150693,7 @@
     },
     "call*": "call$3",
     $requiredArgCount: 3,
-    $signature: 69
+    $signature: 70
   };
   A.ComponentSummary_build__closure.prototype = {
     call$2(context, constraints) {
@@ -150729,7 +150733,7 @@
     },
     "call*": "call$3",
     $requiredArgCount: 3,
-    $signature: 69
+    $signature: 70
   };
   A.AccountFlowChart_build__closure.prototype = {
     call$2(context, constraints) {
@@ -150767,7 +150771,7 @@
     },
     "call*": "call$3",
     $requiredArgCount: 3,
-    $signature: 69
+    $signature: 70
   };
   A.AccountHealthChart_build__closure.prototype = {
     call$2(context, constraints) {
@@ -150978,7 +150982,7 @@
     },
     "call*": "call$3",
     $requiredArgCount: 3,
-    $signature: 69
+    $signature: 70
   };
   A.BillYtdChart_build__closure.prototype = {
     call$2(context, constraints) {
@@ -151016,7 +151020,7 @@
     },
     "call*": "call$3",
     $requiredArgCount: 3,
-    $signature: 69
+    $signature: 70
   };
   A.BudgetForecastChart_build__closure.prototype = {
     call$2(context, constraints) {
@@ -151254,7 +151258,7 @@
     },
     "call*": "call$3",
     $requiredArgCount: 3,
-    $signature: 69
+    $signature: 70
   };
   A.BudgetYtdChart_build__closure.prototype = {
     call$2(context, constraints) {
@@ -153338,62 +153342,74 @@
     $signature: 248
   };
   A.BaseHeaderWidget.prototype = {
+    getHeight$1(context) {
+      var numHeight, indent, _null = null,
+        textTheme = A.Theme_of(context).textTheme,
+        isWide = A.Provider_of(context, false, type$.AppZoom)._listen$_value > 1.5,
+        subStyle = isWide ? textTheme.bodySmall : textTheme.headlineSmall,
+        numStyle = isWide ? A.CustomTextTheme_get_numberSmall(textTheme) : A.CustomTextTheme_get_numberLarge(textTheme),
+        t1 = A.ThemeHelper__getPainter(A.Text$(this.title, _null, _null, _null, _null, _null, subStyle, _null, _null, _null))._layoutCache.layout._paragraph,
+        subHeight = t1.get$height(t1);
+      t1 = A.ThemeHelper__getPainter(A.Text$(J.toString$0$(this.total), _null, _null, _null, _null, _null, numStyle, _null, _null, _null))._layoutCache.layout._paragraph;
+      numHeight = t1.get$height(t1);
+      indent = 8 / A.AppZoom_state();
+      t1 = this.hasMetrics ? indent : -indent - 2;
+      return numHeight + subHeight + t1;
+    },
     build$1(context) {
-      var t4, numHeight, isSearchRoute, isSortRoute, t5, t6, t7, t8, t9, t10, t11, t12, t13, t14, _this = this, _null = null,
-        indent = 8 / A.AppZoom_state(),
+      var isSearchRoute, isSortRoute, t5, t6, t7, t8, t9, t10, t11, t12, t13, t14, _this = this, _null = null,
+        t1 = A.AppZoom_state(),
         textTheme = A.Theme_of(context).textTheme,
         colorScheme = A.Theme_of(context).colorScheme,
         nav = A.Navigator_of(context, false),
         isWide = A.Provider_of(context, false, type$.AppZoom)._listen$_value > 1.5,
         bnShift = new A.Offset(-4, isWide ? -8 : 0),
-        t1 = _this.route,
-        metrics = A.AppMenu_metrics(t1),
+        t2 = _this.route,
+        metrics = A.AppMenu_metrics(t2),
         subStyle = isWide ? textTheme.bodySmall : textTheme.headlineSmall,
-        t2 = _this.title,
-        t3 = A.ThemeHelper__getPainter(A.Text$(t2, _null, _null, _null, _null, _null, subStyle, _null, _null, _null))._layoutCache.layout._paragraph,
-        subHeight = t3.get$height(t3),
+        t3 = _this.title,
+        t4 = A.ThemeHelper__getPainter(A.Text$(t3, _null, _null, _null, _null, _null, subStyle, _null, _null, _null))._layoutCache.layout._paragraph,
+        subHeight = t4.get$height(t4),
         numStyle = isWide ? A.CustomTextTheme_get_numberSmall(textTheme) : A.CustomTextTheme_get_numberLarge(textTheme);
-      t3 = _this.total;
-      t4 = A.ThemeHelper__getPainter(A.Text$(J.toString$0$(t3), _null, _null, _null, _null, _null, numStyle, _null, _null, _null))._layoutCache.layout._paragraph;
-      numHeight = t4.get$height(t4);
       t4 = _this.searchRoute;
       isSearchRoute = t4 != null && t4.length !== 0;
       t4 = _this.sortRoute;
       isSortRoute = t4 != null && t4.length !== 0;
-      t4 = indent / 2;
-      t5 = _this.hasMetrics;
-      t6 = t5 ? indent : -indent - 2;
-      t7 = colorScheme._inverseSurface;
-      t7 = (t7 == null ? colorScheme.onSurface : t7).withValues$1$alpha(0.1);
-      t8 = A.AppDesign_getAlignment(type$.MainAxisAlignment);
-      t9 = type$.JSArray_nullable_double;
-      t10 = A._setArrayType([null, 48], t9);
-      t11 = _this.hasExpand;
-      if (t11 || isSearchRoute || isSortRoute)
-        t10.push(48);
-      t9 = A._setArrayType([subHeight, null], t9);
-      t12 = t5 ? B.Size_1_1 : B.Size_2_1;
-      t12 = A.GridItem$(A.TextWrapper$(t2, _null, 1, _null, subStyle, _null), t12, _null, B.Size_0_0);
-      t2 = t5 ? B.Size_1_2 : B.Size_2_2;
-      t13 = $.$get$AppDesign__state() === B.AppDesignType_2 ? B.Alignment_1_0 : B.Alignment_m1_0;
-      t2 = A._setArrayType([t12, A.GridItem$(A.FittedBox$(t13, A.TextWrapper$(t3 != null ? A.CurrencyExt_toCurrency(t3, _null, _null, false) : "", _null, 1, _null, numStyle, _null), B.Clip_0, B.BoxFit_6), t2, _null, B.Size_0_1)], type$.JSArray_GridItem);
-      if (t5) {
-        t3 = A.Theme_of(context).colorScheme;
-        t5 = t3._onSecondaryContainer;
-        t3 = (t5 == null ? t3.onSecondary : t5).withValues$1$alpha(0.3);
-        t5 = A.Theme_of(context).colorScheme;
-        t12 = t5._onSecondaryContainer;
-        t5 = t12 == null ? t5.onSecondary : t12;
+      t1 = 8 / t1 / 2;
+      t4 = _this.getHeight$1(context);
+      t5 = colorScheme._inverseSurface;
+      t5 = (t5 == null ? colorScheme.onSurface : t5).withValues$1$alpha(0.1);
+      t6 = A.AppDesign_getAlignment(type$.MainAxisAlignment);
+      t7 = type$.JSArray_nullable_double;
+      t8 = A._setArrayType([null, 48], t7);
+      t9 = _this.hasExpand;
+      if (t9 || isSearchRoute || isSortRoute)
+        t8.push(48);
+      t7 = A._setArrayType([subHeight, null], t7);
+      t10 = _this.hasMetrics;
+      t11 = t10 ? B.Size_1_1 : B.Size_2_1;
+      t11 = A.GridItem$(A.TextWrapper$(t3, _null, 1, _null, subStyle, _null), t11, _null, B.Size_0_0);
+      t3 = t10 ? B.Size_1_2 : B.Size_2_2;
+      t12 = $.$get$AppDesign__state() === B.AppDesignType_2 ? B.Alignment_1_0 : B.Alignment_m1_0;
+      t13 = _this.total;
+      t3 = A._setArrayType([t11, A.GridItem$(A.FittedBox$(t12, A.TextWrapper$(t13 != null ? A.CurrencyExt_toCurrency(t13, _null, _null, false) : "", _null, 1, _null, numStyle, _null), B.Clip_0, B.BoxFit_6), t3, _null, B.Size_0_1)], type$.JSArray_GridItem);
+      if (t10) {
+        t10 = A.Theme_of(context).colorScheme;
+        t11 = t10._onSecondaryContainer;
+        t10 = (t11 == null ? t10.onSecondary : t11).withValues$1$alpha(0.3);
+        t11 = A.Theme_of(context).colorScheme;
+        t12 = t11._onSecondaryContainer;
+        t11 = t12 == null ? t11.onSecondary : t12;
         t12 = $.$get$AppLocale_labels().get$metricsTooltip();
-        t2.push(A.GridItem$(A.ToolbarButtonWidget$(A.Theme_of(context).colorScheme.surface.withValues$1$alpha(0.3), t3, t5, B.IconData_uff, _null, false, _null, bnShift, new A.BaseHeaderWidget_build_closure(nav, metrics), _null, _null, _null, t12), B.Size_2_2, _null, B.Size_1_0));
+        t3.push(A.GridItem$(A.ToolbarButtonWidget$(A.Theme_of(context).colorScheme.surface.withValues$1$alpha(0.3), t10, t11, B.IconData_uff, _null, false, _null, bnShift, new A.BaseHeaderWidget_build_closure(nav, metrics), _null, _null, _null, t12), B.Size_2_2, _null, B.Size_1_0));
       }
-      if (t11) {
-        t3 = A.Theme_of(context).colorScheme;
-        t5 = t3._onSecondaryContainer;
-        t3 = (t5 == null ? t3.onSecondary : t5).withValues$1$alpha(0.3);
-        t5 = A.Theme_of(context).colorScheme;
-        t11 = t5._onSecondaryContainer;
-        t5 = t11 == null ? t5.onSecondary : t11;
+      if (t9) {
+        t9 = A.Theme_of(context).colorScheme;
+        t10 = t9._onSecondaryContainer;
+        t9 = (t10 == null ? t9.onSecondary : t10).withValues$1$alpha(0.3);
+        t10 = A.Theme_of(context).colorScheme;
+        t11 = t10._onSecondaryContainer;
+        t10 = t11 == null ? t10.onSecondary : t11;
         t11 = A.Theme_of(context).colorScheme.surface.withValues$1$alpha(0.3);
         t12 = A.Theme_of(context).colorScheme.primary.withValues$1$alpha(0.6);
         t13 = _this.toExpand;
@@ -153404,35 +153420,35 @@
           t14 = $.$get$AppLocale_labels();
           t14 = t14.get$collapse(t14);
         }
-        t2.push(A.GridItem$(A.ToolbarButtonWidget$(t11, t3, t12, B.IconData_9GU, t13, false, _null, bnShift, new A.BaseHeaderWidget_build_closure0(_this), t5, B.IconData_hcf, _null, t14), B.Size_3_2, _null, B.Size_2_0));
+        t3.push(A.GridItem$(A.ToolbarButtonWidget$(t11, t9, t12, B.IconData_9GU, t13, false, _null, bnShift, new A.BaseHeaderWidget_build_closure0(_this), t10, B.IconData_hcf, _null, t14), B.Size_3_2, _null, B.Size_2_0));
       }
       if (isSearchRoute) {
-        t3 = A.Theme_of(context).colorScheme;
-        t5 = t3._onSecondaryContainer;
-        t3 = (t5 == null ? t3.onSecondary : t5).withValues$1$alpha(0.3);
-        t5 = A.Theme_of(context).colorScheme;
-        t11 = t5._onSecondaryContainer;
-        t5 = t11 == null ? t5.onSecondary : t11;
+        t9 = A.Theme_of(context).colorScheme;
+        t10 = t9._onSecondaryContainer;
+        t9 = (t10 == null ? t9.onSecondary : t10).withValues$1$alpha(0.3);
+        t10 = A.Theme_of(context).colorScheme;
+        t11 = t10._onSecondaryContainer;
+        t10 = t11 == null ? t10.onSecondary : t11;
         t11 = A.Theme_of(context).colorScheme.surface.withValues$1$alpha(0.3);
         t12 = A.Theme_of(context).colorScheme;
         t13 = t12._onSecondaryContainer;
         t12 = t13 == null ? t12.onSecondary : t13;
-        t2.push(A.GridItem$(A.ToolbarButtonWidget$(t11, t3, t12, B.IconData_5oR, _null, false, _null, bnShift, new A.BaseHeaderWidget_build_closure1(_this, nav), t5, _null, _null, $.$get$AppLocale_labels().get$searchTooltip()), B.Size_3_2, _null, B.Size_2_0));
+        t3.push(A.GridItem$(A.ToolbarButtonWidget$(t11, t9, t12, B.IconData_5oR, _null, false, _null, bnShift, new A.BaseHeaderWidget_build_closure1(_this, nav), t10, _null, _null, $.$get$AppLocale_labels().get$searchTooltip()), B.Size_3_2, _null, B.Size_2_0));
       }
       if (isSortRoute) {
-        t3 = A.Theme_of(context).colorScheme;
-        t5 = t3._onSecondaryContainer;
-        t3 = (t5 == null ? t3.onSecondary : t5).withValues$1$alpha(0.3);
-        t5 = A.Theme_of(context).colorScheme;
-        t11 = t5._onSecondaryContainer;
-        t5 = t11 == null ? t5.onSecondary : t11;
+        t9 = A.Theme_of(context).colorScheme;
+        t10 = t9._onSecondaryContainer;
+        t9 = (t10 == null ? t9.onSecondary : t10).withValues$1$alpha(0.3);
+        t10 = A.Theme_of(context).colorScheme;
+        t11 = t10._onSecondaryContainer;
+        t10 = t11 == null ? t10.onSecondary : t11;
         t11 = A.Theme_of(context).colorScheme.surface.withValues$1$alpha(0.3);
         t12 = A.Theme_of(context).colorScheme;
         t13 = t12._onSecondaryContainer;
         t12 = t13 == null ? t12.onSecondary : t13;
-        t2.push(A.GridItem$(A.ToolbarButtonWidget$(t11, t3, t12, B.IconData_bV4, _null, false, _null, bnShift, new A.BaseHeaderWidget_build_closure2(_this, nav), t5, _null, _null, $.$get$AppLocale_labels().get$sortTooltip()), B.Size_3_2, _null, B.Size_2_0));
+        t3.push(A.GridItem$(A.ToolbarButtonWidget$(t11, t9, t12, B.IconData_bV4, _null, false, _null, bnShift, new A.BaseHeaderWidget_build_closure2(_this, nav), t10, _null, _null, $.$get$AppLocale_labels().get$sortTooltip()), B.Size_3_2, _null, B.Size_2_0));
       }
-      return A.TapWidget$(A.Container$(_null, new A.GridContainer(t9, t10, t2, t8, _null), B.Clip_0, t7, _null, _null, _null, numHeight + subHeight + t6, _null, _null, new A.EdgeInsets(t4, t4, t4, t4), _null, _null, 1 / 0), _null, _null, new A.RouteSettings(t1, _null), true, _this.tooltip);
+      return A.TapWidget$(A.Container$(_null, new A.GridContainer(t7, t8, t3, t6, _null), B.Clip_0, t5, _null, _null, _null, t4, _null, _null, new A.EdgeInsets(t1, t1, t1, t1), _null, _null, 1 / 0), _null, _null, new A.RouteSettings(t2, _null), true, _this.tooltip);
     },
     get$title(receiver) {
       return this.title;
@@ -153811,35 +153827,26 @@
         t1.call$1(outcome);
     },
     build$1(context) {
-      var t2, t3, t4, t5, t6, t7, t8, t9, t10, _this = this, _null = null,
+      var t2, _this = this, _null = null,
         t1 = _this.hasExpand;
       if (t1) {
         t2 = _this.toExpand;
         t2 = (t2 == null ? "" : t2) === "" || t2 === _this.title;
       } else
         t2 = true;
-      if (t2) {
-        t2 = A.AppDesign_getAlignment(type$.Enum);
-        t3 = _this.route;
-        t4 = _this.width;
-        t5 = _this.get$state(_this);
-        t6 = _this.title;
-        t7 = _this.limit;
-        t8 = t7 != null;
-        t9 = t8 && t7 > 0;
-        t10 = _this.toExpand;
-        t10 = (t10 == null ? "" : t10) === "" || t10 !== t6;
-        t5 = A.BaseHeaderWidget$(_this.get$_expand(), t1, t9, t3, _null, _null, t6, t10, _this.tooltip, t5._2, t4);
-        if (t8)
-          t1 = new A.BaseListLimitedWidget(t3, _this.get$state(_this)._0, t7, _this.get$buildListWidget(), _null);
-        else {
-          t1 = type$.IteratorReverseController_num_dynamic_dynamic._as(_this.get$state(_this)._1);
-          t4 = A.BaseListInfiniteWidget$(_this.get$buildListWidget(), t1, t4);
-          t1 = t4;
-        }
-        return A.Expanded$(A.Container$(_null, A.Column$(A._setArrayType([t5, A.Expanded$(t1, 1)], type$.JSArray_Widget), t2, B.MainAxisAlignment_0, B.MainAxisSize_1, B.VerticalDirection_1), B.Clip_0, _null, _null, _null, _null, _null, _null, _this.margin, _null, _null, _null, _null), 1);
-      }
+      if (t2)
+        return _this.buildFull$1(context);
       return A.Container$(_null, A.BaseHeaderWidget$(_this.get$_expand(), t1, true, _this.route, _null, _null, _this.title, true, _this.tooltip, _this.get$state(_this)._2, _this.width), B.Clip_0, _null, _null, _null, _null, _null, _null, _this.margin, _null, _null, _null, _null);
+    },
+    buildFull$1(context) {
+      var t4, _this = this, _null = null,
+        t1 = _this.get$state(_this),
+        t2 = _this.title,
+        t3 = _this.limit;
+      t3 = t3 != null && t3 > 0;
+      t4 = _this.toExpand;
+      t4 = (t4 == null ? "" : t4) === "" || t4 !== t2;
+      return A.Expanded$(A.Container$(_null, A.LayoutBuilder$(new A.BaseWidget_buildFull_closure(_this, A.BaseHeaderWidget$(_this.get$_expand(), _this.hasExpand, t3, _this.route, _null, _null, t2, t4, _this.tooltip, t1._2, _this.width))), B.Clip_0, _null, _null, _null, _null, _null, _null, _this.margin, _null, _null, _null, _null), 1);
     },
     get$title(receiver) {
       return this.title;
@@ -153847,6 +153854,25 @@
     get$state(receiver) {
       return this.state;
     }
+  };
+  A.BaseWidget_buildFull_closure.prototype = {
+    call$2(context, constraints) {
+      var t2, t3, t4,
+        t1 = this.header;
+      if (constraints.maxHeight < t1.getHeight$1(context))
+        return A.SingleChildScrollView$(t1, null, B.DragStartBehavior_1, null, B.NeverScrollableScrollPhysics_null, B.Axis_1);
+      t2 = A.AppDesign_getAlignment(type$.Enum);
+      t3 = this.$this;
+      t4 = t3.limit;
+      if (t4 != null)
+        t3 = new A.BaseListLimitedWidget(t3.route, t3.get$state(t3)._0, t4, t3.get$buildListWidget(), null);
+      else {
+        t4 = type$.IteratorReverseController_num_dynamic_dynamic._as(t3.get$state(t3)._1);
+        t3 = A.BaseListInfiniteWidget$(t3.get$buildListWidget(), t4, t3.width);
+      }
+      return A.Column$(A._setArrayType([t1, A.Expanded$(t3, 1)], type$.JSArray_Widget), t2, B.MainAxisAlignment_0, B.MainAxisSize_1, B.VerticalDirection_1);
+    },
+    $signature: 66
   };
   A.EmptyWidget.prototype = {
     build$1(context) {
@@ -153898,7 +153924,7 @@
       t4 = t3._inversePrimary;
       return A.Center$(new A.Stack(B.Alignment_0_0, _null, B.StackFit_0, B.Clip_1, A._setArrayType([A.SizedBox$(A.CircularProgressIndicator$(_null, t4 == null ? t3.onPrimary : t4, 8, t2), t1, t1), A.Image$asset("assets/images/logo.png", _null, t1, t1)], type$.JSArray_Widget), _null), _null, _null);
     },
-    $signature: 1040
+    $signature: 1037
   };
   A._LoadingWidgetState_State_TickerProviderStateMixin.prototype = {
     activate$0() {
@@ -154018,7 +154044,7 @@
       var t1 = this.$this.indent;
       return A.SizedBox$(null, t1, t1);
     },
-    $signature: 1037
+    $signature: 1027
   };
   A.FocusWrapper.prototype = {
     updateShouldNotify$1(oldWidget) {
@@ -154054,13 +154080,13 @@
       var t1 = this.$this.children[index];
       return type$.Function._is(t1) ? t1.call$0() : t1;
     },
-    $signature: 1027
+    $signature: 1026
   };
   A.GridLayer_build_fnList.prototype = {
     call$1(scope) {
       return J.map$1$1$ax(scope, new A.GridLayer_build_fnList_closure(this, this.fnItem), type$.dynamic);
     },
-    $signature: 1026
+    $signature: 1017
   };
   A.GridLayer_build_fnList_closure.prototype = {
     call$1(e) {
@@ -154967,7 +154993,7 @@
       t4 = A.List_List$_of(t4, t4.$ti._eval$1("ListIterable.E"));
       return A.Container$(_null, A.RowWidget$(t3, t4, t2.chunk, this.indent, t2.width), B.Clip_0, t1, _null, _null, _null, _null, _null, _null, _null, _null, _null, _null);
     },
-    $signature: 987
+    $signature: 979
   };
   A.TableWidget_build__closure.prototype = {
     call$1(o) {
@@ -155037,7 +155063,7 @@
       else
         return A.Text$(t2, _null, t4, B.TextOverflow_2, _null, _null, t1.get$style(t1), _null, A.AppDesign_getAlignment(t3), _null);
     },
-    $signature: 75
+    $signature: 66
   };
   A.AppLocalizations.prototype = {};
   A._AppLocalizationsDelegate.prototype = {
@@ -192140,7 +192166,7 @@
     },
     "call*": "call$3",
     $requiredArgCount: 3,
-    $signature: 69
+    $signature: 70
   };
   A.AbstractPageState_build__closure.prototype = {
     call$2(context, constraints) {
@@ -196590,7 +196616,7 @@
       var t1 = this.$this;
       return t1.setState$1(new A.BudgetAddPageState_buildContent___closure(t1, this.e, v));
     },
-    $signature: 70
+    $signature: 71
   };
   A.BudgetAddPageState_buildContent___closure.prototype = {
     call$0() {
@@ -199921,7 +199947,7 @@
     call$2(value, uuid) {
       return A.TransactionLog_save(this.state.add$2(0, value, uuid));
     },
-    $signature: 72
+    $signature: 73
   };
   A.EnableBankingWidgetState_buildSettings_closure.prototype = {
     call$1(value) {
@@ -200664,7 +200690,7 @@
     call$2(value, uuid) {
       return A.TransactionLog_save(this.state.add$2(0, value, uuid));
     },
-    $signature: 72
+    $signature: 73
   };
   A.InvestecWidgetState_buildAccount_closure.prototype = {
     call$0() {
@@ -201222,7 +201248,7 @@
     call$2(value, uuid) {
       return A.TransactionLog_save(this.state.add$2(0, value, uuid));
     },
-    $signature: 72
+    $signature: 73
   };
   A.MonobankWidgetState_importTransactions__closure.prototype = {
     call$1(uuid) {
@@ -202105,7 +202131,7 @@
     call$2(value, uuid) {
       return A.TransactionLog_save(this.state.add$2(0, value, uuid));
     },
-    $signature: 72
+    $signature: 73
   };
   A.MonzoWidgetState_buildAccount_closure.prototype = {
     call$0() {
@@ -202686,7 +202712,7 @@
     call$2(value, uuid) {
       return A.TransactionLog_save(this.state.add$2(0, value, uuid));
     },
-    $signature: 72
+    $signature: 73
   };
   A.PrivatBankWidgetState_buildAccount_closure0.prototype = {
     call$0() {
@@ -203133,7 +203159,7 @@
     call$2(value, uuid) {
       return A.TransactionLog_save(this.state.add$2(0, value, uuid));
     },
-    $signature: 72
+    $signature: 73
   };
   A.SimpleFinWidgetState_buildAccount_closure.prototype = {
     call$0() {
@@ -203662,7 +203688,7 @@
     call$2(value, uuid) {
       return A.TransactionLog_save(this.state.add$2(0, value, uuid));
     },
-    $signature: 72
+    $signature: 73
   };
   A.WiseWidgetState_importTransactions__closure1.prototype = {
     call$1(rate) {
@@ -206768,7 +206794,7 @@
       t2 = this.indent;
       return A.Container$(_null, t1.buildContent$2(context, constraints), B.Clip_0, _null, _null, _null, _null, _null, _null, new A.EdgeInsets(t2, t2, t2, t2), _null, _null, _null, _null);
     },
-    $signature: 75
+    $signature: 66
   };
   A.AbstractTabState_build__closure.prototype = {
     call$1(_) {
@@ -206860,7 +206886,7 @@
         return A.Center$(A.Text$($.$get$AppLocale_labels().get$isCreated(), _null, _null, _null, _null, _null, _null, _null, _null, _null), _null, _null);
       return t1.buildContent$2(context, constraints);
     },
-    $signature: 75
+    $signature: 66
   };
   A.AccountTabState_build___closure.prototype = {
     call$1(_) {
@@ -206955,7 +206981,7 @@
         return A.Center$(A.Text$($.$get$AppLocale_labels().get$isCreated(), _null, _null, _null, _null, _null, _null, _null, _null, _null), _null, _null);
       return t1.buildContent$2(context, constraints);
     },
-    $signature: 75
+    $signature: 66
   };
   A.BudgetTabState_build___closure.prototype = {
     call$1(_) {
@@ -259303,7 +259329,7 @@
     call$1(config) {
       this.configs.forEach$1(0, config.get$absorb());
     },
-    $signature: 74
+    $signature: 75
   };
   A._SemanticsFragment.prototype = {};
   A._IncompleteSemanticsFragment.prototype = {
@@ -260108,31 +260134,31 @@
     call$1(config) {
       this.tags.forEach$1(0, config.get$addTagForChildren());
     },
-    $signature: 74
+    $signature: 75
   };
   A._RenderObjectSemantics_updateChildren_closure1.prototype = {
     call$1(config) {
       config.set$accessibilityFocusBlockType(this._box_0.accessibilityFocusBlockType);
     },
-    $signature: 74
+    $signature: 75
   };
   A._RenderObjectSemantics_updateChildren_closure2.prototype = {
     call$1(config) {
       config.isBlockingUserActions = this.blocksUserAction;
     },
-    $signature: 74
+    $signature: 75
   };
   A._RenderObjectSemantics_updateChildren_closure3.prototype = {
     call$1(config) {
       config.locale = this.localeForChildren;
     },
-    $signature: 74
+    $signature: 75
   };
   A._RenderObjectSemantics_updateChildren_closure4.prototype = {
     call$1(config) {
       config.set$isFocused(null);
     },
-    $signature: 74
+    $signature: 75
   };
   A._RenderObjectSemantics__getNonBlockedChildren_closure.prototype = {
     call$1(renderChild) {
@@ -260183,7 +260209,7 @@
     call$1(config) {
       config.set$isHidden(this.isSemanticsHidden);
     },
-    $signature: 74
+    $signature: 75
   };
   A._RenderObjectSemantics__mergeSiblingGroup_closure.prototype = {
     call$1(fragment) {
@@ -272528,7 +272554,7 @@
     call$1(node) {
       return node === this.$this;
     },
-    $signature: 67
+    $signature: 68
   };
   A.SemanticsNode_detach_closure1.prototype = {
     call$2(key, value) {
@@ -272633,7 +272659,7 @@
       }
       return true;
     },
-    $signature: 67
+    $signature: 68
   };
   A.SemanticsNode__childrenIdInHitTestOrder_closure.prototype = {
     call$1(node) {
@@ -272939,7 +272965,7 @@
     call$1(node) {
       return !this.$this._detachedNodes.contains$1(0, node);
     },
-    $signature: 67
+    $signature: 68
   };
   A.SemanticsOwner_sendSemanticsUpdate_closure0.prototype = {
     call$2(a, b) {
@@ -272959,7 +272985,7 @@
     call$1(oldNode) {
       return this.node === oldNode;
     },
-    $signature: 67
+    $signature: 68
   };
   A.SemanticsOwner_sendSemanticsUpdate_closure3.prototype = {
     call$2(key, value) {
@@ -272987,7 +273013,7 @@
       }
       return true;
     },
-    $signature: 67
+    $signature: 68
   };
   A.SemanticsConfiguration.prototype = {
     _addAction$2(action, handler) {
@@ -278202,7 +278228,7 @@
       B.JSArray_methods.addAll$1(this.violations, this.$this._traverse$2(this.view, child));
       return true;
     },
-    $signature: 67
+    $signature: 68
   };
   A.LabeledTapTargetEvaluation.prototype = {
     get$type(_) {
@@ -278250,7 +278276,7 @@
       B.JSArray_methods.addAll$1(this.violations, this.$this._traverse$1(child));
       return true;
     },
-    $signature: 67
+    $signature: 68
   };
   A._ContrastEvaluation.prototype = {
     evaluate$1(_, binding) {
@@ -278393,7 +278419,7 @@
       this.children.push(child);
       return true;
     },
-    $signature: 67
+    $signature: 68
   };
   A.MinimumTextContrastEvaluation.prototype = {
     get$type(_) {
@@ -281939,7 +281965,7 @@
       });
       return A._asyncStartSync($async$call$1, $async$completer);
     },
-    $signature: 68
+    $signature: 69
   };
   A._WidgetsFlutterBinding_BindingBase_GestureBinding_SchedulerBinding_ServicesBinding_PaintingBinding_SemanticsBinding_RendererBinding_initServiceExtensions_closure4.prototype = {
     call$0() {
@@ -281988,7 +282014,7 @@
       });
       return A._asyncStartSync($async$call$1, $async$completer);
     },
-    $signature: 68
+    $signature: 69
   };
   A._WidgetsFlutterBinding_BindingBase_GestureBinding_SchedulerBinding_initInstances_closure.prototype = {
     call$1(timings) {
@@ -282121,7 +282147,7 @@
       });
       return A._asyncStartSync($async$call$1, $async$completer);
     },
-    $signature: 68
+    $signature: 69
   };
   A.WidgetsBindingObserver.prototype = {
     didPopRoute$0() {
@@ -282934,7 +282960,7 @@
       });
       return A._asyncStartSync($async$call$1, $async$completer);
     },
-    $signature: 68
+    $signature: 69
   };
   A._WidgetsFlutterBinding_BindingBase_GestureBinding_SchedulerBinding_ServicesBinding_PaintingBinding_SemanticsBinding_RendererBinding_WidgetsBinding_initServiceExtensions_closure5.prototype = {
     call$0() {
@@ -282982,7 +283008,7 @@
       });
       return A._asyncStartSync($async$call$1, $async$completer);
     },
-    $signature: 68
+    $signature: 69
   };
   A._WidgetsFlutterBinding_BindingBase_GestureBinding_SchedulerBinding_ServicesBinding_PaintingBinding_SemanticsBinding_RendererBinding_WidgetsBinding_initServiceExtensions_closure7.prototype = {
     call$1(parameters) {
@@ -288132,7 +288158,7 @@
       t1._scribbleCacheKey = null;
       return false;
     },
-    $signature: 73
+    $signature: 74
   };
   A.EditableTextState_build__closure4.prototype = {
     call$2(context, offset) {
@@ -301520,7 +301546,7 @@
       }
       return false;
     },
-    $signature: 73
+    $signature: 74
   };
   A._PageViewState_build_closure0.prototype = {
     call$2(context, position) {
@@ -305953,7 +305979,7 @@
       this.$this._notifyListeners$1(notification);
       return false;
     },
-    $signature: 73
+    $signature: 74
   };
   A.ScrollDecelerationRate.prototype = {
     _enumToString$0() {
@@ -341698,7 +341724,7 @@
       });
       return A._asyncStartSync($async$call$1, $async$completer);
     },
-    $signature: 68
+    $signature: 69
   };
   A.SwipeActionCellState__open_closure.prototype = {
     call$0() {
@@ -342369,7 +342395,7 @@
       });
       return A._asyncStartSync($async$call$1, $async$completer);
     },
-    $signature: 68
+    $signature: 69
   };
   A._SwipePullButtonState__animToCoverCell_closure.prototype = {
     call$0() {
@@ -344295,7 +344321,7 @@
     call$1(snapshot) {
       return J.any$1$ax(A.recordKeyPathKeys(snapshot, this.keyPath, this.multiEntry), new A.keyFilter__closure(this.key));
     },
-    $signature: 313
+    $signature: 312
   };
   A.keyFilter__closure.prototype = {
     call$1(recordKey) {
@@ -344620,7 +344646,7 @@
       t1 = _this.indexMeta;
       return J.any$1$ax(A.recordKeyPathKeys(snapshot, t1.keyPath, t1.multiEntry), new A.ObjectStoreSembast__txnCheckUniqueIndexes__closure(_this.keys));
     },
-    $signature: 313
+    $signature: 312
   };
   A.ObjectStoreSembast__txnCheckUniqueIndexes__closure.prototype = {
     call$1(recordKey) {
@@ -346212,13 +346238,13 @@
       t1 = A.List_List$_of(new A.EfficientLengthMappedIterable(t1, new A.InAppPurchaseAndroidPlatform_queryProductDetails__closure0(), t2), t2._eval$1("Iterable.E"));
       return client.queryProductDetails$1$productList(t1);
     },
-    $signature: 311
+    $signature: 310
   };
   A.InAppPurchaseAndroidPlatform_queryProductDetails__closure0.prototype = {
     call$1(productId) {
       return new A.ProductWrapper(productId, B.ProductType_0);
     },
-    $signature: 309
+    $signature: 304
   };
   A.InAppPurchaseAndroidPlatform_queryProductDetails_closure0.prototype = {
     call$1(client) {
@@ -346227,13 +346253,13 @@
       t1 = A.List_List$_of(new A.EfficientLengthMappedIterable(t1, new A.InAppPurchaseAndroidPlatform_queryProductDetails__closure(), t2), t2._eval$1("Iterable.E"));
       return client.queryProductDetails$1$productList(t1);
     },
-    $signature: 311
+    $signature: 310
   };
   A.InAppPurchaseAndroidPlatform_queryProductDetails__closure.prototype = {
     call$1(productId) {
       return new A.ProductWrapper(productId, B.ProductType_1);
     },
-    $signature: 309
+    $signature: 304
   };
   A.InAppPurchaseAndroidPlatform_queryProductDetails_closure1.prototype = {
     call$1(response) {
@@ -432916,7 +432942,7 @@
     call$1(each) {
       return new A.XmlAttribute(each.name, each.value, each.attributeType, null);
     },
-    $signature: 312
+    $signature: 313
   };
   A._XmlDeclaration_XmlNode_XmlHasParent.prototype = {};
   A._XmlDeclaration_XmlNode_XmlHasParent_XmlHasAttributes.prototype = {};
@@ -432982,7 +433008,7 @@
     call$1(each) {
       return each.copy$0();
     },
-    $signature: 310
+    $signature: 311
   };
   A._XmlDocument_XmlNode_XmlHasChildren.prototype = {};
   A.XmlElement.prototype = {
@@ -433006,13 +433032,13 @@
     call$1(each) {
       return new A.XmlAttribute(each.name, each.value, each.attributeType, null);
     },
-    $signature: 312
+    $signature: 313
   };
   A.XmlElement_copy_closure0.prototype = {
     call$1(each) {
       return each.copy$0();
     },
-    $signature: 310
+    $signature: 311
   };
   A._XmlElement_XmlNode_XmlHasName.prototype = {};
   A._XmlElement_XmlNode_XmlHasName_XmlHasParent.prototype = {};
@@ -433617,13 +433643,13 @@
     call$0() {
       return A._setArrayType([], type$.JSArray_nullable_String);
     },
-    $signature: 308
+    $signature: 309
   };
   A.XmlAnnotator__addNamespace_closure0.prototype = {
     call$0() {
       return A._setArrayType([], type$.JSArray_nullable_String);
     },
-    $signature: 308
+    $signature: 309
   };
   A.XmlHasBuffer.prototype = {};
   A.XmlHasLocation.prototype = {};
@@ -434205,13 +434231,13 @@
     call$3(__wc0_formal, value, __wc1_formal) {
       return new A._Record_2(value, B.XmlAttributeType_BDu);
     },
-    $signature: 305
+    $signature: 306
   };
   A.XmlEventParser_attributeValueSingleQuote_closure.prototype = {
     call$3(__wc0_formal, value, __wc1_formal) {
       return new A._Record_2(value, B.XmlAttributeType_Ugh);
     },
-    $signature: 305
+    $signature: 306
   };
   A.XmlEventParser_attributeValueNoQuote_closure.prototype = {
     call$1(value) {
@@ -435349,10 +435375,10 @@
     _instance_1_i(A.StringBuffer.prototype, "get$write", "write$1", 19);
     _static(A, "math__min$closure", 2, null, ["call$1$2", "call$2"], ["min", function(a, b) {
       return A.min(a, b, type$.num);
-    }], 304, 1);
+    }], 305, 1);
     _static(A, "math__max$closure", 2, null, ["call$1$2", "call$2"], ["max", function(a, b) {
       return A.max(a, b, type$.num);
-    }], 304, 1);
+    }], 305, 1);
     _static(A, "ui_Size_lerp$closure", 3, null, ["call$3"], ["Size_lerp"], 1413, 0);
     _static(A, "ui__lerpDouble$closure", 3, null, ["call$3"], ["lerpDouble"], 1414, 0);
     _static(A, "ui_Color_lerp$closure", 3, null, ["call$3"], ["Color_lerp"], 1415, 0);
@@ -435408,7 +435434,7 @@
     _instance_0_u(_, "get$_base_list_infinite_widget$_scrollListener", "_base_list_infinite_widget$_scrollListener$0", 0);
     _instance_2_u(_ = A.BaseWidget.prototype, "get$buildListWidget", "buildListWidget$2", 65);
     _instance_0_u(_, "get$_expand", "_expand$0", 0);
-    _instance_1_u(_ = A.InputControllerWrapperState.prototype, "get$onKeyEvent", "onKeyEvent$1", 1017);
+    _instance_1_u(_ = A.InputControllerWrapperState.prototype, "get$onKeyEvent", "onKeyEvent$1", 997);
     _instance_1_u(_, "get$onPointerSignal", "onPointerSignal$1", 215);
     _static(A, "markdown_builder_wrapper_MarkdownBuilderWrapper_openLink$closure", 3, null, ["call$3"], ["MarkdownBuilderWrapper_openLink"], 1433, 0);
     _instance_1_u(A.BasicTabWidgetState.prototype, "get$switchTab", "switchTab$1", 13);
@@ -435475,7 +435501,7 @@
     _instance_2_u(_, "get$buildLineTransferWidget", "buildLineTransferWidget$2", 65);
     _instance_1_i(A.AutomationPageState.prototype, "get$update", "update$1", 260);
     _instance_2_u(A.PaymentViewPageState.prototype, "get$buildListWidget", "buildListWidget$2", 65);
-    _instance_2_u(A.PaymentsTabState.prototype, "get$buildButton", "buildButton$2", 75);
+    _instance_2_u(A.PaymentsTabState.prototype, "get$buildButton", "buildButton$2", 66);
     _instance_1_u(_ = A.SyncTabState0.prototype, "get$ping", "ping$1", 262);
     _instance_0_u(_, "get$synchronize", "synchronize$0", 0);
     _instance_1_i(A.BillAddPageState.prototype, "get$update", "update$1", 260);
@@ -435483,9 +435509,9 @@
     _instance_1_u(A.BillScopeViewPageState.prototype, "get$getContentFilter", "getContentFilter$1", 264);
     _instance_1_u(A.BillViewPageState.prototype, "get$getContentFilter", "getContentFilter$1", 264);
     _instance_0_u(A.BillSplitPageState.prototype, "get$saveAction", "saveAction$0", 0);
-    _instance_2_u(A.ExpensesTabState.prototype, "get$buildButton", "buildButton$2", 75);
-    _instance_2_u(A.IncomeTabState.prototype, "get$buildButton", "buildButton$2", 75);
-    _instance_2_u(A.TransferTabState.prototype, "get$buildButton", "buildButton$2", 75);
+    _instance_2_u(A.ExpensesTabState.prototype, "get$buildButton", "buildButton$2", 66);
+    _instance_2_u(A.IncomeTabState.prototype, "get$buildButton", "buildButton$2", 66);
+    _instance_2_u(A.TransferTabState.prototype, "get$buildButton", "buildButton$2", 66);
     _instance_2_u(_ = A.BudgetViewPageState.prototype, "get$buildDeltaListWidget", "buildDeltaListWidget$2", 65);
     _instance_2_u(_, "get$buildBillListWidget", "buildBillListWidget$2", 65);
     _instance_2_u(_, "get$buildSummaryListWidget", "buildSummaryListWidget$2", 65);
@@ -435502,7 +435528,7 @@
     }, ["call$1$link", "call$0"], ["confirm$1$link", "confirm$0"], 265, 0, 0);
     _instance_0_i(_, "get$disconnect", "disconnect$0", 3);
     _instance_0_u(_, "get$forget", "forget$0", 3);
-    _instance_1_u(_ = A.InvestecWidgetState.prototype, "get$setSandbox", "setSandbox$1", 68);
+    _instance_1_u(_ = A.InvestecWidgetState.prototype, "get$setSandbox", "setSandbox$1", 69);
     _instance_0_u(_, "get$connect", "connect$0", 3);
     _instance_0_i(_, "get$disconnect", "disconnect$0", 3);
     _instance_0_u(_, "get$forget", "forget$0", 3);
@@ -435560,7 +435586,7 @@
     _instance_0_i(_ = A.XFile.prototype, "get$length", "length$0", 274);
     _instance_1_u(_, "get$_blobToByteBuffer", "_blobToByteBuffer$1", 541);
     _instance_1_u(_ = A._CupertinoButtonState.prototype, "get$_button$_handleTapDown", "_button$_handleTapDown$1", 38);
-    _instance_1_u(_, "get$_button$_handleTapUp", "_button$_handleTapUp$1", 66);
+    _instance_1_u(_, "get$_button$_handleTapUp", "_button$_handleTapUp$1", 67);
     _instance_0_u(_, "get$_button$_handleTapCancel", "_button$_handleTapCancel$0", 0);
     _instance_1_u(_, "get$_handleTapMove", "_handleTapMove$1", 276);
     _instance(_, "get$_button$_handleTap", 0, 0, function() {
@@ -435585,7 +435611,7 @@
     _instance_0_u(_, "get$_text_selection_toolbar$_handlePreviousPage", "_text_selection_toolbar$_handlePreviousPage$0", 0);
     _instance_1_u(_, "get$_text_selection_toolbar$_statusListener", "_text_selection_toolbar$_statusListener$1", 12);
     _instance_1_u(_ = A._CupertinoTextSelectionToolbarButtonState.prototype, "get$_onTapDown", "_onTapDown$1", 38);
-    _instance_1_u(_, "get$_onTapUp", "_onTapUp$1", 66);
+    _instance_1_u(_, "get$_onTapUp", "_onTapUp$1", 67);
     _instance_0_u(_, "get$_onTapCancel", "_onTapCancel$0", 0);
     _instance_2_u(_ = A.Interceptor0.prototype, "get$onRequest", "onRequest$2", 398);
     _instance_2_u(_, "get$onResponse", "onResponse$2", 460);
@@ -435624,7 +435650,7 @@
     _instance_0_u(A.AnimationLocalListenersMixin.prototype, "get$notifyListeners", "notifyListeners$0", 0);
     _instance_1_u(A.AnimationLocalStatusListenersMixin.prototype, "get$notifyStatusListeners", "notifyStatusListeners$1", 12);
     _instance_1_u(_ = A._CupertinoButtonState0.prototype, "get$_button0$_handleTapDown", "_button0$_handleTapDown$1", 38);
-    _instance_1_u(_, "get$_button0$_handleTapUp", "_button0$_handleTapUp$1", 66);
+    _instance_1_u(_, "get$_button0$_handleTapUp", "_button0$_handleTapUp$1", 67);
     _instance_0_u(_, "get$_button0$_handleTapCancel", "_button0$_handleTapCancel$0", 0);
     _instance_1_u(_, "get$_button0$_handleTapMove", "_button0$_handleTapMove$1", 276);
     _instance(_, "get$_button0$_handleTap", 0, 0, function() {
@@ -435640,7 +435666,7 @@
     _instance_0_u(_, "get$_handlePreviousPage", "_handlePreviousPage$0", 0);
     _instance_1_u(_, "get$_statusListener", "_statusListener$1", 12);
     _instance_1_u(_ = A._CupertinoTextSelectionToolbarButtonState0.prototype, "get$_text_selection_toolbar_button$_onTapDown", "_text_selection_toolbar_button$_onTapDown$1", 38);
-    _instance_1_u(_, "get$_text_selection_toolbar_button$_onTapUp", "_text_selection_toolbar_button$_onTapUp$1", 66);
+    _instance_1_u(_, "get$_text_selection_toolbar_button$_onTapUp", "_text_selection_toolbar_button$_onTapUp$1", 67);
     _instance_0_u(_, "get$_text_selection_toolbar_button$_onTapCancel", "_text_selection_toolbar_button$_onTapCancel$0", 0);
     _static(A, "assertions_FlutterError_dumpErrorToConsole$closure", 1, null, ["call$2$forceReport", "call$1"], ["FlutterError_dumpErrorToConsole", function(details) {
       return A.FlutterError_dumpErrorToConsole(details, false);
@@ -435689,9 +435715,9 @@
     _instance_1_u(_, "get$handleFocusHighlightModeChange", "handleFocusHighlightModeChange$1", 193);
     _instance_1_u(_, "get$handleFocusUpdate", "handleFocusUpdate$1", 11);
     _instance_1_u(_, "get$handleTapDown", "handleTapDown$1", 38);
-    _instance_1_u(_, "get$handleTapUp", "handleTapUp$1", 66);
+    _instance_1_u(_, "get$handleTapUp", "handleTapUp$1", 67);
     _instance_1_u(_, "get$handleSecondaryTapDown", "handleSecondaryTapDown$1", 38);
-    _instance_1_u(_, "get$handleSecondaryTapUp", "handleSecondaryTapUp$1", 66);
+    _instance_1_u(_, "get$handleSecondaryTapUp", "handleSecondaryTapUp$1", 67);
     _instance_0_u(_, "get$handleTap", "handleTap$0", 0);
     _instance_0_u(_, "get$handleTapCancel", "handleTapCancel$0", 0);
     _instance_0_u(_, "get$handleSecondaryTap", "handleSecondaryTap$0", 0);
@@ -435765,7 +435791,7 @@
     _instance_1_u(_, "get$computeMaxIntrinsicWidth", "computeMaxIntrinsicWidth$1", 1);
     _instance_1_u(_, "get$computeMinIntrinsicHeight", "computeMinIntrinsicHeight$1", 1);
     _instance_1_u(_, "get$computeMaxIntrinsicHeight", "computeMaxIntrinsicHeight$1", 1);
-    _static_1(A, "object__RenderObjectSemantics_shouldDrop$closure", "_RenderObjectSemantics_shouldDrop", 67);
+    _static_1(A, "object__RenderObjectSemantics_shouldDrop$closure", "_RenderObjectSemantics_shouldDrop", 68);
     _instance_0_u(A.PipelineOwner.prototype, "get$_updateSemanticsOwner", "_updateSemanticsOwner$0", 0);
     _instance_1_u(_ = A.RenderObject.prototype, "get$redepthChild", "redepthChild$1", 14);
     _instance_1_u(_, "get$dropChild", "dropChild$1", 14);
@@ -435892,7 +435918,7 @@
     _instance_0_u(A.SemanticsOwner.prototype, "get$dispose", "dispose$0", 0);
     _instance_1_u(_ = A.SemanticsConfiguration.prototype, "get$_onCustomSemanticsAction", "_onCustomSemanticsAction$1", 19);
     _instance_1_u(_, "get$addTagForChildren", "addTagForChildren$1", 705);
-    _instance_1_u(_, "get$absorb", "absorb$1", 74);
+    _instance_1_u(_, "get$absorb", "absorb$1", 75);
     _static_1(A, "binding3_ServicesBinding__parseLicenses$closure", "ServicesBinding__parseLicenses", 1458);
     _instance_0_u(_ = A.ServicesBinding.prototype, "get$_addLicenses", "_addLicenses$0", 710);
     _instance_1_u(_, "get$_handleLifecycleMessage", "_handleLifecycleMessage$1", 711);
@@ -436048,11 +436074,11 @@
     _instance_1_u(_, "get$computeMinIntrinsicHeight", "computeMinIntrinsicHeight$1", 1);
     _instance_1_u(_, "get$computeMaxIntrinsicHeight", "computeMaxIntrinsicHeight$1", 1);
     _instance_1_u(_, "get$_overlay$_frameCallback", "_overlay$_frameCallback$1", 2);
-    _instance_1_u(A._GlowingOverscrollIndicatorState.prototype, "get$_overscroll_indicator$_handleScrollNotification", "_overscroll_indicator$_handleScrollNotification$1", 73);
+    _instance_1_u(A._GlowingOverscrollIndicatorState.prototype, "get$_overscroll_indicator$_handleScrollNotification", "_overscroll_indicator$_handleScrollNotification$1", 74);
     _instance_0_u(_ = A._GlowController.prototype, "get$dispose", "dispose$0", 0);
     _instance_1_u(_, "get$_changePhase", "_changePhase$1", 12);
     _instance_1_u(_, "get$_tickDisplacement", "_tickDisplacement$1", 2);
-    _instance_1_u(A._StretchingOverscrollIndicatorState.prototype, "get$_overscroll_indicator$_handleScrollNotification", "_overscroll_indicator$_handleScrollNotification$1", 73);
+    _instance_1_u(A._StretchingOverscrollIndicatorState.prototype, "get$_overscroll_indicator$_handleScrollNotification", "_overscroll_indicator$_handleScrollNotification$1", 74);
     _static(A, "pages___defaultTransitionsBuilder$closure", 4, null, ["call$4"], ["_defaultTransitionsBuilder"], 226, 0);
     _instance_1_u(A.DefaultPlatformMenuDelegate.prototype, "get$_methodCallHandler", "_methodCallHandler$1", 176);
     _instance_1_u(_ = A._PlatformViewLinkState.prototype, "get$_onPlatformViewCreated", "_onPlatformViewCreated$1", 13);
@@ -436099,7 +436125,7 @@
     _static_2(A, "scroll_delegate___kDefaultSemanticIndexCallback$closure", "_kDefaultSemanticIndexCallback", 1469);
     _instance_1_i(_ = A._SelectionKeepAliveState.prototype, "get$add", "add$1", 101);
     _instance_1_i(_, "get$remove", "remove$1", 101);
-    _static_1(A, "scroll_notification__defaultScrollNotificationPredicate$closure", "defaultScrollNotificationPredicate", 73);
+    _static_1(A, "scroll_notification__defaultScrollNotificationPredicate$closure", "defaultScrollNotificationPredicate", 74);
     _instance_0_u(_ = A.ScrollPosition.prototype, "get$didUpdateScrollMetrics", "didUpdateScrollMetrics$0", 0);
     _instance_0_u(_, "get$dispose", "dispose$0", 0);
     _instance_0_u(A.ScrollPositionWithSingleContext.prototype, "get$dispose", "dispose$0", 0);
@@ -436122,7 +436148,7 @@
     _instance_0_u(_, "get$_disposeThumbHold", "_disposeThumbHold$0", 0);
     _instance_1_u(_, "get$handleTrackTapDown", "handleTrackTapDown$1", 38);
     _instance_1_u(_, "get$_scrollbar$_handleScrollMetricsNotification", "_scrollbar$_handleScrollMetricsNotification$1", 191);
-    _instance_1_u(_, "get$_scrollbar$_handleScrollNotification", "_scrollbar$_handleScrollNotification$1", 73);
+    _instance_1_u(_, "get$_scrollbar$_handleScrollNotification", "_scrollbar$_handleScrollNotification$1", 74);
     _instance_1_u(_, "get$_handleThumbDragDown", "_handleThumbDragDown$1", 192);
     _instance_1_u(_, "get$_handleThumbDragStart", "_handleThumbDragStart$1", 46);
     _instance_1_u(_, "get$_handleThumbDragUpdate", "_handleThumbDragUpdate$1", 32);
@@ -436233,7 +436259,7 @@
     _static_1(A, "widget_state_WidgetStateMouseCursor__adaptiveClickable$closure", "WidgetStateMouseCursor__adaptiveClickable", 89);
     _static_1(A, "widget_state_WidgetStateMouseCursor__textable$closure", "WidgetStateMouseCursor__textable", 89);
     _static_1(A, "currency_provider_CurrencyProvider__convertCrypto$closure", "CurrencyProvider__convertCrypto", 1471);
-    _static_2(A, "widget_MarkdownWidget__defaultContextMenuBuilder$closure", "MarkdownWidget__defaultContextMenuBuilder", 141);
+    _static_2(A, "widget_MarkdownWidget__defaultContextMenuBuilder$closure", "MarkdownWidget__defaultContextMenuBuilder", 153);
     _instance_0_u(A._ReadableSignal_ReadableSignal_ValueListenableSignalMixin.prototype, "get$dispose", "dispose$0", 0);
     _instance_0_u(A._Signal_ReadableSignal_ValueNotifierSignalMixin.prototype, "get$dispose", "dispose$0", 0);
     _instance_0_u(A._SignalBuilderElement.prototype, "get$scheduler", "scheduler$0", 0);
@@ -436395,9 +436421,9 @@
     _instance_1_u(_, "get$handleFocusHighlightModeChange", "handleFocusHighlightModeChange$1", 193);
     _instance_1_u(_, "get$handleFocusUpdate", "handleFocusUpdate$1", 11);
     _instance_1_u(_, "get$handleTapDown", "handleTapDown$1", 38);
-    _instance_1_u(_, "get$handleTapUp", "handleTapUp$1", 66);
+    _instance_1_u(_, "get$handleTapUp", "handleTapUp$1", 67);
     _instance_1_u(_, "get$handleSecondaryTapDown", "handleSecondaryTapDown$1", 38);
-    _instance_1_u(_, "get$handleSecondaryTapUp", "handleSecondaryTapUp$1", 66);
+    _instance_1_u(_, "get$handleSecondaryTapUp", "handleSecondaryTapUp$1", 67);
     _instance_0_u(_, "get$handleTap", "handleTap$0", 0);
     _instance_0_u(_, "get$handleTapCancel", "handleTapCancel$0", 0);
     _instance_0_u(_, "get$handleSecondaryTap", "handleSecondaryTap$0", 0);
@@ -436443,15 +436469,15 @@
     _instance_1_u(_ = A.ScaffoldState.prototype, "get$_drawerOpenedCallback", "_drawerOpenedCallback$1", 11);
     _instance_1_u(_, "get$_endDrawerOpenedCallback", "_endDrawerOpenedCallback$1", 11);
     _static(A, "scrollbar_theme___lerpBool$closure", 3, null, ["call$3"], ["_lerpBool0"], 441, 0);
-    _static_2(A, "selectable_text_SelectableText__defaultContextMenuBuilder$closure", "SelectableText__defaultContextMenuBuilder", 141);
+    _static_2(A, "selectable_text_SelectableText__defaultContextMenuBuilder$closure", "SelectableText__defaultContextMenuBuilder", 153);
     _instance_1_u(A._SelectableTextSelectionGestureDetectorBuilder.prototype, "get$onSingleTapUp", "onSingleTapUp$1", 195);
     _instance_0_u(_ = A._SelectableTextState.prototype, "get$_onControllerChanged", "_onControllerChanged$0", 0);
     _instance_0_u(_, "get$_selectable_text$_handleFocusChanged", "_selectable_text$_handleFocusChanged$0", 0);
     _instance_2_u(_, "get$_selectable_text$_handleSelectionChanged", "_selectable_text$_handleSelectionChanged$2", 427);
     _instance_0_u(_, "get$_selectable_text$_handleSelectionHandleTapped", "_selectable_text$_handleSelectionHandleTapped$0", 0);
-    _instance_1_u(_ = A._SliderState.prototype, "get$_handleChanged", "_handleChanged$1", 70);
-    _instance_1_u(_, "get$_handleDragStart", "_handleDragStart$1", 70);
-    _instance_1_u(_, "get$_handleDragEnd", "_handleDragEnd$1", 70);
+    _instance_1_u(_ = A._SliderState.prototype, "get$_handleChanged", "_handleChanged$1", 71);
+    _instance_1_u(_, "get$_handleDragStart", "_handleDragStart$1", 71);
+    _instance_1_u(_, "get$_handleDragEnd", "_handleDragEnd$1", 71);
     _instance_1_u(_, "get$_actionHandler", "_actionHandler$1", 1119);
     _instance_1_u(_, "get$_handleFocusHighlightChanged", "_handleFocusHighlightChanged$1", 11);
     _instance_1_u(_, "get$_handleHoverChanged", "_handleHoverChanged$1", 11);
@@ -436460,7 +436486,7 @@
     _instance_1_u(_, "get$_handleDragUpdate", "_handleDragUpdate$1", 32);
     _instance_1_u(_, "get$_handleDragEnd", "_handleDragEnd$1", 41);
     _instance_1_u(_, "get$_handleTapDown", "_handleTapDown$1", 38);
-    _instance_1_u(_, "get$_handleTapUp", "_handleTapUp$1", 66);
+    _instance_1_u(_, "get$_handleTapUp", "_handleTapUp$1", 67);
     _instance_1_u(_, "get$computeMinIntrinsicWidth", "computeMinIntrinsicWidth$1", 1);
     _instance_1_u(_, "get$computeMaxIntrinsicWidth", "computeMaxIntrinsicWidth$1", 1);
     _instance_1_u(_, "get$computeMinIntrinsicHeight", "computeMinIntrinsicHeight$1", 1);
@@ -436482,14 +436508,14 @@
     _instance_0_u(_, "get$_handleTabControllerTick", "_handleTabControllerTick$0", 0);
     _instance(_, "get$_saveTabOffsets", 0, 3, null, ["call$3"], ["_saveTabOffsets$3"], 1125, 0, 0);
     _instance_0_u(_ = A._TabBarViewState.prototype, "get$_handleTabControllerAnimationTick", "_handleTabControllerAnimationTick$0", 0);
-    _instance_1_u(_, "get$_tabs$_handleScrollNotification", "_tabs$_handleScrollNotification$1", 73);
-    _static_2(A, "text_field_TextField__defaultContextMenuBuilder$closure", "TextField__defaultContextMenuBuilder", 141);
+    _instance_1_u(_, "get$_tabs$_handleScrollNotification", "_tabs$_handleScrollNotification$1", 74);
+    _static_2(A, "text_field_TextField__defaultContextMenuBuilder$closure", "TextField__defaultContextMenuBuilder", 153);
     _instance_0_u(A._TextFieldSelectionGestureDetectorBuilder.prototype, "get$onUserTap", "onUserTap$0", 0);
     _instance_0_u(_ = A._TextFieldState.prototype, "get$_text_field$_handleFocusChanged", "_text_field$_handleFocusChanged$0", 0);
     _instance_2_u(_, "get$_text_field$_handleSelectionChanged", "_text_field$_handleSelectionChanged$2", 427);
     _instance_0_u(_, "get$_handleSelectionHandleTapped", "_handleSelectionHandleTapped$0", 0);
     _instance_0_u(_, "get$_handleStatesControllerChange", "_handleStatesControllerChange$0", 0);
-    _static_2(A, "text_form_field_TextFormField__defaultContextMenuBuilder$closure", "TextFormField__defaultContextMenuBuilder", 141);
+    _static_2(A, "text_form_field_TextFormField__defaultContextMenuBuilder$closure", "TextFormField__defaultContextMenuBuilder", 153);
     _instance_0_u(A._TextFormFieldState.prototype, "get$_handleControllerChanged", "_handleControllerChanged$0", 0);
     _instance_0_u(A._TextSelectionControlsToolbarState.prototype, "get$_text_selection0$_onChangedClipboardStatus", "_text_selection0$_onChangedClipboardStatus$0", 0);
     _static_2(A, "text_selection_toolbar2_TextSelectionToolbar__defaultToolbarBuilder$closure", "TextSelectionToolbar__defaultToolbarBuilder0", 432);
@@ -436669,7 +436695,7 @@
     }, function(fontSize, fontWeight) {
       var _null = null;
       return A.PartA_abel(_null, _null, _null, _null, _null, _null, _null, _null, fontSize, _null, fontWeight, _null, _null, _null, _null, _null, _null, _null, _null);
-    }], 307, 0);
+    }], 308, 0);
     _static(A, "part_r_g_PartR_robotoCondensed$closure", 0, null, ["call$19$background$backgroundColor$color$decoration$decorationColor$decorationStyle$decorationThickness$fontFeatures$fontSize$fontStyle$fontWeight$foreground$height$letterSpacing$locale$shadows$textBaseline$textStyle$wordSpacing", "call$0", "call$1$color", "call$1$height", "call$3$color$fontSize$fontWeight", "call$18$background$backgroundColor$color$decoration$decorationColor$decorationStyle$decorationThickness$fontFeatures$fontSize$fontStyle$fontWeight$foreground$height$letterSpacing$locale$shadows$textBaseline$wordSpacing", "call$2$color$fontSize", "call$1$fontFeatures", "call$1$fontStyle", "call$1$fontWeight", "call$2$fontSize$fontWeight"], ["PartR_robotoCondensed", function() {
       var _null = null;
       return A.PartR_robotoCondensed(_null, _null, _null, _null, _null, _null, _null, _null, _null, _null, _null, _null, _null, _null, _null, _null, _null, _null, _null);
@@ -436699,7 +436725,7 @@
     }, function(fontSize, fontWeight) {
       var _null = null;
       return A.PartR_robotoCondensed(_null, _null, _null, _null, _null, _null, _null, _null, fontSize, _null, fontWeight, _null, _null, _null, _null, _null, _null, _null, _null);
-    }], 307, 0);
+    }], 308, 0);
     _static_1(A, "pigeon_converters__productDetailsWrapperFromPlatform$closure", "productDetailsWrapperFromPlatform", 1536);
     _static_1(A, "pigeon_converters__unfetchedProductWrapperFromPlatform$closure", "unfetchedProductWrapperFromPlatform", 1537);
     _static_1(A, "pigeon_converters__oneTimePurchaseOfferDetailsWrapperFromPlatform$closure", "oneTimePurchaseOfferDetailsWrapperFromPlatform", 1538);
@@ -436740,7 +436766,7 @@
     _inheritMany(A.CompositionEntity, [A.CompositionCanvas, A.CompositionPlatformView]);
     _inheritMany(A.Rasterizer, [A.MultiSurfaceRasterizer, A.OffscreenCanvasRasterizer]);
     _inheritMany(A.ViewRasterizer, [A.MultiSurfaceViewRasterizer, A.OffscreenCanvasViewRasterizer]);
-    _inheritMany(A.Closure2Args, [A.OffscreenCanvasViewRasterizer_rasterize_closure, A.createDomResizeObserver_closure, A.FallbackFontService__findFontsWithMaxCoverage_closure, A.initializeEngineServices_closure, A.CustomFutureOfJSAnyToJSPromise_get_toPromise_closure, A.CustomFutureOfJSAnyToJSPromise_get_toPromise__closure0, A.KeyboardConverter__handleEvent_closure2, A.KeyboardConverter__handleEvent__closure, A.EnginePlatformDispatcher__addTypographySettingsObserver_closure, A.EnginePlatformDispatcher__addTypographySettingsObserver_closure_isDefault, A.PlatformViewEmbedder__updateDomForNewComposition_updateCompositionCanvasWithDisplay, A.StandardMessageCodec_writeValue_closure0, A.saveForms_closure, A.HybridTextEditing__startEditing_closure0, A.CustomElementDimensionsProvider_closure0, A.TextLayout_extractTextClusters_closure, A._CastListBase_sort_closure, A.CastMap_forEach_closure, A.ConstantMap_map_closure, A.Primitives_functionNoSuchMethod_closure, A.JsLinkedHashMap_addAll_closure, A.initHooks_closure0, A._awaitOnObject_closure0, A._wrapJsFunctionForAsync_closure, A.Future_wait_handleError, A.Future_any_onError, A.FutureExtensions_onError_onError, A._Future__chainForeignFuture_closure0, A._Future__propagateToListeners_handleWhenCompleteCallback_closure0, A._Future_timeout_closure2, A.Stream_handleError_closure, A._AddStreamState_makeErrorHandler_closure, A.Zone_bindBinaryCallback_closure, A._HashMap_addAll_closure, A.LinkedHashMap_LinkedHashMap$from_closure, A.MapBase_mapToString_closure, A.SplayTreeSet__newSet_closure, A._JsonStringifier_writeMap_closure, A._JsonPrettyPrintMixin_writeMap_closure, A._BigIntImpl_hashCode_combine, A.NoSuchMethodError_toString_closure, A._Uri__makeQueryFromParameters_closure, A.Uri_splitQueryString_closure, A.Uri_parseIPv6Address_error, A._Uri__makeQueryFromParametersDefault_writeParameter, A._Uri__makeQueryFromParametersDefault_closure, A.MidiInputMap_keys_closure, A.MidiInputMap_values_closure, A.MidiOutputMap_keys_closure, A.MidiOutputMap_values_closure, A.RtcStatsReport_keys_closure, A.RtcStatsReport_values_closure, A.Storage_keys_closure, A.Storage_values_closure, A.AudioParamMap_keys_closure, A.AudioParamMap_values_closure, A.guardWebExceptions_closure, A.guardWebExceptions_closure0, A.FocusController_blur_closure, A.FocusController_dispose_closure, A.AppSorting_getSortFunction_closure, A.AppSync__listen___closure0, A.AppSync__listen___closure, A.EnableBankingSettings_toJson_closure, A.EnableBankingSettings_EnableBankingSettings$fromJson_closure, A.EnableBankingSettings_EnableBankingSettings$fromJson_closure0, A.FinTsSettings_toJson_closure, A.FinTsSettings_FinTsSettings$fromJson_closure, A.FinTsSettings_FinTsSettings$fromJson_closure0, A.InvestecSettings_toJson_closure, A.InvestecSettings_InvestecSettings$fromJson_closure, A.InvestecSettings_InvestecSettings$fromJson_closure0, A.MonobankClient_getTransactions_closure1, A.MonobankImporter_learn_closure, A.MonobankImporter_learn_closure0, A.MonobankImporter_learn__closure, A.MonobankSettings_toJson_closure, A.MonobankSettings_MonobankSettings$fromJson_closure, A.MonobankSettings_MonobankSettings$fromJson_closure0, A.MonzoSettings_toJson_closure, A.MonzoSettings_MonzoSettings$fromJson_closure, A.MonzoSettings_MonzoSettings$fromJson_closure0, A.NotificationController_importApp_closure1, A.NotificationParser_symbols__closure0, A.NotificationParser__money__closure, A.NotificationParser_toAccount_closure, A.NotificationSettings_toJson_closure, A.NotificationSettings_NotificationSettings$fromJson_closure, A.NotificationSettings_NotificationSettings$fromJson_closure0, A.PrivatBankSettings_toJson_closure, A.PrivatBankSettings_PrivatBankSettings$fromJson_closure0, A.PrivatBankSettings_PrivatBankSettings$fromJson_closure1, A.SimpleFinSettings_toJson_closure, A.SimpleFinSettings_SimpleFinSettings$fromJson_closure, A.SimpleFinSettings_SimpleFinSettings$fromJson_closure0, A.WiseSettings_toJson_closure, A.WiseSettings_WiseSettings$fromJson_closure, A.WiseSettings_WiseSettings$fromJson_closure0, A._Feature_probability_closure0, A._Feature_probability_closure, A.BudgetPrediction_predict_score, A.BudgetPrediction_predict_score_closure, A.BudgetPrediction_predict_closure, A.BudgetPrediction_predict_closure0, A.BudgetPrediction_predict_closure2, A.TotalRecalculation_updateTotal_closure0, A.AppData_flush_closure, A.FileParser_getMappingTypes_closure, A.WebDavProtocol__connect_closure0, A.BudgetAppData__relativeAmountLimit_closure0, A.ThemeHelper_getWidthCount_closure, A.ThemeHelper_getHeightCount_closure, A.BarRaceChart_build_closure, A.BarVerticalGroup_build_closure, A.BarVerticalGroup_build_closure0, A.DataHandler_countBudgetTotal_closure, A.DataHandler__getGroupedAmount_closure, A.DataHandler__getGroupedAmount__closure, A.DataHandler_generateOhlcSummary_closure0, A.ForecastChartPainter__sumY_closure, A.GaugeLinearPainter_paint_fnZero, A.GaugePainter__paintText_callback, A.PieRadiusPainter_closure0, A.PieRadiusChart_build_closure, A.ComponentRecent_build__closure, A.ComponentSummary__generateSummaryTable_formatAmount, A.ComponentSummary__generateSummaryTable_sumForBudgetAndMonth, A.ComponentSummary__generateSummaryTable_formatAmountForBudget, A.ComponentSummary__generateSummaryTable_sumIncomeForAccountAndMonth, A.ComponentSummary__generateSummaryTable_closure2, A.ComponentSummary__generateSummaryTable_closure4, A.ComponentSummary__generateSummaryTable_closure5, A.ComponentSummary_build__closure, A.AccountFlowChart_build__closure, A.AccountHealthChart_build__closure, A.AccountWidget_state_closure, A.AccountWidget_wrapBySingleEntity_closure, A.BillYtdChart_getMax_closure, A.BillYtdChart_getMax_closure0, A.BillYtdChart_build__closure, A.BudgetForecastChart_build__closure, A.BudgetWidget_buildGroupedListWidget_closure, A.BudgetWidget_wrapBySingleEntity_closure, A.BudgetWidget_wrapBySingleEntity_closure0, A.BudgetYtdChart_getBudgetHistory_closure0, A.BudgetYtdChart_getBudgetHistory_closure3, A.BudgetYtdChart_getMax_closure, A.BudgetYtdChart_getMax_closure0, A.BudgetYtdChart_build__closure, A.PaymentWidget_closure, A.PaymentWidget_build_closure, A.PaymentWidget_build__closure, A.CurrencyExchangeInputState_build__closure, A.BaseListSelectorItem_build_closure, A.DateRangeInputState_onTap_closure, A.DateTimeInputState__showCompactTimePicker__closure, A.IconSelectorState_getItemBuilder_closure, A.IconSelectorState_getItemBuilder__closure, A.ListAccountSelectorItem_build_closure, A.ListAccountSelectorItem_suggest_closure, A.ListBudgetSelectorItem_suggest_closure, A.ListSelectorState_build_closure0, A.ListSelectorPageState_itemBuilder_closure, A.ListSelectorPageState_build_closure, A.SimpleInputFormatter_filterDouble_closure, A.BaseListInfiniteWidgetState_build_closure0, A.BaseListLimitedWidget_build_closure, A.LoadingWidgetState_build_closure, A.MarkdownBuilderWrapper_build_closure, A.RequiredWidget_build_closure, A.TextWrapper_build_closure, A.main_closure2, A.AbstractPageState_buildNavigation_closure0, A.AbstractPageState_buildNavigation_closure, A.AbstractPageState_build__closure, A.MemberWidget_build_closure, A.MembersTab_build_closure, A.AccountPageState__getItems_closure0, A.AccountPageState_buildContent_closure0, A.AccountPageState_buildContent_closure, A.AccountViewPageState__getSummary_closure1, A.AccountViewPageState__getSummary_closure2, A.SyncTabState_initState_closure, A.SyncTabState_build__closure, A.BillPageState__addItems_closure, A.BillScopeViewPageState_buildContent_closure, A.BillViewPageState_addHeaderWidget_closure3, A.BillViewPageState_buildContent_closure0, A.ExpensesTabState_build_closure, A.ExpensesTabState_build__closure2, A.IncomeTabState_build_closure, A.TransferTabState_build_closure, A.BudgetPageState__getItems_closure0, A.BudgetPageState_buildContent_closure, A.CurrencyPageState__getItems_closure0, A.GoalPageState_buildContent_closure, A.ProfitWidget__getMaxValue_closure, A.ProfitWidget__getValue_closure0, A.HomePageState_buildReleaseHelper_closure, A.EnableBankingWidgetState_importTransactions__closure0, A.IntegrationAccountCard_build_closure, A.InvestecWidgetState_importTransactions__closure0, A.MonobankWidgetState_importTransactions__closure1, A.MonobankWidgetState_importTransactions__closure2, A.MonzoWidgetState_importTransactions__closure0, A.PrivatBankWidgetState_importTransactions__closure0, A.SimpleFinWidgetState_importTransactions__closure1, A.WiseWidgetState_importTransactions__closure0, A.InvoiceSearchPageState_addHeaderWidget_closure2, A.InvoiceTransferSearchPageState_addHeaderWidget_closure1, A.ManagerPageState_buildContent_closure, A.AccountTab__getCurrencyDistribution_closure, A.AccountTab__generateCurrencyTable_closure, A.AccountTab_build_closure, A.BudgetTab__getField_closure, A.BudgetTab_build_closure, A.ImportTabState_parseFile_fnSearch, A.AbstractTabState_build_closure, A.AccountTabState_build__closure, A.BudgetTabState_build__closure, A.TagsPageState_getAvailableTags_closure0, A.TagsPageState_getResults_closure0, A.TagsPageState_buildResults_closure, A.AppLinksMethodChannel_uriLinkStream_closure, A.CancelableCompleter_complete_closure0, A.CanonicalizedMap_addAll_closure, A.CanonicalizedMap_forEach_closure, A.CanonicalizedMap_map_closure, A.CupertinoDynamicColor_toString_toString, A._CupertinoDesktopTextSelectionControlsToolbarState_build_addToolbarButton, A._CupertinoTextSelectionControlsToolbarState_build_addToolbarButton, A._RenderCupertinoTextSelectionToolbarShape_paint_closure0, A._RenderCupertinoTextSelectionToolbarItems_hitTestChild_closure0, A.CustomDateRangePickerState_build_closure, A.DioMixin_fetch_requestInterceptorWrapper___closure, A.DioMixin_fetch_responseInterceptorWrapper___closure, A.DioMixin_fetch_errorInterceptorWrapper__handleError_closure, A.DioMixin_fetch_closure0, A.DioMixin_fetch_closure1, A.DioMixin_fetch_closure2, A.DioMixin_fetch_closure3, A._observeInterceptorCallback_closure0, A.Headers$fromMap_closure, A.Headers_toString_closure, A.handleResponseStream_closure3, A.Transformer_urlEncodeQueryMap_closure, A.encodeMap_urlEncode, A.encodeMap_urlEncode_closure, A.caseInsensitiveKeyMap_closure, A.BrowserHttpClientAdapter_fetch_closure, A.BrowserHttpClientAdapter_fetch_closure6, A._transform_closure, A._combine_closure, A._combine_closure1, A.Excel_delete_closure1, A.Parser__parseMergedCells_closure, A.Parser__getAvailableRid_closure, A.Save__calcAutoFitColumnWidth_closure, A.Save__processStylesFile_closure, A.Save__processStylesFile__closure, A.Save__processStylesFile___closure, A.Save__processStylesFile_closure6, A.Save__setSharedStrings_closure, A.Save__setSheetElements_closure, A._hexTableReverse_closure, A.ExcelColor_valuesAsMap_closure, A.FilePickerWeb__fileType_closure, A._Details__subfields_closure, A._punycode_closure1, A.filterOutNulls_closure, A._assertParameterTypesAreCorrect_closure, A.FirebaseCoreWeb_injectSrcScript_closure0, A.CupertinoDynamicColor_toString_toString0, A._RenderCupertinoTextSelectionToolbarShape_paint_closure, A._RenderCupertinoTextSelectionToolbarItems_hitTestChild_closure, A.BindingBase_registerServiceExtension_closure, A.PointerRouter__dispatchEventToRoutes_closure, A._RenderInputPadding_hitTest_closure0, A._DialogPopScope_build_closure0, A._NavigatorShim_build_closure, A.showDialog_closure2, A.Scaffold__defaultBottomSheetScrimBuilder_closure0, A._ScaffoldState_State_TickerProviderStateMixin_RestorationMixin_dispose_closure0, A._TextSelectionToolbarTrailingEdgeAlignRenderBox_hitTestChildren_closure, A._RenderTextSelectionToolbarItemsLayout_hitTestChildren_closure, A.ThemeData__lerpThemeExtensions_closure1, A.TooltipState_build_closure0, A._ForwardingImageStreamCompleter_closure0, A._ForwardingImageStreamCompleter_listener_closure, A._ForwardingImageStreamCompleter_listener_closure1, A._CompoundBorder_dimensions_closure, A.paintImage_closure, A.ImageCache_putIfAbsent_listener, A.ImageProvider_resolve_closure, A.ImageProvider__createErrorHandlerAndKey_handleError, A.AssetImage_obtainKey_closure0, A.OneFrameImageStreamCompleter_closure, A.MultiFrameImageStreamCompleter_closure, A.RendererBinding_initMouseTracker_closure, A.RendererBinding__handleWebFirstFrame_closure0, A.RenderBoxContainerDefaultsMixin_defaultHitTestChildren_closure, A.RenderEditable_getRectForComposingRange_closure, A.RenderEditable_computeMinIntrinsicWidth_closure, A.RenderEditable_computeMaxIntrinsicWidth_closure, A.RenderFlex__getIntrinsicSize_layoutChild, A.RenderFlex_computeMinIntrinsicWidth_closure, A.RenderFlex_computeMaxIntrinsicWidth_closure, A.RenderFlex_computeMinIntrinsicHeight_closure, A.RenderFlex_computeMaxIntrinsicHeight_closure, A.MouseTracker__handleDeviceUpdateMouseEvents_closure, A.PipelineOwner_flushLayout_closure, A.PipelineOwner_flushCompositingBits_closure, A.PipelineOwner_flushPaint_closure, A.PipelineOwner_flushSemantics_closure0, A.PipelineOwner_flushSemantics_closure1, A.RenderInlineChildrenContainerDefaults_hitTestInlineChildren_closure, A.RenderParagraph_computeMinIntrinsicWidth_closure, A.RenderParagraph_computeMaxIntrinsicWidth_closure, A.RenderPhysicalModel_paint_closure, A.RenderPhysicalShape_paint_closure, A.RenderTransform_hitTestChildren_closure, A.RenderFittedBox_hitTestChildren_closure, A.RenderFractionalTranslation_hitTestChildren_closure, A.RenderFollowerLayer_hitTestChildren_closure, A.RenderRotatedBox_hitTestChildren_closure, A.RenderShiftedBox_hitTestChildren_closure, A.RenderIndexedStack_hitTestChildren_closure, A.RenderTable_computeDryLayout_closure, A.RenderTable_hitTestChildren_closure, A.RenderWrap_computeDryBaseline_findHighestBaseline, A.SchedulerBinding_handleBeginFrame_closure, A.SemanticsNode_detach_closure, A.SemanticsNode_detach_closure1, A.SemanticsNode_sendEvent_closure0, A._SemanticsSortGroup_sortedWithinKnot_closure, A.SemanticsOwner_sendSemanticsUpdate_closure0, A.SemanticsOwner_sendSemanticsUpdate_closure1, A.SemanticsOwner_sendSemanticsUpdate_closure3, A.SemanticsOwner_sendSemanticsUpdate_closure5, A.SemanticsConfiguration_absorb_closure, A.CachingAssetBundle_loadStructuredData_closure0, A._DefaultBinaryMessenger_setMessageHandler_closure, A.StandardMessageCodec_writeValue_closure, A._debugLaunchProfilePlatformChannels_closure, A.SystemChrome_setSystemUIOverlayStyle__closure0, A._PlatformTextInputControl_attach_closure0, A._PlatformTextInputControl_detach_closure0, A._PlatformTextInputControl_updateConfig_closure0, A._PlatformTextInputControl_setEditingState_closure0, A._PlatformTextInputControl_show_closure0, A._PlatformTextInputControl_hide_closure0, A._PlatformTextInputControl_setEditableSizeAndTransform_closure0, A._PlatformTextInputControl_setComposingRect_closure0, A._PlatformTextInputControl_setCaretRect_closure0, A._PlatformTextInputControl_setSelectionRects_closure1, A._PlatformTextInputControl_updateStyle_closure0, A._PlatformTextInputControl_requestAutofill_closure0, A.UndoManager__setUndoState_closure0, A._colorsWithinRect_closure1, A.HtmlElementViewImpl_buildImpl_closure, A._WidgetsAppState_build_closure0, A._WidgetsAppState_build_closure1, A._FutureBuilderState__subscribe_closure0, A.WidgetsBinding_handlePopRoute_closure, A.EditableTextState__reportClipboardError_closure, A.EditableTextState__startLiveTextInput_closure0, A.EditableTextState__formatAndSetValue_closure, A.EditableTextState_build__closure0, A.EditableTextState_build__closure4, A._ExpansibleState_build_closure, A.DirectionalFocusTraversalPolicyMixin_findFirstFocusInDirection_closure, A.DirectionalFocusTraversalPolicyMixin__sortByDistancePreferVertical_closure, A.DirectionalFocusTraversalPolicyMixin__sortByDistancePreferHorizontal_closure, A.DirectionalFocusTraversalPolicyMixin__sortClosestEdgesByDistancePreferHorizontal_closure, A.DirectionalFocusTraversalPolicyMixin__sortClosestEdgesByDistancePreferVertical_closure, A.DirectionalFocusTraversalPolicyMixin__sortAndFilterHorizontally_closure1, A.DirectionalFocusTraversalPolicyMixin__sortAndFilterVertically_closure1, A._ReadingOrderSortData_sortWithDirectionality_closure, A._ReadingOrderDirectionalGroupData_sortWithDirectionality_closure, A.ReadingOrderTraversalPolicy__pickNext_closure, A.ReadingOrderTraversalPolicy__pickNext_inBand, A.FormState__validate_closure0, A._FormFieldState_State_RestorationMixin_dispose_closure, A.Element_updateChildren_slotFor, A.Hero__allHeroesFor_inviteHero, A._HeroFlight__buildOverlay_closure, A.HeroController__defaultHeroFlightShuttleBuilder_closure, A._ImageState__getListener_closure, A._ImageState__stopListeningToStream_closure, A.KeyboardListener_build_closure, A.DefaultTransitionDelegate_resolve_handleExitingRoute, A._RouteEntry_handleDidPopNext_closure0, A._HistoryProperty_fromPrimitives_closure, A._NavigatorState_State_TickerProviderStateMixin_RestorationMixin_dispose_closure, A._RenderTheaterMixin_hitTestChildren_childHitTest, A._StretchingOverscrollIndicatorState_build_closure, A._PageViewState_build_closure0, A._PlatformViewLinkState_build_closure, A._PlatformViewLinkState__handleFrameworkFocusChanged_closure, A._DragItemProxy_build_closure, A.__RestorationScopeState_State_RestorationMixin_dispose_closure, A.__RouterState_State_RestorationMixin_dispose_closure, A._ModalScopeState_build_closure, A._ModalScopeState_build__closure0, A._ModalScopeState_build___closure, A.ScrollView_build_closure, A.ListView$separated_closure, A.ListView$separated_closure0, A._ScrollableState_State_TickerProviderStateMixin_RestorationMixin_dispose_closure, A._ScrollableSelectionContainerDelegate_didChangeSelectables_closure, A._ScrollableSelectionContainerDelegate_didChangeSelectables_closure0, A.ScrollableDetails_toString_addIfNonNull, A.ShortcutManager__indexShortcuts_closure, A.SingleChildScrollView_build_closure, A._RenderSingleChildViewport_paint_paintContents, A._RenderSingleChildViewport_hitTestChildren_closure, A.RawView_build_closure, A._RenderScaledInlineWidget_paint_closure, A._RenderScaledInlineWidget_hitTestChildren_closure, A.CurrencyProvider_getAll_closure, A.CurrencyProvider_getAll_closure1, A.CurrencyExt_toCurrency_fn, A.GridContainer__scale__closure, A.GridContainer_build_closure, A.GridContainer_build_closure0, A.loadDateIntlDataIfNotLoaded_closure, A.kFallbackStyle_closure, A.MarkdownBuilder_build_closure, A.ValueListenableSignalMixin_addListener__closure, A.ValueNotifierSignalMixin_addListener__closure, A.Cache_putIfAbsent_closure0, A.SwipeActionCellState_build_closure, A.BaseRequest_closure, A.MediaType_toString_closure, A.IdbObjectStoreMeta_toMap_closure, A._cloneMap_closure, A.compareKeys_closure, A.IDBJsifyExtension_jsifyValueStrict_closure, A.IdbFactoryNativeWrapperImpl_open_closure_onError, A._toSembastValue_closure, A._fromSembastValue_closure, A.DateFormat__fieldConstructors_closure, A.DateFormat__fieldConstructors_closure0, A.DateFormat__fieldConstructors_closure1, A._CompactNumberFormat__CompactNumberFormat_closure, A._CompactNumberFormat__CompactNumberFormat__closure, A.Document__filterFootnotes_closure, A.DelimiterRun_tryParse_closure, A.TemperatureCache_hctsByTemp_closure, A.MaterialApp_createMaterialHeroController_closure, A._ModalBottomSheetState_build_closure, A._RenderInputPadding_hitTest_closure1, A._RenderInputPadding_hitTest_closure, A._RawChipState_build_closure0, A._RenderChipRedirectingHitDetection_hitTest_closure, A._RenderChip_hitTest_closure, A._RenderChip_performLayout_centerLayout, A._RenderChip__paintAvatar_paintWithOverlay, A._RenderChip__paintChild_closure, A._RenderChip__paintChild_closure0, A._DatePickerDialogState_build_closure, A.__DatePickerDialogState_State_RestorationMixin_dispose_closure, A._DesktopTextSelectionControlsToolbarState_build_addToolbarButton, A._DialogPopScope_build_closure2, A._NavigatorShim_build_closure0, A.showDialog_closure0, A._DropdownRoute_buildPage_closure, A._DropdownRoute_getItemOffset_closure, A._DropdownRoute_getMenuLimits_closure, A._ExpansionTileState__onExpansionChanged__closure, A._ExpansionTileState__onExpansionChanged_closure0, A._RenderDecoration_performLayout_centerLayout, A._RenderDecoration_performLayout_baselineLayout, A._RenderDecoration_hitTestChildren_closure, A._RenderDecoration_hitTestChildren_closure0, A._RenderListTile_hitTestChildren_closure, A.NavigationIndicator_build_closure, A.NavigationIndicator_build_closure0, A.NavigationIndicator_build__closure, A._ZoomEnterTransitionPainter_paint_closure, A._ZoomExitTransitionPainter_paint_closure, A._PredictiveBackSharedElementPageTransitionState_build_closure, A._LinearProgressIndicatorPainter_paint_getEffectiveTrackGapFraction, A._LinearProgressIndicatorState_build_closure, A._CircularProgressIndicatorState__buildAnimation_closure, A._ReorderableListViewState__proxyDecorator_closure, A.Scaffold__defaultBottomSheetScrimBuilder_closure, A.ScaffoldState_build_closure, A._ScaffoldState_State_TickerProviderStateMixin_RestorationMixin_dispose_closure, A._RenderSlider_paint_closure, A._TextFieldState_build_closure5, A._TextFieldState_build_closure6, A.__TextFieldState_State_RestorationMixin_dispose_closure, A._TextSelectionToolbarTrailingEdgeAlignRenderBox_hitTestChildren_closure0, A._RenderTextSelectionToolbarItemsLayout_hitTestChildren_closure0, A.TextTheme_merge_mergeStyles, A.TextTheme_apply_applyTo, A.ThemeData__lerpThemeExtensions_closure, A.TooltipState_build_closure, A.PickerPager_build_closure, A.MonthSelectorState_build_closure, A.YearSelectorState_build_closure, A.Logger_closure, A.Peer__handleMessage_closure, A.Peer__cleanup_closure, A.Peer_removeConnection_closure0, A.Peer_getMessages_closure, A.optimizedRanges_closure, A.OAEPEncoding_factoryConfig_closure, A.PKCS1Encoding_factoryConfig_closure, A.CBCBlockCipher_factoryConfig_closure, A.CCMBlockCipher_factoryConfig_closure, A.CFBBlockCipher_factoryConfig_closure, A.CTRBlockCipher_factoryConfig_closure, A.ECBBlockCipher_factoryConfig_closure, A.GCMBlockCipher_factoryConfig_closure, A.GCTRBlockCipher_factoryConfig_closure, A.IGEBlockCipher_factoryConfig_closure, A.OFBBlockCipher_factoryConfig_closure, A.SICBlockCipher_factoryConfig_closure, A.CSHAKEDigest_factoryConfig_closure, A.KeccakDigest_factoryConfig_closure, A.SHA3Digest_factoryConfig_closure, A.SHA512tDigest_factoryConfig_closure, A.SHAKEDigest_factoryConfig_closure, A.ConcatKDFDerivator_factoryConfig_closure, A.HKDFKeyDerivator_factoryConfig_closure, A.PBKDF2KeyDerivator_factoryConfig_closure, A.PKCS12ParametersGenerator_factoryConfig_closure, A.PKCS5S1ParameterGenerator_factoryConfig_closure, A.CBCBlockCipherMac_factoryConfig_closure, A.CMac_factoryConfig_closure, A.HMac_factoryConfig_closure, A.Poly1305_factoryConfig_closure, A.PaddedBlockCipherImpl_factoryConfig_closure, A.AutoSeedBlockCtrRandom_factoryConfig_closure, A.BlockCtrRandom_factoryConfig_closure, A.ECDSASigner_factoryConfig_closure, A.PSSSigner_factoryConfig_closure, A.RSASigner_factoryConfig_closure, A.ChaCha20Engine_factoryConfig_closure, A.ChaCha7539Engine_factoryConfig_closure, A.CTRStreamCipher_factoryConfig_closure, A.EAX_factoryConfig_closure, A.SICStreamCipher_factoryConfig_closure, A._PrettyQrErrorWidget_build_closure, A.MultiProvider__collapseProviders_closure1, A.SembastDatabase_open_closure_handleVersionChanged, A._toJsonEncodable_closure, A._fromEncodable_closure, A.SembastStore_forEachRecords_finderMatchesRecord, A.SembastStore_forEachRecordsSync_finderMatchesRecord, A.SembastStore_txnFindRecords_closure, A.SembastStore_txnFindRecordsSync_closure, A.cloneValue_closure, A.cloneValueOrNull_closure, A.Highlighter__collateLines_closure0, A.RenderWebVectorGraphic_paint_closure, A.RenderWebVectorGraphic_paint__closure, A.RenderWebVectorGraphic_paint___closure, A.FlutterVectorGraphicsListener_onImage_closure0, A.FlutterVectorGraphicsListener_onImage_closure1, A._XmlNodeListOperation__removeSameListNodes_closure0, A._XmlNodeListOperation_commitReplaceRange_closure0, A.XmlEventParser_processing_closure]);
+    _inheritMany(A.Closure2Args, [A.OffscreenCanvasViewRasterizer_rasterize_closure, A.createDomResizeObserver_closure, A.FallbackFontService__findFontsWithMaxCoverage_closure, A.initializeEngineServices_closure, A.CustomFutureOfJSAnyToJSPromise_get_toPromise_closure, A.CustomFutureOfJSAnyToJSPromise_get_toPromise__closure0, A.KeyboardConverter__handleEvent_closure2, A.KeyboardConverter__handleEvent__closure, A.EnginePlatformDispatcher__addTypographySettingsObserver_closure, A.EnginePlatformDispatcher__addTypographySettingsObserver_closure_isDefault, A.PlatformViewEmbedder__updateDomForNewComposition_updateCompositionCanvasWithDisplay, A.StandardMessageCodec_writeValue_closure0, A.saveForms_closure, A.HybridTextEditing__startEditing_closure0, A.CustomElementDimensionsProvider_closure0, A.TextLayout_extractTextClusters_closure, A._CastListBase_sort_closure, A.CastMap_forEach_closure, A.ConstantMap_map_closure, A.Primitives_functionNoSuchMethod_closure, A.JsLinkedHashMap_addAll_closure, A.initHooks_closure0, A._awaitOnObject_closure0, A._wrapJsFunctionForAsync_closure, A.Future_wait_handleError, A.Future_any_onError, A.FutureExtensions_onError_onError, A._Future__chainForeignFuture_closure0, A._Future__propagateToListeners_handleWhenCompleteCallback_closure0, A._Future_timeout_closure2, A.Stream_handleError_closure, A._AddStreamState_makeErrorHandler_closure, A.Zone_bindBinaryCallback_closure, A._HashMap_addAll_closure, A.LinkedHashMap_LinkedHashMap$from_closure, A.MapBase_mapToString_closure, A.SplayTreeSet__newSet_closure, A._JsonStringifier_writeMap_closure, A._JsonPrettyPrintMixin_writeMap_closure, A._BigIntImpl_hashCode_combine, A.NoSuchMethodError_toString_closure, A._Uri__makeQueryFromParameters_closure, A.Uri_splitQueryString_closure, A.Uri_parseIPv6Address_error, A._Uri__makeQueryFromParametersDefault_writeParameter, A._Uri__makeQueryFromParametersDefault_closure, A.MidiInputMap_keys_closure, A.MidiInputMap_values_closure, A.MidiOutputMap_keys_closure, A.MidiOutputMap_values_closure, A.RtcStatsReport_keys_closure, A.RtcStatsReport_values_closure, A.Storage_keys_closure, A.Storage_values_closure, A.AudioParamMap_keys_closure, A.AudioParamMap_values_closure, A.guardWebExceptions_closure, A.guardWebExceptions_closure0, A.FocusController_blur_closure, A.FocusController_dispose_closure, A.AppSorting_getSortFunction_closure, A.AppSync__listen___closure0, A.AppSync__listen___closure, A.EnableBankingSettings_toJson_closure, A.EnableBankingSettings_EnableBankingSettings$fromJson_closure, A.EnableBankingSettings_EnableBankingSettings$fromJson_closure0, A.FinTsSettings_toJson_closure, A.FinTsSettings_FinTsSettings$fromJson_closure, A.FinTsSettings_FinTsSettings$fromJson_closure0, A.InvestecSettings_toJson_closure, A.InvestecSettings_InvestecSettings$fromJson_closure, A.InvestecSettings_InvestecSettings$fromJson_closure0, A.MonobankClient_getTransactions_closure1, A.MonobankImporter_learn_closure, A.MonobankImporter_learn_closure0, A.MonobankImporter_learn__closure, A.MonobankSettings_toJson_closure, A.MonobankSettings_MonobankSettings$fromJson_closure, A.MonobankSettings_MonobankSettings$fromJson_closure0, A.MonzoSettings_toJson_closure, A.MonzoSettings_MonzoSettings$fromJson_closure, A.MonzoSettings_MonzoSettings$fromJson_closure0, A.NotificationController_importApp_closure1, A.NotificationParser_symbols__closure0, A.NotificationParser__money__closure, A.NotificationParser_toAccount_closure, A.NotificationSettings_toJson_closure, A.NotificationSettings_NotificationSettings$fromJson_closure, A.NotificationSettings_NotificationSettings$fromJson_closure0, A.PrivatBankSettings_toJson_closure, A.PrivatBankSettings_PrivatBankSettings$fromJson_closure0, A.PrivatBankSettings_PrivatBankSettings$fromJson_closure1, A.SimpleFinSettings_toJson_closure, A.SimpleFinSettings_SimpleFinSettings$fromJson_closure, A.SimpleFinSettings_SimpleFinSettings$fromJson_closure0, A.WiseSettings_toJson_closure, A.WiseSettings_WiseSettings$fromJson_closure, A.WiseSettings_WiseSettings$fromJson_closure0, A._Feature_probability_closure0, A._Feature_probability_closure, A.BudgetPrediction_predict_score, A.BudgetPrediction_predict_score_closure, A.BudgetPrediction_predict_closure, A.BudgetPrediction_predict_closure0, A.BudgetPrediction_predict_closure2, A.TotalRecalculation_updateTotal_closure0, A.AppData_flush_closure, A.FileParser_getMappingTypes_closure, A.WebDavProtocol__connect_closure0, A.BudgetAppData__relativeAmountLimit_closure0, A.ThemeHelper_getWidthCount_closure, A.ThemeHelper_getHeightCount_closure, A.BarRaceChart_build_closure, A.BarVerticalGroup_build_closure, A.BarVerticalGroup_build_closure0, A.DataHandler_countBudgetTotal_closure, A.DataHandler__getGroupedAmount_closure, A.DataHandler__getGroupedAmount__closure, A.DataHandler_generateOhlcSummary_closure0, A.ForecastChartPainter__sumY_closure, A.GaugeLinearPainter_paint_fnZero, A.GaugePainter__paintText_callback, A.PieRadiusPainter_closure0, A.PieRadiusChart_build_closure, A.ComponentRecent_build__closure, A.ComponentSummary__generateSummaryTable_formatAmount, A.ComponentSummary__generateSummaryTable_sumForBudgetAndMonth, A.ComponentSummary__generateSummaryTable_formatAmountForBudget, A.ComponentSummary__generateSummaryTable_sumIncomeForAccountAndMonth, A.ComponentSummary__generateSummaryTable_closure2, A.ComponentSummary__generateSummaryTable_closure4, A.ComponentSummary__generateSummaryTable_closure5, A.ComponentSummary_build__closure, A.AccountFlowChart_build__closure, A.AccountHealthChart_build__closure, A.AccountWidget_state_closure, A.AccountWidget_wrapBySingleEntity_closure, A.BillYtdChart_getMax_closure, A.BillYtdChart_getMax_closure0, A.BillYtdChart_build__closure, A.BudgetForecastChart_build__closure, A.BudgetWidget_buildGroupedListWidget_closure, A.BudgetWidget_wrapBySingleEntity_closure, A.BudgetWidget_wrapBySingleEntity_closure0, A.BudgetYtdChart_getBudgetHistory_closure0, A.BudgetYtdChart_getBudgetHistory_closure3, A.BudgetYtdChart_getMax_closure, A.BudgetYtdChart_getMax_closure0, A.BudgetYtdChart_build__closure, A.PaymentWidget_closure, A.PaymentWidget_build_closure, A.PaymentWidget_build__closure, A.CurrencyExchangeInputState_build__closure, A.BaseListSelectorItem_build_closure, A.DateRangeInputState_onTap_closure, A.DateTimeInputState__showCompactTimePicker__closure, A.IconSelectorState_getItemBuilder_closure, A.IconSelectorState_getItemBuilder__closure, A.ListAccountSelectorItem_build_closure, A.ListAccountSelectorItem_suggest_closure, A.ListBudgetSelectorItem_suggest_closure, A.ListSelectorState_build_closure0, A.ListSelectorPageState_itemBuilder_closure, A.ListSelectorPageState_build_closure, A.SimpleInputFormatter_filterDouble_closure, A.BaseListInfiniteWidgetState_build_closure0, A.BaseListLimitedWidget_build_closure, A.BaseWidget_buildFull_closure, A.LoadingWidgetState_build_closure, A.MarkdownBuilderWrapper_build_closure, A.RequiredWidget_build_closure, A.TextWrapper_build_closure, A.main_closure2, A.AbstractPageState_buildNavigation_closure0, A.AbstractPageState_buildNavigation_closure, A.AbstractPageState_build__closure, A.MemberWidget_build_closure, A.MembersTab_build_closure, A.AccountPageState__getItems_closure0, A.AccountPageState_buildContent_closure0, A.AccountPageState_buildContent_closure, A.AccountViewPageState__getSummary_closure1, A.AccountViewPageState__getSummary_closure2, A.SyncTabState_initState_closure, A.SyncTabState_build__closure, A.BillPageState__addItems_closure, A.BillScopeViewPageState_buildContent_closure, A.BillViewPageState_addHeaderWidget_closure3, A.BillViewPageState_buildContent_closure0, A.ExpensesTabState_build_closure, A.ExpensesTabState_build__closure2, A.IncomeTabState_build_closure, A.TransferTabState_build_closure, A.BudgetPageState__getItems_closure0, A.BudgetPageState_buildContent_closure, A.CurrencyPageState__getItems_closure0, A.GoalPageState_buildContent_closure, A.ProfitWidget__getMaxValue_closure, A.ProfitWidget__getValue_closure0, A.HomePageState_buildReleaseHelper_closure, A.EnableBankingWidgetState_importTransactions__closure0, A.IntegrationAccountCard_build_closure, A.InvestecWidgetState_importTransactions__closure0, A.MonobankWidgetState_importTransactions__closure1, A.MonobankWidgetState_importTransactions__closure2, A.MonzoWidgetState_importTransactions__closure0, A.PrivatBankWidgetState_importTransactions__closure0, A.SimpleFinWidgetState_importTransactions__closure1, A.WiseWidgetState_importTransactions__closure0, A.InvoiceSearchPageState_addHeaderWidget_closure2, A.InvoiceTransferSearchPageState_addHeaderWidget_closure1, A.ManagerPageState_buildContent_closure, A.AccountTab__getCurrencyDistribution_closure, A.AccountTab__generateCurrencyTable_closure, A.AccountTab_build_closure, A.BudgetTab__getField_closure, A.BudgetTab_build_closure, A.ImportTabState_parseFile_fnSearch, A.AbstractTabState_build_closure, A.AccountTabState_build__closure, A.BudgetTabState_build__closure, A.TagsPageState_getAvailableTags_closure0, A.TagsPageState_getResults_closure0, A.TagsPageState_buildResults_closure, A.AppLinksMethodChannel_uriLinkStream_closure, A.CancelableCompleter_complete_closure0, A.CanonicalizedMap_addAll_closure, A.CanonicalizedMap_forEach_closure, A.CanonicalizedMap_map_closure, A.CupertinoDynamicColor_toString_toString, A._CupertinoDesktopTextSelectionControlsToolbarState_build_addToolbarButton, A._CupertinoTextSelectionControlsToolbarState_build_addToolbarButton, A._RenderCupertinoTextSelectionToolbarShape_paint_closure0, A._RenderCupertinoTextSelectionToolbarItems_hitTestChild_closure0, A.CustomDateRangePickerState_build_closure, A.DioMixin_fetch_requestInterceptorWrapper___closure, A.DioMixin_fetch_responseInterceptorWrapper___closure, A.DioMixin_fetch_errorInterceptorWrapper__handleError_closure, A.DioMixin_fetch_closure0, A.DioMixin_fetch_closure1, A.DioMixin_fetch_closure2, A.DioMixin_fetch_closure3, A._observeInterceptorCallback_closure0, A.Headers$fromMap_closure, A.Headers_toString_closure, A.handleResponseStream_closure3, A.Transformer_urlEncodeQueryMap_closure, A.encodeMap_urlEncode, A.encodeMap_urlEncode_closure, A.caseInsensitiveKeyMap_closure, A.BrowserHttpClientAdapter_fetch_closure, A.BrowserHttpClientAdapter_fetch_closure6, A._transform_closure, A._combine_closure, A._combine_closure1, A.Excel_delete_closure1, A.Parser__parseMergedCells_closure, A.Parser__getAvailableRid_closure, A.Save__calcAutoFitColumnWidth_closure, A.Save__processStylesFile_closure, A.Save__processStylesFile__closure, A.Save__processStylesFile___closure, A.Save__processStylesFile_closure6, A.Save__setSharedStrings_closure, A.Save__setSheetElements_closure, A._hexTableReverse_closure, A.ExcelColor_valuesAsMap_closure, A.FilePickerWeb__fileType_closure, A._Details__subfields_closure, A._punycode_closure1, A.filterOutNulls_closure, A._assertParameterTypesAreCorrect_closure, A.FirebaseCoreWeb_injectSrcScript_closure0, A.CupertinoDynamicColor_toString_toString0, A._RenderCupertinoTextSelectionToolbarShape_paint_closure, A._RenderCupertinoTextSelectionToolbarItems_hitTestChild_closure, A.BindingBase_registerServiceExtension_closure, A.PointerRouter__dispatchEventToRoutes_closure, A._RenderInputPadding_hitTest_closure0, A._DialogPopScope_build_closure0, A._NavigatorShim_build_closure, A.showDialog_closure2, A.Scaffold__defaultBottomSheetScrimBuilder_closure0, A._ScaffoldState_State_TickerProviderStateMixin_RestorationMixin_dispose_closure0, A._TextSelectionToolbarTrailingEdgeAlignRenderBox_hitTestChildren_closure, A._RenderTextSelectionToolbarItemsLayout_hitTestChildren_closure, A.ThemeData__lerpThemeExtensions_closure1, A.TooltipState_build_closure0, A._ForwardingImageStreamCompleter_closure0, A._ForwardingImageStreamCompleter_listener_closure, A._ForwardingImageStreamCompleter_listener_closure1, A._CompoundBorder_dimensions_closure, A.paintImage_closure, A.ImageCache_putIfAbsent_listener, A.ImageProvider_resolve_closure, A.ImageProvider__createErrorHandlerAndKey_handleError, A.AssetImage_obtainKey_closure0, A.OneFrameImageStreamCompleter_closure, A.MultiFrameImageStreamCompleter_closure, A.RendererBinding_initMouseTracker_closure, A.RendererBinding__handleWebFirstFrame_closure0, A.RenderBoxContainerDefaultsMixin_defaultHitTestChildren_closure, A.RenderEditable_getRectForComposingRange_closure, A.RenderEditable_computeMinIntrinsicWidth_closure, A.RenderEditable_computeMaxIntrinsicWidth_closure, A.RenderFlex__getIntrinsicSize_layoutChild, A.RenderFlex_computeMinIntrinsicWidth_closure, A.RenderFlex_computeMaxIntrinsicWidth_closure, A.RenderFlex_computeMinIntrinsicHeight_closure, A.RenderFlex_computeMaxIntrinsicHeight_closure, A.MouseTracker__handleDeviceUpdateMouseEvents_closure, A.PipelineOwner_flushLayout_closure, A.PipelineOwner_flushCompositingBits_closure, A.PipelineOwner_flushPaint_closure, A.PipelineOwner_flushSemantics_closure0, A.PipelineOwner_flushSemantics_closure1, A.RenderInlineChildrenContainerDefaults_hitTestInlineChildren_closure, A.RenderParagraph_computeMinIntrinsicWidth_closure, A.RenderParagraph_computeMaxIntrinsicWidth_closure, A.RenderPhysicalModel_paint_closure, A.RenderPhysicalShape_paint_closure, A.RenderTransform_hitTestChildren_closure, A.RenderFittedBox_hitTestChildren_closure, A.RenderFractionalTranslation_hitTestChildren_closure, A.RenderFollowerLayer_hitTestChildren_closure, A.RenderRotatedBox_hitTestChildren_closure, A.RenderShiftedBox_hitTestChildren_closure, A.RenderIndexedStack_hitTestChildren_closure, A.RenderTable_computeDryLayout_closure, A.RenderTable_hitTestChildren_closure, A.RenderWrap_computeDryBaseline_findHighestBaseline, A.SchedulerBinding_handleBeginFrame_closure, A.SemanticsNode_detach_closure, A.SemanticsNode_detach_closure1, A.SemanticsNode_sendEvent_closure0, A._SemanticsSortGroup_sortedWithinKnot_closure, A.SemanticsOwner_sendSemanticsUpdate_closure0, A.SemanticsOwner_sendSemanticsUpdate_closure1, A.SemanticsOwner_sendSemanticsUpdate_closure3, A.SemanticsOwner_sendSemanticsUpdate_closure5, A.SemanticsConfiguration_absorb_closure, A.CachingAssetBundle_loadStructuredData_closure0, A._DefaultBinaryMessenger_setMessageHandler_closure, A.StandardMessageCodec_writeValue_closure, A._debugLaunchProfilePlatformChannels_closure, A.SystemChrome_setSystemUIOverlayStyle__closure0, A._PlatformTextInputControl_attach_closure0, A._PlatformTextInputControl_detach_closure0, A._PlatformTextInputControl_updateConfig_closure0, A._PlatformTextInputControl_setEditingState_closure0, A._PlatformTextInputControl_show_closure0, A._PlatformTextInputControl_hide_closure0, A._PlatformTextInputControl_setEditableSizeAndTransform_closure0, A._PlatformTextInputControl_setComposingRect_closure0, A._PlatformTextInputControl_setCaretRect_closure0, A._PlatformTextInputControl_setSelectionRects_closure1, A._PlatformTextInputControl_updateStyle_closure0, A._PlatformTextInputControl_requestAutofill_closure0, A.UndoManager__setUndoState_closure0, A._colorsWithinRect_closure1, A.HtmlElementViewImpl_buildImpl_closure, A._WidgetsAppState_build_closure0, A._WidgetsAppState_build_closure1, A._FutureBuilderState__subscribe_closure0, A.WidgetsBinding_handlePopRoute_closure, A.EditableTextState__reportClipboardError_closure, A.EditableTextState__startLiveTextInput_closure0, A.EditableTextState__formatAndSetValue_closure, A.EditableTextState_build__closure0, A.EditableTextState_build__closure4, A._ExpansibleState_build_closure, A.DirectionalFocusTraversalPolicyMixin_findFirstFocusInDirection_closure, A.DirectionalFocusTraversalPolicyMixin__sortByDistancePreferVertical_closure, A.DirectionalFocusTraversalPolicyMixin__sortByDistancePreferHorizontal_closure, A.DirectionalFocusTraversalPolicyMixin__sortClosestEdgesByDistancePreferHorizontal_closure, A.DirectionalFocusTraversalPolicyMixin__sortClosestEdgesByDistancePreferVertical_closure, A.DirectionalFocusTraversalPolicyMixin__sortAndFilterHorizontally_closure1, A.DirectionalFocusTraversalPolicyMixin__sortAndFilterVertically_closure1, A._ReadingOrderSortData_sortWithDirectionality_closure, A._ReadingOrderDirectionalGroupData_sortWithDirectionality_closure, A.ReadingOrderTraversalPolicy__pickNext_closure, A.ReadingOrderTraversalPolicy__pickNext_inBand, A.FormState__validate_closure0, A._FormFieldState_State_RestorationMixin_dispose_closure, A.Element_updateChildren_slotFor, A.Hero__allHeroesFor_inviteHero, A._HeroFlight__buildOverlay_closure, A.HeroController__defaultHeroFlightShuttleBuilder_closure, A._ImageState__getListener_closure, A._ImageState__stopListeningToStream_closure, A.KeyboardListener_build_closure, A.DefaultTransitionDelegate_resolve_handleExitingRoute, A._RouteEntry_handleDidPopNext_closure0, A._HistoryProperty_fromPrimitives_closure, A._NavigatorState_State_TickerProviderStateMixin_RestorationMixin_dispose_closure, A._RenderTheaterMixin_hitTestChildren_childHitTest, A._StretchingOverscrollIndicatorState_build_closure, A._PageViewState_build_closure0, A._PlatformViewLinkState_build_closure, A._PlatformViewLinkState__handleFrameworkFocusChanged_closure, A._DragItemProxy_build_closure, A.__RestorationScopeState_State_RestorationMixin_dispose_closure, A.__RouterState_State_RestorationMixin_dispose_closure, A._ModalScopeState_build_closure, A._ModalScopeState_build__closure0, A._ModalScopeState_build___closure, A.ScrollView_build_closure, A.ListView$separated_closure, A.ListView$separated_closure0, A._ScrollableState_State_TickerProviderStateMixin_RestorationMixin_dispose_closure, A._ScrollableSelectionContainerDelegate_didChangeSelectables_closure, A._ScrollableSelectionContainerDelegate_didChangeSelectables_closure0, A.ScrollableDetails_toString_addIfNonNull, A.ShortcutManager__indexShortcuts_closure, A.SingleChildScrollView_build_closure, A._RenderSingleChildViewport_paint_paintContents, A._RenderSingleChildViewport_hitTestChildren_closure, A.RawView_build_closure, A._RenderScaledInlineWidget_paint_closure, A._RenderScaledInlineWidget_hitTestChildren_closure, A.CurrencyProvider_getAll_closure, A.CurrencyProvider_getAll_closure1, A.CurrencyExt_toCurrency_fn, A.GridContainer__scale__closure, A.GridContainer_build_closure, A.GridContainer_build_closure0, A.loadDateIntlDataIfNotLoaded_closure, A.kFallbackStyle_closure, A.MarkdownBuilder_build_closure, A.ValueListenableSignalMixin_addListener__closure, A.ValueNotifierSignalMixin_addListener__closure, A.Cache_putIfAbsent_closure0, A.SwipeActionCellState_build_closure, A.BaseRequest_closure, A.MediaType_toString_closure, A.IdbObjectStoreMeta_toMap_closure, A._cloneMap_closure, A.compareKeys_closure, A.IDBJsifyExtension_jsifyValueStrict_closure, A.IdbFactoryNativeWrapperImpl_open_closure_onError, A._toSembastValue_closure, A._fromSembastValue_closure, A.DateFormat__fieldConstructors_closure, A.DateFormat__fieldConstructors_closure0, A.DateFormat__fieldConstructors_closure1, A._CompactNumberFormat__CompactNumberFormat_closure, A._CompactNumberFormat__CompactNumberFormat__closure, A.Document__filterFootnotes_closure, A.DelimiterRun_tryParse_closure, A.TemperatureCache_hctsByTemp_closure, A.MaterialApp_createMaterialHeroController_closure, A._ModalBottomSheetState_build_closure, A._RenderInputPadding_hitTest_closure1, A._RenderInputPadding_hitTest_closure, A._RawChipState_build_closure0, A._RenderChipRedirectingHitDetection_hitTest_closure, A._RenderChip_hitTest_closure, A._RenderChip_performLayout_centerLayout, A._RenderChip__paintAvatar_paintWithOverlay, A._RenderChip__paintChild_closure, A._RenderChip__paintChild_closure0, A._DatePickerDialogState_build_closure, A.__DatePickerDialogState_State_RestorationMixin_dispose_closure, A._DesktopTextSelectionControlsToolbarState_build_addToolbarButton, A._DialogPopScope_build_closure2, A._NavigatorShim_build_closure0, A.showDialog_closure0, A._DropdownRoute_buildPage_closure, A._DropdownRoute_getItemOffset_closure, A._DropdownRoute_getMenuLimits_closure, A._ExpansionTileState__onExpansionChanged__closure, A._ExpansionTileState__onExpansionChanged_closure0, A._RenderDecoration_performLayout_centerLayout, A._RenderDecoration_performLayout_baselineLayout, A._RenderDecoration_hitTestChildren_closure, A._RenderDecoration_hitTestChildren_closure0, A._RenderListTile_hitTestChildren_closure, A.NavigationIndicator_build_closure, A.NavigationIndicator_build_closure0, A.NavigationIndicator_build__closure, A._ZoomEnterTransitionPainter_paint_closure, A._ZoomExitTransitionPainter_paint_closure, A._PredictiveBackSharedElementPageTransitionState_build_closure, A._LinearProgressIndicatorPainter_paint_getEffectiveTrackGapFraction, A._LinearProgressIndicatorState_build_closure, A._CircularProgressIndicatorState__buildAnimation_closure, A._ReorderableListViewState__proxyDecorator_closure, A.Scaffold__defaultBottomSheetScrimBuilder_closure, A.ScaffoldState_build_closure, A._ScaffoldState_State_TickerProviderStateMixin_RestorationMixin_dispose_closure, A._RenderSlider_paint_closure, A._TextFieldState_build_closure5, A._TextFieldState_build_closure6, A.__TextFieldState_State_RestorationMixin_dispose_closure, A._TextSelectionToolbarTrailingEdgeAlignRenderBox_hitTestChildren_closure0, A._RenderTextSelectionToolbarItemsLayout_hitTestChildren_closure0, A.TextTheme_merge_mergeStyles, A.TextTheme_apply_applyTo, A.ThemeData__lerpThemeExtensions_closure, A.TooltipState_build_closure, A.PickerPager_build_closure, A.MonthSelectorState_build_closure, A.YearSelectorState_build_closure, A.Logger_closure, A.Peer__handleMessage_closure, A.Peer__cleanup_closure, A.Peer_removeConnection_closure0, A.Peer_getMessages_closure, A.optimizedRanges_closure, A.OAEPEncoding_factoryConfig_closure, A.PKCS1Encoding_factoryConfig_closure, A.CBCBlockCipher_factoryConfig_closure, A.CCMBlockCipher_factoryConfig_closure, A.CFBBlockCipher_factoryConfig_closure, A.CTRBlockCipher_factoryConfig_closure, A.ECBBlockCipher_factoryConfig_closure, A.GCMBlockCipher_factoryConfig_closure, A.GCTRBlockCipher_factoryConfig_closure, A.IGEBlockCipher_factoryConfig_closure, A.OFBBlockCipher_factoryConfig_closure, A.SICBlockCipher_factoryConfig_closure, A.CSHAKEDigest_factoryConfig_closure, A.KeccakDigest_factoryConfig_closure, A.SHA3Digest_factoryConfig_closure, A.SHA512tDigest_factoryConfig_closure, A.SHAKEDigest_factoryConfig_closure, A.ConcatKDFDerivator_factoryConfig_closure, A.HKDFKeyDerivator_factoryConfig_closure, A.PBKDF2KeyDerivator_factoryConfig_closure, A.PKCS12ParametersGenerator_factoryConfig_closure, A.PKCS5S1ParameterGenerator_factoryConfig_closure, A.CBCBlockCipherMac_factoryConfig_closure, A.CMac_factoryConfig_closure, A.HMac_factoryConfig_closure, A.Poly1305_factoryConfig_closure, A.PaddedBlockCipherImpl_factoryConfig_closure, A.AutoSeedBlockCtrRandom_factoryConfig_closure, A.BlockCtrRandom_factoryConfig_closure, A.ECDSASigner_factoryConfig_closure, A.PSSSigner_factoryConfig_closure, A.RSASigner_factoryConfig_closure, A.ChaCha20Engine_factoryConfig_closure, A.ChaCha7539Engine_factoryConfig_closure, A.CTRStreamCipher_factoryConfig_closure, A.EAX_factoryConfig_closure, A.SICStreamCipher_factoryConfig_closure, A._PrettyQrErrorWidget_build_closure, A.MultiProvider__collapseProviders_closure1, A.SembastDatabase_open_closure_handleVersionChanged, A._toJsonEncodable_closure, A._fromEncodable_closure, A.SembastStore_forEachRecords_finderMatchesRecord, A.SembastStore_forEachRecordsSync_finderMatchesRecord, A.SembastStore_txnFindRecords_closure, A.SembastStore_txnFindRecordsSync_closure, A.cloneValue_closure, A.cloneValueOrNull_closure, A.Highlighter__collateLines_closure0, A.RenderWebVectorGraphic_paint_closure, A.RenderWebVectorGraphic_paint__closure, A.RenderWebVectorGraphic_paint___closure, A.FlutterVectorGraphicsListener_onImage_closure0, A.FlutterVectorGraphicsListener_onImage_closure1, A._XmlNodeListOperation__removeSameListNodes_closure0, A._XmlNodeListOperation_commitReplaceRange_closure0, A.XmlEventParser_processing_closure]);
     _inherit(A.RenderCanvas, A.DisplayCanvas);
     _inheritMany(A.SurfaceProvider, [A.OffscreenSurfaceProvider, A.OnscreenSurfaceProvider]);
     _inheritMany(A._Enum, [A.CanvasKitVariant, A.ImageFileType, A.ImageType, A.ImageFileSignature, A.DebugEngineInitializationState, A.MutatorType, A.ColorFilterType, A.Assertiveness, A._CheckableKind, A.AccessibilityFocusManagerEvent, A.LabelRepresentation, A.EngineSemanticsRole, A.AccessibilityMode, A.GestureMode, A.SemanticsUpdatePhase, A.EnabledState, A.LineBreakType, A.TextCapitalization, A.IntlSegmenterGranularity, A.TransformKind, A.ViewportFit, A.StyleElements, A.ClipOp, A.VertexMode, A.PathFillType, A.PathOperation, A.KeyEventType, A.KeyEventDeviceType, A.StrokeCap, A.StrokeJoin, A.PaintingStyle, A.BlendMode, A.Clip, A.BlurStyle, A.FilterQuality, A.ColorSpace, A.ImageByteFormat, A.TargetPixelFormat, A.AppLifecycleState, A.AppExitResponse, A.DartPerformanceMode, A.ViewFocusState, A.ViewFocusDirection, A.PointerChange, A.PointerDeviceKind, A.PointerSignalKind, A.CheckedState, A.Tristate, A.SemanticsRole, A.SemanticsInputType, A.SemanticsValidationResult, A.SemanticsHitTestBehavior, A.FontStyle, A.PlaceholderAlignment, A.TextAlign, A.TextBaseline, A.TextDecorationStyle, A.TextLeadingDistribution, A.TextDirection, A.Hyphens, A.TextAffinity, A.BoxHeightStyle, A.BoxWidthStyle, A.TileMode, A.Brightness, A.BrowserEngine, A.OperatingSystem, A.AppDataType, A.AppAccountType, A.AppDesignType, A.AppSortingType, A.AdaptiveWindowType, A.ComponentRegistry, A.ComponentChartType, A.ComponentRecentType, A.NamedInputType, A.TabType, A.BudgetValueType, A.RecoveryType, A.Encoding0, A.CupertinoButtonSize, A._CupertinoButtonStyle, A.CupertinoUserInterfaceLevelData, A._CupertinoTextSelectionToolbarItemsSlot0, A.DioExceptionType, A.InterceptorResultType, A.ResponseType, A.ListFormat, A.AESMode, A.RSASignDigest, A.BorderStyle, A.ColorType, A.TextWrapping, A.VerticalAlign, A.HorizontalAlign, A.Underline, A.FontScheme, A.FileType, A.DarwinAssetRepresentationMode, A.WebSaveFileMode, A.MessageDirection, A.TransactionStatus, A.RequestKind, A.AnimationStatus, A._AnimationDirection, A.AnimationBehavior, A._TrainHoppingMode, A.CupertinoButtonSize0, A._CupertinoButtonStyle0, A.CupertinoUserInterfaceLevelData0, A._CupertinoTextSelectionToolbarItemsSlot, A.DiagnosticLevel, A.DiagnosticsTreeStyle, A._WordWrapParseMode, A.TargetPlatform, A.GestureDisposition, A._ForceState, A._DragState, A._DragDirection, A.DragStartBehavior, A.MultitouchDragStrategy, A.GestureRecognizerState, A._DragState0, A.ButtonTextTheme, A.DynamicSchemeVariant, A._IconButtonVariant, A._HighlightType, A.FloatingLabelBehavior, A.MaterialType, A._ScaffoldSlot, A._TextSelectionToolbarItemPosition, A.MaterialTapTargetSize, A.ScriptCategory, A.RenderComparison, A.Axis, A.VerticalDirection, A.AxisDirection, A.BorderStyle0, A.BoxShape, A.BoxFit, A.ImageRepeat, A.WebHtmlElementStrategy, A.TextOverflow, A.TextWidthBasis, A.SpringType, A.RenderAnimatedSizeState, A._IntrinsicDimension, A.FlexFit, A.MainAxisSize, A.MainAxisAlignment, A.CrossAxisAlignment, A.PlatformViewHitTestBehavior, A.HitTestBehavior, A.DecorationPosition, A.SelectionResult, A.SelectionEventType, A.TextGranularity, A.SelectionExtendDirection, A.SelectionStatus, A.TextSelectionHandleType, A.OverflowBoxFit, A.GrowthDirection, A.StackFit, A.TableCellVerticalAlignment, A.CacheExtentStyle, A.SliverPaintOrder, A.ScrollDirection, A.WrapAlignment, A.WrapCrossAlignment, A.SchedulerPhase, A.AccessibilityFocusBlockType, A.DebugSemanticsDumpOrder, A.Assertiveness0, A.KeyboardLockMode, A.KeyDataTransitMode, A.SwipeEdge, A.KeyboardSide, A.ModifierKey, A.SystemSoundType, A.MaxLengthEnforcement, A.SmartDashesType, A.SmartQuotesType, A.TextInputAction, A.TextCapitalization0, A.FloatingCursorDragState, A.SelectionChangedCause, A.UndoDirection, A.AccessibilityEvaluationType, A.ConnectionState, A.BannerLocation, A.ContextMenuButtonType, A.DismissDirection, A._FlingGestureKind, A._DragEndKind, A.KeyEventResult, A.UnfocusDisposition, A.FocusHighlightMode, A.FocusHighlightStrategy, A.TraversalDirection, A.TraversalEdgeBehavior, A.AutovalidateMode, A._ElementLifecycle, A.HeroFlightDirection, A.Orientation, A._MediaQueryAspect, A.NavigationMode, A._ToolbarSlot, A.RoutePopDisposition, A._RouteLifecycle, A._RouteRestorationType, A.OverflowBarAlignment, A.OverlayChildLocation, A._GlowState, A.TooltipTriggerMode, A.RouteInformationReportingType, A._ModalRouteAspect, A.ScrollDecelerationRate, A.ScrollPositionAlignmentPolicy, A.ScrollViewKeyboardDismissBehavior, A.ScrollIncrementType, A.ScrollbarOrientation, A.LockState, A.SnapshotMode, A.StandardComponentType, A.ClipboardStatus, A._WidgetState__Enum_WidgetStatesConstraint, A.MarkdownListItemCrossAxisAlignment, A.BillingResponse, A.BillingChoiceMode, A.ProductType, A.ReplacementMode, A.RecurrenceMode, A.PurchaseStateWrapper, A.PlatformBillingResponse, A.PlatformInAppMessageResponse, A.PlatformReplacementMode, A.PlatformProductType, A.PlatformBillingChoiceMode, A.PlatformBillingClientFeature, A.PlatformPurchaseState, A.PlatformRecurrenceMode, A.GooglePlayProductType, A.PurchaseStatus, A.SK2ProductTypeMessage, A.SK2SubscriptionOfferTypeMessage, A.SK2SubscriptionOfferPaymentModeMessage, A.SK2SubscriptionPeriodUnitMessage, A.SK2ProductPurchaseResultMessage, A.SK2PurchaseStatusMessage, A.SK2ProductType, A.SK2SubscriptionOfferType, A.SK2SubscriptionPeriodUnit, A.SK2SubscriptionOfferPaymentMode, A.SK2ProductPurchaseResult, A._CompactFormatType, A.PluralCase, A.ErrorContext, A.TaskListItemState, A.TonePolarity, A.Variant, A._ChipVariant, A.ThemeMode, A._CornerId, A.ButtonSizeVariant, A.IconButtonWidthVariant, A.ButtonShapeVariant, A.ButtonTextTheme0, A.ButtonBarLayoutBehavior, A._CardVariant, A._CheckboxType, A._ChipSlot, A.DynamicSchemeVariant0, A.DatePickerEntryMode, A.DatePickerMode, A.DrawerAlignment, A._FilledButtonVariant, A._ChipVariant0, A._FloatingActionButtonType, A._IconButtonVariant0, A._HighlightType0, A.FloatingLabelBehavior0, A._DecorationSlot, A.ListTileStyle, A.ListTileControlAffinity, A.ListTileTitleAlignment, A._ListTileSlot, A.MaterialType0, A.NavigationRailLabelType, A._PredictiveBackPhase, A._ActivityIndicatorType, A._ScaffoldSlot0, A._ScaffoldAspect, A._SliderType, A.SliderInteraction, A._SliderAdjustmentType, A.ShowValueIndicator, A.SnackBarClosedReason, A.SnackBarBehavior, A._SwitchType, A._SwitchListTileType, A.TabBarIndicatorSize, A.TabAlignment, A.TabIndicatorAnimation, A._TextSelectionToolbarItemPosition0, A.MaterialTapTargetSize0, A.StyleVariant, A.ScriptCategory0, A.SvgPathSegType, A.ConnectionType, A.ServerMessageType, A.PeerErrorType, A.SerializationType, A.LogLevel, A.PrettyQrComponentType, A.PrettyQrNeighbourDirection, A.PrettyQrVersion, A.PrettyQrDecorationImagePosition, A.LogoType, A.LaunchMode, A.PreferredLaunchMode, A.ValidationMode, A.RenderingStrategy, A._CurrentSection, A.PathFillType0, A.PathCommandType, A.ImageFormat, A.GradientUnitMode, A.BlendMode0, A.PaintingStyle0, A.StrokeCap0, A.StrokeJoin0, A.TileMode0, A.FontWeight0, A.TextDecorationStyle0, A.MaskType, A._DoubleOrPercentageUnit, A.DrawCommandType, A.AuthType, A.MessageType, A.RTCDataChannelState, A.RTCSignalingState, A.RTCIceGatheringState, A.RTCPeerConnectionState, A.RTCIceConnectionState, A.XmlAttributeType, A.XmlNodeType]);
@@ -438746,7 +438772,7 @@
     typeUniverse: {eC: new Map(), tR: {}, eT: {}, tPV: {}, sEA: []},
     mangledGlobalNames: {int: "int", double: "double", num: "num", String: "String", bool: "bool", Null: "Null", List: "List", Object: "Object", Map: "Map", JSObject: "JSObject"},
     mangledNames: {},
-    types: ["~()", "double(double)", "~(Duration)", "Future<~>()", "~(@)", "Color(Set<WidgetState>)", "~(JSObject)", "String(Object)", "bool(String)", "double(DynamicScheme)", "TonalPalette(DynamicScheme)", "~(bool)", "~(AnimationStatus)", "~(int)", "~(RenderObject)", "bool(@)", "PluralCase()", "Null()", "~(Object,StackTrace)", "~(Object?)", "Null(~)", "bool(BoxHitTestResult,Offset)", "Null(JSObject)", "~(PaintingContext,Offset)", "Color?(Set<WidgetState>)", "Future<~>(@)", "Null(Object,StackTrace)", "DynamicColor(DynamicScheme)", "String(String)", "Null(@)", "Widget(BuildContext)", "~(XmlElement)", "~(DragUpdateDetails)", "~(Element0)", "@(@)", "~(String)", "bool(Object?)", "bool(int)", "~(TapDownDetails)", "~(PointerEvent)", "String(Match)", "~(DragEndDetails)", "int(int)", "String()", "bool(FocusNode)", "ToneDeltaPair(DynamicScheme)", "~(DragStartDetails)", "bool(Element0)", "~(PointerExitEvent)", "Color(Color)", "List<DiagnosticsNode>()", "~(String,@)", "Widget(BuildContext,int)", "~(ByteData?)", "~(PointerEnterEvent)", "bool()", "int()", "String(@)", "double(double,double)", "Column(BuildContext,BoxConstraints)", "~(@,@)", "Null(Object)", "Tween<double>(@)", "~(SvgParser,bool)", "~(RestorableProperty<Object?>,~())", "Widget(@,BuildContext)", "~(TapUpDetails)", "bool(SemanticsNode)", "Future<~>(bool)", "LayoutBuilder(BuildContext,AppData,Widget?)", "~(double)", "MapEntry<String,DateTime>(String,@)", "~(InterfaceAppData,String)", "bool(ScrollNotification)", "~(SemanticsConfiguration)", "Widget(BuildContext,BoxConstraints)", "double(RenderBox)", "bool(FlutterHtmlKeyboardEvent)", "Future<@>()", "String(int)", "MapEntry<String,String>(String,DateTime)", "MapEntry<String,String>(String,@)", "Size(RenderBox,BoxConstraints)", "double(double,@)", "Future<bool>()", "bool(InvoiceAppData)", "~(Object)", "Column(BuildContext,AppData,Widget?)", "Future<Null>()", "MouseCursor0(Set<WidgetState>)", "Widget(BuildContext,Widget?)", "~(PointerDownEvent)", "int(FocusNode,FocusNode)", "~(~())", "bool(ListSelectorItem)", "bool(String?)", "bool(FinTsFeedback)", "~(DateTime)", "@(ListSelectorItem?)", "ListAccountSelectorItem(@)", "ColorTween(@)", "~(Selectable0)", "double()", "TextStyle(Set<WidgetState>)", "double(RenderBox,double)", "Parser<String>()", "int(int,int)", "@()", "bool(NotoFont)", "AffineMatrix(List<double>,AffineMatrix)", "int(Object?)", "bool(InheritedElement)", "~(TapGestureRecognizer)", "Offset(Offset,Offset)", "OutlinedBorder(Set<WidgetState>)", "Parser<@>()", "bool(XmlNode)", "bool(XmlElement)", "TapGestureRecognizer()", "String(Line)", "Future<Map<String,@>>(Map<String,String>)", "int(@,@)", "JSObject(Object?)", "String(NumberSymbols)", "Future<~>(EnableBankingClient)", "Widget(BuildContext,Animation<double>,Animation<double>)", "Path(SvgParser)", "double(Set<WidgetState>)", "bool(_RouteEntry)", "bool(Object)", "Parser<+(String,XmlAttributeType)>()", "TextBoundary()", "~([Intent?])", "Future<Map<String,Object>>(Map<String,String>)", "BackgroundWrapper(BuildContext,int)", "Color?(Color?)", "double(@)", "bool(BlockSyntax)", "WidgetStateProperty<Color?>?(ButtonStyle0?)", "int(Object?,Object?)", "Expanded()", "Widget(BuildContext,EditableTextState)", "Future<List<Object?>>(Object?)", "Null(bool)", "Future<Object?>()", "Rect()", "~(ForcePressDetails)", "~(TapDragDownDetails)", "String(Object?)", "Future<~>(MonzoClient)", "BorderSide(Set<WidgetState>)", "WidgetStateProperty<Color?>?(ButtonStyle?)", "~(String,String)", "Offset(Offset)", "~(String?)", "~(NavigatorObserver)", "~(ImageInfo,bool)", "~(Object,StackTrace?)", "JSObject()", "WidgetStateProperty<Color?>?(DatePickerThemeData?)", "Widget()", "String(MaterialLocalizations0)", "IconData(BuildContext)", "int(RenderObject,RenderObject)", "~({curve:Curve,descendant:RenderObject?,duration:Duration,rect:Rect?})", "Widget(BuildContext)?(ActionIconThemeData?)", "~(int?)", "@(String)", "Widget(BuildContext,Animation<double>)", "bool(+(int,@))", "~(~)", "KeyEventResult(FocusNode,KeyEvent)", "Future<@>(MethodCall0)", "~(Object?,Object?)", "List<_RouteEntry>()", "DateTime()", "Future<~>(MethodCall0)", "bool(FocusableActionDetector)", "int(SemanticsNode,SemanticsNode)", "~(SemanticsActionEvent)", "~(List<FrameTiming>)", "InlineSpan(InlineSpan)", "~(SliverConstraints)", "VerticalDragGestureRecognizer()", "~(VerticalDragGestureRecognizer)", "EdgeInsetsGeometryTween(@)", "TextBox(TextBox)", "bool(InlineSpan)", "FadeTransition(BuildContext,Animation<double>)", "bool(HitTestEntry<HitTestTarget>)", "Actions(BuildContext)", "bool(ScrollMetricsNotification)", "~(DragDownDetails)", "~(FocusHighlightMode)", "Rect()?(RenderBox)", "~(TapDragUpDetails)", "Map<Color,String>(int)", "BorderSide?(Set<WidgetState>)", "Future<BillingResultWrapper>(BillingClient)", "~(bool,Object?)", "WidgetStateProperty<Size?>?(ButtonStyle0?)", "Color?()", "Future<String>()", "Null(String)", "0&(~)", "String(String,String)", "Future<InterceptorState<@>>()", "~(String,~())", "bool(Object?,Object?)", "JSObject?(int)", "bool(KeyData)", "~(ListSelectorItem?)", "WidgetStateProperty<Size?>?(ButtonStyle?)", "Null(+buildButton,buttonName,title(Widget(BuildContext,BoxConstraints),String,String))", "Directionality(BuildContext)", "~(PointerSignalEvent)", "RowWidget(BuildContext,BoxConstraints)", "Failure(Failure,Failure)", "Matrix4(double)", "FadeTransition(BuildContext,Animation<double>,Widget?)", "bool(_Highlight)", "bool(XmlHasName)", "int(String)", "Parser<DtdExternalId>()", "List<String>()", "String(String?)", "Widget(BuildContext,Animation<double>,Animation<double>,Widget)", "Object?(Object?)", "Set<0^>()<Object?>", "~(Object[StackTrace?])", "Flex(BuildContext,BoxConstraints)", "List<Node0>()", "bool(TransactionLogData<@>)", "double(double,TextPainter)", "double(double,ChartValue)", "int(ChartValue,ChartValue)", "Null(ListSelectorItem?)", "bool(AccountAppData)", "double(int)", "InterfaceAppData(InterfaceAppData)", "bool(BudgetAppData)", "~(bool?)", "AlertDialog(BuildContext)", "Null(DateTime,DateTime)", "~(GestureMode)", "ListTile(BuildContext,int)", "BaseLineWidget(BuildContext,BoxConstraints)", "bool(SemanticsObject)", "Widget(int)", "~(Future<~>(bool))", "Widget(BuildContext,AsyncSnapshot<String>)", "bool(double?)", "double?(double?)", "double(double?)", "SizedBox(int)", "NavigationRailDestination(MapEntry<int,Tab>)", "List<Widget>(Widget)", "ToolbarButtonWidget(BuildContext)", "Null(PackageInfo)", "double(num,@)", "~(+buildButton,buttonName,title(Widget(BuildContext,BoxConstraints),String,String))", "double(String)", "~(Uint8List)", "SizedBox(BuildContext,BoxConstraints)", "bool(BillAppData)", "Future<~>({link:String?})", "Future<bool>(Uri)", "Uint8List()", "SingleScrollWrapper(BuildContext,AppData,Widget?)", "@(~)", "ListSelectorItem(+id,name(String,String))", "String(double,double,String)", "Padding(BuildContext,AppData,Widget?)", "Future<ServiceExtensionResponse>(String,Map<String,String>)", "Future<int>()", "~([Future<@>?])", "~(TapMoveDetails)", "JSObject([JSObject?])", "String(String,Color)", "Null(Object?)", "Future<~>(~)", "Center(Widget)", "Element0(int)", "Null(RTCDataChannelMessage)", "Object(@)", "~([Future<~>?])", "MapEntry<String,Object?>(@,@)", "Color?(DatePickerThemeData?)", "0^?(WidgetStateProperty<0^>?(DatePickerThemeData?),Set<WidgetState>)<Object?>", "0^?(0^?(DatePickerThemeData?))<Object?>", "Widget?(BuildContext,Animation<double>,Animation<double>,bool,Widget?)", "Widget(BuildContext,Set<WidgetState>,Widget?)?(ButtonStyle?)", "WidgetStateProperty<double?>?(ButtonStyle?)", "~(Size)", "MonobankAccount(Map<String,@>)", "Semantics(BuildContext,Widget?)", "double?(RenderBox,BoxConstraints,TextBaseline)", "int(ListSelectorItem,ListSelectorItem)", "bool(CompositionEntity)", "bool(Delimiter)", "bool(InlineSyntax)", "~(String,double)", "List<GooglePlayPurchaseDetails>(PurchaseWrapper)", "Future<PurchasesResultWrapper>(BillingClient)", "0^(0^,0^)<num>", "+(String,XmlAttributeType)(String,String,String)", "bool(AdaptiveWindowType,bool)", "TextStyle({background:Paint0?,backgroundColor:Color?,color:Color?,decoration:TextDecoration?,decorationColor:Color?,decorationStyle:TextDecorationStyle?,decorationThickness:double?,fontFeatures:List<FontFeature>?,fontSize:double?,fontStyle:FontStyle?,fontWeight:FontWeight?,foreground:Paint0?,height:double?,letterSpacing:double?,locale:Locale?,shadows:List<Shadow>?,textBaseline:TextBaseline?,textStyle:TextStyle?,wordSpacing:double?})", "List<String?>()", "ProductWrapper(String)", "XmlNode(XmlNode)", "Future<ProductDetailsResponseWrapper>(BillingClient)", "XmlAttribute(XmlAttribute)", "bool(RecordSnapshot<Object?,Object?>)", "Object?(String)", "Future<Null>(Transaction0)", "Future<Object>()", "ObjectStoreNative()", "StatefulWidget(int)", "~()()", "String?(Node0)", "Stack(BuildContext,BoxConstraints)", "int(+code,decimalDigits,decimalSeparator,flag,hasSpace,name,symbol,symbolOnLeft,thousandsSeparator(String,int,String,String?,bool,String,String,bool,String),+code,decimalDigits,decimalSeparator,flag,hasSpace,name,symbol,symbolOnLeft,thousandsSeparator(String,int,String,String?,bool,String,String,bool,String))", "~(TapDragEndDetails)", "~(TapDragUpdateDetails)", "~(TapDragStartDetails)", "~(LongPressEndDetails)", "~(LongPressMoveUpdateDetails)", "~(LongPressStartDetails)", "bool(Selectable0)", "bool(Selectable0,double)", "bool(ScrollUpdateNotification)", "~(String,List<String>)", "ResponseType(Options)", "int(String,String)", "VelocityTracker(PointerEvent)", "~(_DragInfo)", "bool(int?)", "RenderBox(int)", "Object?(@)", "Path?(SvgParser)", "double(RenderBox,BoxConstraints)", "WidgetStateProperty<OutlinedBorder?>?(DatePickerThemeData?)", "Future<int>(SembastTransaction)", "RegExp()", "DecorationTween(@)", "AlignmentGeometryTween(@)", "Tween<@>?(Tween<@>?,@,Tween<@>(@))", "Positioned(BuildContext,Widget?)", "bool(Finder?,ImmutableSembastRecord)", "~(PanGestureRecognizer)", "PanGestureRecognizer()", "~(HorizontalDragGestureRecognizer)", "HorizontalDragGestureRecognizer()", "~(LongPressGestureRecognizer)", "LongPressGestureRecognizer()", "bool(FormFieldState<@>)", "int(_ReadingOrderSortData,_ReadingOrderSortData)", "~(Timer)", "Map<String,int>()", "TextPosition(TextPosition,bool,TextBoundary)", "~([Duration?])", "~(ScrollNotification)", "bool(DisplayFeature)", "bool(NavigationNotification)", "JSObject(int{params:Object?})", "Map<Object?,Object?>()", "~(RestorationBucket)", "Future<ByteData?>(ByteData?)", "List<SemanticsNode>(_SemanticsSortGroup)", "int(SemanticsNode)", "bool(Object,Set<SemanticsNode>)", "~(List<JSObject>,JSObject)", "bool(Object,SemanticsNode)", "ImmutableSembastRecord(TxnRecord)", "~(SemanticsNode)", "Future<~>(double)", "Widget(Widget?)", "~(Type,Function)", "Size(RenderBox)", "~(Offset,RenderBox)", "int(double)", "double({from!double,to!double})", "bool(BoxHitTestResult)", "+boundaryEnd,boundaryStart(TextPosition,TextPosition)(TextPosition)", "~(_SelectableFragment)", "SHA1Digest()", "ChildSemanticsConfigurationsResult(List<SemanticsConfiguration>)", "_SemanticsFragment(SemanticsConfiguration)", "String?(String)", "bool(RenderObject)", "bool(AppSortingType)", "BoxConstraints(RenderBox)", "double?(+(BoxConstraints,TextBaseline))", "Size()", "~(SemanticsUpdate0)", "~(int?,FocusNode)", "~(AppLifecycleState)", "~(RequestOptions,RequestInterceptorHandler)", "ImageStreamCompleter()", "Future<ImageStreamCompleter>()", "Offset(TooltipPositionContext)", "bool(Set<WidgetState>)", "bool(String,List<ServerMessage>)", "String(+code,decimalDigits,decimalSeparator,flag,hasSpace,name,symbol,symbolOnLeft,thousandsSeparator(String,int,String,String?,bool,String,String,bool,String)?)", "~(ViewFocusEvent)", "ModalBarrier(BuildContext,Widget?)", "PageTransitionsBuilder?(TargetPlatform)", "Container(BuildContext,int)", "0&(@,@)", "int(Selectable0,Selectable0)", "bool(String,List<@>)", "~(Object?,String,String)", "bool(SerializationType)", "bool(LayoutChangedNotification)", "~(Intent?)", "_Channel()", "bool(Route<@>,@)", "Null(RTCIceCandidate)", "Widget(BuildContext,Set<WidgetState>,Widget?)?(ButtonStyle0?)", "MouseCursor0?(Set<WidgetState>)", "WidgetStateProperty<double?>?(ButtonStyle0?)", "PolynomialFit?()", "Align(BuildContext,double,Widget?)", "Drag?(Offset)", "double(Size)", "int(String?)", "~(TextSelection,SelectionChangedCause?)", "~(DiagnosticsNode)", "Future<~>(String)", "_ZoomExitTransition(BuildContext,Animation<double>,Widget?)", "~(Object,StackTrace?,ErrorContext)", "Widget(BuildContext,Widget)", "Future<~>(FirebaseWebService)", "bool(MapEntry<Object?,Object?>)", "~(String,Object?)", "_ZoomEnterTransition(BuildContext,Animation<double>,Widget?)", "~(Uint8List,int,int)", "Duration(DateTime)", "Transform(BuildContext,Widget?)", "KeyData()", "bool?(bool?,bool?,double)", "~(RenderBox?)", "Future<Null>(@)", "List<JSObject>()", "~(CellStyle)", "~(String,Sheet)", "Future<@>(@)", "~(int,Map<int,Data>)", "Future<JSObject>([JSObject?])", "Rect(Matrix4,Rect)", "Widget(BuildContext,Offset,Offset,Widget)", "SHA256Digest()", "~(List<int>)", "bool(String,String)", "~(ImageStreamListener)", "Future<Null>(RequestOptions,RequestInterceptorHandler)", "Object?(Response0<@>,ResponseInterceptorHandler)", "Object?(DioException,ErrorInterceptorHandler)", "Object?(RequestOptions,RequestInterceptorHandler)", "~(Response0<@>,ResponseInterceptorHandler)", "~(DioException,ErrorInterceptorHandler)", "bool(Interceptor0?)", "MapEntry<String,List<String>>(String,List<String>)", "Null(@,@)", "String(String,Object?)", "_DefaultIfEmptyStreamSink(EventSink<Uint8List>)", "~(Object?,String)", "InterceptorState<RequestOptions>()", "@(Object)(Object?(DioException,ErrorInterceptorHandler))", "@(@)(Object?(Response0<@>,ResponseInterceptorHandler))", "~(@,StackTrace)", "bool(Event<@>)", "~(Zone,ZoneDelegate,Zone,Object,StackTrace)", "MapEntry<String,ArchiveFile>(String,XmlDocument)", "@(@)(Object?(RequestOptions,RequestInterceptorHandler))", "~(String,XmlNode)", "~(XmlNode)", "MediaStreamWeb(@)", "CustomDateRangePicker(BuildContext)", "~(int,Data)", "~([Object?])", "~(_FontStyle)", "~(_BorderSet)", "MapEntry<int,CustomNumFormat>?(MapEntry<int,NumFormat>)", "int(MapEntry<int,CustomNumFormat>,MapEntry<int,CustomNumFormat>)", "~(int,JSObject)", "~(SharedString,_IndexingHolder)", "~(List<String>)", "_IndexingHolder()", "int(XmlElement)", "bool(BorderStyle)", "~(ArchiveFile)", "MapEntry<String,int>(int,String)", "MapEntry<String,ExcelColor>(int,ExcelColor)", "Future<List<PlatformFile>>(JSObject,FilePickerWebOptions)", "Future<PlatformFile?>(int)", "ByteBuffer(Object?)", "RenderCanvas()", "Future<int?>()", "_Future<@>?()", "_ConverterStreamEventSink<@,@>(EventSink<@>)", "~(int,@)", "String?(int)", "List<String>(Iterable<int>)", "MapEntry<int,String>(int,List<String>)", "Null(@,StackTrace)", "String(Iterable<int>)", "Future<String>(int)", "String({masked!bool})", "FirebaseAnalytics()", "Null(~())", "~(String,Object)", "Null(JSArray<Object?>,JSObject)", "SynchronousFuture<CupertinoLocalizations>()", "~(int,bool(FlutterHtmlKeyboardEvent))", "FirebaseWebService()", "String(String,String?)", "Null(JavaScriptFunction,JavaScriptFunction)", "App()", "TickerFuture({from:double?})", "~(_AnimationDirection)", "bool(DiagnosticsNode?)", "bool(StackFrame)", "ErrorDescription(String)", "String(DiagnosticsNode)", "MapEntry<int,String>(MapEntry<String,String>)", "~(Symbol0,@)", "@(@,String)", "0&()", "OffscreenCanvasViewRasterizer()", "bool(DiagnosticsNode)", "String(GestureArenaMember)", "_GestureArena()", "~(PointerDataPacket)", "double?(int)", "MultiSurfaceViewRasterizer()", "Map<String,String>(Map<String,String>,String)", "bool(PointerData)", "_PointerEventDescription?(PointerData)", "String(double)", "Future<Uint8List>(JSObject)", "Drag?()", "~(_TapTracker)", "Map<~(PointerEvent),Matrix4?>()", "~(~(PointerEvent),Matrix4?)", "_CombiningGestureArenaMember()", "CkOffscreenSurface(OffscreenCanvasProvider)", "CupertinoTextSelectionToolbarButton0(ContextMenuButtonItem)", "DesktopTextSelectionToolbarButton0(ContextMenuButtonItem)", "CupertinoDesktopTextSelectionToolbarButton0(ContextMenuButtonItem)", "0^?(0^?(ButtonStyle0?))<Object?>", "0^?(WidgetStateProperty<0^>?(ButtonStyle0?))<Object?>", "0&(String,int?)", "bool(Pattern[int])", "WidgetStateProperty<TextStyle?>?(ButtonStyle0?)", "~(String,String?)", "WidgetStateProperty<EdgeInsetsGeometry?>?(ButtonStyle0?)", "~(int,int,int)", "WidgetStateProperty<BorderSide?>?(ButtonStyle0?)", "WidgetStateProperty<OutlinedBorder?>?(ButtonStyle0?)", "Characters(int)", "MouseCursor0?(ButtonStyle0?)", "JSObject?()", "Color?(ButtonStyle0?)", "VisualDensity0?(ButtonStyle0?)", "MaterialTapTargetSize?(ButtonStyle0?)", "Duration?(ButtonStyle0?)", "bool?(ButtonStyle0?)", "AlignmentGeometry?(ButtonStyle0?)", "InteractiveInkFeatureFactory?(ButtonStyle0?)", "~(String,EventSink<Uri>)", "bool(int,int)", "List<PictureLayer>()", "_NavigatorShim(BuildContext)", "int(AbstractAppData,AbstractAppData)", "int(MapEntry<String,int>,MapEntry<String,int>)", "_FullWindowDialogWrapper0(BuildContext)", "EngineImageFilter(ImageFilter)", "~({allowPlatformDefault!bool})", "~(LayerCanvas)", "ListSelectorItem(int)", "Future<~>([JSObject?])", "bool(InkHighlight?)", "Color(_HighlightType)", "Future<~>(+code,decimalDigits,decimalSeparator,flag,hasSpace,name,symbol,symbolOnLeft,thousandsSeparator(String,int,String,String?,bool,String,String,bool,String)?)", "JavaScriptFunction()", "Future<~>(String,String?,String)", "ShapeBorderTween0(@)", "~(Widget)", "FontAsset(@)", "Column()", "~(RecoveryType)", "String(RegExpMatch)", "~(Size?)", "@(AppDataType,String)", "~([@])", "ThemeDataTween0(@)", "AppBarThemeData0()", "ThemeData0()", "MapEntry<Object,ThemeExtension<@>>(Object,ThemeExtension<@>)", "bool(MapEntry<Object,ThemeExtension<@>>)", "TableWidget(BuildContext,BoxConstraints)", "BuildContext?(int?)", "double(double,BillAppData)", "Null(ImageStreamCompleter)", "bool(BuildContext?)", "~(ImageChunkEvent)", "double(BuildContext?)", "Future<Codec>(ImmutableBuffer{allowUpscaling:bool,cacheHeight:int?,cacheWidth:int?})", "Future<Codec>(ImmutableBuffer{getTargetSize:TargetImageSize(int,int)?})", "EdgeInsetsGeometry(EdgeInsetsGeometry,ShapeBorder)", "ShapeBorder(ShapeBorder)", "bool(ShapeBorder)", "String(ShapeBorder)", "double(double,FlutterView)", "bool(double)", "Color(double)", "_LiveImage()", "~(ImageInfo?,bool)", "Future<~>(Object,StackTrace?)", "bool(Route<@>)", "Null(AssetManifest)", "String(LogEntry)", "~(ImageInfo)", "~(Object,StackTrace?)?(ImageStreamListener)", "~(ImageChunkEvent)?(ImageStreamListener)", "~(Codec)", "~(int,int)", "Paint0(BoxShadow)", "Rect(BoxShadow)", "Path0(BoxShadow)", "bool(int,bool)", "GlyphInfo?()", "LineMetrics(LineMetrics)", "~(CurrencyAppData)", "DiagnosticsNode(InlineSpan)", "bool(WiseProfile)", "HitTestResult(Offset,int)", "WiseBankAccount(WiseBalance)", "double?()", "Future<~>(List<PurchaseDetails>)", "Size(BoxConstraints)", "Future<~>(String?)", "~(TextSelection)", "bool(InlineSpanSemanticsInformation)", "Rect(Rect?,TextBox)", "bool(AppDesignType)", "~(List<PurchaseDetails>)", "bool(SimpleFinAccount)", "MouseCursor0(MouseTrackerAnnotation)", "~(MouseTrackerAnnotation,Matrix4)", "bool(MouseTrackerAnnotation)", "SimpleFinBankAccount(SimpleFinAccount)", "bool(PrivatBankAccount)", "int(_RenderObjectSemantics,_RenderObjectSemantics)", "PrivatBankAccount(String)", "RegisteredFont?(ByteBuffer,String,String)", "~(List<_SemanticsFragment>{isMergeUp:bool})", "SemanticsConfiguration?(_SemanticsFragment)", "MonzoBankAccount(MonzoAccount)", "List<_SemanticsFragment>(List<_SemanticsFragment>)", "List<_RenderObjectSemantics>(_RenderObjectSemantics)", "Set<SemanticsTag>?(_SemanticsFragment)", "Set<SemanticsTag>(Set<SemanticsTag>)", "DiagnosticsNode(_RenderObjectSemantics)", "bool(MonzoAccount)", "Future<~>(MonzoTokens)", "bool(_SelectableFragment)", "~(+from,to(DateTime,DateTime),List<MonobankTransaction>)", "+boundaryEnd,boundaryStart(TextPosition,TextPosition)(TextPosition,String)", "OneSequenceGestureRecognizer(Factory<OneSequenceGestureRecognizer>)", "TransformLayer?(PaintingContext,Offset)", "bool(SliverHitTestResult{crossAxisPosition!double,mainAxisPosition!double})", "MonobankBankAccount(MonobankAccount)", "SyncStatus(SyncPeer)", "bool(RenderBox)", "~(int,int,Duration?)", "~(DataConnection)", "Rect(SemanticsNode)", "InvestecBankAccount(InvestecAccount)", "~(SemanticsNode,double,double)", "SemanticsNode()", "Color(BorderSide)", "double(BorderSide)", "BorderStyle0(BorderSide)", "bool(RenderSliver)", "BuildContext()", "int(WebCluster,WebCluster)", "EnableBankingBankAccount(EnableBankingAccount)", "~(FrameTiming)", "~(int,_FrameCallbackEntry)", "Future<+(String,FontLoadError?)>()", "~(List<SemanticsConfiguration>)", "bool(EnableBankingAspsp)", "WiseWidget(BuildContext)", "PrivatBankWidget(BuildContext)", "MonzoWidget(BuildContext)", "MonobankWidget(BuildContext)", "SemanticsNode(_TraversalSortNode)", "DiagnosticsNode(SemanticsNode)", "InvestecWidget(BuildContext)", "Map<String,@>(EnableBankingAccount)", "SemanticsNode(int)", "Set<SemanticsNode>()", "~(SemanticsTag)", "~(SemanticsAction,~(Object?))", "ByteData(ByteData?)", "Future<_AssetManifestBin>(String)", "AssetMetadata(Map<Object?,Object?>)", "Stream<LicenseEntry>()", "Future<String?>(String?)", "bool(double?,double)", "Future<~>(ByteData?,~(ByteData?))", "Uint8List(ByteData)", "Future<Map<String,@>>(@)", "~(RawKeyEvent)", "Set<LogicalKeyboardKey>(LogicalKeyboardKey)", "int(_PlatformChannelStats,_PlatformChannelStats)", "EnableBankingWidget(BuildContext)", "Future<Null>(ByteData?)", "RawKeyEventData()", "int(JSObject)", "SimpleFinWidget(BuildContext)", "FinTsWidget(BuildContext)", "List<RestorationBucket>()", "List<RestorationBucket>(List<RestorationBucket>)", "double(num)", "List<@>(String)", "List<num>(SelectionRect)", "Map<String,@>(IOSSystemContextMenuItemData)", "int(ByteData,int,int)", "MapEntry<Color,int>(int,int)", "Future<~>(NotoFont)", "PlatformViewSurface(BuildContext,PlatformViewController)", "_HtmlElementViewController(PlatformViewCreationParams)", "Future<~>(PointerEvent)", "GoalLineWidget0(@)", "_MediaQueryListeners()", "DateTime(MonobankTransaction)", "~(Action<Intent>)", "DateTime(DateTime,DateTime)", "~(_ChildEntry)", "Widget(_ChildEntry)", "bool(Widget)", "BidiRun(JSObject)", "Route<@>?(RouteSettings)", "Route<@>(RouteSettings)", "Localizations(BuildContext,Widget?)", "bool(KeepAliveNotification)", "ClipPath(BuildContext)", "~(String,int)", "Future<double>()", "Future<bool>(MethodCall0)", "Future<Map<String,List<Map<String,String>>>>(Map<String,String>)", "bool(AccessibilityEvaluationType)", "Map<String,String>(Violation)", "DefaultSelectionStyle(BuildContext)", "Future<~>(AnimationStatus)", "Widget(BuildContext,AppData,Widget?)", "Rect(DisplayFeature)", "~(Velocity,Offset,bool)", "bool(_DragTargetState<Object>?)", "bool(ViewportFit)", "~(Layer0)", "Future<~>(ListSelectorItem?)", "Future<~>(int)", "Future<~>(int,Map<String,@>)", "~(TransposeCharactersIntent)", "~(ReplaceTextIntent)", "~(ScrollToDocumentBoundaryIntent)", "~(ScrollIntent)", "~(CoreInitializeResponse)", "Object?(DismissIntent)", "TextEditingValue(TextEditingValue,TextInputFormatter)", "double(double,GoalAppData)", "TextFieldTapRegion(BuildContext)", "~(PointerUpEvent)", "~(TextEditingValue)", "bool(TextEditingValue?,TextEditingValue)", "TextEditingValue(TextEditingValue)", "MapEntry<int,String>(int,Map<String,int>)", "CompositedTransformTarget(BuildContext,ViewportOffset)", "MapEntry<String,int>(MapEntry<String,int>,MapEntry<String,int>)", "~([FocusNode?])", "DiagnosticsNode(FocusNode)", "bool(KeyMessage)", "~(_FocusTraversalGroupInfo)", "bool(_DirectionalPolicyDataEntry)", "@(Map<@,@>)", "bool(TraversalDirection)", "Set<Directionality>(_ReadingOrderSortData)", "RowWidget(@)", "List<Directionality>(BuildContext)", "Rect(_ReadingOrderSortData)", "int(_ReadingOrderDirectionalGroupData,_ReadingOrderDirectionalGroupData)", "List<_ReadingOrderSortData>(_ReadingOrderSortData,Iterable<_ReadingOrderSortData>)", "bool(_ReadingOrderSortData)", "int(CurrencyAppData,CurrencyAppData)", "DiagnosticsProperty<Element0>(Element0)", "Element0?(Element0)", "Object?(int,Element0?)", "DoubleTapGestureRecognizer()", "~(DoubleTapGestureRecognizer)", "RowWidget(MapEntry<int,double>)", "List<ToolbarButtonWidget>(ToolbarButtonWidget)", "bool(MapEntry<String,NotificationApp>)", "~(JavaScriptFunction)", "Null(ToolbarButtonWidget)", "ToolbarButtonWidget(String)", "HotRestartCacheHandler?()", "BillSplitPage(BuildContext)", "~(PointerPanZoomStartEvent)", "~(RenderSemanticsGestureHandler)", "~(StatefulElement,Object)", "FontFamily(@)", "~(_HeroFlight)", "Widget(BuildContext,Animation<double>,HeroFlightDirection,BuildContext,BuildContext)", "bool(_HeroFlight)", "MediaQuery(BuildContext,Widget?)", "IconTheme(BuildContext)", "List<Widget>(int)", "SingleChildScrollView(BuildContext,BoxConstraints)", "bool(NotificationRecord)", "LayoutBuilder(BuildContext,AppSync,Widget?)", "BoxConstraintsTween(@)", "Matrix4Tween(@)", "TextStyleTween(@)", "BorderRadiusTween(@)", "_VisibilityScope(int)", "~(Constraints)", "Future<@>(_Pending)", "Map<Type,@>(List<@>)", "Map<Type,@>(Map<Type,@>)", "Null(Map<Type,@>)", "MediaQuery(BuildContext)", "+code,decimalDigits,decimalSeparator,flag,hasSpace,name,symbol,symbolOnLeft,thousandsSeparator(String,int,String,String?,bool,String,String,bool,String)?(String)", "~(RouteTransitionRecord?,bool)", "bool(Route<@>?)", "bool(OverlayEntry)", "Map<String,List<String>>()", "ViewClipChain()", "~([0^?])<Object?>", "_RouteEntry(Route<@>)", "bool(SyncStatus)", "MapEntry<String?,List<Object>>(@,@)", "RenderBox?()", "_OverlayChildLayoutBuilder(BuildContext)", "_RenderTheaterMarker()", "Divider(BuildContext,int)", "~(BoxConstraints)", "ClipRect(BuildContext,Widget?)", "Viewport(BuildContext,ViewportOffset)", "~(Size,Offset)", "Widget(BuildContext,+(Size,Matrix4,Size))", "bool(RawTooltipState)", "~(_DragInfo,Offset,Offset)", "Scaffold(BuildContext,BoxConstraints)", "Null(RestorationBucket?)", "~(RestorableProperty<Object?>)", "SynchronousFuture<bool>(bool)", "bool(_ModalRouteAspect)", "RestorationScope(BuildContext,Widget?)", "IgnorePointer(BuildContext,Widget?)", "IOSScrollViewFlingVelocityTracker(PointerEvent)", "MacOSScrollViewFlingVelocityTracker(PointerEvent)", "MenuWidget(BuildContext,int)", "SizedBox(BuildContext,int)", "Widget(BuildContext{builder:Widget(BuildContext,AsyncSnapshot<String>)?,type:String?})", "Widget(BuildContext,ViewportOffset)", "AppPageRoute<@>(RouteSettings)", "Widget?(BuildContext,int)", "int?(Widget,int)", "Null(List<~>)", "MapEntry<String,Map<String,@>>(String,NotificationApp)", "~(NativeUint8List)", "~(Offset)", "~(DragGestureRecognizer)", "_HorizontalThumbDragGestureRecognizer()", "_VerticalThumbDragGestureRecognizer()", "_TrackTapGestureRecognizer()", "~(_TrackTapGestureRecognizer)", "~(PointerHoverEvent)", "Widget(String)", "Rect(Rect)", "bool(Rect)", "~(ShortcutActivator,Intent)", "List<_ActivatorIntentPair>()", "Action<Intent>?()", "_SingleChildViewport(BuildContext,ViewportOffset)", "~(RenderBox)", "Element0?()", "IOSSystemContextMenuItemData(IOSSystemContextMenuItem)", "bool(TableRow)", "Decoration?(TableRow)", "_TableElementRow(TableRow)", "Element0(Widget)", "bool(_TableElementRow)", "bool(List<Element0>)", "Iterable<RenderBox>(_TableElementRow)", "RenderBox(Element0)", "List<Element0>(_TableElementRow)", "bool(RenderTapRegion)", "_SelectionToolbarWrapper(BuildContext)", "MapEntry<String,NotificationApp>(String,@)", "MapEntry<String,List<String>>(String,@)", "DisplayCanvas(CompositionCanvas)", "AppDataSource()", "~(FlutterErrorDetails)", "AppBudgetPositive(BuildContext)", "AppSorting(BuildContext)", "AppStartOfMonth(BuildContext)", "AppStartOfWeek(BuildContext)", "TapAndHorizontalDragGestureRecognizer()", "~(TapAndHorizontalDragGestureRecognizer)", "TapAndPanGestureRecognizer()", "~(TapAndPanGestureRecognizer)", "ForcePressGestureRecognizer()", "~(ForcePressGestureRecognizer)", "~([TapUpDetails?])", "~(UndoTextIntent)", "~(RedoTextIntent)", "_ViewScope(BuildContext,PipelineOwner)", "SimpleFinAccount(Map<String,@>)", "~(Map<Color,String>)", "GestureDetector(List<Color>)", "GestureDetector(Map<Color,String>)", "SharedPreferences(SharedPreferences)", "AppPurchase(BuildContext)", "String(+code,decimalDigits,decimalSeparator,flag,hasSpace,name,symbol,symbolOnLeft,thousandsSeparator(String,int,String,String?,bool,String,String,bool,String))", "NumberFormat(+code,decimalDigits,decimalSeparator,flag,hasSpace,name,symbol,symbolOnLeft,thousandsSeparator(String,int,String,String?,bool,String,String,bool,String)?,String?)", "double(MapEntry<int,double>)", "int(GridItem,GridItem)", "AppPalette(BuildContext)", "SynchronousFuture<CupertinoLocalizations0>()", "SynchronousFuture<MaterialLocalizations>()", "~(String,DateSymbols)", "SynchronousFuture<WidgetsLocalizations>()", "Widget(Uri,String?,double?,double?)", "SizedBox(BuildContext,Object,StackTrace?)", "MarkdownStyleSheet(BuildContext,MarkdownStyleSheetBaseTheme?)", "~(String,MarkdownElementBuilder)", "AppZoom(BuildContext)", "Scrollbar0(BuildContext,ScrollController,Widget?)", "AppDesign(BuildContext)", "Null(ByteData)", "Future<ByteData>()", "~(CellSelectedEvent)", "~(CellFingerOpenEvent)", "~(CellProgramOpenEvent)", "~(IgnorePointerEvent)", "_DirectionDependentDragGestureRecognizer()", "~(_DirectionDependentDragGestureRecognizer)", "AppLocale(BuildContext)", "Future<~>(PullLastButtonEvent)", "~(PullLastButtonToCoverCellEvent)", "~(CloseNestedActionEvent)", "Future<~>(String,ByteData?,~(ByteData?)?)", "bool(~)", "Future<Response>(Client1)", "Null(String,String[Object?])", "~(MultiStreamController<List<int>>)", "String(MapEntry<String,String>)", "MediaType()", "int(IdbIndexMeta,IdbIndexMeta)", "Object(Object?)", "AppTheme(BuildContext)", "TransactionNative()", "String(Map<String,@>)", "AppData(BuildContext)", "List<IdbObjectStoreMeta>(List<RecordSnapshot<String,Object>?>)", "~(RecordSnapshot<String,Object>?)", "Future<int>(Transaction0)", "Null(List<IdbObjectStoreMeta>)", "~(IdbObjectStoreMeta)", "Null(Database1,int,int)", "AppSync(BuildContext)", "bool(IdbObjectStoreMeta)", "~(List<Object?>)", "~(EditingState?,TextEditingDeltaState?)", "Future<Object>(List<@>)", "Object(Object)", "~(PurchasesResultWrapper)", "~(UserChoiceDetailsWrapper)", "PlatformQueryProduct(ProductWrapper)", "Future<List<PurchaseDetails>>(PurchasesResultWrapper)", "Future<bool>(BillingClient)", "StatelessWidget(int)", "~(String,EngineAutofillForm)", "List<ProductDetailsWrapper>(ProductDetailsResponseWrapper)", "List<GooglePlayProductDetails>(ProductDetailsWrapper)", "String(ProductDetails)", "MapEntry<String,double>(String,int)", "~(@,Object?)", "bool(PurchasesResultWrapper)", "String(PurchasesResultWrapper)", "List<PurchaseWrapper>(PurchasesResultWrapper)", "bool(JSObject)", "GooglePlayPurchaseDetails(GooglePlayPurchaseDetails)", "Future<PurchaseDetails>(GooglePlayPurchaseDetails)", "~(Map<String,double>,double)", "GooglePlayPurchaseDetails(String)", "GooglePlayUserChoiceDetailsProduct(UserChoiceDetailsProductWrapper)", "String(SK2Product)", "AppStoreProduct2Details(SK2Product)", "SK2SubscriptionOffer(SK2SubscriptionOfferMessage)", "SK2Product(SK2ProductMessage)", "PurchaseDetails(SK2TransactionMessage)", "DateTime(int)", "DateTime(int,int,int,int,int,int,int,bool)", "bool(_DateFormatField)", "_DateFormatQuotedField(String,DateFormat)", "_DateFormatPatternField(String,DateFormat)", "_DateFormatLiteralField(String,DateFormat)", "~(int,Map<String,String>)", "MapEntry<String,_CompactStyleBase>(String,String)", "String?(NumberSymbols)", "~(KeyEvent)", "String(Node0)", "MapEntry<String,double>(String,double)", "bool(MapEntry<String,double>)", "Iterable<BlockSyntax>()", "LinkReference()", "~(ListItem)", "bool(RegExp)", "int(Element,Element)", "Iterable<@>(List<@>)", "@(int)", "bool(Node0)", "int(MapEntry<String,double>,MapEntry<String,double>)", "List<int>()", "bool(DelimiterTag)", "int(DelimiterTag,DelimiterTag)", "Null(String[String?])", "String(MapEntry<String,double>)", "Picture(PictureRecorder)", "@(String[bool])", "SizedBox(Widget)", "int(Hct,Hct)", "SummaryAppData(AppDataType,SummaryAppData)", "Center(BuildContext,Widget?)", "TransactionLogData<@>(TransactionLogData<@>)", "CupertinoTextSelectionToolbarButton(ContextMenuButtonItem)", "DesktopTextSelectionToolbarButton(ContextMenuButtonItem)", "CupertinoDesktopTextSelectionToolbarButton(ContextMenuButtonItem)", "MaterialRectArcTween(Rect?,Rect?)", "MaterialPageRoute<0^>(RouteSettings,Widget(BuildContext))<Object?>", "double(_Diagonal)", "bool(DraggableScrollableNotification)", "~(DragEndDetails{isClosing:bool?})", "Visibility(BuildContext,AppData,Widget?)", "Column(BuildContext,List<String>,Widget?)", "0^?(0^?(ButtonStyle?))<Object?>", "0^?(WidgetStateProperty<0^>?(ButtonStyle?))<Object?>", "int(NotoFont,NotoFont)", "WidgetStateProperty<TextStyle?>?(ButtonStyle?)", "List<TransactionLogData<@>>?(InterfaceAppData)", "WidgetStateProperty<EdgeInsetsGeometry?>?(ButtonStyle?)", "+account,transactions(String?,List<Transaction>)(Mt940Statement)", "WidgetStateProperty<BorderSide?>?(ButtonStyle?)", "WidgetStateProperty<OutlinedBorder?>?(ButtonStyle?)", "MouseCursor0?(ButtonStyle?)", "Color?(ButtonStyle?)", "VisualDensity?(ButtonStyle?)", "MaterialTapTargetSize0?(ButtonStyle?)", "Duration?(ButtonStyle?)", "bool?(ButtonStyle?)", "AlignmentGeometry?(ButtonStyle?)", "InteractiveInkFeatureFactory0?(ButtonStyle?)", "TextEditingValue(TextEditingValue,TextEditingValue)", "+account,transactions(String?,List<Transaction>)(CamtStatement)", "~(NextFocusIntent)", "~(PreviousFocusIntent)", "~(DirectionalFocusIntent)", "ListSelectorPage<ListSelectorItem>(BuildContext)", "ListBudgetSelectorItem(@)", "Future<JSObject>()", "BudgetLineWidget(BuildContext,BoxConstraints)", "CkOnscreenSurface(OnscreenCanvasProvider)", "Ink(BuildContext,Widget?)", "Offset(Size,double)", "CalendarDatePicker()", "Form()", "_NavigatorShim0(BuildContext)", "_FullWindowDialogWrapper(BuildContext)", "CustomSingleChildLayout(BuildContext)", "~(ActivateIntent)", "~(ButtonActivateIntent)", "Null(VersionChangeEvent0)", "String?(@)", "Widget(BuildContext,Widget,Widget,Animation<double>)", "SynchronousFuture<MaterialLocalizations0>()", "bool(InkHighlight0?)", "Color(_HighlightType0)", "String?(String?)", "GridView(List<ListSelectorItem>,NavigatorState)", "Semantics(BuildContext)", "IconSelectorItem(MapEntry<String,IconData>)", "bool(SemanticsTag)", "List<SemanticsConfiguration>()", "Client?(~)", "Color?(Color?,Color?,Color?[Color?])", "ListTileTheme(BuildContext)", "StatefulWidget?(BuildContext,MagnifierController,ValueNotifier<MagnifierInfo>)", "ShapeBorderTween(@)", "Padding(BuildContext,~(~()))", "_SelectableAnimatedBuilder(BuildContext,Widget?)", "Animation<double>(AnimationController)", "StatefulBuilder(BuildContext)", "CodeCurrencySelectorItem(+code,decimalDigits,decimalSeparator,flag,hasSpace,name,symbol,symbolOnLeft,thousandsSeparator(String,int,String,String?,bool,String,String,bool,String))", "Null(Object?,StackTrace)", "IgnorePointer(BuildContext,Animation<double>,Widget?)", "Widget(BuildContext,Animation<double>,Animation<double>,bool,Widget?)", "Widget(BuildContext,_PredictiveBackPhase,PredictiveBackEvent?,PredictiveBackEvent?)", "~({color!Color,endFraction!double,startFraction!double})", "Widget(Widget,int,Animation<double>)", "Material(BuildContext,Widget?)", "_BottomSheetKeyboardInset(BuildContext,BoxConstraints)", "BaseListSelectorItem(+code,decimalDigits,decimalSeparator,flag,hasSpace,name,symbol,symbolOnLeft,thousandsSeparator(String,int,String,String?,bool,String,String,bool,String))", "~(_AdjustSliderIntent)", "Padding(BuildContext,BoxConstraints)", "~(DismissDirection)", "~(BackendVertices)", "Animation<Size>(bool)", "SystemMouseCursor(Set<WidgetState>)", "~(List<double>,TextDirection,double)", "GlobalKey<State<StatefulWidget>>(Widget)", "Center(int)", "Semantics(Widget)", "InputDecorator(BuildContext,Widget?)", "UnmanagedRestorationScope(FormFieldState<String>)", "TextSelectionToolbarTextButton(MapEntry<int,_TextSelectionToolbarItemData>)", "TextStyle?(TextStyle?,TextStyle?)", "TextStyle?(TextStyle?,Color?)", "ThemeDataTween(@)", "AppBarThemeData()", "ThemeData()", "MapEntry<Object,ThemeExtension0<@>>(Object,ThemeExtension0<@>)", "bool(MapEntry<Object,ThemeExtension0<@>>)", "ScaleTransition(Widget,Animation<double>)", "MonthYearGridBuilder(BuildContext,int)", "MultiProvider(BuildContext)", "YearGrid(BuildContext,int)", "Null(RTCDataChannelState)", "~(LogLevel,@)", "Future<~>(MediaStreamTrack0)", "~(MediaStreamTrack0)", "Column(int)", "Null(RTCIceConnectionState)", "Null(RTCDataChannel)", "Null(RTCTrackEvent)", "bool(+code,decimalDigits,decimalSeparator,flag,hasSpace,name,symbol,symbolOnLeft,thousandsSeparator(String,int,String,String?,bool,String,String,bool,String)?)", "~(Map<String,@>)", "~(Color)", "MouseRegion(BuildContext,_HoverModel,Widget?)", "bool(ServerMessageType)", "RangeCharPredicate(String)", "RangeCharPredicate(String,String,String)", "RangeCharPredicate(int)", "int(RangeCharPredicate,RangeCharPredicate)", "OAEPEncoding()(String,Match)", "OAEPEncoding()", "_HoverModel(BuildContext)", "PKCS1Encoding()(String,Match)", "PKCS1Encoding()", "RSAEngine()", "AESEngine()", "DESedeEngine()", "CBCBlockCipher()(String,Match)", "CBCBlockCipher()", "CCMBlockCipher()(String,Match)", "CCMBlockCipher()", "CFBBlockCipher()(String,Match)", "CFBBlockCipher()", "CTRBlockCipher()(String,Match)", "CTRBlockCipher()", "ECBBlockCipher()(String,Match)", "ECBBlockCipher()", "GCMBlockCipher()(String,Match)", "GCMBlockCipher()", "GCTRBlockCipher()(String,Match)", "GCTRBlockCipher()", "IGEBlockCipher()(String,Match)", "IGEBlockCipher()", "OFBBlockCipher()(String,Match)", "OFBBlockCipher()", "SICBlockCipher()(String,Match)", "SICBlockCipher()", "RC2Engine()", "Blake2bDigest()", "CSHAKEDigest()(String,Match)", "CSHAKEDigest()", "KeccakDigest()(String,Match)", "KeccakDigest()", "MD2Digest()", "MD4Digest()", "MD5Digest()", "RIPEMD128Digest()", "RIPEMD160Digest()", "RIPEMD256Digest()", "RIPEMD320Digest()", "SHA224Digest()", "SHA3Digest()(String,Match)", "SHA3Digest()", "SHA384Digest()", "SHA512Digest()", "SHA512tDigest()(String,Match)", "SHA512tDigest()", "SHAKEDigest()(String,Match)", "SHAKEDigest()", "SM3Digest()", "TigerDigest()", "WhirlpoolDigest()", "ECCurve_brainpoolp160r1()", "ECCurve_brainpoolp160t1()", "ECCurve_brainpoolp192r1()", "ECCurve_brainpoolp192t1()", "ECCurve_brainpoolp224r1()", "ECCurve_brainpoolp224t1()", "ECCurve_brainpoolp256r1()", "ECCurve_brainpoolp256t1()", "ECCurve_brainpoolp320r1()", "ECCurve_brainpoolp320t1()", "ECCurve_brainpoolp384r1()", "ECCurve_brainpoolp384t1()", "ECCurve_brainpoolp512r1()", "ECCurve_brainpoolp512t1()", "ECCurve_gostr3410_2001_cryptopro_a()", "ECCurve_gostr3410_2001_cryptopro_b()", "ECCurve_gostr3410_2001_cryptopro_c()", "ECCurve_gostr3410_2001_cryptopro_xcha()", "ECCurve_gostr3410_2001_cryptopro_xchb()", "ECCurve_prime192v1()", "ECCurve_prime192v2()", "ECCurve_prime192v3()", "ECCurve_prime239v1()", "ECCurve_prime239v2()", "ECCurve_prime239v3()", "ECCurve_prime256v1()", "ECCurve_secp112r1()", "ECCurve_secp112r2()", "ECCurve_secp128r1()", "ECCurve_secp128r2()", "ECCurve_secp160k1()", "ECCurve_secp160r1()", "ECCurve_secp160r2()", "ECCurve_secp192k1()", "ECCurve_secp192r1()", "ECCurve_secp224k1()", "ECCurve_secp224r1()", "ECCurve_secp256k1()", "ECCurve_secp256r1()", "ECCurve_secp384r1()", "ECCurve_secp521r1()", "ECPoint(ECPoint?)", "Argon2BytesGenerator()", "ConcatKDFDerivator()(String,Match)", "ConcatKDFDerivator()", "ECDHKeyDerivator()", "HKDFKeyDerivator()(String,Match)", "HKDFKeyDerivator()", "bool(MapEntry<String,int>)", "PBKDF2KeyDerivator()(String,Match)", "PBKDF2KeyDerivator()", "PKCS12ParametersGenerator()(String,Match)", "PKCS12ParametersGenerator()", "PKCS5S1ParameterGenerator()(String,Match)", "PKCS5S1ParameterGenerator()", "Scrypt()", "ECKeyGenerator()", "RSAKeyGenerator()", "CBCBlockCipherMac()(String,Match)", "CBCBlockCipherMac()", "CMac()(String,Match)", "CMac()", "HMac()(String,Match)", "HMac()", "Poly1305()(String,Match)", "Poly1305()", "PaddedBlockCipherImpl()(String,Match)", "PaddedBlockCipherImpl()", "ISO7816d4Padding()", "PKCS7Padding()", "AutoSeedBlockCtrRandom()(String,Match)", "AutoSeedBlockCtrRandom()", "BigInt()", "BlockCtrRandom()(String,Match)", "BlockCtrRandom()", "FortunaRandom()", "ECDSASigner()(String,Match)", "ECDSASigner()", "PSSSigner()(String,Match)", "PSSSigner()", "RSASigner()(String,Match)", "RSASigner()", "Map<String,@()>()", "Set<DynamicFactoryConfig>()", "ChaCha20Engine()(String,Match)", "ChaCha20Engine()", "ChaCha20Poly1305()", "ChaCha7539Engine()(String,Match)", "ChaCha7539Engine()", "CTRStreamCipher()(String,Match)", "CTRStreamCipher()", "EAX()(String,Match)", "EAX()", "RC4Engine()", "Salsa20Engine()", "SICStreamCipher()(String,Match)", "SICStreamCipher()", "PrettyQrModule(int)", "PrettyQrModule(PrettyQrModule)", "~(Image0)", "int(PaymentAppData,PaymentAppData)", "DatabaseOpenHelper()", "Future<@>(String)", "Future<@>(Map<@,@>)", "Future<@>(int?,int?)", "Future<Object?>(Transaction0)", "Future<SembastDatabase>()", "Future<Object?>(SembastTransaction)", "double(double,TransactionLogData<@>)", "int(SembastRecord,SembastRecord)", "int(ImmutableSembastRecord,ImmutableSembastRecord)", "Object?(SembastRecord)", "bool(ImmutableSembastRecord)", "Future<~>(SembastTransaction)", "List<TransactionLogData<@>>(List<TransactionLogData<@>>?)", "String(Timestamp)", "Timestamp(String)", "String(Blob)", "Blob(String)", "double(double,BudgetAppData)", "~(ImageSource)", "Timer(~())", "String?()", "int(_Line)", "Future<List<int>>(@)", "Object(_Line)", "Object(_Highlight)", "int(_Highlight,_Highlight)", "List<_Line>(MapEntry<Object,List<_Highlight>>)", "SourceSpanWithContext()", "0&(String{length:int?,match:Match?,position:int?})", "bool(bool?)", "Future<PictureInfo>()", "PictureInfo(~)", "Paragraph(int)", "OneFrameImageStreamCompleter()", "Future<ImageInfo>(ImmutableBuffer)", "Future<PictureInfo>(ByteData)", "_PictureData(PictureInfo)", "double(Point,Point,Point,Point,double)", "AttributedNode?(String)", "List<Path>(String)", "~(Node1?)", "Path(PathBuilder)", "List<Gradient0>()", "List<Node1>()", "AttributedNode()", "bool(MapEntry<String,String>)", "~(Node1)", "Null(WebSocket0)", "~(WebSocketEvent)", "List<@>(MapEntry<String,List<@>>)", "String?(Options)", "~(EngineImage)", "List<int>(int)", "int?(Options)", "String?(XmlNode)", "~(BackendImage)", "List<Widget>()", "~(CompositionCanvas,int)", "double(AccountAppData,int)", "XmlAttribute(XmlEventAttribute)", "Parser<XmlEvent>()", "Parser<XmlTextEvent>()", "Parser<XmlStartElementEvent>()", "Parser<List<XmlEventAttribute>>()", "Parser<XmlEventAttribute>()", "double(num,InvoiceAppData)", "Parser<XmlEndElementEvent>()", "Parser<XmlCommentEvent>()", "Parser<XmlCDATAEvent>()", "Parser<XmlDeclarationEvent>()", "Parser<XmlProcessingEvent>()", "Parser<XmlDoctypeEvent>()", "~(JSObject,List<PointerData>)", "String(AppAccountType)", "String(BudgetAppData,double)", "XmlRawTextEvent(String)", "XmlStartElementEvent(String,String,List<XmlEventAttribute>,String,String)", "XmlEventAttribute(String,String,+(String,XmlAttributeType))", "+(String,XmlAttributeType)(String,String,String,+(String,XmlAttributeType))", "double(BudgetAppData,int)", "+(String,XmlAttributeType)(String)", "XmlEndElementEvent(String,String,String,String)", "XmlCommentEvent(String,String,String)", "XmlCDATAEvent(String,String,String)", "XmlDeclarationEvent(String,List<XmlEventAttribute>,String,String)", "XmlProcessingEvent(String,String,String,String)", "XmlDoctypeEvent(String,String,String,DtdExternalId?,String,String?,String,String)", "DtdExternalId(String,String,+(String,XmlAttributeType))", "DtdExternalId(String,String,+(String,XmlAttributeType),String,+(String,XmlAttributeType))", "String(String,String,String)", "Parser<XmlEvent>(XmlEntityMapping)", "~(XmlEvent)", "Future<0^>(Duration[0^/()?])<Object?>", "~(Object?[Object?])", "int(Comparable<@>,Comparable<@>)", "String(String{encoding:Encoding})", "List<String>(String,List<String>)", "String(double,+code,decimalDigits,decimalSeparator,flag,hasSpace,name,symbol,symbolOnLeft,thousandsSeparator(String,int,String,String?,bool,String,String,bool,String)?)", "Size?(Size?,Size?,double)", "double?(num?,num?,double)", "Color?(Color?,Color?,double)", "bool(Uri)", "EnableBankingAspsp(Map<String,@>)", "EnableBankingAccount(Map<String,@>)", "EnableBankingBalance(Map<String,@>)", "EnableBankingTransaction(Map<String,@>)", "InvestecAccount(Map<String,@>)", "InvestecTransaction(Map<String,@>)", "DateTime(DateTime)", "MonobankTransaction(Map<String,@>)", "MonzoAccount(Map<String,@>)", "MonzoTransaction(Map<String,@>)", "NotificationRecord(Map<@,@>)", "PrivatBankTransaction(Map<String,@>)", "SimpleFinTransaction(Map<String,@>)", "WiseProfile(Map<String,@>)", "WiseBalance(Map<String,@>)", "WiseTransaction(Map<String,@>)", "~(String,String?,String)", "@([Widget?])", "~(BackendAnimatedImage)", "~(BrowserImageDecoder)", "Future<Object?>(Uint8List)", "int(int,Object?)", "String(FinTsFeedback)", "IncomingMessage4(String)", "FinTsFeedback(XmlElement)", "FirebaseApp(FirebaseAppPlatform)", "FirebaseAppPlatform(App)", "0&(Object,StackTrace)", "App(JavaScriptObject)", "~(FlutterErrorDetails{forceReport:bool})", "DiagnosticsNode(String)", "StackFrame?(String)", "double(double,double,double)", "ChartData(ChartData)", "_PointerDeviceState()", "_ButtonSanitizer()", "OutlinedBorder?(OutlinedBorder?,OutlinedBorder?,double)", "EdgeInsetsGeometry?(EdgeInsetsGeometry?,EdgeInsetsGeometry?,double)", "TextStyle?(TextStyle?,TextStyle?,double)", "int(_TaskEntry<@>,_TaskEntry<@>)", "bool({priority!int,scheduler!SchedulerBinding})", "List<LicenseEntry>(String)", "Widget(Widget,Animation<double>)", "Widget(Widget?,List<Widget>)", "Offset(Draggable<Object>,BuildContext,Offset)", "~(FocusNode{alignment:double?,alignmentPolicy:ScrollPositionAlignmentPolicy?,curve:Curve?,duration:Duration?})", "int(Element0,Element0)", "IconThemeData(IconThemeData?,IconThemeData?,double)", "Widget?(BuildContext,MagnifierController,ValueNotifier<MagnifierInfo>)", "List<Route<@>>(NavigatorState,String)", "KeyEventResult(KeyEvent)", "bool(KeyEvent)", "int(Widget,int)", "Container(BuildContext,List<Map<String,@>?>,List<@>)", "+code,decimalDigits,decimalSeparator,flag,hasSpace,name,symbol,symbolOnLeft,thousandsSeparator(String,int,String,String?,bool,String,String,bool,String)(List<@>)", "~({allowPlatformDefault:bool})", "ByteData(_SvgCompileRequest)", "BillingClient(~(PurchasesResultWrapper),~(UserChoiceDetailsWrapper)?)", "GooglePlayUserChoiceDetails(UserChoiceDetailsWrapper)", "~(DragTargetDetails<Map<String,@>>)", "Line(String{tabRemaining:int?})", "bool(DragTargetDetails<Map<String,@>>)", "~(RenderBox,Offset)", "ECCurve_brainpoolp160r1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_brainpoolp160t1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_brainpoolp192r1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_brainpoolp192t1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_brainpoolp224r1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_brainpoolp224t1(String,ECCurve0,ECPoint0,BigInt,BigInt?,List<int>?)", "ECCurve_brainpoolp256r1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_brainpoolp256t1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_brainpoolp320r1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_brainpoolp320t1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_brainpoolp384r1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_brainpoolp384t1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_brainpoolp512r1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_brainpoolp512t1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_gostr3410_2001_cryptopro_a(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_gostr3410_2001_cryptopro_b(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_gostr3410_2001_cryptopro_c(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_gostr3410_2001_cryptopro_xcha(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_gostr3410_2001_cryptopro_xchb(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_prime192v1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_prime192v2(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_prime192v3(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_prime239v1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_prime239v2(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_prime239v3(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_prime256v1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_secp112r1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_secp112r2(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_secp128r1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_secp128r2(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_secp160k1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_secp160r1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_secp160r2(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_secp192k1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_secp192r1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_secp224k1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_secp224r1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_secp256k1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_secp256r1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_secp384r1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_secp521r1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECPointBase?(ECPointBase,BigInt?,PreCompInfo?)", "~(BuildContext,ChangeNotifier?)", "~()(InheritedContext<Listenable?>,Listenable?)", "double(double,InterfaceAppData)", "String?(BudgetAppData)", "GridItem(int)", "JSObject(int)", "Future<1^>(1^/(0^),0^{debugLabel:String?,timeout:Duration?})<Object?,Object?>", "Map<String,Object?>(FinTsFeedback)", "Map<String,Object?>(Account)", "~(String?{wrapWidth:int?})", "bool(ChartValue)", "double(double,Offset)", "Future<1^>(1^/(0^),0^{debugLabel:String?})<Object?,Object?>", "int(TransactionLogData<@>,TransactionLogData<@>)", "ProductDetailsWrapper(PlatformProductDetails)", "UnfetchedProductWrapper(PlatformUnfetchedProduct)", "OneTimePurchaseOfferDetailsWrapper?(PlatformOneTimePurchaseOfferDetails?)", "PricingPhaseWrapper(PlatformPricingPhase)", "PurchaseWrapper(PlatformPurchase)", "SubscriptionOfferDetailsWrapper(PlatformSubscriptionOfferDetails)", "UserChoiceDetailsProductWrapper(PlatformUserChoiceProduct)", "~(@,List<double>)", "~(UpdateSelectionIntent)"],
+    types: ["~()", "double(double)", "~(Duration)", "Future<~>()", "~(@)", "Color(Set<WidgetState>)", "~(JSObject)", "String(Object)", "bool(String)", "double(DynamicScheme)", "TonalPalette(DynamicScheme)", "~(bool)", "~(AnimationStatus)", "~(int)", "~(RenderObject)", "bool(@)", "PluralCase()", "Null()", "~(Object,StackTrace)", "~(Object?)", "Null(~)", "bool(BoxHitTestResult,Offset)", "Null(JSObject)", "~(PaintingContext,Offset)", "Color?(Set<WidgetState>)", "Future<~>(@)", "Null(Object,StackTrace)", "DynamicColor(DynamicScheme)", "String(String)", "Null(@)", "Widget(BuildContext)", "~(XmlElement)", "~(DragUpdateDetails)", "~(Element0)", "@(@)", "~(String)", "bool(Object?)", "bool(int)", "~(TapDownDetails)", "~(PointerEvent)", "String(Match)", "~(DragEndDetails)", "int(int)", "String()", "bool(FocusNode)", "ToneDeltaPair(DynamicScheme)", "~(DragStartDetails)", "bool(Element0)", "~(PointerExitEvent)", "Color(Color)", "List<DiagnosticsNode>()", "~(String,@)", "Widget(BuildContext,int)", "~(ByteData?)", "~(PointerEnterEvent)", "bool()", "int()", "String(@)", "double(double,double)", "Column(BuildContext,BoxConstraints)", "~(@,@)", "Null(Object)", "Tween<double>(@)", "~(SvgParser,bool)", "~(RestorableProperty<Object?>,~())", "Widget(@,BuildContext)", "Widget(BuildContext,BoxConstraints)", "~(TapUpDetails)", "bool(SemanticsNode)", "Future<~>(bool)", "LayoutBuilder(BuildContext,AppData,Widget?)", "~(double)", "MapEntry<String,DateTime>(String,@)", "~(InterfaceAppData,String)", "bool(ScrollNotification)", "~(SemanticsConfiguration)", "double(RenderBox)", "bool(FlutterHtmlKeyboardEvent)", "Future<@>()", "String(int)", "MapEntry<String,String>(String,DateTime)", "MapEntry<String,String>(String,@)", "Size(RenderBox,BoxConstraints)", "double(double,@)", "Future<bool>()", "bool(InvoiceAppData)", "~(Object)", "Column(BuildContext,AppData,Widget?)", "Future<Null>()", "MouseCursor0(Set<WidgetState>)", "Widget(BuildContext,Widget?)", "~(PointerDownEvent)", "int(FocusNode,FocusNode)", "~(~())", "bool(ListSelectorItem)", "bool(String?)", "bool(FinTsFeedback)", "~(DateTime)", "@(ListSelectorItem?)", "ListAccountSelectorItem(@)", "ColorTween(@)", "~(Selectable0)", "double()", "TextStyle(Set<WidgetState>)", "double(RenderBox,double)", "Parser<String>()", "int(int,int)", "@()", "bool(NotoFont)", "AffineMatrix(List<double>,AffineMatrix)", "int(Object?)", "bool(InheritedElement)", "~(TapGestureRecognizer)", "Offset(Offset,Offset)", "OutlinedBorder(Set<WidgetState>)", "Parser<@>()", "bool(XmlNode)", "bool(XmlElement)", "TapGestureRecognizer()", "String(Line)", "Future<Map<String,@>>(Map<String,String>)", "int(@,@)", "JSObject(Object?)", "String(NumberSymbols)", "Future<~>(EnableBankingClient)", "Widget(BuildContext,Animation<double>,Animation<double>)", "Path(SvgParser)", "double(Set<WidgetState>)", "bool(_RouteEntry)", "bool(Object)", "Parser<+(String,XmlAttributeType)>()", "TextBoundary()", "~([Intent?])", "Future<Map<String,Object>>(Map<String,String>)", "BackgroundWrapper(BuildContext,int)", "Color?(Color?)", "double(@)", "bool(BlockSyntax)", "WidgetStateProperty<Color?>?(ButtonStyle0?)", "int(Object?,Object?)", "Expanded()", "Offset(Offset)", "Future<List<Object?>>(Object?)", "Null(bool)", "Future<Object?>()", "Rect()", "~(ForcePressDetails)", "~(TapDragDownDetails)", "String(Object?)", "Future<~>(MonzoClient)", "BorderSide(Set<WidgetState>)", "WidgetStateProperty<Color?>?(ButtonStyle?)", "~(String,String)", "Widget(BuildContext,EditableTextState)", "~(String?)", "~(NavigatorObserver)", "~(ImageInfo,bool)", "~(Object,StackTrace?)", "JSObject()", "WidgetStateProperty<Color?>?(DatePickerThemeData?)", "Widget()", "String(MaterialLocalizations0)", "IconData(BuildContext)", "int(RenderObject,RenderObject)", "~({curve:Curve,descendant:RenderObject?,duration:Duration,rect:Rect?})", "Widget(BuildContext)?(ActionIconThemeData?)", "~(int?)", "@(String)", "Widget(BuildContext,Animation<double>)", "bool(+(int,@))", "~(~)", "KeyEventResult(FocusNode,KeyEvent)", "Future<@>(MethodCall0)", "~(Object?,Object?)", "List<_RouteEntry>()", "DateTime()", "Future<~>(MethodCall0)", "bool(FocusableActionDetector)", "int(SemanticsNode,SemanticsNode)", "~(SemanticsActionEvent)", "~(List<FrameTiming>)", "InlineSpan(InlineSpan)", "~(SliverConstraints)", "VerticalDragGestureRecognizer()", "~(VerticalDragGestureRecognizer)", "EdgeInsetsGeometryTween(@)", "TextBox(TextBox)", "bool(InlineSpan)", "FadeTransition(BuildContext,Animation<double>)", "bool(HitTestEntry<HitTestTarget>)", "Actions(BuildContext)", "bool(ScrollMetricsNotification)", "~(DragDownDetails)", "~(FocusHighlightMode)", "Rect()?(RenderBox)", "~(TapDragUpDetails)", "Map<Color,String>(int)", "BorderSide?(Set<WidgetState>)", "Future<BillingResultWrapper>(BillingClient)", "~(bool,Object?)", "WidgetStateProperty<Size?>?(ButtonStyle0?)", "Color?()", "Future<String>()", "Null(String)", "0&(~)", "String(String,String)", "Future<InterceptorState<@>>()", "~(String,~())", "bool(Object?,Object?)", "JSObject?(int)", "bool(KeyData)", "~(ListSelectorItem?)", "WidgetStateProperty<Size?>?(ButtonStyle?)", "Null(+buildButton,buttonName,title(Widget(BuildContext,BoxConstraints),String,String))", "Directionality(BuildContext)", "~(PointerSignalEvent)", "RowWidget(BuildContext,BoxConstraints)", "Failure(Failure,Failure)", "Matrix4(double)", "FadeTransition(BuildContext,Animation<double>,Widget?)", "bool(_Highlight)", "bool(XmlHasName)", "int(String)", "Parser<DtdExternalId>()", "List<String>()", "String(String?)", "Widget(BuildContext,Animation<double>,Animation<double>,Widget)", "Object?(Object?)", "Set<0^>()<Object?>", "~(Object[StackTrace?])", "Flex(BuildContext,BoxConstraints)", "List<Node0>()", "bool(TransactionLogData<@>)", "double(double,TextPainter)", "double(double,ChartValue)", "int(ChartValue,ChartValue)", "Null(ListSelectorItem?)", "bool(AccountAppData)", "double(int)", "InterfaceAppData(InterfaceAppData)", "bool(BudgetAppData)", "~(bool?)", "AlertDialog(BuildContext)", "Null(DateTime,DateTime)", "~(GestureMode)", "ListTile(BuildContext,int)", "BaseLineWidget(BuildContext,BoxConstraints)", "bool(SemanticsObject)", "Widget(int)", "~(Future<~>(bool))", "Widget(BuildContext,AsyncSnapshot<String>)", "bool(double?)", "double?(double?)", "double(double?)", "SizedBox(int)", "NavigationRailDestination(MapEntry<int,Tab>)", "List<Widget>(Widget)", "ToolbarButtonWidget(BuildContext)", "Null(PackageInfo)", "double(num,@)", "~(+buildButton,buttonName,title(Widget(BuildContext,BoxConstraints),String,String))", "double(String)", "~(Uint8List)", "SizedBox(BuildContext,BoxConstraints)", "bool(BillAppData)", "Future<~>({link:String?})", "Future<bool>(Uri)", "Uint8List()", "SingleScrollWrapper(BuildContext,AppData,Widget?)", "@(~)", "ListSelectorItem(+id,name(String,String))", "String(double,double,String)", "Padding(BuildContext,AppData,Widget?)", "Future<ServiceExtensionResponse>(String,Map<String,String>)", "Future<int>()", "~([Future<@>?])", "~(TapMoveDetails)", "JSObject([JSObject?])", "String(String,Color)", "Null(Object?)", "Future<~>(~)", "Center(Widget)", "Element0(int)", "Null(RTCDataChannelMessage)", "Object(@)", "~([Future<~>?])", "MapEntry<String,Object?>(@,@)", "Color?(DatePickerThemeData?)", "0^?(WidgetStateProperty<0^>?(DatePickerThemeData?),Set<WidgetState>)<Object?>", "0^?(0^?(DatePickerThemeData?))<Object?>", "Widget?(BuildContext,Animation<double>,Animation<double>,bool,Widget?)", "Widget(BuildContext,Set<WidgetState>,Widget?)?(ButtonStyle?)", "WidgetStateProperty<double?>?(ButtonStyle?)", "~(Size)", "MonobankAccount(Map<String,@>)", "Semantics(BuildContext,Widget?)", "double?(RenderBox,BoxConstraints,TextBaseline)", "int(ListSelectorItem,ListSelectorItem)", "bool(CompositionEntity)", "bool(Delimiter)", "bool(InlineSyntax)", "~(String,double)", "List<GooglePlayPurchaseDetails>(PurchaseWrapper)", "Future<PurchasesResultWrapper>(BillingClient)", "ProductWrapper(String)", "0^(0^,0^)<num>", "+(String,XmlAttributeType)(String,String,String)", "bool(AdaptiveWindowType,bool)", "TextStyle({background:Paint0?,backgroundColor:Color?,color:Color?,decoration:TextDecoration?,decorationColor:Color?,decorationStyle:TextDecorationStyle?,decorationThickness:double?,fontFeatures:List<FontFeature>?,fontSize:double?,fontStyle:FontStyle?,fontWeight:FontWeight?,foreground:Paint0?,height:double?,letterSpacing:double?,locale:Locale?,shadows:List<Shadow>?,textBaseline:TextBaseline?,textStyle:TextStyle?,wordSpacing:double?})", "List<String?>()", "Future<ProductDetailsResponseWrapper>(BillingClient)", "XmlNode(XmlNode)", "bool(RecordSnapshot<Object?,Object?>)", "XmlAttribute(XmlAttribute)", "Object?(String)", "Future<Null>(Transaction0)", "Future<Object>()", "ObjectStoreNative()", "StatefulWidget(int)", "~()()", "String?(Node0)", "Stack(BuildContext,BoxConstraints)", "int(+code,decimalDigits,decimalSeparator,flag,hasSpace,name,symbol,symbolOnLeft,thousandsSeparator(String,int,String,String?,bool,String,String,bool,String),+code,decimalDigits,decimalSeparator,flag,hasSpace,name,symbol,symbolOnLeft,thousandsSeparator(String,int,String,String?,bool,String,String,bool,String))", "~(TapDragEndDetails)", "~(TapDragUpdateDetails)", "~(TapDragStartDetails)", "~(LongPressEndDetails)", "~(LongPressMoveUpdateDetails)", "~(LongPressStartDetails)", "bool(Selectable0)", "bool(Selectable0,double)", "bool(ScrollUpdateNotification)", "~(String,List<String>)", "ResponseType(Options)", "int(String,String)", "VelocityTracker(PointerEvent)", "~(_DragInfo)", "bool(int?)", "RenderBox(int)", "Object?(@)", "Path?(SvgParser)", "double(RenderBox,BoxConstraints)", "WidgetStateProperty<OutlinedBorder?>?(DatePickerThemeData?)", "Future<int>(SembastTransaction)", "RegExp()", "DecorationTween(@)", "AlignmentGeometryTween(@)", "Tween<@>?(Tween<@>?,@,Tween<@>(@))", "Positioned(BuildContext,Widget?)", "bool(Finder?,ImmutableSembastRecord)", "~(PanGestureRecognizer)", "PanGestureRecognizer()", "~(HorizontalDragGestureRecognizer)", "HorizontalDragGestureRecognizer()", "~(LongPressGestureRecognizer)", "LongPressGestureRecognizer()", "bool(FormFieldState<@>)", "int(_ReadingOrderSortData,_ReadingOrderSortData)", "~(Timer)", "Map<String,int>()", "TextPosition(TextPosition,bool,TextBoundary)", "~([Duration?])", "~(ScrollNotification)", "bool(DisplayFeature)", "bool(NavigationNotification)", "JSObject(int{params:Object?})", "Map<Object?,Object?>()", "~(RestorationBucket)", "Future<ByteData?>(ByteData?)", "List<SemanticsNode>(_SemanticsSortGroup)", "int(SemanticsNode)", "bool(Object,Set<SemanticsNode>)", "~(List<JSObject>,JSObject)", "bool(Object,SemanticsNode)", "ImmutableSembastRecord(TxnRecord)", "~(SemanticsNode)", "Future<~>(double)", "Widget(Widget?)", "~(Type,Function)", "Size(RenderBox)", "~(Offset,RenderBox)", "int(double)", "double({from!double,to!double})", "bool(BoxHitTestResult)", "+boundaryEnd,boundaryStart(TextPosition,TextPosition)(TextPosition)", "~(_SelectableFragment)", "SHA1Digest()", "ChildSemanticsConfigurationsResult(List<SemanticsConfiguration>)", "_SemanticsFragment(SemanticsConfiguration)", "String?(String)", "bool(RenderObject)", "bool(AppSortingType)", "BoxConstraints(RenderBox)", "double?(+(BoxConstraints,TextBaseline))", "Size()", "~(SemanticsUpdate0)", "~(int?,FocusNode)", "~(AppLifecycleState)", "~(RequestOptions,RequestInterceptorHandler)", "ImageStreamCompleter()", "Future<ImageStreamCompleter>()", "Offset(TooltipPositionContext)", "bool(Set<WidgetState>)", "bool(String,List<ServerMessage>)", "String(+code,decimalDigits,decimalSeparator,flag,hasSpace,name,symbol,symbolOnLeft,thousandsSeparator(String,int,String,String?,bool,String,String,bool,String)?)", "~(ViewFocusEvent)", "ModalBarrier(BuildContext,Widget?)", "PageTransitionsBuilder?(TargetPlatform)", "Container(BuildContext,int)", "0&(@,@)", "int(Selectable0,Selectable0)", "bool(String,List<@>)", "~(Object?,String,String)", "bool(SerializationType)", "bool(LayoutChangedNotification)", "~(Intent?)", "_Channel()", "bool(Route<@>,@)", "Null(RTCIceCandidate)", "Widget(BuildContext,Set<WidgetState>,Widget?)?(ButtonStyle0?)", "MouseCursor0?(Set<WidgetState>)", "WidgetStateProperty<double?>?(ButtonStyle0?)", "PolynomialFit?()", "Align(BuildContext,double,Widget?)", "Drag?(Offset)", "double(Size)", "int(String?)", "~(TextSelection,SelectionChangedCause?)", "~(DiagnosticsNode)", "Future<~>(String)", "_ZoomExitTransition(BuildContext,Animation<double>,Widget?)", "~(Object,StackTrace?,ErrorContext)", "Widget(BuildContext,Widget)", "Future<~>(FirebaseWebService)", "bool(MapEntry<Object?,Object?>)", "~(String,Object?)", "_ZoomEnterTransition(BuildContext,Animation<double>,Widget?)", "~(Uint8List,int,int)", "Duration(DateTime)", "Transform(BuildContext,Widget?)", "KeyData()", "bool?(bool?,bool?,double)", "~(RenderBox?)", "Future<Null>(@)", "List<JSObject>()", "~(CellStyle)", "~(String,Sheet)", "Future<@>(@)", "~(int,Map<int,Data>)", "Future<JSObject>([JSObject?])", "Rect(Matrix4,Rect)", "Widget(BuildContext,Offset,Offset,Widget)", "SHA256Digest()", "~(List<int>)", "bool(String,String)", "~(ImageStreamListener)", "Future<Null>(RequestOptions,RequestInterceptorHandler)", "Object?(Response0<@>,ResponseInterceptorHandler)", "Object?(DioException,ErrorInterceptorHandler)", "Object?(RequestOptions,RequestInterceptorHandler)", "~(Response0<@>,ResponseInterceptorHandler)", "~(DioException,ErrorInterceptorHandler)", "bool(Interceptor0?)", "MapEntry<String,List<String>>(String,List<String>)", "Null(@,@)", "String(String,Object?)", "_DefaultIfEmptyStreamSink(EventSink<Uint8List>)", "~(Object?,String)", "InterceptorState<RequestOptions>()", "@(Object)(Object?(DioException,ErrorInterceptorHandler))", "@(@)(Object?(Response0<@>,ResponseInterceptorHandler))", "~(@,StackTrace)", "bool(Event<@>)", "~(Zone,ZoneDelegate,Zone,Object,StackTrace)", "MapEntry<String,ArchiveFile>(String,XmlDocument)", "@(@)(Object?(RequestOptions,RequestInterceptorHandler))", "~(String,XmlNode)", "~(XmlNode)", "MediaStreamWeb(@)", "CustomDateRangePicker(BuildContext)", "~(int,Data)", "~([Object?])", "~(_FontStyle)", "~(_BorderSet)", "MapEntry<int,CustomNumFormat>?(MapEntry<int,NumFormat>)", "int(MapEntry<int,CustomNumFormat>,MapEntry<int,CustomNumFormat>)", "~(int,JSObject)", "~(SharedString,_IndexingHolder)", "~(List<String>)", "_IndexingHolder()", "int(XmlElement)", "bool(BorderStyle)", "~(ArchiveFile)", "MapEntry<String,int>(int,String)", "MapEntry<String,ExcelColor>(int,ExcelColor)", "Future<List<PlatformFile>>(JSObject,FilePickerWebOptions)", "Future<PlatformFile?>(int)", "ByteBuffer(Object?)", "RenderCanvas()", "Future<int?>()", "_Future<@>?()", "_ConverterStreamEventSink<@,@>(EventSink<@>)", "~(int,@)", "String?(int)", "List<String>(Iterable<int>)", "MapEntry<int,String>(int,List<String>)", "Null(@,StackTrace)", "String(Iterable<int>)", "Future<String>(int)", "String({masked!bool})", "FirebaseAnalytics()", "Null(~())", "~(String,Object)", "Null(JSArray<Object?>,JSObject)", "SynchronousFuture<CupertinoLocalizations>()", "~(int,bool(FlutterHtmlKeyboardEvent))", "FirebaseWebService()", "String(String,String?)", "Null(JavaScriptFunction,JavaScriptFunction)", "App()", "TickerFuture({from:double?})", "~(_AnimationDirection)", "bool(DiagnosticsNode?)", "bool(StackFrame)", "ErrorDescription(String)", "String(DiagnosticsNode)", "MapEntry<int,String>(MapEntry<String,String>)", "~(Symbol0,@)", "@(@,String)", "0&()", "OffscreenCanvasViewRasterizer()", "bool(DiagnosticsNode)", "String(GestureArenaMember)", "_GestureArena()", "~(PointerDataPacket)", "double?(int)", "MultiSurfaceViewRasterizer()", "Map<String,String>(Map<String,String>,String)", "bool(PointerData)", "_PointerEventDescription?(PointerData)", "String(double)", "Future<Uint8List>(JSObject)", "Drag?()", "~(_TapTracker)", "Map<~(PointerEvent),Matrix4?>()", "~(~(PointerEvent),Matrix4?)", "_CombiningGestureArenaMember()", "CkOffscreenSurface(OffscreenCanvasProvider)", "CupertinoTextSelectionToolbarButton0(ContextMenuButtonItem)", "DesktopTextSelectionToolbarButton0(ContextMenuButtonItem)", "CupertinoDesktopTextSelectionToolbarButton0(ContextMenuButtonItem)", "0^?(0^?(ButtonStyle0?))<Object?>", "0^?(WidgetStateProperty<0^>?(ButtonStyle0?))<Object?>", "0&(String,int?)", "bool(Pattern[int])", "WidgetStateProperty<TextStyle?>?(ButtonStyle0?)", "~(String,String?)", "WidgetStateProperty<EdgeInsetsGeometry?>?(ButtonStyle0?)", "~(int,int,int)", "WidgetStateProperty<BorderSide?>?(ButtonStyle0?)", "WidgetStateProperty<OutlinedBorder?>?(ButtonStyle0?)", "Characters(int)", "MouseCursor0?(ButtonStyle0?)", "JSObject?()", "Color?(ButtonStyle0?)", "VisualDensity0?(ButtonStyle0?)", "MaterialTapTargetSize?(ButtonStyle0?)", "Duration?(ButtonStyle0?)", "bool?(ButtonStyle0?)", "AlignmentGeometry?(ButtonStyle0?)", "InteractiveInkFeatureFactory?(ButtonStyle0?)", "~(String,EventSink<Uri>)", "bool(int,int)", "List<PictureLayer>()", "_NavigatorShim(BuildContext)", "int(AbstractAppData,AbstractAppData)", "int(MapEntry<String,int>,MapEntry<String,int>)", "_FullWindowDialogWrapper0(BuildContext)", "EngineImageFilter(ImageFilter)", "~({allowPlatformDefault!bool})", "~(LayerCanvas)", "ListSelectorItem(int)", "Future<~>([JSObject?])", "bool(InkHighlight?)", "Color(_HighlightType)", "Future<~>(+code,decimalDigits,decimalSeparator,flag,hasSpace,name,symbol,symbolOnLeft,thousandsSeparator(String,int,String,String?,bool,String,String,bool,String)?)", "JavaScriptFunction()", "Future<~>(String,String?,String)", "ShapeBorderTween0(@)", "~(Widget)", "FontAsset(@)", "Column()", "~(RecoveryType)", "String(RegExpMatch)", "~(Size?)", "@(AppDataType,String)", "~([@])", "ThemeDataTween0(@)", "AppBarThemeData0()", "ThemeData0()", "MapEntry<Object,ThemeExtension<@>>(Object,ThemeExtension<@>)", "bool(MapEntry<Object,ThemeExtension<@>>)", "TableWidget(BuildContext,BoxConstraints)", "BuildContext?(int?)", "double(double,BillAppData)", "Null(ImageStreamCompleter)", "bool(BuildContext?)", "~(ImageChunkEvent)", "double(BuildContext?)", "Future<Codec>(ImmutableBuffer{allowUpscaling:bool,cacheHeight:int?,cacheWidth:int?})", "Future<Codec>(ImmutableBuffer{getTargetSize:TargetImageSize(int,int)?})", "EdgeInsetsGeometry(EdgeInsetsGeometry,ShapeBorder)", "ShapeBorder(ShapeBorder)", "bool(ShapeBorder)", "String(ShapeBorder)", "double(double,FlutterView)", "bool(double)", "Color(double)", "_LiveImage()", "~(ImageInfo?,bool)", "Future<~>(Object,StackTrace?)", "bool(Route<@>)", "Null(AssetManifest)", "String(LogEntry)", "~(ImageInfo)", "~(Object,StackTrace?)?(ImageStreamListener)", "~(ImageChunkEvent)?(ImageStreamListener)", "~(Codec)", "~(int,int)", "Paint0(BoxShadow)", "Rect(BoxShadow)", "Path0(BoxShadow)", "bool(int,bool)", "GlyphInfo?()", "LineMetrics(LineMetrics)", "~(CurrencyAppData)", "DiagnosticsNode(InlineSpan)", "bool(WiseProfile)", "HitTestResult(Offset,int)", "WiseBankAccount(WiseBalance)", "double?()", "Future<~>(List<PurchaseDetails>)", "Size(BoxConstraints)", "Future<~>(String?)", "~(TextSelection)", "bool(InlineSpanSemanticsInformation)", "Rect(Rect?,TextBox)", "bool(AppDesignType)", "~(List<PurchaseDetails>)", "bool(SimpleFinAccount)", "MouseCursor0(MouseTrackerAnnotation)", "~(MouseTrackerAnnotation,Matrix4)", "bool(MouseTrackerAnnotation)", "SimpleFinBankAccount(SimpleFinAccount)", "bool(PrivatBankAccount)", "int(_RenderObjectSemantics,_RenderObjectSemantics)", "PrivatBankAccount(String)", "RegisteredFont?(ByteBuffer,String,String)", "~(List<_SemanticsFragment>{isMergeUp:bool})", "SemanticsConfiguration?(_SemanticsFragment)", "MonzoBankAccount(MonzoAccount)", "List<_SemanticsFragment>(List<_SemanticsFragment>)", "List<_RenderObjectSemantics>(_RenderObjectSemantics)", "Set<SemanticsTag>?(_SemanticsFragment)", "Set<SemanticsTag>(Set<SemanticsTag>)", "DiagnosticsNode(_RenderObjectSemantics)", "bool(MonzoAccount)", "Future<~>(MonzoTokens)", "bool(_SelectableFragment)", "~(+from,to(DateTime,DateTime),List<MonobankTransaction>)", "+boundaryEnd,boundaryStart(TextPosition,TextPosition)(TextPosition,String)", "OneSequenceGestureRecognizer(Factory<OneSequenceGestureRecognizer>)", "TransformLayer?(PaintingContext,Offset)", "bool(SliverHitTestResult{crossAxisPosition!double,mainAxisPosition!double})", "MonobankBankAccount(MonobankAccount)", "SyncStatus(SyncPeer)", "bool(RenderBox)", "~(int,int,Duration?)", "~(DataConnection)", "Rect(SemanticsNode)", "InvestecBankAccount(InvestecAccount)", "~(SemanticsNode,double,double)", "SemanticsNode()", "Color(BorderSide)", "double(BorderSide)", "BorderStyle0(BorderSide)", "bool(RenderSliver)", "BuildContext()", "int(WebCluster,WebCluster)", "EnableBankingBankAccount(EnableBankingAccount)", "~(FrameTiming)", "~(int,_FrameCallbackEntry)", "Future<+(String,FontLoadError?)>()", "~(List<SemanticsConfiguration>)", "bool(EnableBankingAspsp)", "WiseWidget(BuildContext)", "PrivatBankWidget(BuildContext)", "MonzoWidget(BuildContext)", "MonobankWidget(BuildContext)", "SemanticsNode(_TraversalSortNode)", "DiagnosticsNode(SemanticsNode)", "InvestecWidget(BuildContext)", "Map<String,@>(EnableBankingAccount)", "SemanticsNode(int)", "Set<SemanticsNode>()", "~(SemanticsTag)", "~(SemanticsAction,~(Object?))", "ByteData(ByteData?)", "Future<_AssetManifestBin>(String)", "AssetMetadata(Map<Object?,Object?>)", "Stream<LicenseEntry>()", "Future<String?>(String?)", "bool(double?,double)", "Future<~>(ByteData?,~(ByteData?))", "Uint8List(ByteData)", "Future<Map<String,@>>(@)", "~(RawKeyEvent)", "Set<LogicalKeyboardKey>(LogicalKeyboardKey)", "int(_PlatformChannelStats,_PlatformChannelStats)", "EnableBankingWidget(BuildContext)", "Future<Null>(ByteData?)", "RawKeyEventData()", "int(JSObject)", "SimpleFinWidget(BuildContext)", "FinTsWidget(BuildContext)", "List<RestorationBucket>()", "List<RestorationBucket>(List<RestorationBucket>)", "double(num)", "List<@>(String)", "List<num>(SelectionRect)", "Map<String,@>(IOSSystemContextMenuItemData)", "int(ByteData,int,int)", "MapEntry<Color,int>(int,int)", "Future<~>(NotoFont)", "PlatformViewSurface(BuildContext,PlatformViewController)", "_HtmlElementViewController(PlatformViewCreationParams)", "Future<~>(PointerEvent)", "GoalLineWidget0(@)", "_MediaQueryListeners()", "DateTime(MonobankTransaction)", "~(Action<Intent>)", "DateTime(DateTime,DateTime)", "~(_ChildEntry)", "Widget(_ChildEntry)", "bool(Widget)", "BidiRun(JSObject)", "Route<@>?(RouteSettings)", "Route<@>(RouteSettings)", "Localizations(BuildContext,Widget?)", "bool(KeepAliveNotification)", "ClipPath(BuildContext)", "~(String,int)", "Future<double>()", "Future<bool>(MethodCall0)", "Future<Map<String,List<Map<String,String>>>>(Map<String,String>)", "bool(AccessibilityEvaluationType)", "Map<String,String>(Violation)", "DefaultSelectionStyle(BuildContext)", "Future<~>(AnimationStatus)", "Widget(BuildContext,AppData,Widget?)", "Rect(DisplayFeature)", "~(Velocity,Offset,bool)", "bool(_DragTargetState<Object>?)", "bool(ViewportFit)", "~(Layer0)", "Future<~>(ListSelectorItem?)", "Future<~>(int)", "Future<~>(int,Map<String,@>)", "~(TransposeCharactersIntent)", "~(ReplaceTextIntent)", "~(ScrollToDocumentBoundaryIntent)", "~(ScrollIntent)", "~(CoreInitializeResponse)", "Object?(DismissIntent)", "TextEditingValue(TextEditingValue,TextInputFormatter)", "double(double,GoalAppData)", "TextFieldTapRegion(BuildContext)", "~(PointerUpEvent)", "~(TextEditingValue)", "bool(TextEditingValue?,TextEditingValue)", "TextEditingValue(TextEditingValue)", "MapEntry<int,String>(int,Map<String,int>)", "CompositedTransformTarget(BuildContext,ViewportOffset)", "MapEntry<String,int>(MapEntry<String,int>,MapEntry<String,int>)", "~([FocusNode?])", "DiagnosticsNode(FocusNode)", "bool(KeyMessage)", "~(_FocusTraversalGroupInfo)", "bool(_DirectionalPolicyDataEntry)", "@(Map<@,@>)", "bool(TraversalDirection)", "Set<Directionality>(_ReadingOrderSortData)", "RowWidget(@)", "List<Directionality>(BuildContext)", "Rect(_ReadingOrderSortData)", "int(_ReadingOrderDirectionalGroupData,_ReadingOrderDirectionalGroupData)", "List<_ReadingOrderSortData>(_ReadingOrderSortData,Iterable<_ReadingOrderSortData>)", "bool(_ReadingOrderSortData)", "int(CurrencyAppData,CurrencyAppData)", "DiagnosticsProperty<Element0>(Element0)", "Element0?(Element0)", "Object?(int,Element0?)", "DoubleTapGestureRecognizer()", "~(DoubleTapGestureRecognizer)", "RowWidget(MapEntry<int,double>)", "List<ToolbarButtonWidget>(ToolbarButtonWidget)", "bool(MapEntry<String,NotificationApp>)", "~(JavaScriptFunction)", "Null(ToolbarButtonWidget)", "ToolbarButtonWidget(String)", "HotRestartCacheHandler?()", "BillSplitPage(BuildContext)", "~(PointerPanZoomStartEvent)", "~(RenderSemanticsGestureHandler)", "~(StatefulElement,Object)", "FontFamily(@)", "~(_HeroFlight)", "Widget(BuildContext,Animation<double>,HeroFlightDirection,BuildContext,BuildContext)", "bool(_HeroFlight)", "MediaQuery(BuildContext,Widget?)", "IconTheme(BuildContext)", "List<Widget>(int)", "SingleChildScrollView(BuildContext,BoxConstraints)", "bool(NotificationRecord)", "LayoutBuilder(BuildContext,AppSync,Widget?)", "BoxConstraintsTween(@)", "Matrix4Tween(@)", "TextStyleTween(@)", "BorderRadiusTween(@)", "_VisibilityScope(int)", "~(Constraints)", "Future<@>(_Pending)", "Map<Type,@>(List<@>)", "Map<Type,@>(Map<Type,@>)", "Null(Map<Type,@>)", "MediaQuery(BuildContext)", "+code,decimalDigits,decimalSeparator,flag,hasSpace,name,symbol,symbolOnLeft,thousandsSeparator(String,int,String,String?,bool,String,String,bool,String)?(String)", "~(RouteTransitionRecord?,bool)", "bool(Route<@>?)", "bool(OverlayEntry)", "Map<String,List<String>>()", "ViewClipChain()", "~([0^?])<Object?>", "_RouteEntry(Route<@>)", "bool(SyncStatus)", "MapEntry<String?,List<Object>>(@,@)", "RenderBox?()", "_OverlayChildLayoutBuilder(BuildContext)", "_RenderTheaterMarker()", "Divider(BuildContext,int)", "~(BoxConstraints)", "ClipRect(BuildContext,Widget?)", "Viewport(BuildContext,ViewportOffset)", "~(Size,Offset)", "Widget(BuildContext,+(Size,Matrix4,Size))", "bool(RawTooltipState)", "~(_DragInfo,Offset,Offset)", "Scaffold(BuildContext,BoxConstraints)", "Null(RestorationBucket?)", "~(RestorableProperty<Object?>)", "SynchronousFuture<bool>(bool)", "bool(_ModalRouteAspect)", "RestorationScope(BuildContext,Widget?)", "IgnorePointer(BuildContext,Widget?)", "IOSScrollViewFlingVelocityTracker(PointerEvent)", "MacOSScrollViewFlingVelocityTracker(PointerEvent)", "MenuWidget(BuildContext,int)", "SizedBox(BuildContext,int)", "Widget(BuildContext{builder:Widget(BuildContext,AsyncSnapshot<String>)?,type:String?})", "Widget(BuildContext,ViewportOffset)", "AppPageRoute<@>(RouteSettings)", "Widget?(BuildContext,int)", "int?(Widget,int)", "Null(List<~>)", "MapEntry<String,Map<String,@>>(String,NotificationApp)", "~(NativeUint8List)", "~(Offset)", "~(DragGestureRecognizer)", "_HorizontalThumbDragGestureRecognizer()", "_VerticalThumbDragGestureRecognizer()", "_TrackTapGestureRecognizer()", "~(_TrackTapGestureRecognizer)", "~(PointerHoverEvent)", "Widget(String)", "Rect(Rect)", "bool(Rect)", "~(ShortcutActivator,Intent)", "List<_ActivatorIntentPair>()", "Action<Intent>?()", "_SingleChildViewport(BuildContext,ViewportOffset)", "~(RenderBox)", "Element0?()", "IOSSystemContextMenuItemData(IOSSystemContextMenuItem)", "bool(TableRow)", "Decoration?(TableRow)", "_TableElementRow(TableRow)", "Element0(Widget)", "bool(_TableElementRow)", "bool(List<Element0>)", "Iterable<RenderBox>(_TableElementRow)", "RenderBox(Element0)", "List<Element0>(_TableElementRow)", "bool(RenderTapRegion)", "_SelectionToolbarWrapper(BuildContext)", "MapEntry<String,NotificationApp>(String,@)", "MapEntry<String,List<String>>(String,@)", "DisplayCanvas(CompositionCanvas)", "AppDataSource()", "~(FlutterErrorDetails)", "AppBudgetPositive(BuildContext)", "AppSorting(BuildContext)", "AppStartOfMonth(BuildContext)", "AppStartOfWeek(BuildContext)", "TapAndHorizontalDragGestureRecognizer()", "~(TapAndHorizontalDragGestureRecognizer)", "TapAndPanGestureRecognizer()", "~(TapAndPanGestureRecognizer)", "ForcePressGestureRecognizer()", "~(ForcePressGestureRecognizer)", "~([TapUpDetails?])", "~(UndoTextIntent)", "~(RedoTextIntent)", "_ViewScope(BuildContext,PipelineOwner)", "SimpleFinAccount(Map<String,@>)", "~(Map<Color,String>)", "GestureDetector(List<Color>)", "GestureDetector(Map<Color,String>)", "SharedPreferences(SharedPreferences)", "AppPurchase(BuildContext)", "String(+code,decimalDigits,decimalSeparator,flag,hasSpace,name,symbol,symbolOnLeft,thousandsSeparator(String,int,String,String?,bool,String,String,bool,String))", "NumberFormat(+code,decimalDigits,decimalSeparator,flag,hasSpace,name,symbol,symbolOnLeft,thousandsSeparator(String,int,String,String?,bool,String,String,bool,String)?,String?)", "double(MapEntry<int,double>)", "int(GridItem,GridItem)", "AppPalette(BuildContext)", "SynchronousFuture<CupertinoLocalizations0>()", "SynchronousFuture<MaterialLocalizations>()", "~(String,DateSymbols)", "SynchronousFuture<WidgetsLocalizations>()", "Widget(Uri,String?,double?,double?)", "SizedBox(BuildContext,Object,StackTrace?)", "MarkdownStyleSheet(BuildContext,MarkdownStyleSheetBaseTheme?)", "~(String,MarkdownElementBuilder)", "AppZoom(BuildContext)", "Scrollbar0(BuildContext,ScrollController,Widget?)", "AppDesign(BuildContext)", "Null(ByteData)", "Future<ByteData>()", "~(CellSelectedEvent)", "~(CellFingerOpenEvent)", "~(CellProgramOpenEvent)", "~(IgnorePointerEvent)", "_DirectionDependentDragGestureRecognizer()", "~(_DirectionDependentDragGestureRecognizer)", "AppLocale(BuildContext)", "Future<~>(PullLastButtonEvent)", "~(PullLastButtonToCoverCellEvent)", "~(CloseNestedActionEvent)", "Future<~>(String,ByteData?,~(ByteData?)?)", "bool(~)", "Future<Response>(Client1)", "Null(String,String[Object?])", "~(MultiStreamController<List<int>>)", "String(MapEntry<String,String>)", "MediaType()", "int(IdbIndexMeta,IdbIndexMeta)", "Object(Object?)", "AppTheme(BuildContext)", "TransactionNative()", "String(Map<String,@>)", "AppData(BuildContext)", "List<IdbObjectStoreMeta>(List<RecordSnapshot<String,Object>?>)", "~(RecordSnapshot<String,Object>?)", "Future<int>(Transaction0)", "Null(List<IdbObjectStoreMeta>)", "~(IdbObjectStoreMeta)", "Null(Database1,int,int)", "AppSync(BuildContext)", "bool(IdbObjectStoreMeta)", "~(List<Object?>)", "StatelessWidget(int)", "Future<Object>(List<@>)", "Object(Object)", "~(PurchasesResultWrapper)", "~(UserChoiceDetailsWrapper)", "PlatformQueryProduct(ProductWrapper)", "Future<List<PurchaseDetails>>(PurchasesResultWrapper)", "Future<bool>(BillingClient)", "~(EditingState?,TextEditingDeltaState?)", "~(String,EngineAutofillForm)", "List<ProductDetailsWrapper>(ProductDetailsResponseWrapper)", "List<GooglePlayProductDetails>(ProductDetailsWrapper)", "String(ProductDetails)", "MapEntry<String,double>(String,int)", "~(@,Object?)", "bool(PurchasesResultWrapper)", "String(PurchasesResultWrapper)", "List<PurchaseWrapper>(PurchasesResultWrapper)", "~(KeyEvent)", "GooglePlayPurchaseDetails(GooglePlayPurchaseDetails)", "Future<PurchaseDetails>(GooglePlayPurchaseDetails)", "~(Map<String,double>,double)", "GooglePlayPurchaseDetails(String)", "GooglePlayUserChoiceDetailsProduct(UserChoiceDetailsProductWrapper)", "String(SK2Product)", "AppStoreProduct2Details(SK2Product)", "SK2SubscriptionOffer(SK2SubscriptionOfferMessage)", "SK2Product(SK2ProductMessage)", "PurchaseDetails(SK2TransactionMessage)", "DateTime(int)", "DateTime(int,int,int,int,int,int,int,bool)", "bool(_DateFormatField)", "_DateFormatQuotedField(String,DateFormat)", "_DateFormatPatternField(String,DateFormat)", "_DateFormatLiteralField(String,DateFormat)", "~(int,Map<String,String>)", "MapEntry<String,_CompactStyleBase>(String,String)", "String?(NumberSymbols)", "Iterable<@>(List<@>)", "String(Node0)", "MapEntry<String,double>(String,double)", "bool(MapEntry<String,double>)", "Iterable<BlockSyntax>()", "LinkReference()", "~(ListItem)", "bool(RegExp)", "int(Element,Element)", "@(int)", "SizedBox(Widget)", "bool(Node0)", "int(MapEntry<String,double>,MapEntry<String,double>)", "List<int>()", "bool(DelimiterTag)", "int(DelimiterTag,DelimiterTag)", "Null(String[String?])", "String(MapEntry<String,double>)", "Picture(PictureRecorder)", "@(String[bool])", "Center(BuildContext,Widget?)", "int(Hct,Hct)", "SummaryAppData(AppDataType,SummaryAppData)", "bool(JSObject)", "TransactionLogData<@>(TransactionLogData<@>)", "CupertinoTextSelectionToolbarButton(ContextMenuButtonItem)", "DesktopTextSelectionToolbarButton(ContextMenuButtonItem)", "CupertinoDesktopTextSelectionToolbarButton(ContextMenuButtonItem)", "MaterialRectArcTween(Rect?,Rect?)", "MaterialPageRoute<0^>(RouteSettings,Widget(BuildContext))<Object?>", "double(_Diagonal)", "bool(DraggableScrollableNotification)", "~(DragEndDetails{isClosing:bool?})", "Visibility(BuildContext,AppData,Widget?)", "Column(BuildContext,List<String>,Widget?)", "0^?(0^?(ButtonStyle?))<Object?>", "0^?(WidgetStateProperty<0^>?(ButtonStyle?))<Object?>", "int(NotoFont,NotoFont)", "WidgetStateProperty<TextStyle?>?(ButtonStyle?)", "List<TransactionLogData<@>>?(InterfaceAppData)", "WidgetStateProperty<EdgeInsetsGeometry?>?(ButtonStyle?)", "+account,transactions(String?,List<Transaction>)(Mt940Statement)", "WidgetStateProperty<BorderSide?>?(ButtonStyle?)", "WidgetStateProperty<OutlinedBorder?>?(ButtonStyle?)", "MouseCursor0?(ButtonStyle?)", "Color?(ButtonStyle?)", "VisualDensity?(ButtonStyle?)", "MaterialTapTargetSize0?(ButtonStyle?)", "Duration?(ButtonStyle?)", "bool?(ButtonStyle?)", "AlignmentGeometry?(ButtonStyle?)", "InteractiveInkFeatureFactory0?(ButtonStyle?)", "TextEditingValue(TextEditingValue,TextEditingValue)", "+account,transactions(String?,List<Transaction>)(CamtStatement)", "~(NextFocusIntent)", "~(PreviousFocusIntent)", "~(DirectionalFocusIntent)", "ListSelectorPage<ListSelectorItem>(BuildContext)", "ListBudgetSelectorItem(@)", "Future<JSObject>()", "BudgetLineWidget(BuildContext,BoxConstraints)", "CkOnscreenSurface(OnscreenCanvasProvider)", "Ink(BuildContext,Widget?)", "Offset(Size,double)", "CalendarDatePicker()", "Form()", "_NavigatorShim0(BuildContext)", "_FullWindowDialogWrapper(BuildContext)", "CustomSingleChildLayout(BuildContext)", "~(ActivateIntent)", "~(ButtonActivateIntent)", "Null(VersionChangeEvent0)", "String?(@)", "Widget(BuildContext,Widget,Widget,Animation<double>)", "SynchronousFuture<MaterialLocalizations0>()", "bool(InkHighlight0?)", "Color(_HighlightType0)", "String?(String?)", "GridView(List<ListSelectorItem>,NavigatorState)", "Semantics(BuildContext)", "IconSelectorItem(MapEntry<String,IconData>)", "bool(SemanticsTag)", "List<SemanticsConfiguration>()", "Client?(~)", "Color?(Color?,Color?,Color?[Color?])", "ListTileTheme(BuildContext)", "StatefulWidget?(BuildContext,MagnifierController,ValueNotifier<MagnifierInfo>)", "ShapeBorderTween(@)", "Padding(BuildContext,~(~()))", "_SelectableAnimatedBuilder(BuildContext,Widget?)", "Animation<double>(AnimationController)", "StatefulBuilder(BuildContext)", "CodeCurrencySelectorItem(+code,decimalDigits,decimalSeparator,flag,hasSpace,name,symbol,symbolOnLeft,thousandsSeparator(String,int,String,String?,bool,String,String,bool,String))", "Null(Object?,StackTrace)", "IgnorePointer(BuildContext,Animation<double>,Widget?)", "Widget(BuildContext,Animation<double>,Animation<double>,bool,Widget?)", "Widget(BuildContext,_PredictiveBackPhase,PredictiveBackEvent?,PredictiveBackEvent?)", "~({color!Color,endFraction!double,startFraction!double})", "Widget(Widget,int,Animation<double>)", "Material(BuildContext,Widget?)", "_BottomSheetKeyboardInset(BuildContext,BoxConstraints)", "BaseListSelectorItem(+code,decimalDigits,decimalSeparator,flag,hasSpace,name,symbol,symbolOnLeft,thousandsSeparator(String,int,String,String?,bool,String,String,bool,String))", "~(_AdjustSliderIntent)", "Padding(BuildContext,BoxConstraints)", "~(DismissDirection)", "~(BackendVertices)", "Animation<Size>(bool)", "SystemMouseCursor(Set<WidgetState>)", "~(List<double>,TextDirection,double)", "GlobalKey<State<StatefulWidget>>(Widget)", "Center(int)", "Semantics(Widget)", "InputDecorator(BuildContext,Widget?)", "UnmanagedRestorationScope(FormFieldState<String>)", "TextSelectionToolbarTextButton(MapEntry<int,_TextSelectionToolbarItemData>)", "TextStyle?(TextStyle?,TextStyle?)", "TextStyle?(TextStyle?,Color?)", "ThemeDataTween(@)", "AppBarThemeData()", "ThemeData()", "MapEntry<Object,ThemeExtension0<@>>(Object,ThemeExtension0<@>)", "bool(MapEntry<Object,ThemeExtension0<@>>)", "ScaleTransition(Widget,Animation<double>)", "MonthYearGridBuilder(BuildContext,int)", "MultiProvider(BuildContext)", "YearGrid(BuildContext,int)", "Null(RTCDataChannelState)", "~(LogLevel,@)", "Future<~>(MediaStreamTrack0)", "~(MediaStreamTrack0)", "Column(int)", "Null(RTCIceConnectionState)", "Null(RTCDataChannel)", "Null(RTCTrackEvent)", "bool(+code,decimalDigits,decimalSeparator,flag,hasSpace,name,symbol,symbolOnLeft,thousandsSeparator(String,int,String,String?,bool,String,String,bool,String)?)", "~(Map<String,@>)", "~(Color)", "MouseRegion(BuildContext,_HoverModel,Widget?)", "bool(ServerMessageType)", "RangeCharPredicate(String)", "RangeCharPredicate(String,String,String)", "RangeCharPredicate(int)", "int(RangeCharPredicate,RangeCharPredicate)", "OAEPEncoding()(String,Match)", "OAEPEncoding()", "_HoverModel(BuildContext)", "PKCS1Encoding()(String,Match)", "PKCS1Encoding()", "RSAEngine()", "AESEngine()", "DESedeEngine()", "CBCBlockCipher()(String,Match)", "CBCBlockCipher()", "CCMBlockCipher()(String,Match)", "CCMBlockCipher()", "CFBBlockCipher()(String,Match)", "CFBBlockCipher()", "CTRBlockCipher()(String,Match)", "CTRBlockCipher()", "ECBBlockCipher()(String,Match)", "ECBBlockCipher()", "GCMBlockCipher()(String,Match)", "GCMBlockCipher()", "GCTRBlockCipher()(String,Match)", "GCTRBlockCipher()", "IGEBlockCipher()(String,Match)", "IGEBlockCipher()", "OFBBlockCipher()(String,Match)", "OFBBlockCipher()", "SICBlockCipher()(String,Match)", "SICBlockCipher()", "RC2Engine()", "Blake2bDigest()", "CSHAKEDigest()(String,Match)", "CSHAKEDigest()", "KeccakDigest()(String,Match)", "KeccakDigest()", "MD2Digest()", "MD4Digest()", "MD5Digest()", "RIPEMD128Digest()", "RIPEMD160Digest()", "RIPEMD256Digest()", "RIPEMD320Digest()", "SHA224Digest()", "SHA3Digest()(String,Match)", "SHA3Digest()", "SHA384Digest()", "SHA512Digest()", "SHA512tDigest()(String,Match)", "SHA512tDigest()", "SHAKEDigest()(String,Match)", "SHAKEDigest()", "SM3Digest()", "TigerDigest()", "WhirlpoolDigest()", "ECCurve_brainpoolp160r1()", "ECCurve_brainpoolp160t1()", "ECCurve_brainpoolp192r1()", "ECCurve_brainpoolp192t1()", "ECCurve_brainpoolp224r1()", "ECCurve_brainpoolp224t1()", "ECCurve_brainpoolp256r1()", "ECCurve_brainpoolp256t1()", "ECCurve_brainpoolp320r1()", "ECCurve_brainpoolp320t1()", "ECCurve_brainpoolp384r1()", "ECCurve_brainpoolp384t1()", "ECCurve_brainpoolp512r1()", "ECCurve_brainpoolp512t1()", "ECCurve_gostr3410_2001_cryptopro_a()", "ECCurve_gostr3410_2001_cryptopro_b()", "ECCurve_gostr3410_2001_cryptopro_c()", "ECCurve_gostr3410_2001_cryptopro_xcha()", "ECCurve_gostr3410_2001_cryptopro_xchb()", "ECCurve_prime192v1()", "ECCurve_prime192v2()", "ECCurve_prime192v3()", "ECCurve_prime239v1()", "ECCurve_prime239v2()", "ECCurve_prime239v3()", "ECCurve_prime256v1()", "ECCurve_secp112r1()", "ECCurve_secp112r2()", "ECCurve_secp128r1()", "ECCurve_secp128r2()", "ECCurve_secp160k1()", "ECCurve_secp160r1()", "ECCurve_secp160r2()", "ECCurve_secp192k1()", "ECCurve_secp192r1()", "ECCurve_secp224k1()", "ECCurve_secp224r1()", "ECCurve_secp256k1()", "ECCurve_secp256r1()", "ECCurve_secp384r1()", "ECCurve_secp521r1()", "ECPoint(ECPoint?)", "Argon2BytesGenerator()", "ConcatKDFDerivator()(String,Match)", "ConcatKDFDerivator()", "ECDHKeyDerivator()", "HKDFKeyDerivator()(String,Match)", "HKDFKeyDerivator()", "bool(MapEntry<String,int>)", "PBKDF2KeyDerivator()(String,Match)", "PBKDF2KeyDerivator()", "PKCS12ParametersGenerator()(String,Match)", "PKCS12ParametersGenerator()", "PKCS5S1ParameterGenerator()(String,Match)", "PKCS5S1ParameterGenerator()", "Scrypt()", "ECKeyGenerator()", "RSAKeyGenerator()", "CBCBlockCipherMac()(String,Match)", "CBCBlockCipherMac()", "CMac()(String,Match)", "CMac()", "HMac()(String,Match)", "HMac()", "Poly1305()(String,Match)", "Poly1305()", "PaddedBlockCipherImpl()(String,Match)", "PaddedBlockCipherImpl()", "ISO7816d4Padding()", "PKCS7Padding()", "AutoSeedBlockCtrRandom()(String,Match)", "AutoSeedBlockCtrRandom()", "BigInt()", "BlockCtrRandom()(String,Match)", "BlockCtrRandom()", "FortunaRandom()", "ECDSASigner()(String,Match)", "ECDSASigner()", "PSSSigner()(String,Match)", "PSSSigner()", "RSASigner()(String,Match)", "RSASigner()", "Map<String,@()>()", "Set<DynamicFactoryConfig>()", "ChaCha20Engine()(String,Match)", "ChaCha20Engine()", "ChaCha20Poly1305()", "ChaCha7539Engine()(String,Match)", "ChaCha7539Engine()", "CTRStreamCipher()(String,Match)", "CTRStreamCipher()", "EAX()(String,Match)", "EAX()", "RC4Engine()", "Salsa20Engine()", "SICStreamCipher()(String,Match)", "SICStreamCipher()", "PrettyQrModule(int)", "PrettyQrModule(PrettyQrModule)", "~(Image0)", "int(PaymentAppData,PaymentAppData)", "DatabaseOpenHelper()", "Future<@>(String)", "Future<@>(Map<@,@>)", "Future<@>(int?,int?)", "Future<Object?>(Transaction0)", "Future<SembastDatabase>()", "Future<Object?>(SembastTransaction)", "double(double,TransactionLogData<@>)", "int(SembastRecord,SembastRecord)", "int(ImmutableSembastRecord,ImmutableSembastRecord)", "Object?(SembastRecord)", "bool(ImmutableSembastRecord)", "Future<~>(SembastTransaction)", "List<TransactionLogData<@>>(List<TransactionLogData<@>>?)", "String(Timestamp)", "Timestamp(String)", "String(Blob)", "Blob(String)", "double(double,BudgetAppData)", "~(ImageSource)", "Timer(~())", "String?()", "int(_Line)", "Future<List<int>>(@)", "Object(_Line)", "Object(_Highlight)", "int(_Highlight,_Highlight)", "List<_Line>(MapEntry<Object,List<_Highlight>>)", "SourceSpanWithContext()", "0&(String{length:int?,match:Match?,position:int?})", "bool(bool?)", "Future<PictureInfo>()", "PictureInfo(~)", "Paragraph(int)", "OneFrameImageStreamCompleter()", "Future<ImageInfo>(ImmutableBuffer)", "Future<PictureInfo>(ByteData)", "_PictureData(PictureInfo)", "double(Point,Point,Point,Point,double)", "AttributedNode?(String)", "List<Path>(String)", "~(Node1?)", "Path(PathBuilder)", "List<Gradient0>()", "List<Node1>()", "AttributedNode()", "bool(MapEntry<String,String>)", "~(Node1)", "Null(WebSocket0)", "~(WebSocketEvent)", "List<@>(MapEntry<String,List<@>>)", "String?(Options)", "~(EngineImage)", "List<int>(int)", "int?(Options)", "String?(XmlNode)", "~(BackendImage)", "List<Widget>()", "~(CompositionCanvas,int)", "double(AccountAppData,int)", "XmlAttribute(XmlEventAttribute)", "Parser<XmlEvent>()", "Parser<XmlTextEvent>()", "Parser<XmlStartElementEvent>()", "Parser<List<XmlEventAttribute>>()", "Parser<XmlEventAttribute>()", "double(num,InvoiceAppData)", "Parser<XmlEndElementEvent>()", "Parser<XmlCommentEvent>()", "Parser<XmlCDATAEvent>()", "Parser<XmlDeclarationEvent>()", "Parser<XmlProcessingEvent>()", "Parser<XmlDoctypeEvent>()", "~(JSObject,List<PointerData>)", "String(AppAccountType)", "String(BudgetAppData,double)", "XmlRawTextEvent(String)", "XmlStartElementEvent(String,String,List<XmlEventAttribute>,String,String)", "XmlEventAttribute(String,String,+(String,XmlAttributeType))", "+(String,XmlAttributeType)(String,String,String,+(String,XmlAttributeType))", "double(BudgetAppData,int)", "+(String,XmlAttributeType)(String)", "XmlEndElementEvent(String,String,String,String)", "XmlCommentEvent(String,String,String)", "XmlCDATAEvent(String,String,String)", "XmlDeclarationEvent(String,List<XmlEventAttribute>,String,String)", "XmlProcessingEvent(String,String,String,String)", "XmlDoctypeEvent(String,String,String,DtdExternalId?,String,String?,String,String)", "DtdExternalId(String,String,+(String,XmlAttributeType))", "DtdExternalId(String,String,+(String,XmlAttributeType),String,+(String,XmlAttributeType))", "String(String,String,String)", "Parser<XmlEvent>(XmlEntityMapping)", "~(XmlEvent)", "Future<0^>(Duration[0^/()?])<Object?>", "~(Object?[Object?])", "int(Comparable<@>,Comparable<@>)", "String(String{encoding:Encoding})", "List<String>(String,List<String>)", "String(double,+code,decimalDigits,decimalSeparator,flag,hasSpace,name,symbol,symbolOnLeft,thousandsSeparator(String,int,String,String?,bool,String,String,bool,String)?)", "Size?(Size?,Size?,double)", "double?(num?,num?,double)", "Color?(Color?,Color?,double)", "bool(Uri)", "EnableBankingAspsp(Map<String,@>)", "EnableBankingAccount(Map<String,@>)", "EnableBankingBalance(Map<String,@>)", "EnableBankingTransaction(Map<String,@>)", "InvestecAccount(Map<String,@>)", "InvestecTransaction(Map<String,@>)", "DateTime(DateTime)", "MonobankTransaction(Map<String,@>)", "MonzoAccount(Map<String,@>)", "MonzoTransaction(Map<String,@>)", "NotificationRecord(Map<@,@>)", "PrivatBankTransaction(Map<String,@>)", "SimpleFinTransaction(Map<String,@>)", "WiseProfile(Map<String,@>)", "WiseBalance(Map<String,@>)", "WiseTransaction(Map<String,@>)", "~(String,String?,String)", "@([Widget?])", "~(BackendAnimatedImage)", "~(BrowserImageDecoder)", "Future<Object?>(Uint8List)", "int(int,Object?)", "String(FinTsFeedback)", "IncomingMessage4(String)", "FinTsFeedback(XmlElement)", "FirebaseApp(FirebaseAppPlatform)", "FirebaseAppPlatform(App)", "0&(Object,StackTrace)", "App(JavaScriptObject)", "~(FlutterErrorDetails{forceReport:bool})", "DiagnosticsNode(String)", "StackFrame?(String)", "double(double,double,double)", "ChartData(ChartData)", "_PointerDeviceState()", "_ButtonSanitizer()", "OutlinedBorder?(OutlinedBorder?,OutlinedBorder?,double)", "EdgeInsetsGeometry?(EdgeInsetsGeometry?,EdgeInsetsGeometry?,double)", "TextStyle?(TextStyle?,TextStyle?,double)", "int(_TaskEntry<@>,_TaskEntry<@>)", "bool({priority!int,scheduler!SchedulerBinding})", "List<LicenseEntry>(String)", "Widget(Widget,Animation<double>)", "Widget(Widget?,List<Widget>)", "Offset(Draggable<Object>,BuildContext,Offset)", "~(FocusNode{alignment:double?,alignmentPolicy:ScrollPositionAlignmentPolicy?,curve:Curve?,duration:Duration?})", "int(Element0,Element0)", "IconThemeData(IconThemeData?,IconThemeData?,double)", "Widget?(BuildContext,MagnifierController,ValueNotifier<MagnifierInfo>)", "List<Route<@>>(NavigatorState,String)", "KeyEventResult(KeyEvent)", "bool(KeyEvent)", "int(Widget,int)", "Container(BuildContext,List<Map<String,@>?>,List<@>)", "+code,decimalDigits,decimalSeparator,flag,hasSpace,name,symbol,symbolOnLeft,thousandsSeparator(String,int,String,String?,bool,String,String,bool,String)(List<@>)", "~({allowPlatformDefault:bool})", "ByteData(_SvgCompileRequest)", "BillingClient(~(PurchasesResultWrapper),~(UserChoiceDetailsWrapper)?)", "GooglePlayUserChoiceDetails(UserChoiceDetailsWrapper)", "~(DragTargetDetails<Map<String,@>>)", "Line(String{tabRemaining:int?})", "bool(DragTargetDetails<Map<String,@>>)", "~(RenderBox,Offset)", "ECCurve_brainpoolp160r1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_brainpoolp160t1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_brainpoolp192r1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_brainpoolp192t1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_brainpoolp224r1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_brainpoolp224t1(String,ECCurve0,ECPoint0,BigInt,BigInt?,List<int>?)", "ECCurve_brainpoolp256r1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_brainpoolp256t1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_brainpoolp320r1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_brainpoolp320t1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_brainpoolp384r1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_brainpoolp384t1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_brainpoolp512r1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_brainpoolp512t1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_gostr3410_2001_cryptopro_a(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_gostr3410_2001_cryptopro_b(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_gostr3410_2001_cryptopro_c(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_gostr3410_2001_cryptopro_xcha(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_gostr3410_2001_cryptopro_xchb(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_prime192v1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_prime192v2(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_prime192v3(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_prime239v1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_prime239v2(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_prime239v3(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_prime256v1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_secp112r1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_secp112r2(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_secp128r1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_secp128r2(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_secp160k1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_secp160r1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_secp160r2(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_secp192k1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_secp192r1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_secp224k1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_secp224r1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_secp256k1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>?)", "ECCurve_secp256r1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_secp384r1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECCurve_secp521r1(String,ECCurve0,ECPoint0,BigInt,BigInt,List<int>)", "ECPointBase?(ECPointBase,BigInt?,PreCompInfo?)", "~(BuildContext,ChangeNotifier?)", "~()(InheritedContext<Listenable?>,Listenable?)", "double(double,InterfaceAppData)", "String?(BudgetAppData)", "GridItem(int)", "JSObject(int)", "Future<1^>(1^/(0^),0^{debugLabel:String?,timeout:Duration?})<Object?,Object?>", "Map<String,Object?>(FinTsFeedback)", "Map<String,Object?>(Account)", "~(String?{wrapWidth:int?})", "bool(ChartValue)", "double(double,Offset)", "Future<1^>(1^/(0^),0^{debugLabel:String?})<Object?,Object?>", "int(TransactionLogData<@>,TransactionLogData<@>)", "ProductDetailsWrapper(PlatformProductDetails)", "UnfetchedProductWrapper(PlatformUnfetchedProduct)", "OneTimePurchaseOfferDetailsWrapper?(PlatformOneTimePurchaseOfferDetails?)", "PricingPhaseWrapper(PlatformPricingPhase)", "PurchaseWrapper(PlatformPurchase)", "SubscriptionOfferDetailsWrapper(PlatformSubscriptionOfferDetails)", "UserChoiceDetailsProductWrapper(PlatformUserChoiceProduct)", "~(@,List<double>)", "~(UpdateSelectionIntent)"],
     interceptorsByTag: null,
     leafTags: null,
     arrayRti: Symbol("$ti"),
