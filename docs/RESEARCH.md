@@ -1,8 +1,9 @@
 # Fingrom: Competitive & Market Research
 
-> Date: 2026-11-24 · Updated: 2026-12-05 (see §9 for what changed)
+> Date: 2026-11-24 · Updated: 2026-12-05, 2026-12-19 (see §9 and §10 for what changed)
 
-> Scope: personal finance / budgeting applications that a Fingrom user could pick instead.
+> Scope: personal finance / budgeting applications that a Fingrom user could pick instead. Adjacent markets
+> (accounting, business expense tracking) are covered briefly in §2.5.
 
 > Goal: identify (1) the alternatives, (2) their strong points, (3) functionality missing in
 > Fingrom, and (4) what users actually ask for.
@@ -32,6 +33,7 @@
 | Analytics | Monte Carlo budget forecast, OHLC account chart, income health radar, currency distribution, YTD, bar race, currency history |
 | Data | Import CSV/QIF/OFX/MT940/camt.053; export XLSX; recovery via WebDAV or file; encryption |
 | Integrations | FinTS 4.1 (Germany), SimpleFIN and Teller (US), Enable Banking PSD2 (EU), Monzo and Starling (UK), Investec Programmable Banking (South Africa), Up Banking (Australia), Akahu (New Zealand), Wise Personal API (global), PrivatBank Autoclient and Monobank Personal API (Ukraine), and Android notification auto-capture |
+| AI assistants | Local MCP server on desktop (Linux, macOS, Windows), off by default: loopback-only, bearer token, Host/Origin checks. 7 read tools (summary, accounts, budgets, goals, currencies, transactions filtered by date/account/category/tag/text, spending by category). Optional write permission for 3 tools (add expense, income, transfer) (v8.7.0, #701) |
 | Sync | Serverless P2P sync between devices (WebRTC) |
 | Security | TOTP code, recovery code, biometrics |
 | UX | Configurable dashboard per screen size, adaptive navigation, themes and custom palettes, zoom 60–200%, keyboard shortcuts, Android home widget (recurring payments) |
@@ -46,14 +48,16 @@
 | App | Platforms | Price (approx., 2026) | Strong options |
 | --- | --------- | --------------------- | -------------- |
 | **YNAB** | iOS, Android, Web | $14.99/mo or ~$109/yr | Zero-based "give every dollar a job" method, Age of Money, target-based category goals, loan planner, strong education/community. Nov 2026: official MCP server for Claude/ChatGPT (read or read-write), a new one-tap "assign" mode, Spending Breakdown report, file import on iOS. *Weak:* price, learning curve, and backlash against the June 2026 redesign and in-app promotions |
-| **Monarch Money** | iOS, Android, Web | $14.99/mo or $99.99/yr (Plus ~$199/yr) | The main Mint successor. Household sharing at no extra cost, investments and net worth, AI assistant and MCP integration (Oct 2026, with Claude/ChatGPT connect from the iPhone app), proactive "savings found", receipt scanning and matching, equity tracking, cash-flow forecasting, rental/business tracking in the Plus plan. Nov 30, 2026: "Chance of Success" plan forecast and year-to-date budgets |
-| **Copilot Money** | iOS/macOS, Web (since Dec 2025) | $13/mo or $95–119/yr | Polished native UX, AI auto-categorization that learns from corrections, rollover budgets, spending pace, subscription detection, "Money Assistant" AI agent (Oct 2026). Still no Android app and no announced timeline |
+| **Monarch Money** | iOS, Android, Web | $14.99/mo or $99.99/yr (Plus ~$199/yr) | The main Mint successor. Household sharing at no extra cost, investments and net worth, AI assistant and MCP integration (Oct 2026, with Claude/ChatGPT connect from the iPhone app), proactive "savings found", receipt scanning and matching, equity tracking, cash-flow forecasting, rental/business tracking in the Plus plan. Nov 30, 2026: "Chance of Success" plan forecast and year-to-date budgets. **Dec 15, 2026: "Goldi" AI assistant** (beta, web/iOS/Android) finds missed money (idle cash, rates, fees, subscriptions) and can edit goals, rules and transactions after a preview. Recurring 2.0 (beta) with a paid/upcoming/overdue view and a review queue; Retail Sync extension (Amazon, Target) |
+| **Copilot Money** | iOS/macOS, Web (since Dec 2025) | $13/mo or $95–119/yr | Polished native UX, AI auto-categorization that learns from corrections, rollover budgets, spending pace, subscription detection, "Money Assistant" AI agent (Oct 2026), **Copilot for Households** (Dec 2, 2026: up to 2 more people with own logins, per-user ownership, no extra cost). US institutions only. Still no Android app and no announced timeline |
 | **Rocket Money** | iOS, Android, Web | Free / $7–14/mo | Subscription detection and cancellation concierge, bill negotiation, credit score |
-| **Quicken Simplifi** | iOS, Android, Web | ~$6/mo | Spending plan ("what's left"), projected cash flow, watchlists |
+| **Quicken Simplifi** | iOS, Android, Web | ~$6/mo ($3.99/mo first year, promo to Dec 21, 2026) | Spending plan ("what's left"), projected cash flow, watchlists |
 | **EveryDollar** | iOS, Android, Web | Free (manual) / Premium (bank sync) | Ramsey method, simple zero-based budget |
 | **PocketGuard** | iOS, Android | Freemium | "In my pocket": safe-to-spend after bills and goals, debt payoff plan |
 | **Lunch Money** | Web, iOS | ~$10/mo | Developer-friendly: multi-currency, rules, public API, crypto, budgeting by category groups |
 | **Cleo** | iOS, Android | Freemium | Conversational AI coach with a "roast/hype" tone, aimed at younger users |
+| **Goodbudget** | iOS, Android, Web | Free / Premium | Envelope budgeting for couples and households, shared envelopes. Dec 2026: Face ID lock on iPhone |
+| **Vima Budget** *(new, Dec 15, 2026)* | iPhone, iPad, Web | $14.99/mo or $99.99/yr | Indie envelope budgeting from a long-time YNAB user. Its pitch: "the budget never resets". Shows that YNAB's 2026 redesign keeps opening room for look-alikes at the same price |
 
 ### 2.2 Mobile-first trackers with manual entry (global market, closest to Fingrom's audience)
 
@@ -73,11 +77,12 @@
 
 | App | Platforms | License | Strong options |
 | --- | --------- | ------- | -------------- |
-| **Actual Budget** | Web/PWA, desktop (Electron), self-host | MIT (~28k ★) | Local-first envelope budgeting, optional E2E encryption, **rules engine**, **custom reports** (its most-voted request), reconciliation, schedules, bank sync (SimpleFIN for US, Enable Banking for EU/UK, Akahu for NZ — all GA in 26.12), automatic scheduled bank sync and reports grouped by tags (26.11), per-budget API keys and 5-year forward budgeting (26.12), YNAB/nYNAB importers, CLI/API |
+| **Actual Budget** | Web/PWA, desktop (Electron), self-host | MIT (~28k ★) | Local-first envelope budgeting, optional E2E encryption, **rules engine**, **custom reports** (its most-voted request), reconciliation, schedules, bank sync (SimpleFIN for US, Enable Banking for EU/UK, Akahu for NZ — all GA in 26.12), automatic scheduled bank sync and reports grouped by tags (26.11), per-budget API keys, 5-year forward budgeting and API control of dashboard pages and widgets (26.12), YNAB/nYNAB importers, CLI/API |
 | **Firefly III** | Self-hosted web (+ third-party mobile apps) | AGPL-3.0 (~24k ★, v6.7.15 on 2026-12-01) | Double-entry bookkeeping, rule engine, piggy banks, bill prediction, tags, **REST API**, webhooks, separate data importer (CSV, CAMT.052/053, bank providers) |
 | **Cashew** | Android, iOS, Web (Flutter) | GPL-3.0 (~4.5k ★, 100k+ installs, 4.9★) | Same stack as Fingrom. **Notification / SMS parser** for automatic entry, Google Drive sync, objectives (goals and loans/debts), long-term loans, subscriptions view, app links for automation. Tagged releases have stalled since mid-2024 (still committing in 2026) |
 | **Ivy Wallet** | Android | GPL-3.0 | Planned payments, loans, CSV import. **Unmaintained since Nov 2024**, so its users are looking for a successor |
-| **Maybe → Sure** | Self-host web | AGPL | Net worth, investments, AI chat. Maybe was discontinued and the community fork "Sure" continues it |
+| **Maybe → Sure** | Self-host web (Docker/Helm) | AGPL | Net worth, budgets, bills, loans, investments, AI chat. Maybe was discontinued and the community fork "Sure" continues it, with frequent releases (late Nov 2026) |
+| **Wealthfolio** | Desktop, mobile, self-host | AGPL | Started as a local-first investment tracker. Version 3 (2026) added net worth, budgets, goals and a mobile app (v3.13.1, Nov 18, 2026). Now a direct local-first competitor, not only a portfolio tool |
 | **Ghostfolio** | Self-host web | AGPL | Investment/portfolio tracking (dividends, allocation, performance) |
 | **GnuCash / KMyMoney / HomeBank / Money Manager Ex** | Desktop (MMEX also Android) | GPL | Full accounting, investments, loans, reports, OFX/QIF, scheduled transactions. Dated UX |
 | **Beancount + Fava / Ledger / hledger** | CLI + web UI | GPL | Plain-text accounting, beloved by power users. Auditable and scriptable |
@@ -94,13 +99,37 @@ dashboard. They compete for the "just tell me where my money goes" user, not for
 | **Perplexity Personal CFO** | Apr 2026 (US), **Nov 12, 2026 (17 EU countries)** | US + EU incl. DE, FR, ES, IT, PL, NL, IE | Bank accounts via Plaid, equity via Carta, crypto via Vezgo. First of the group in Europe |
 | **Claude Personal Finance** | Nov 5, 2026 (beta), all US Pro/Max/Ultra by Dec 3 | US, paid plans | Plaid, read-only; widgets for spending, cash flow, subscriptions, upcoming bills |
 | **Gemini + Google Wallet** | Nov 13, 2026 | All US Gemini app users, free | Ask "@Google Wallet": charts of cash flow, recurring charges and **price-hike alerts**, holiday budget from last year. Optional Plaid linking. May train on transaction summaries if activity saving is on |
+| **Bank-built assistants (UK)** | Starling Assistant Mar 2026 (business Aug 2026, voice payments announced Nov 2026); Lloyds agentic assistant | UK customers of that bank | Agentic AI inside the banking app (Gemini on Google Cloud for Starling): insights, savings plans, tasks done for the customer. Covers only that bank's own accounts |
 | **Era** | 2026 ($6M seed) | US | "Agent-native" finance: a personal MCP server (Era Context) that feeds accounts to Claude/ChatGPT. Free with manual accounts, $9.99/mo for live data |
 
 **What it means for Fingrom.** (1) "Spending overview + subscription list + upcoming bills" is becoming free and
 built into tools people already pay for, so a plain tracker must win on something else: control, privacy, offline,
 non-US coverage. (2) All of these are US-centred (Perplexity aside) and Plaid-dependent, which leaves Fingrom's direct
 regional APIs (UA, DE, UK, AU, NZ, ZA) uncontested. (3) Incumbents answered by exposing their data to these assistants
-via **MCP** (Monarch Oct 2026, YNAB Nov 2026). A user who wants AI on top of Fingrom has no such path today (§5 #16, #19).
+via **MCP** (Monarch Oct 2026, YNAB Nov 2026), then added their own agents that can change data (Monarch Goldi, Dec 2026).
+**Since v8.7.0 Fingrom has its own answer:** a local MCP server on desktop. The data stays on the device and goes only
+to the assistant the user chooses; there is no cloud API and no Plaid (§4 #8, §5 #19). (4) In the UK, banks such as
+Starling and Lloyds now ship their own assistants. Each sees only one bank, so a multi-bank, multi-currency view
+remains open ground.
+
+### 2.5 Adjacent markets: accounting and business expense tracking
+
+These are not direct competitors. They show where the money and the AI work are going, and they set the expectations
+of freelancers, who also use personal finance apps.
+
+| Segment | Players (2026) | State and trends |
+| ------- | -------------- | ---------------- |
+| Small-business accounting | **QuickBooks** (Solopreneur ~$20/mo; prices up 15–25% in 2026), **Xero** (Early $27 / Growing $59), **FreshBooks** (from ~$23), **Wave** (free core; bank feeds and auto-categorization in Pro ~$16–19, paid receipt capture) | Every incumbent now has an AI agent: QuickBooks Accounting Agent, Xero JAX and XeroForce (custom agent workflows), and Claude for Small Business working inside QuickBooks Online (May 2026). Free tiers are shrinking, and features like bank feeds and OCR have moved to paid plans |
+| AI-native accounting (new players) | **Basis** ($100M Series B, $1.15B, Feb 2026: agents for CPA firms), **Rillet** (AI-native ERP, $100M Series C, $1B), **Accrual** ($75M, Feb 2026), **Collective** ($40M Series B, Oct 2026: bookkeeping, tax and payroll for solopreneurs), **MoneyCo** (YC: coding agent across many QBO/Xero ledgers) | 200+ AI-accounting funding deals tracked in 2026. The pattern is the agent doing the bookkeeping (categorize, reconcile, close) with the human reviewing exceptions |
+| Business expense / spend management | **Ramp** (free base tier, Policy Agent reviews every transaction), **Brex** (agent layer, natural-language Q&A over spend), **Expensify** (Concierge AI, from $5/user), **Navan** | Receipt capture and auto-matching are expected. The pitch has moved from "scan receipts" to "no human touches routine expenses" |
+| Small consumer expense trackers | **Expense AI** (Dec 2026: batch of 20 receipts, webhooks to Zapier/Make/Sheets), **TrackR** (voice + SMS detection + receipt OCR), **Outlai**, **ScanCompta** (receipt PWA with VAT and mileage) | The long tail now treats **AI receipt scanning, voice entry and SMS/notification capture** as basic features, not premium ones |
+
+**What it means for Fingrom.** (1) Receipt OCR (§5 #4) is now standard even in tiny free trackers. It is Fingrom's
+most visible gap next to new entrants. (2) The industry is moving from "AI answers" to "AI that edits after a preview"
+(Monarch Goldi, accounting agents). Fingrom's opt-in write tools fit this pattern. A next step could be a preview or
+"pending review" state for assistant-created records. (3) Freelancers are being pushed to paid accounting tiers. A
+light business/tax split (§5 #22), with VAT, mileage and income-by-client tags, could catch the solo users who only need
+simple tracking.
 
 ---
 
@@ -137,9 +166,9 @@ Legend: ✅ supported · ⚠️ partial/limited · ❌ missing
 | Shared household (multi-user) | ⚠️ (P2P same data) | ⚠️ | ⚠️ | ❌ | ✅ | ❌ | ✅ | ✅ |
 | Import from other apps | ⚠️ (CSV/QIF/OFX) | ✅ (YNAB etc.) | ✅ | ✅ | ✅ | ⚠️ | ⚠️ | ✅ (Mint) |
 | Export (CSV/JSON/open format) | ⚠️ (XLSX only) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Public API / automation hooks | ❌ | ✅ | ✅ | ⚠️ (app links) | ❌ | ❌ | ✅ | ❌ |
-| AI assistant / natural-language queries | ❌ | ❌ | ❌ | ❌ | ⚠️ | ❌ | ⚠️ (via MCP) | ✅ |
-| Connector for external AI assistants (MCP) | ❌ | ⚠️ (community) | ⚠️ (community) | ❌ | ❌ | ❌ | ✅ | ✅ |
+| Public API / automation hooks | ⚠️ (local MCP, desktop) | ✅ | ✅ | ⚠️ (app links) | ❌ | ❌ | ✅ | ❌ |
+| AI assistant / natural-language queries | ⚠️ (bring your own, via MCP) | ❌ | ❌ | ❌ | ⚠️ | ❌ | ⚠️ (via MCP) | ✅ (Goldi) |
+| Connector for external AI assistants (MCP) | ✅ (local, desktop) | ⚠️ (community) | ⚠️ (community) | ❌ | ❌ | ❌ | ✅ | ✅ |
 | Home-screen widgets | ⚠️ (Android only) | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | 2FA + biometrics + encryption | ✅ | ⚠️ | ⚠️ | ⚠️ | ⚠️ | ⚠️ | ⚠️ | ⚠️ |
 | Many UI languages | ✅ ~27 | ⚠️ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
@@ -162,13 +191,19 @@ only on some platforms.*
 5. **Localization and accessibility.** ~27 languages incl. RTL, zoom up to 200%, keyboard shortcuts. US leaders are
    English-only.
 6. **Engineering quality.** Unit, widget and E2E coverage. By contrast, the closest Flutter competitor (Cashew) has a
-   103k-LOC codebase with zero tests, and Ivy Wallet is abandoned. This means Fingrom can credibly be a *maintained*
+   103k-LOC codebase with zero tests, and Ivy Wallet is abandoned. Since Dec 2026, integration tests on Android and iOS
+   also run in the CI quality gate (#260). This means Fingrom can credibly be a *maintained*
    successor for those users.
 7. **Broad, privacy-conscious import options.** Beyond file formats, Fingrom now integrates 12 direct sources: FinTS,
    SimpleFIN, Teller, Enable Banking, Monzo, Starling, Investec, Up, Akahu, Wise, PrivatBank and Monobank, plus Android
    notifications. The new AI-assistant finance features (§2.4) are US-only or Plaid-only, so this coverage stays a
    differentiator. This combines regional bank coverage with a local-first and read-only import
    model instead of relying on one commercial account aggregator.
+8. **Private connection to the user's own AI (new in v8.7.0).** YNAB's and Monarch's MCP servers are cloud endpoints
+   that serve data from their servers. Fingrom's server runs on the user's own machine, binds only to loopback, needs a
+   token, and is read-only unless the user allows writes. No other app in the matrix offers a local-first MCP
+   connector. It also answers "can I ask Claude about my budget?" without a Plaid link (cf. Claude/ChatGPT Personal
+   Finance, §2.4).
 
 **Perception risks to address**
 
@@ -213,10 +248,10 @@ Priority = user demand × competitive pressure × fit with Fingrom's privacy/off
 
 | # | Idea | Rationale |
 | - | ---- | --------- |
-| 16 | **Private AI assistant** | By Dec 2026 ChatGPT, Claude, Gemini and Perplexity all read bank data (§2.4), and Monarch, Copilot and Cleo have in-app agents. Privacy-minded users still distrust cloud AI on financial data (only 18% would let AI decide alone). An **on-device/BYO-key** assistant ("how much did I spend on food in Q2?", "can I afford X?") fits Fingrom's positioning. Start with offline categorization via the existing prediction |
+| 16 | **Private AI assistant** | By Dec 2026 ChatGPT, Claude, Gemini and Perplexity all read bank data (§2.4), and Monarch (Goldi), Copilot and Cleo have in-app agents. Privacy-minded users still distrust cloud AI on financial data (only 18% would let AI decide alone). An **on-device/BYO-key** assistant ("how much did I spend on food in Q2?", "can I afford X?") fits Fingrom's positioning. **Bring-your-own assistant is now covered by the local MCP server (#701).** What remains: an in-app assistant for users without a desktop AI client (mobile), and offline categorization via the existing prediction |
 | 17 | **Cash-flow calendar** | Wallet ("how payments will impact your cash flow"), Simplifi, Monarch. Project account balances forward from scheduled payments, which complements the Monte Carlo forecast |
 | 18 | **"Safe to spend" summary** | PocketGuard's "In my pocket" and Simplifi's spending plan answer the most common question in one number |
-| 19 | **Local API / MCP server** | Firefly's REST API, Actual's API (per-budget API keys in 26.12) and Lunch Money's API attract power users (Home Assistant, scripts). YNAB and Monarch now ship MCP servers so users can ask Claude/ChatGPT about their budget. A **local, opt-in, read-only MCP endpoint** on desktop would let users bring their own AI without uploading data to a cloud aggregator |
+| 19 | **Local API / MCP server** (✅ delivered for desktop in v8.7.0, #701) | Firefly's REST API, Actual's API (per-budget API keys in 26.12) and Lunch Money's API attract power users (Home Assistant, scripts). YNAB and Monarch now ship MCP servers so users can ask Claude/ChatGPT about their budget. **Done:** a local, opt-in MCP endpoint on desktop, read-only by default with optional add expense/income/transfer. Next: write access for budgets, goals and tags; a "created by assistant" marker or review queue (cf. Monarch Goldi's preview); MCP resources and prompts (e.g. a monthly review); a guide for connecting Claude Desktop and other clients; a mobile path (e.g. a desktop peer that proxies over P2P sync) |
 | 20 | **Trips / events** | Money Lover events and Cashew tag requests: group spending for a trip in a foreign currency. Could be built on tags |
 | 21 | **Need vs. want classification** | Cashew request. Supports 50/30/20 budgeting, which Monarch is recommended for |
 | 22 | **Tax / business separation** | Monarch Plus (rental/business), Actual sales-tax split. Useful for freelancers |
@@ -241,7 +276,8 @@ Ranked from the strongest signals across surveys, review analyses and issue trac
 9. **Debt, loan and goal tracking.**
 10. **AI help** (categorization, Q&A). Adoption is now mainstream (~55% of Americans and ~61% of Gen Z use AI for
     money decisions, per TD Bank and BMO 2026 surveys as reported), but trust is low: only ~18% would let AI act alone.
-    57% of US consumers say finance apps feel "too basic" for real life (Albert, Jan 2026).
+    57% of US consumers say finance apps feel "too basic" for real life (Albert, Jan 2026). In the UK, 56% of adults
+    used AI to help manage money in the past year (Lloyds).
 
 ---
 
@@ -249,10 +285,10 @@ Ranked from the strongest signals across surveys, review analyses and issue trac
 
 | Phase | Items | Why first |
 | ----- | ----- | --------- |
-| **Next** | Payees (#2; tags shipped in #672), rules (#3), bill/local notifications (#5), CSV/JSON export + importers for Ivy/Cashew/YNAB/Mint (#9), bulk edit/undo (#8.3) | Low effort, unblock everything else, and capture users of abandoned or stalled apps |
-| **Then** | Expand direct integrations and notification coverage (#1), receipt attachments → OCR (#4, #321, #293), rollover (#6), loans (#7, #309) | High demand with an offline-first approach |
-| **Later** | Custom reports (#8), household sharing (#11), investments (#15), on-device AI (#16), local MCP endpoint (#19) | Larger scope or external dependencies |
-| **Positioning** | Reconsider the license for F-Droid/FLOSS perception. Add an analytics opt-out or a tracker-free flavor. Market Fingrom as "the maintained, free, cross-platform, private alternative to Mint/Ivy/Cashew" | Low cost, high trust impact |
+| **Next** | Payees (#2; tags shipped in #672), rules (#3), bill/local notifications (#5), CSV/JSON export + importers for Ivy/Cashew/YNAB/Mint (#9), bulk edit/undo (#8.3), receipt attachments (#4, now standard in new trackers, §2.5) | Low effort, unblock everything else, and capture users of abandoned or stalled apps |
+| **Then** | Expand direct integrations and notification coverage (#1), receipt OCR (#4, #321, #293), rollover (#6), loans (#7, #309), extend MCP tools and review of assistant-created records (#19) | High demand with an offline-first approach |
+| **Later** | Custom reports (#8), household sharing (#11), investments (#15), in-app/on-device AI (#16), business/tax split for freelancers (#22) | Larger scope or external dependencies |
+| **Positioning** | Reconsider the license for F-Droid/FLOSS perception. Add an analytics opt-out or a tracker-free flavor. Market Fingrom as "the maintained, free, cross-platform, private alternative to Mint/Ivy/Cashew", and as the budget app you can connect to your own AI with no cloud in between | Low cost, high trust impact |
 
 ---
 
@@ -410,6 +446,38 @@ self-hosting (Firefly's #1 barrier).
 
 ---
 
+## 10. Mid-December 2026 Update (since 2026-12-05)
+
+**Fingrom changes reflected above**
+- **AI Assistants (MCP), v8.7.0 (#701):** a local, token-protected MCP server on desktop with 7 read tools and opt-in
+  write tools for Bills, Invoices and Transfers. The matrix (§3) now shows MCP ✅ and AI Q&A ⚠️. §5 #19 is delivered
+  for desktop, and #16 is partly covered.
+- Integration tests in the CI quality gate on Android and iOS (#260). Web form focus fix (#707). The Snap build no
+  longer uses deep links (#706).
+
+**Market changes**
+
+| Date | Event | Impact |
+| ---- | ----- | ------ |
+| Dec 2 | Copilot for Households (shared access, per-user ownership, no extra fee) | Household sharing is now table stakes among paid US apps (Monarch, YNAB, Copilot). It raises the priority of §5 #11 |
+| Dec 3 | Goodbudget: Face ID lock | Biometric lock is spreading. Fingrom already has TOTP + biometrics |
+| Dec 15 | Monarch Goldi AI assistant (beta, all members), Recurring 2.0 (beta) | In-app agents move from answering to acting (with a preview). Recurring/subscription views keep improving (§5 #14) |
+| Dec 15 | Vima Budget launches (indie envelope app, $99.99/yr) | New entrants copy YNAB at the same price. Free envelope/rollover (§5 #6) stays a gap that would set Fingrom apart |
+| Dec 2026 | Actual 26.12: dashboards controllable via API, Amethyst theme | Actual keeps expanding automation. Fingrom's MCP covers a similar need locally |
+| Nov–Dec | Wealthfolio 3.x (budgets, goals, mobile), Sure releases | Local-first investment trackers are adding budgeting. Pressure on §5 #15 |
+| Dec 13 | Expense AI 2.1 (batch receipts, webhooks) | Receipt OCR and automation hooks are basic features of small trackers (§2.5) |
+| 2026 | AI-accounting funding wave (Basis, Rillet, Accrual, Collective), QuickBooks/Xero agents, price rises | Freelancers face higher prices for simple tracking. Possible niche for §5 #22 |
+
+**New takeaways**
+1. Fingrom now has a privacy-first answer to "connect my budget to my AI". Promote it (store listings, AlternativeTo
+   tags: *AI-powered*, *MCP*) before more local-first rivals copy it.
+2. The next AI step in the market is **acting with confirmation**. Fingrom's write tools should leave an audit trail
+   (who created a record) and possibly a review state.
+3. Receipt scanning and household sharing are the two features most often shipped by competitors this month. Both are
+   still open in §5 (#4, #11).
+
+---
+
 ## Sources
 
 - Fingrom implementation snapshot (2026-11-24): [README feature list](../README.md), notification parser/controller under `lib/_classes/integration/notification/`, direct integrations under `lib/_classes/integration/`.
@@ -432,6 +500,30 @@ self-hosting (Firefly's #1 barrier).
   roundups — [CNBC Select: Best budgeting apps 2026](https://www.cnbc.com/select/best-budgeting-apps/), [Finimize](https://finimize.com/content/best-budgeting-apps-of-2026-which-one-fits-the-way-you-handle-money);
   surveys — [Albert survey (Jan 2026)](https://www.morningstar.com/news/pr-newswire/20260129ny73894/new-survey-from-albert-the-personal-financial-assistant-app-reveals-americans-real-financial-struggles-and-launches-ai-assistant-to-help), [MoneyFlock: AI budgeting agents 2026 (TD Bank/Plaid figures)](https://www.moneyflock.com/contents/articles/ai-budgeting-agents-2026-how-to-automate-your-money);
   new apps — [IndieTower: Budget App: Expense Tracker](https://indietower.com/apps/android/com.budgetapp.expensetracker), [AlternativeTo: Ivy Wallet open-source alternatives](https://alternativeto.net/software/ivy-wallet--track-your-income-expenses-and-budget/?license=opensource)
+
+- Mid-December 2026 update (retrieved 2026-12-19):
+  Fingrom — `lib/_classes/integration/mcp/` (server, tools, settings), [README](../README.md), `assets/l10n/upgrade_en.md` (8.7.0);
+  vendors — [PR Newswire: Monarch launches Goldi](https://www.prnewswire.com/news-releases/monarch-launches-goldi-an-ai-financial-assistant-that-finds-money-youre-missing-and-helps-you-act-on-it-302968229.html),
+  [Monarch: Recurring 2.0 (beta)](https://help.monarch.com/hc/en-us/articles/56439150723732-Using-Recurring-2-0-Beta),
+  [Monarch release notes (Releasebot)](https://releasebot.io/updates/monarch),
+  [Copilot Dispatch](https://copilot.money/dispatch), [Finny: Copilot for couples](https://getfinny.app/blog/copilot-money-for-couples),
+  [Goodbudget](https://goodbudget.com/), [EIN Presswire: Vima Budget](https://www.einnews.com/pr_news/960817208/after-years-on-ynab-indie-app-developer-launches-vima-budget-the-envelope-budgeting-app-he-wanted),
+  [Actual 26.12.0](https://actualbudget.org/blog/release-26.12.0), [YNAB release notes](https://www.ynab.com/release-notes),
+  [Wealthfolio download](https://wealthfolio.app/download/), [Sure (OpenTechHub)](https://www.opentechhub.io/sure/),
+  [AppInstitute: budgeting apps 2026](https://appinstitute.com/budgeting-apps/), [Kiplinger: best budgeting apps 2026](https://www.kiplinger.com/personal-finance/how-to-save-money/best-budgeting-apps);
+  bank assistants — [Starling Assistant press release](https://www.starlingbank.com/news/starling-launches-agentic-ai-assistant/),
+  [Fintech.global: Starling for business](https://fintech.global/2026/08/24/starling-launches-ai-assistant-for-business-banking/),
+  [Lloyds: agentic AI assistant](https://www.lloydsbankinggroup.com/insights/launching-the-uks-first-agentic-ai-financial-assistant.html);
+  expense trackers — [Expense AI (Google Play)](https://play.google.com/store/apps/details?id=ai.myexpense.app&hl=en_US),
+  [TrackR (Google Play)](https://play.google.com/store/apps/details?id=com.ritik.trackr&hl=en_US);
+  accounting and spend management — [newmarketpitch: AI accounting funding tracker](https://newmarketpitch.com/blogs/news/ai-accounting-list-deals),
+  [Agentpedia: QuickBooks vs Xero vs Digits vs Rillet](https://agentpedia.codes/blog/best-ai-financial-analysis-accounting-agents-2026),
+  [Carly: AI accounting category map](https://www.usecarly.com/blog/ai-accounting-software/),
+  [Agentic AI Accounting: MoneyCo](https://agenticaiccounting.com/article/f36a1a47-a0bb-4d7a-b688-4a0761276654),
+  [FreelancerProfit: accounting for freelancers 2026](https://freelancerprofit.com/best-accounting-software-for-freelancers/),
+  [TheGuideX: small-business accounting prices](https://theguidex.com/resources/best-accounting-software-small-business),
+  [ChooseMyStack: Ramp vs Brex vs Divvy vs Expensify](https://choosemystack.com/blog/ramp-vs-brex-vs-divvy-vs-expensify),
+  [AgentCFO: expense management with AI](https://agentcfo.org/guides/expense-management-software/)
 
 - Roundups and pricing: [Penny Hoarder: Best budgeting apps 2026](https://www.thepennyhoarder.com/budgeting/best-budgeting-apps/),
   [Forbes Advisor: Best budgeting apps 2026](https://www.forbes.com/advisor/banking/best-budgeting-apps/),
