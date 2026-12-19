@@ -26,7 +26,7 @@ jobs:
           cache: gradle
 
       - name: Set up Flutter
-        uses: subosito/flutter-action@v2.16.0
+        uses: subosito/flutter-action@v2.24.0
         with:
           channel: stable
           cache: true
@@ -96,7 +96,7 @@ jobs:
           xcrun --sdk iphoneos --show-sdk-version
 
       - name: Set up Flutter
-        uses: subosito/flutter-action@v2.16.0
+        uses: subosito/flutter-action@v2.24.0
         with:
           channel: stable
           cache: true
