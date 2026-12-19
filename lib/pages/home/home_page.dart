@@ -60,21 +60,22 @@ class HomePageState extends AbstractPageState<HomePage> {
   initState() {
     super.initState();
     toExpand = AppPreferences.get(AppPreferences.prefExpand);
-    version = AppPreferences.get(AppPreferences.prefVersion) ?? '';
     secret = AppPreferences.get(AppPreferences.prefPrivacyKey) ?? '';
     if (secret.isEmpty) {
       secret = TOTP.generateSecret();
       AppPreferences.set(AppPreferences.prefPrivacyKey, secret);
+    } else {
+      version = AppPreferences.get(AppPreferences.prefVersion) ?? '';
+      PackageInfo.fromPlatform().then((PackageInfo value) {
+        if (version != value.version) {
+          WidgetsBinding.instance.addPostFrameCallback((_) => showModalBottomSheet(
+                context: context,
+                builder: (BuildContext context) => buildReleaseHelper(context, version),
+              ));
+          AppPreferences.set(AppPreferences.prefVersion, value.version);
+        }
+      });
     }
-    PackageInfo.fromPlatform().then((PackageInfo value) {
-      if (version != value.version) {
-        WidgetsBinding.instance.addPostFrameCallback((_) => showModalBottomSheet(
-              context: context,
-              builder: (BuildContext context) => buildReleaseHelper(context, version),
-            ));
-        AppPreferences.set(AppPreferences.prefVersion, value.version);
-      }
-    });
   }
 
   Widget buildReleaseHelper(BuildContext context, String version) => buildHelper(
