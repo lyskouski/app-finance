@@ -5,6 +5,10 @@ Se o aplicativo foi útil para você, não se esqueça de avaliá-lo:
 
 _A lista completa de atualizações pode ser visualizada no item de navegação "Sobre" no botão "Dicas"._
 
+### 8.7.0
+- Adicionados os Assistentes de IA (MCP) no desktop: um servidor local protegido por token permite que o Claude e outros assistentes de IA leiam contas, orçamentos, metas e transações
+- Permissão opcional para um assistente adicionar despesas, receitas e transferências
+
 ### 8.6.0
 - Adicionadas as Tags: marcadores livres para despesas, receitas e transferências, adicionados com Enter ou uma vírgula
 - Adicionada a página "Pesquisar por tags": despesas e receitas marcadas com as tags selecionadas

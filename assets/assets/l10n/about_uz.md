@@ -88,6 +88,7 @@ Bu foydalanuvchilarga o'z mablag'larini osonlikcha boshqarish imkoniyatini berad
   - PrivatBank Autoclient (Ukraina)
   - monobank Personal API (Ukraina)
 - Bildirishnomalarni tahlil qilish (Android): bank va to'lov ilovalari bildirishnomalaridan tranzaksiyalar
+- SI yordamchilari (MCP, kompyuter): Claude va boshqa yordamchilar hisoblar, byudjetlar, maqsadlar va tranzaksiyalarni o'qishi, ixtiyoriy ravishda xarajatlar, daromadlar va o'tkazmalarni qo'shishi uchun lokal server
 - Excel `XLSX` fayliga eksport qiling
 - Ma'lumotlarni shifrlash
 - Mahalliylashtirish

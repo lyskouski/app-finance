@@ -88,6 +88,7 @@
   - PrivatBank Autoclient（乌克兰）
   - monobank Personal API（乌克兰）
 - 通知解析器 (Android)：根据银行和支付应用的通知创建交易
+- AI 助手（MCP，桌面版）：本地服务器，供 Claude 等助手读取账户、预算、目标和交易，并可选添加支出、收入和转账
 - 导出到 Excel “XLSX ”文件
 - 数据加密
 - 本地化

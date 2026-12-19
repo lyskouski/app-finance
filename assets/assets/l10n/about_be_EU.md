@@ -88,6 +88,7 @@ zastaniecca ŭ baku.
   - PryvatBank Aŭtaklijent (Ukraina)
   - monobank Personal API (Ukraina)
 - Apracoŭščyk Apaviaščeńniaŭ (Android): aperacyi z apaviaščeńniaŭ bankaŭskich i placiožnych prahram
+- ŠI-pamočniki (MCP, kampjutar): lakaĺny server, praź jaki Claude i inšyja pamočniki čytajuć rachunki, biudžety, mety i aperacyi, a taksama (pa dazvolie) dadajuć vydatki, dachody i pieravody
 - Ekspart u fajl Excel `XLSX`
 - Šyfravańnie dadzienych
 - Lakalizacyja

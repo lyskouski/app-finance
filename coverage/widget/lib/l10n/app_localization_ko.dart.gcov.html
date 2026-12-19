@@ -32,12 +32,12 @@
             <td></td>
             <td class="headerItem">Lines:</td>
             <td class="headerCovTableEntryLo">0.0&nbsp;%</td>
-            <td class="headerCovTableEntry">572</td>
+            <td class="headerCovTableEntry">585</td>
             <td class="headerCovTableEntry">0</td>
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-12-14 17:19:31</td>
+            <td class="headerValue">2026-12-19 11:07:48</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">-</td>
@@ -1041,742 +1041,782 @@
 <span id="L979"><span class="lineNum">     979</span>              :   String get managerHeadline =&gt; '관리자';</span>
 <span id="L980"><span class="lineNum">     980</span>              : </span>
 <span id="L981"><span class="lineNum">     981</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L982"><span class="lineNum">     982</span>              :   String get meaning =&gt; '의미';</span>
+<span id="L982"><span class="lineNum">     982</span>              :   String get mcpCopyCommand =&gt; 'Claude Code 명령 복사';</span>
 <span id="L983"><span class="lineNum">     983</span>              : </span>
 <span id="L984"><span class="lineNum">     984</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L985"><span class="lineNum">     985</span>              :   String get metricsHeadline =&gt; '메트릭';</span>
+<span id="L985"><span class="lineNum">     985</span>              :   String get mcpCopyConfig =&gt; 'JSON 구성 복사';</span>
 <span id="L986"><span class="lineNum">     986</span>              : </span>
 <span id="L987"><span class="lineNum">     987</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L988"><span class="lineNum">     988</span>              :   String get metricsTooltip =&gt; '메트릭';</span>
-<span id="L989"><span class="lineNum">     989</span>              : </span>
-<span id="L990"><span class="lineNum">     990</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L991"><span class="lineNum">     991</span>              :   String get milestones =&gt; '마일스톤';</span>
-<span id="L992"><span class="lineNum">     992</span>              : </span>
-<span id="L993"><span class="lineNum">     993</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L994"><span class="lineNum">     994</span>              :   String get minute =&gt; '분';</span>
-<span id="L995"><span class="lineNum">     995</span>              : </span>
-<span id="L996"><span class="lineNum">     996</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L997"><span class="lineNum">     997</span>              :   String get missingContent =&gt; '파일을 처리할 수 없음(취소됨)';</span>
-<span id="L998"><span class="lineNum">     998</span>              : </span>
-<span id="L999"><span class="lineNum">     999</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1000"><span class="lineNum">    1000</span>              :   String get monobankCreateAccount =&gt; '계좌 만들기';</span>
-<span id="L1001"><span class="lineNum">    1001</span>              : </span>
-<span id="L1002"><span class="lineNum">    1002</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1003"><span class="lineNum">    1003</span>              :   String get monobankDescription =&gt;</span>
-<span id="L1004"><span class="lineNum">    1004</span>              :       '개인 토큰으로 monobank 카드와 저금통의 잔액 및 거래를 가져옵니다. monobank는 분당 한 번의 요청만 허용하므로 긴 기간을 가져오는 데 몇 분이 걸립니다. 읽기 전용 액세스: 결제는 이루어지지 않습니다.';</span>
+<span id="L988"><span class="lineNum">     988</span>              :   String get mcpDescription =&gt;</span>
+<span id="L989"><span class="lineNum">     989</span>              :       'Claude와 같은 AI 어시스턴트가 Model Context Protocol을 통해 계좌, 예산, 목표, 거래를 읽을 수 있도록 합니다. 서버는 이 앱 안에서 실행되며, 아래 액세스 토큰을 사용하는 이 컴퓨터의 연결만 허용합니다. 거래 추가를 허용하지 않는 한 읽기 전용입니다.';</span>
+<span id="L990"><span class="lineNum">     990</span>              : </span>
+<span id="L991"><span class="lineNum">     991</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L992"><span class="lineNum">     992</span>              :   String get mcpEnable =&gt; 'MCP 서버 실행';</span>
+<span id="L993"><span class="lineNum">     993</span>              : </span>
+<span id="L994"><span class="lineNum">     994</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L995"><span class="lineNum">     995</span>              :   String get mcpHeadline =&gt; 'AI 어시스턴트 (MCP)';</span>
+<span id="L996"><span class="lineNum">     996</span>              : </span>
+<span id="L997"><span class="lineNum">     997</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L998"><span class="lineNum">     998</span>              :   String get mcpPort =&gt; '포트';</span>
+<span id="L999"><span class="lineNum">     999</span>              : </span>
+<span id="L1000"><span class="lineNum">    1000</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1001"><span class="lineNum">    1001</span>              :   String get mcpPortInvalid =&gt; '포트는 1024에서 65535 사이의 숫자여야 합니다';</span>
+<span id="L1002"><span class="lineNum">    1002</span>              : </span>
+<span id="L1003"><span class="lineNum">    1003</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1004"><span class="lineNum">    1004</span>              :   String get mcpPrivacy =&gt; '어시스턴트가 읽은 내용은 해당 제공업체로 전송됩니다. 사용하지 않을 때는 서버를 끄세요.';</span>
 <span id="L1005"><span class="lineNum">    1005</span>              : </span>
 <span id="L1006"><span class="lineNum">    1006</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1007"><span class="lineNum">    1007</span>              :   String get monobankHeadline =&gt; 'monobank Personal API (우크라이나)';</span>
+<span id="L1007"><span class="lineNum">    1007</span>              :   String get mcpResetToken =&gt; '새 토큰';</span>
 <span id="L1008"><span class="lineNum">    1008</span>              : </span>
 <span id="L1009"><span class="lineNum">    1009</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1010"><span class="lineNum">    1010</span>              :   String get monobankJar =&gt; '저금통';</span>
+<span id="L1010"><span class="lineNum">    1010</span>              :   String get mcpToken =&gt; '액세스 토큰';</span>
 <span id="L1011"><span class="lineNum">    1011</span>              : </span>
 <span id="L1012"><span class="lineNum">    1012</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1013"><span class="lineNum">    1013</span>              :   String monobankProgress(Object done, Object total) {</span>
-<span id="L1014"><span class="lineNum">    1014</span> <span class="tlaUNC">           0 :     return '거래 내역 요청 중: $done / $total';</span></span>
-<span id="L1015"><span class="lineNum">    1015</span>              :   }</span>
-<span id="L1016"><span class="lineNum">    1016</span>              : </span>
-<span id="L1017"><span class="lineNum">    1017</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1018"><span class="lineNum">    1018</span>              :   String monobankRateLimit(Object value) {</span>
-<span id="L1019"><span class="lineNum">    1019</span> <span class="tlaUNC">           0 :     return 'monobank는 분당 한 번의 요청만 허용: 다음 요청까지 $value초';</span></span>
-<span id="L1020"><span class="lineNum">    1020</span>              :   }</span>
-<span id="L1021"><span class="lineNum">    1021</span>              : </span>
-<span id="L1022"><span class="lineNum">    1022</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1023"><span class="lineNum">    1023</span>              :   String get monobankToken =&gt; '개인 토큰';</span>
-<span id="L1024"><span class="lineNum">    1024</span>              : </span>
-<span id="L1025"><span class="lineNum">    1025</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1026"><span class="lineNum">    1026</span>              :   String get monobankTokenSteps =&gt;</span>
-<span id="L1027"><span class="lineNum">    1027</span>              :       '개인 토큰을 받는 방법:\n1. 브라우저에서 api.monobank.ua를 엽니다\n2. monobank 앱으로 QR 코드를 스캔하고 액세스를 승인합니다\n3. 페이지에서 토큰을 복사합니다\n4. 아래에 붙여넣고 \&quot;연결\&quot;을 누릅니다\n5. 각 카드 또는 저금통을 계좌에 연결(또는 생성)하고 가져옵니다';</span>
-<span id="L1028"><span class="lineNum">    1028</span>              : </span>
-<span id="L1029"><span class="lineNum">    1029</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1030"><span class="lineNum">    1030</span>              :   String get monobankTokenTooltip =&gt; 'monobank 앱에서 QR 코드를 스캔한 후 api.monobank.ua에서 발급됩니다. 암호화되어 저장됩니다';</span>
-<span id="L1031"><span class="lineNum">    1031</span>              : </span>
-<span id="L1032"><span class="lineNum">    1032</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1033"><span class="lineNum">    1033</span>              :   String get monzoApprove =&gt; 'Monzo 앱에서 접근을 승인한 후 \&quot;연결\&quot;을 다시 누르세요';</span>
-<span id="L1034"><span class="lineNum">    1034</span>              : </span>
-<span id="L1035"><span class="lineNum">    1035</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1036"><span class="lineNum">    1036</span>              :   String get monzoClientId =&gt; '클라이언트 ID';</span>
-<span id="L1037"><span class="lineNum">    1037</span>              : </span>
-<span id="L1038"><span class="lineNum">    1038</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1039"><span class="lineNum">    1039</span>              :   String get monzoClientSecret =&gt; '클라이언트 시크릿';</span>
-<span id="L1040"><span class="lineNum">    1040</span>              : </span>
-<span id="L1041"><span class="lineNum">    1041</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1042"><span class="lineNum">    1042</span>              :   String get monzoClientSecretTooltip =&gt; 'developers.monzo.com의 OAuth 클라이언트에 표시되며 암호화되어 저장됩니다. 저장된 시크릿을 유지하려면 비워 두세요';</span>
-<span id="L1043"><span class="lineNum">    1043</span>              : </span>
-<span id="L1044"><span class="lineNum">    1044</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1045"><span class="lineNum">    1045</span>              :   String get monzoCode =&gt; '로그인 후 열린 페이지 주소';</span>
-<span id="L1046"><span class="lineNum">    1046</span>              : </span>
-<span id="L1047"><span class="lineNum">    1047</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1048"><span class="lineNum">    1048</span>              :   String get monzoCodeTooltip =&gt; 'Fingrom이 자동으로 열리지 않았다면 브라우저의 주소를 복사하여 여기에 붙여넣으세요';</span>
-<span id="L1049"><span class="lineNum">    1049</span>              : </span>
-<span id="L1050"><span class="lineNum">    1050</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1051"><span class="lineNum">    1051</span>              :   String get monzoDescription =&gt;</span>
-<span id="L1052"><span class="lineNum">    1052</span>              :       'developers.monzo.com에 등록한 자체 OAuth 클라이언트로 Monzo 계좌의 잔액과 거래를 가져옵니다(개인 용도 전용). 읽기 전용 접근이며 결제는 이루어지지 않습니다.';</span>
-<span id="L1053"><span class="lineNum">    1053</span>              : </span>
-<span id="L1054"><span class="lineNum">    1054</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1055"><span class="lineNum">    1055</span>              :   String get monzoExpired =&gt; 'Monzo 접근 권한이 만료되었습니다. 다시 연결하세요';</span>
+<span id="L1013"><span class="lineNum">    1013</span>              :   String get mcpUrl =&gt; '서버 주소';</span>
+<span id="L1014"><span class="lineNum">    1014</span>              : </span>
+<span id="L1015"><span class="lineNum">    1015</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1016"><span class="lineNum">    1016</span>              :   String get mcpWrite =&gt; '지출, 수입, 이체 추가 허용';</span>
+<span id="L1017"><span class="lineNum">    1017</span>              : </span>
+<span id="L1018"><span class="lineNum">    1018</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1019"><span class="lineNum">    1019</span>              :   String get mcpWriteHint =&gt; '어시스턴트가 새 거래를 기록할 수 있으며, 기존 거래는 절대 변경되지 않습니다. 적용하려면 어시스턴트를 다시 연결하세요';</span>
+<span id="L1020"><span class="lineNum">    1020</span>              : </span>
+<span id="L1021"><span class="lineNum">    1021</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1022"><span class="lineNum">    1022</span>              :   String get meaning =&gt; '의미';</span>
+<span id="L1023"><span class="lineNum">    1023</span>              : </span>
+<span id="L1024"><span class="lineNum">    1024</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1025"><span class="lineNum">    1025</span>              :   String get metricsHeadline =&gt; '메트릭';</span>
+<span id="L1026"><span class="lineNum">    1026</span>              : </span>
+<span id="L1027"><span class="lineNum">    1027</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1028"><span class="lineNum">    1028</span>              :   String get metricsTooltip =&gt; '메트릭';</span>
+<span id="L1029"><span class="lineNum">    1029</span>              : </span>
+<span id="L1030"><span class="lineNum">    1030</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1031"><span class="lineNum">    1031</span>              :   String get milestones =&gt; '마일스톤';</span>
+<span id="L1032"><span class="lineNum">    1032</span>              : </span>
+<span id="L1033"><span class="lineNum">    1033</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1034"><span class="lineNum">    1034</span>              :   String get minute =&gt; '분';</span>
+<span id="L1035"><span class="lineNum">    1035</span>              : </span>
+<span id="L1036"><span class="lineNum">    1036</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1037"><span class="lineNum">    1037</span>              :   String get missingContent =&gt; '파일을 처리할 수 없음(취소됨)';</span>
+<span id="L1038"><span class="lineNum">    1038</span>              : </span>
+<span id="L1039"><span class="lineNum">    1039</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1040"><span class="lineNum">    1040</span>              :   String get monobankCreateAccount =&gt; '계좌 만들기';</span>
+<span id="L1041"><span class="lineNum">    1041</span>              : </span>
+<span id="L1042"><span class="lineNum">    1042</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1043"><span class="lineNum">    1043</span>              :   String get monobankDescription =&gt;</span>
+<span id="L1044"><span class="lineNum">    1044</span>              :       '개인 토큰으로 monobank 카드와 저금통의 잔액 및 거래를 가져옵니다. monobank는 분당 한 번의 요청만 허용하므로 긴 기간을 가져오는 데 몇 분이 걸립니다. 읽기 전용 액세스: 결제는 이루어지지 않습니다.';</span>
+<span id="L1045"><span class="lineNum">    1045</span>              : </span>
+<span id="L1046"><span class="lineNum">    1046</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1047"><span class="lineNum">    1047</span>              :   String get monobankHeadline =&gt; 'monobank Personal API (우크라이나)';</span>
+<span id="L1048"><span class="lineNum">    1048</span>              : </span>
+<span id="L1049"><span class="lineNum">    1049</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1050"><span class="lineNum">    1050</span>              :   String get monobankJar =&gt; '저금통';</span>
+<span id="L1051"><span class="lineNum">    1051</span>              : </span>
+<span id="L1052"><span class="lineNum">    1052</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1053"><span class="lineNum">    1053</span>              :   String monobankProgress(Object done, Object total) {</span>
+<span id="L1054"><span class="lineNum">    1054</span> <span class="tlaUNC">           0 :     return '거래 내역 요청 중: $done / $total';</span></span>
+<span id="L1055"><span class="lineNum">    1055</span>              :   }</span>
 <span id="L1056"><span class="lineNum">    1056</span>              : </span>
 <span id="L1057"><span class="lineNum">    1057</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1058"><span class="lineNum">    1058</span>              :   String monzoFullHistory(Object value) {</span>
-<span id="L1059"><span class="lineNum">    1059</span> <span class="tlaUNC">           0 :     return '전체 내역은 $value까지 이용할 수 있습니다. 더 이른 날짜를 선택하고 지금 가져오세요. 이후에는 Monzo가 최근 90일만 제공합니다';</span></span>
+<span id="L1058"><span class="lineNum">    1058</span>              :   String monobankRateLimit(Object value) {</span>
+<span id="L1059"><span class="lineNum">    1059</span> <span class="tlaUNC">           0 :     return 'monobank는 분당 한 번의 요청만 허용: 다음 요청까지 $value초';</span></span>
 <span id="L1060"><span class="lineNum">    1060</span>              :   }</span>
 <span id="L1061"><span class="lineNum">    1061</span>              : </span>
 <span id="L1062"><span class="lineNum">    1062</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1063"><span class="lineNum">    1063</span>              :   String get monzoHeadline =&gt; 'Monzo Developer API (영국)';</span>
+<span id="L1063"><span class="lineNum">    1063</span>              :   String get monobankToken =&gt; '개인 토큰';</span>
 <span id="L1064"><span class="lineNum">    1064</span>              : </span>
 <span id="L1065"><span class="lineNum">    1065</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1066"><span class="lineNum">    1066</span>              :   String monzoHistoryLimited(Object value) {</span>
-<span id="L1067"><span class="lineNum">    1067</span> <span class="tlaUNC">           0 :     return 'Monzo는 최근 90일만 제공합니다. 거래는 $value부터 가져옵니다';</span></span>
-<span id="L1068"><span class="lineNum">    1068</span>              :   }</span>
-<span id="L1069"><span class="lineNum">    1069</span>              : </span>
-<span id="L1070"><span class="lineNum">    1070</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1071"><span class="lineNum">    1071</span>              :   String get monzoIncomplete =&gt; '클라이언트 ID, 클라이언트 시크릿, 리디렉션 URL을 입력하세요';</span>
-<span id="L1072"><span class="lineNum">    1072</span>              : </span>
-<span id="L1073"><span class="lineNum">    1073</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1074"><span class="lineNum">    1074</span>              :   String get monzoRedirect =&gt; '리디렉션 URL';</span>
-<span id="L1075"><span class="lineNum">    1075</span>              : </span>
-<span id="L1076"><span class="lineNum">    1076</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1077"><span class="lineNum">    1077</span>              :   String get monzoRedirectTooltip =&gt; 'OAuth 클라이언트에 정확히 이 주소를 설정하세요. 로그인 후 Monzo가 이 주소로 돌아옵니다';</span>
-<span id="L1078"><span class="lineNum">    1078</span>              : </span>
-<span id="L1079"><span class="lineNum">    1079</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1080"><span class="lineNum">    1080</span>              :   String get monzoSteps =&gt;</span>
-<span id="L1081"><span class="lineNum">    1081</span>              :       '연결 방법:\n1. Monzo 계정의 이메일로 developers.monzo.com에 로그인합니다\n2. Clients → New OAuth Client를 열고 \&quot;Confidential\&quot;을 선택한 뒤 아래에 표시된 리디렉션 URL을 설정합니다\n3. 클라이언트 ID와 클라이언트 시크릿을 복사하여 아래에 붙여 넣고 \&quot;연결\&quot;을 누릅니다\n4. 이메일로 받은 링크를 열고 Monzo 앱에서 접근을 승인한 뒤 \&quot;연결\&quot;을 다시 누릅니다\n5. 바로 가져오세요: 전체 내역은 승인 후 5분 동안만 이용할 수 있으며, 이후에는 최근 90일만 제공됩니다';</span>
-<span id="L1082"><span class="lineNum">    1082</span>              : </span>
-<span id="L1083"><span class="lineNum">    1083</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1084"><span class="lineNum">    1084</span>              :   String get navigationTooltip =&gt; '메인 메뉴 열기';</span>
-<span id="L1085"><span class="lineNum">    1085</span>              : </span>
-<span id="L1086"><span class="lineNum">    1086</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1087"><span class="lineNum">    1087</span>              :   String netProfit(Object value) {</span>
-<span id="L1088"><span class="lineNum">    1088</span> <span class="tlaUNC">           0 :     return '수익: $value';</span></span>
-<span id="L1089"><span class="lineNum">    1089</span>              :   }</span>
-<span id="L1090"><span class="lineNum">    1090</span>              : </span>
-<span id="L1091"><span class="lineNum">    1091</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1092"><span class="lineNum">    1092</span>              :   String get noChartData =&gt; '표시할 데이터가 누락되었거나 충분하지 않습니다.';</span>
+<span id="L1066"><span class="lineNum">    1066</span>              :   String get monobankTokenSteps =&gt;</span>
+<span id="L1067"><span class="lineNum">    1067</span>              :       '개인 토큰을 받는 방법:\n1. 브라우저에서 api.monobank.ua를 엽니다\n2. monobank 앱으로 QR 코드를 스캔하고 액세스를 승인합니다\n3. 페이지에서 토큰을 복사합니다\n4. 아래에 붙여넣고 \&quot;연결\&quot;을 누릅니다\n5. 각 카드 또는 저금통을 계좌에 연결(또는 생성)하고 가져옵니다';</span>
+<span id="L1068"><span class="lineNum">    1068</span>              : </span>
+<span id="L1069"><span class="lineNum">    1069</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1070"><span class="lineNum">    1070</span>              :   String get monobankTokenTooltip =&gt; 'monobank 앱에서 QR 코드를 스캔한 후 api.monobank.ua에서 발급됩니다. 암호화되어 저장됩니다';</span>
+<span id="L1071"><span class="lineNum">    1071</span>              : </span>
+<span id="L1072"><span class="lineNum">    1072</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1073"><span class="lineNum">    1073</span>              :   String get monzoApprove =&gt; 'Monzo 앱에서 접근을 승인한 후 \&quot;연결\&quot;을 다시 누르세요';</span>
+<span id="L1074"><span class="lineNum">    1074</span>              : </span>
+<span id="L1075"><span class="lineNum">    1075</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1076"><span class="lineNum">    1076</span>              :   String get monzoClientId =&gt; '클라이언트 ID';</span>
+<span id="L1077"><span class="lineNum">    1077</span>              : </span>
+<span id="L1078"><span class="lineNum">    1078</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1079"><span class="lineNum">    1079</span>              :   String get monzoClientSecret =&gt; '클라이언트 시크릿';</span>
+<span id="L1080"><span class="lineNum">    1080</span>              : </span>
+<span id="L1081"><span class="lineNum">    1081</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1082"><span class="lineNum">    1082</span>              :   String get monzoClientSecretTooltip =&gt; 'developers.monzo.com의 OAuth 클라이언트에 표시되며 암호화되어 저장됩니다. 저장된 시크릿을 유지하려면 비워 두세요';</span>
+<span id="L1083"><span class="lineNum">    1083</span>              : </span>
+<span id="L1084"><span class="lineNum">    1084</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1085"><span class="lineNum">    1085</span>              :   String get monzoCode =&gt; '로그인 후 열린 페이지 주소';</span>
+<span id="L1086"><span class="lineNum">    1086</span>              : </span>
+<span id="L1087"><span class="lineNum">    1087</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1088"><span class="lineNum">    1088</span>              :   String get monzoCodeTooltip =&gt; 'Fingrom이 자동으로 열리지 않았다면 브라우저의 주소를 복사하여 여기에 붙여넣으세요';</span>
+<span id="L1089"><span class="lineNum">    1089</span>              : </span>
+<span id="L1090"><span class="lineNum">    1090</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1091"><span class="lineNum">    1091</span>              :   String get monzoDescription =&gt;</span>
+<span id="L1092"><span class="lineNum">    1092</span>              :       'developers.monzo.com에 등록한 자체 OAuth 클라이언트로 Monzo 계좌의 잔액과 거래를 가져옵니다(개인 용도 전용). 읽기 전용 접근이며 결제는 이루어지지 않습니다.';</span>
 <span id="L1093"><span class="lineNum">    1093</span>              : </span>
 <span id="L1094"><span class="lineNum">    1094</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1095"><span class="lineNum">    1095</span>              :   String get notificationAccessSettings =&gt; '알림 접근';</span>
+<span id="L1095"><span class="lineNum">    1095</span>              :   String get monzoExpired =&gt; 'Monzo 접근 권한이 만료되었습니다. 다시 연결하세요';</span>
 <span id="L1096"><span class="lineNum">    1096</span>              : </span>
 <span id="L1097"><span class="lineNum">    1097</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1098"><span class="lineNum">    1098</span>              :   String get notificationAccessSteps =&gt;</span>
-<span id="L1099"><span class="lineNum">    1099</span>              :       '접근 권한을 부여하는 방법:\n1. \&quot;접근 허용\&quot;을 눌러 시스템 설정을 엽니다\n2. Fingrom이 알림을 읽도록 허용합니다\n3. Android에서 제한된 설정이라고 표시되면: Fingrom 앱 정보 → ⋮ → \&quot;제한된 설정 허용\&quot;을 연 후 다시 시도합니다\n4. Fingrom으로 돌아와 알림을 읽을 앱을 선택합니다';</span>
-<span id="L1100"><span class="lineNum">    1100</span>              : </span>
-<span id="L1101"><span class="lineNum">    1101</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1102"><span class="lineNum">    1102</span>              :   String get notificationAccounts =&gt; '계좌 키워드';</span>
-<span id="L1103"><span class="lineNum">    1103</span>              : </span>
-<span id="L1104"><span class="lineNum">    1104</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1105"><span class="lineNum">    1105</span>              :   String get notificationAccountsTooltip =&gt;</span>
-<span id="L1106"><span class="lineNum">    1106</span>              :       '알림에서 계좌를 식별하는 단어(카드 끝자리, 지갑 이름): 단어를 입력하고 Enter 키를 눌러 추가하세요. 일치하지 않으면 앱의 기본 계좌가 사용됩니다';</span>
-<span id="L1107"><span class="lineNum">    1107</span>              : </span>
-<span id="L1108"><span class="lineNum">    1108</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1109"><span class="lineNum">    1109</span>              :   String get notificationApps =&gt; '알림을 읽을 앱';</span>
-<span id="L1110"><span class="lineNum">    1110</span>              : </span>
-<span id="L1111"><span class="lineNum">    1111</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1112"><span class="lineNum">    1112</span>              :   String notificationAutoImported(Object value) {</span>
-<span id="L1113"><span class="lineNum">    1113</span> <span class="tlaUNC">           0 :     return '알림에서 추가됨: $value';</span></span>
-<span id="L1114"><span class="lineNum">    1114</span>              :   }</span>
+<span id="L1098"><span class="lineNum">    1098</span>              :   String monzoFullHistory(Object value) {</span>
+<span id="L1099"><span class="lineNum">    1099</span> <span class="tlaUNC">           0 :     return '전체 내역은 $value까지 이용할 수 있습니다. 더 이른 날짜를 선택하고 지금 가져오세요. 이후에는 Monzo가 최근 90일만 제공합니다';</span></span>
+<span id="L1100"><span class="lineNum">    1100</span>              :   }</span>
+<span id="L1101"><span class="lineNum">    1101</span>              : </span>
+<span id="L1102"><span class="lineNum">    1102</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1103"><span class="lineNum">    1103</span>              :   String get monzoHeadline =&gt; 'Monzo Developer API (영국)';</span>
+<span id="L1104"><span class="lineNum">    1104</span>              : </span>
+<span id="L1105"><span class="lineNum">    1105</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1106"><span class="lineNum">    1106</span>              :   String monzoHistoryLimited(Object value) {</span>
+<span id="L1107"><span class="lineNum">    1107</span> <span class="tlaUNC">           0 :     return 'Monzo는 최근 90일만 제공합니다. 거래는 $value부터 가져옵니다';</span></span>
+<span id="L1108"><span class="lineNum">    1108</span>              :   }</span>
+<span id="L1109"><span class="lineNum">    1109</span>              : </span>
+<span id="L1110"><span class="lineNum">    1110</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1111"><span class="lineNum">    1111</span>              :   String get monzoIncomplete =&gt; '클라이언트 ID, 클라이언트 시크릿, 리디렉션 URL을 입력하세요';</span>
+<span id="L1112"><span class="lineNum">    1112</span>              : </span>
+<span id="L1113"><span class="lineNum">    1113</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1114"><span class="lineNum">    1114</span>              :   String get monzoRedirect =&gt; '리디렉션 URL';</span>
 <span id="L1115"><span class="lineNum">    1115</span>              : </span>
 <span id="L1116"><span class="lineNum">    1116</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1117"><span class="lineNum">    1117</span>              :   String get notificationAutoTooltip =&gt;</span>
-<span id="L1118"><span class="lineNum">    1118</span>              :       '인식된 알림은 확인 없이 추가됩니다: Fingrom 실행 중에는 즉시, 그렇지 않으면 다음 실행 시. 인식되지 않은 알림은 검토를 기다립니다';</span>
-<span id="L1119"><span class="lineNum">    1119</span>              : </span>
-<span id="L1120"><span class="lineNum">    1120</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1121"><span class="lineNum">    1121</span>              :   String get notificationBalance =&gt; '잔액 키워드';</span>
+<span id="L1117"><span class="lineNum">    1117</span>              :   String get monzoRedirectTooltip =&gt; 'OAuth 클라이언트에 정확히 이 주소를 설정하세요. 로그인 후 Monzo가 이 주소로 돌아옵니다';</span>
+<span id="L1118"><span class="lineNum">    1118</span>              : </span>
+<span id="L1119"><span class="lineNum">    1119</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1120"><span class="lineNum">    1120</span>              :   String get monzoSteps =&gt;</span>
+<span id="L1121"><span class="lineNum">    1121</span>              :       '연결 방법:\n1. Monzo 계정의 이메일로 developers.monzo.com에 로그인합니다\n2. Clients → New OAuth Client를 열고 \&quot;Confidential\&quot;을 선택한 뒤 아래에 표시된 리디렉션 URL을 설정합니다\n3. 클라이언트 ID와 클라이언트 시크릿을 복사하여 아래에 붙여 넣고 \&quot;연결\&quot;을 누릅니다\n4. 이메일로 받은 링크를 열고 Monzo 앱에서 접근을 승인한 뒤 \&quot;연결\&quot;을 다시 누릅니다\n5. 바로 가져오세요: 전체 내역은 승인 후 5분 동안만 이용할 수 있으며, 이후에는 최근 90일만 제공됩니다';</span>
 <span id="L1122"><span class="lineNum">    1122</span>              : </span>
 <span id="L1123"><span class="lineNum">    1123</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1124"><span class="lineNum">    1124</span>              :   String get notificationBalanceTooltip =&gt; '무시할 금액(잔액, 한도) 앞에 오는 단어: 단어를 입력하고 Enter 키를 눌러 추가하세요';</span>
+<span id="L1124"><span class="lineNum">    1124</span>              :   String get navigationTooltip =&gt; '메인 메뉴 열기';</span>
 <span id="L1125"><span class="lineNum">    1125</span>              : </span>
 <span id="L1126"><span class="lineNum">    1126</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1127"><span class="lineNum">    1127</span>              :   String notificationCaptured(Object value) {</span>
-<span id="L1128"><span class="lineNum">    1128</span> <span class="tlaUNC">           0 :     return '수집된 알림: $value';</span></span>
+<span id="L1127"><span class="lineNum">    1127</span>              :   String netProfit(Object value) {</span>
+<span id="L1128"><span class="lineNum">    1128</span> <span class="tlaUNC">           0 :     return '수익: $value';</span></span>
 <span id="L1129"><span class="lineNum">    1129</span>              :   }</span>
 <span id="L1130"><span class="lineNum">    1130</span>              : </span>
 <span id="L1131"><span class="lineNum">    1131</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1132"><span class="lineNum">    1132</span>              :   String get notificationClear =&gt; '수집된 알림 지우기';</span>
+<span id="L1132"><span class="lineNum">    1132</span>              :   String get noChartData =&gt; '표시할 데이터가 누락되었거나 충분하지 않습니다.';</span>
 <span id="L1133"><span class="lineNum">    1133</span>              : </span>
 <span id="L1134"><span class="lineNum">    1134</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1135"><span class="lineNum">    1135</span>              :   String get notificationCurrencyTooltip =&gt; '통화가 없는 금액(예: 출금 20.00)은 이 통화로 처리됩니다';</span>
+<span id="L1135"><span class="lineNum">    1135</span>              :   String get notificationAccessSettings =&gt; '알림 접근';</span>
 <span id="L1136"><span class="lineNum">    1136</span>              : </span>
 <span id="L1137"><span class="lineNum">    1137</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1138"><span class="lineNum">    1138</span>              :   String get notificationDefaultAccount =&gt; '기본 계좌';</span>
-<span id="L1139"><span class="lineNum">    1139</span>              : </span>
-<span id="L1140"><span class="lineNum">    1140</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1141"><span class="lineNum">    1141</span>              :   String get notificationDescription =&gt;</span>
-<span id="L1142"><span class="lineNum">    1142</span>              :       '이 기기의 은행 및 결제 앱 알림에서 거래를 생성합니다. 선택한 앱의 알림만 읽으며, 가져올 때까지 기기에 보관됩니다. 금액과 통화는 자동으로 인식됩니다.';</span>
+<span id="L1138"><span class="lineNum">    1138</span>              :   String get notificationAccessSteps =&gt;</span>
+<span id="L1139"><span class="lineNum">    1139</span>              :       '접근 권한을 부여하는 방법:\n1. \&quot;접근 허용\&quot;을 눌러 시스템 설정을 엽니다\n2. Fingrom이 알림을 읽도록 허용합니다\n3. Android에서 제한된 설정이라고 표시되면: Fingrom 앱 정보 → ⋮ → \&quot;제한된 설정 허용\&quot;을 연 후 다시 시도합니다\n4. Fingrom으로 돌아와 알림을 읽을 앱을 선택합니다';</span>
+<span id="L1140"><span class="lineNum">    1140</span>              : </span>
+<span id="L1141"><span class="lineNum">    1141</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1142"><span class="lineNum">    1142</span>              :   String get notificationAccounts =&gt; '계좌 키워드';</span>
 <span id="L1143"><span class="lineNum">    1143</span>              : </span>
 <span id="L1144"><span class="lineNum">    1144</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1145"><span class="lineNum">    1145</span>              :   String get notificationGrant =&gt; '접근 허용';</span>
-<span id="L1146"><span class="lineNum">    1146</span>              : </span>
-<span id="L1147"><span class="lineNum">    1147</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1148"><span class="lineNum">    1148</span>              :   String get notificationIncome =&gt; '수입 키워드';</span>
-<span id="L1149"><span class="lineNum">    1149</span>              : </span>
-<span id="L1150"><span class="lineNum">    1150</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1151"><span class="lineNum">    1151</span>              :   String get notificationIncomeTooltip =&gt; '알림을 수입으로 표시하는 단어: 단어를 입력하고 Enter 키를 눌러 추가하세요';</span>
-<span id="L1152"><span class="lineNum">    1152</span>              : </span>
-<span id="L1153"><span class="lineNum">    1153</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1154"><span class="lineNum">    1154</span>              :   String get notificationMerchant =&gt; '가맹점 레이블';</span>
+<span id="L1145"><span class="lineNum">    1145</span>              :   String get notificationAccountsTooltip =&gt;</span>
+<span id="L1146"><span class="lineNum">    1146</span>              :       '알림에서 계좌를 식별하는 단어(카드 끝자리, 지갑 이름): 단어를 입력하고 Enter 키를 눌러 추가하세요. 일치하지 않으면 앱의 기본 계좌가 사용됩니다';</span>
+<span id="L1147"><span class="lineNum">    1147</span>              : </span>
+<span id="L1148"><span class="lineNum">    1148</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1149"><span class="lineNum">    1149</span>              :   String get notificationApps =&gt; '알림을 읽을 앱';</span>
+<span id="L1150"><span class="lineNum">    1150</span>              : </span>
+<span id="L1151"><span class="lineNum">    1151</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1152"><span class="lineNum">    1152</span>              :   String notificationAutoImported(Object value) {</span>
+<span id="L1153"><span class="lineNum">    1153</span> <span class="tlaUNC">           0 :     return '알림에서 추가됨: $value';</span></span>
+<span id="L1154"><span class="lineNum">    1154</span>              :   }</span>
 <span id="L1155"><span class="lineNum">    1155</span>              : </span>
 <span id="L1156"><span class="lineNum">    1156</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1157"><span class="lineNum">    1157</span>              :   String get notificationMerchantTooltip =&gt; '콜론과 가맹점이 뒤따르는 단어(위치: 상점): 단어를 입력하고 Enter 키를 눌러 추가하세요';</span>
-<span id="L1158"><span class="lineNum">    1158</span>              : </span>
-<span id="L1159"><span class="lineNum">    1159</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1160"><span class="lineNum">    1160</span>              :   String get notificationNoApps =&gt; '아직 받은 알림이 없습니다: 앱이 알림을 보내면 여기에 표시됩니다';</span>
-<span id="L1161"><span class="lineNum">    1161</span>              : </span>
-<span id="L1162"><span class="lineNum">    1162</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1163"><span class="lineNum">    1163</span>              :   String get notificationUnparsed =&gt; '인식되지 않음';</span>
-<span id="L1164"><span class="lineNum">    1164</span>              : </span>
-<span id="L1165"><span class="lineNum">    1165</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1166"><span class="lineNum">    1166</span>              :   String get notifyHeadline =&gt; '알림 파서';</span>
-<span id="L1167"><span class="lineNum">    1167</span>              : </span>
-<span id="L1168"><span class="lineNum">    1168</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1169"><span class="lineNum">    1169</span>              :   String get ok =&gt; '확인';</span>
+<span id="L1157"><span class="lineNum">    1157</span>              :   String get notificationAutoTooltip =&gt;</span>
+<span id="L1158"><span class="lineNum">    1158</span>              :       '인식된 알림은 확인 없이 추가됩니다: Fingrom 실행 중에는 즉시, 그렇지 않으면 다음 실행 시. 인식되지 않은 알림은 검토를 기다립니다';</span>
+<span id="L1159"><span class="lineNum">    1159</span>              : </span>
+<span id="L1160"><span class="lineNum">    1160</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1161"><span class="lineNum">    1161</span>              :   String get notificationBalance =&gt; '잔액 키워드';</span>
+<span id="L1162"><span class="lineNum">    1162</span>              : </span>
+<span id="L1163"><span class="lineNum">    1163</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1164"><span class="lineNum">    1164</span>              :   String get notificationBalanceTooltip =&gt; '무시할 금액(잔액, 한도) 앞에 오는 단어: 단어를 입력하고 Enter 키를 눌러 추가하세요';</span>
+<span id="L1165"><span class="lineNum">    1165</span>              : </span>
+<span id="L1166"><span class="lineNum">    1166</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1167"><span class="lineNum">    1167</span>              :   String notificationCaptured(Object value) {</span>
+<span id="L1168"><span class="lineNum">    1168</span> <span class="tlaUNC">           0 :     return '수집된 알림: $value';</span></span>
+<span id="L1169"><span class="lineNum">    1169</span>              :   }</span>
 <span id="L1170"><span class="lineNum">    1170</span>              : </span>
 <span id="L1171"><span class="lineNum">    1171</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1172"><span class="lineNum">    1172</span>              :   String get orderPin =&gt; '우선순위가 지정된 주문';</span>
+<span id="L1172"><span class="lineNum">    1172</span>              :   String get notificationClear =&gt; '수집된 알림 지우기';</span>
 <span id="L1173"><span class="lineNum">    1173</span>              : </span>
 <span id="L1174"><span class="lineNum">    1174</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1175"><span class="lineNum">    1175</span>              :   String get orderUnpin =&gt; '일반 순서';</span>
+<span id="L1175"><span class="lineNum">    1175</span>              :   String get notificationCurrencyTooltip =&gt; '통화가 없는 금액(예: 출금 20.00)은 이 통화로 처리됩니다';</span>
 <span id="L1176"><span class="lineNum">    1176</span>              : </span>
 <span id="L1177"><span class="lineNum">    1177</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1178"><span class="lineNum">    1178</span>              :   String get outputFile =&gt; '파일 대상';</span>
+<span id="L1178"><span class="lineNum">    1178</span>              :   String get notificationDefaultAccount =&gt; '기본 계좌';</span>
 <span id="L1179"><span class="lineNum">    1179</span>              : </span>
 <span id="L1180"><span class="lineNum">    1180</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1181"><span class="lineNum">    1181</span>              :   String get parseFile =&gt; '파일 분석';</span>
-<span id="L1182"><span class="lineNum">    1182</span>              : </span>
-<span id="L1183"><span class="lineNum">    1183</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1184"><span class="lineNum">    1184</span>              :   String get password =&gt; '비밀번호';</span>
-<span id="L1185"><span class="lineNum">    1185</span>              : </span>
-<span id="L1186"><span class="lineNum">    1186</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1187"><span class="lineNum">    1187</span>              :   String get path =&gt; '파일 이름(저장 또는 로드할 파일 이름)';</span>
-<span id="L1188"><span class="lineNum">    1188</span>              : </span>
-<span id="L1189"><span class="lineNum">    1189</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1190"><span class="lineNum">    1190</span>              :   String get paymentType =&gt; '결제 간격';</span>
-<span id="L1191"><span class="lineNum">    1191</span>              : </span>
-<span id="L1192"><span class="lineNum">    1192</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1193"><span class="lineNum">    1193</span>              :   String get paymentsHeadline =&gt; '정기 결제';</span>
-<span id="L1194"><span class="lineNum">    1194</span>              : </span>
-<span id="L1195"><span class="lineNum">    1195</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1196"><span class="lineNum">    1196</span>              :   String get pearDisabled =&gt; '-- 비활성화됨 --';</span>
-<span id="L1197"><span class="lineNum">    1197</span>              : </span>
-<span id="L1198"><span class="lineNum">    1198</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1199"><span class="lineNum">    1199</span>              :   String get pearLoading =&gt; '진행 중...';</span>
-<span id="L1200"><span class="lineNum">    1200</span>              : </span>
-<span id="L1201"><span class="lineNum">    1201</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1202"><span class="lineNum">    1202</span>              :   String get peerAccept =&gt; '수락';</span>
-<span id="L1203"><span class="lineNum">    1203</span>              : </span>
-<span id="L1204"><span class="lineNum">    1204</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1205"><span class="lineNum">    1205</span>              :   String get peerAction =&gt; '동작';</span>
-<span id="L1206"><span class="lineNum">    1206</span>              : </span>
-<span id="L1207"><span class="lineNum">    1207</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1208"><span class="lineNum">    1208</span>              :   String get peerClosed =&gt; '종료됨';</span>
-<span id="L1209"><span class="lineNum">    1209</span>              : </span>
-<span id="L1210"><span class="lineNum">    1210</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1211"><span class="lineNum">    1211</span>              :   String get peerConnect =&gt; '장치 연결';</span>
-<span id="L1212"><span class="lineNum">    1212</span>              : </span>
-<span id="L1213"><span class="lineNum">    1213</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1214"><span class="lineNum">    1214</span>              :   String get peerConnectBtn =&gt; '연결';</span>
-<span id="L1215"><span class="lineNum">    1215</span>              : </span>
-<span id="L1216"><span class="lineNum">    1216</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1217"><span class="lineNum">    1217</span>              :   String get peerDelete =&gt; '삭제';</span>
-<span id="L1218"><span class="lineNum">    1218</span>              : </span>
-<span id="L1219"><span class="lineNum">    1219</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1220"><span class="lineNum">    1220</span>              :   String get peerDevice =&gt; '연결된 장치';</span>
-<span id="L1221"><span class="lineNum">    1221</span>              : </span>
-<span id="L1222"><span class="lineNum">    1222</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1223"><span class="lineNum">    1223</span>              :   String get peerId =&gt; '연결할 장치 식별자';</span>
-<span id="L1224"><span class="lineNum">    1224</span>              : </span>
-<span id="L1225"><span class="lineNum">    1225</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1226"><span class="lineNum">    1226</span>              :   String get peerOffline =&gt; '오프라인';</span>
-<span id="L1227"><span class="lineNum">    1227</span>              : </span>
-<span id="L1228"><span class="lineNum">    1228</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1229"><span class="lineNum">    1229</span>              :   String get peerOnline =&gt; '연결됨';</span>
-<span id="L1230"><span class="lineNum">    1230</span>              : </span>
-<span id="L1231"><span class="lineNum">    1231</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1232"><span class="lineNum">    1232</span>              :   String get peerOtherId =&gt; '연결용 장치 식별자';</span>
-<span id="L1233"><span class="lineNum">    1233</span>              : </span>
-<span id="L1234"><span class="lineNum">    1234</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1235"><span class="lineNum">    1235</span>              :   String get peerPending =&gt; '대기 중';</span>
-<span id="L1236"><span class="lineNum">    1236</span>              : </span>
-<span id="L1237"><span class="lineNum">    1237</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1238"><span class="lineNum">    1238</span>              :   String get peerPing =&gt; '핑';</span>
-<span id="L1239"><span class="lineNum">    1239</span>              : </span>
-<span id="L1240"><span class="lineNum">    1240</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1241"><span class="lineNum">    1241</span>              :   String get peerSent =&gt; '연결된 장치로 데이터가 전송됨';</span>
-<span id="L1242"><span class="lineNum">    1242</span>              : </span>
-<span id="L1243"><span class="lineNum">    1243</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1244"><span class="lineNum">    1244</span>              :   String get peerStatus =&gt; '상태';</span>
-<span id="L1245"><span class="lineNum">    1245</span>              : </span>
-<span id="L1246"><span class="lineNum">    1246</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1247"><span class="lineNum">    1247</span>              :   String get peerSync =&gt; '데이터 전송';</span>
-<span id="L1248"><span class="lineNum">    1248</span>              : </span>
-<span id="L1249"><span class="lineNum">    1249</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1250"><span class="lineNum">    1250</span>              :   String pickFile(Object value) {</span>
-<span id="L1251"><span class="lineNum">    1251</span> <span class="tlaUNC">           0 :     return '.$value-파일 선택';</span></span>
-<span id="L1252"><span class="lineNum">    1252</span>              :   }</span>
-<span id="L1253"><span class="lineNum">    1253</span>              : </span>
-<span id="L1254"><span class="lineNum">    1254</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1255"><span class="lineNum">    1255</span>              :   String pongStatus(Object uuid) {</span>
-<span id="L1256"><span class="lineNum">    1256</span> <span class="tlaUNC">           0 :     return '$uuid 에서 요청을 받음';</span></span>
-<span id="L1257"><span class="lineNum">    1257</span>              :   }</span>
+<span id="L1181"><span class="lineNum">    1181</span>              :   String get notificationDescription =&gt;</span>
+<span id="L1182"><span class="lineNum">    1182</span>              :       '이 기기의 은행 및 결제 앱 알림에서 거래를 생성합니다. 선택한 앱의 알림만 읽으며, 가져올 때까지 기기에 보관됩니다. 금액과 통화는 자동으로 인식됩니다.';</span>
+<span id="L1183"><span class="lineNum">    1183</span>              : </span>
+<span id="L1184"><span class="lineNum">    1184</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1185"><span class="lineNum">    1185</span>              :   String get notificationGrant =&gt; '접근 허용';</span>
+<span id="L1186"><span class="lineNum">    1186</span>              : </span>
+<span id="L1187"><span class="lineNum">    1187</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1188"><span class="lineNum">    1188</span>              :   String get notificationIncome =&gt; '수입 키워드';</span>
+<span id="L1189"><span class="lineNum">    1189</span>              : </span>
+<span id="L1190"><span class="lineNum">    1190</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1191"><span class="lineNum">    1191</span>              :   String get notificationIncomeTooltip =&gt; '알림을 수입으로 표시하는 단어: 단어를 입력하고 Enter 키를 눌러 추가하세요';</span>
+<span id="L1192"><span class="lineNum">    1192</span>              : </span>
+<span id="L1193"><span class="lineNum">    1193</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1194"><span class="lineNum">    1194</span>              :   String get notificationMerchant =&gt; '가맹점 레이블';</span>
+<span id="L1195"><span class="lineNum">    1195</span>              : </span>
+<span id="L1196"><span class="lineNum">    1196</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1197"><span class="lineNum">    1197</span>              :   String get notificationMerchantTooltip =&gt; '콜론과 가맹점이 뒤따르는 단어(위치: 상점): 단어를 입력하고 Enter 키를 눌러 추가하세요';</span>
+<span id="L1198"><span class="lineNum">    1198</span>              : </span>
+<span id="L1199"><span class="lineNum">    1199</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1200"><span class="lineNum">    1200</span>              :   String get notificationNoApps =&gt; '아직 받은 알림이 없습니다: 앱이 알림을 보내면 여기에 표시됩니다';</span>
+<span id="L1201"><span class="lineNum">    1201</span>              : </span>
+<span id="L1202"><span class="lineNum">    1202</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1203"><span class="lineNum">    1203</span>              :   String get notificationUnparsed =&gt; '인식되지 않음';</span>
+<span id="L1204"><span class="lineNum">    1204</span>              : </span>
+<span id="L1205"><span class="lineNum">    1205</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1206"><span class="lineNum">    1206</span>              :   String get notifyHeadline =&gt; '알림 파서';</span>
+<span id="L1207"><span class="lineNum">    1207</span>              : </span>
+<span id="L1208"><span class="lineNum">    1208</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1209"><span class="lineNum">    1209</span>              :   String get ok =&gt; '확인';</span>
+<span id="L1210"><span class="lineNum">    1210</span>              : </span>
+<span id="L1211"><span class="lineNum">    1211</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1212"><span class="lineNum">    1212</span>              :   String get orderPin =&gt; '우선순위가 지정된 주문';</span>
+<span id="L1213"><span class="lineNum">    1213</span>              : </span>
+<span id="L1214"><span class="lineNum">    1214</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1215"><span class="lineNum">    1215</span>              :   String get orderUnpin =&gt; '일반 순서';</span>
+<span id="L1216"><span class="lineNum">    1216</span>              : </span>
+<span id="L1217"><span class="lineNum">    1217</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1218"><span class="lineNum">    1218</span>              :   String get outputFile =&gt; '파일 대상';</span>
+<span id="L1219"><span class="lineNum">    1219</span>              : </span>
+<span id="L1220"><span class="lineNum">    1220</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1221"><span class="lineNum">    1221</span>              :   String get parseFile =&gt; '파일 분석';</span>
+<span id="L1222"><span class="lineNum">    1222</span>              : </span>
+<span id="L1223"><span class="lineNum">    1223</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1224"><span class="lineNum">    1224</span>              :   String get password =&gt; '비밀번호';</span>
+<span id="L1225"><span class="lineNum">    1225</span>              : </span>
+<span id="L1226"><span class="lineNum">    1226</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1227"><span class="lineNum">    1227</span>              :   String get path =&gt; '파일 이름(저장 또는 로드할 파일 이름)';</span>
+<span id="L1228"><span class="lineNum">    1228</span>              : </span>
+<span id="L1229"><span class="lineNum">    1229</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1230"><span class="lineNum">    1230</span>              :   String get paymentType =&gt; '결제 간격';</span>
+<span id="L1231"><span class="lineNum">    1231</span>              : </span>
+<span id="L1232"><span class="lineNum">    1232</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1233"><span class="lineNum">    1233</span>              :   String get paymentsHeadline =&gt; '정기 결제';</span>
+<span id="L1234"><span class="lineNum">    1234</span>              : </span>
+<span id="L1235"><span class="lineNum">    1235</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1236"><span class="lineNum">    1236</span>              :   String get pearDisabled =&gt; '-- 비활성화됨 --';</span>
+<span id="L1237"><span class="lineNum">    1237</span>              : </span>
+<span id="L1238"><span class="lineNum">    1238</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1239"><span class="lineNum">    1239</span>              :   String get pearLoading =&gt; '진행 중...';</span>
+<span id="L1240"><span class="lineNum">    1240</span>              : </span>
+<span id="L1241"><span class="lineNum">    1241</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1242"><span class="lineNum">    1242</span>              :   String get peerAccept =&gt; '수락';</span>
+<span id="L1243"><span class="lineNum">    1243</span>              : </span>
+<span id="L1244"><span class="lineNum">    1244</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1245"><span class="lineNum">    1245</span>              :   String get peerAction =&gt; '동작';</span>
+<span id="L1246"><span class="lineNum">    1246</span>              : </span>
+<span id="L1247"><span class="lineNum">    1247</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1248"><span class="lineNum">    1248</span>              :   String get peerClosed =&gt; '종료됨';</span>
+<span id="L1249"><span class="lineNum">    1249</span>              : </span>
+<span id="L1250"><span class="lineNum">    1250</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1251"><span class="lineNum">    1251</span>              :   String get peerConnect =&gt; '장치 연결';</span>
+<span id="L1252"><span class="lineNum">    1252</span>              : </span>
+<span id="L1253"><span class="lineNum">    1253</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1254"><span class="lineNum">    1254</span>              :   String get peerConnectBtn =&gt; '연결';</span>
+<span id="L1255"><span class="lineNum">    1255</span>              : </span>
+<span id="L1256"><span class="lineNum">    1256</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1257"><span class="lineNum">    1257</span>              :   String get peerDelete =&gt; '삭제';</span>
 <span id="L1258"><span class="lineNum">    1258</span>              : </span>
 <span id="L1259"><span class="lineNum">    1259</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1260"><span class="lineNum">    1260</span>              :   String get privatBankAdd =&gt; '계좌 추가';</span>
+<span id="L1260"><span class="lineNum">    1260</span>              :   String get peerDevice =&gt; '연결된 장치';</span>
 <span id="L1261"><span class="lineNum">    1261</span>              : </span>
 <span id="L1262"><span class="lineNum">    1262</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1263"><span class="lineNum">    1263</span>              :   String get privatBankDescription =&gt;</span>
-<span id="L1264"><span class="lineNum">    1264</span>              :       'Autoclient 토큰으로 Privat24 for Business의 사업자 계좌(개인사업자 및 법인)의 잔액과 거래 내역을 가져옵니다. 개인 계좌는 API에서 지원되지 않습니다. 읽기 전용 접근으로 결제는 이루어지지 않습니다.';</span>
-<span id="L1265"><span class="lineNum">    1265</span>              : </span>
-<span id="L1266"><span class="lineNum">    1266</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1267"><span class="lineNum">    1267</span>              :   String get privatBankHeadline =&gt; 'PrivatBank Autoclient (우크라이나)';</span>
-<span id="L1268"><span class="lineNum">    1268</span>              : </span>
-<span id="L1269"><span class="lineNum">    1269</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1270"><span class="lineNum">    1270</span>              :   String get privatBankIban =&gt; '계좌 IBAN';</span>
-<span id="L1271"><span class="lineNum">    1271</span>              : </span>
-<span id="L1272"><span class="lineNum">    1272</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1273"><span class="lineNum">    1273</span>              :   String get privatBankIbanInvalid =&gt; '우크라이나 IBAN을 입력하세요: UA 다음에 27자리 숫자';</span>
-<span id="L1274"><span class="lineNum">    1274</span>              : </span>
-<span id="L1275"><span class="lineNum">    1275</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1276"><span class="lineNum">    1276</span>              :   String get privatBankIbanTooltip =&gt; 'API는 계좌 목록을 제공하지 않습니다: 계좌의 IBAN을 하나씩 추가하세요';</span>
-<span id="L1277"><span class="lineNum">    1277</span>              : </span>
-<span id="L1278"><span class="lineNum">    1278</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1279"><span class="lineNum">    1279</span>              :   String privatBankNotReady(Object value) {</span>
-<span id="L1280"><span class="lineNum">    1280</span> <span class="tlaUNC">           0 :     return 'PrivatBank에서 거래 내역서를 준비 중입니다(단계 $value): 몇 분 후에 다시 시도하세요';</span></span>
-<span id="L1281"><span class="lineNum">    1281</span>              :   }</span>
+<span id="L1263"><span class="lineNum">    1263</span>              :   String get peerId =&gt; '연결할 장치 식별자';</span>
+<span id="L1264"><span class="lineNum">    1264</span>              : </span>
+<span id="L1265"><span class="lineNum">    1265</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1266"><span class="lineNum">    1266</span>              :   String get peerOffline =&gt; '오프라인';</span>
+<span id="L1267"><span class="lineNum">    1267</span>              : </span>
+<span id="L1268"><span class="lineNum">    1268</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1269"><span class="lineNum">    1269</span>              :   String get peerOnline =&gt; '연결됨';</span>
+<span id="L1270"><span class="lineNum">    1270</span>              : </span>
+<span id="L1271"><span class="lineNum">    1271</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1272"><span class="lineNum">    1272</span>              :   String get peerOtherId =&gt; '연결용 장치 식별자';</span>
+<span id="L1273"><span class="lineNum">    1273</span>              : </span>
+<span id="L1274"><span class="lineNum">    1274</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1275"><span class="lineNum">    1275</span>              :   String get peerPending =&gt; '대기 중';</span>
+<span id="L1276"><span class="lineNum">    1276</span>              : </span>
+<span id="L1277"><span class="lineNum">    1277</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1278"><span class="lineNum">    1278</span>              :   String get peerPing =&gt; '핑';</span>
+<span id="L1279"><span class="lineNum">    1279</span>              : </span>
+<span id="L1280"><span class="lineNum">    1280</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1281"><span class="lineNum">    1281</span>              :   String get peerSent =&gt; '연결된 장치로 데이터가 전송됨';</span>
 <span id="L1282"><span class="lineNum">    1282</span>              : </span>
 <span id="L1283"><span class="lineNum">    1283</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1284"><span class="lineNum">    1284</span>              :   String get privatBankRemove =&gt; '계좌 삭제';</span>
+<span id="L1284"><span class="lineNum">    1284</span>              :   String get peerStatus =&gt; '상태';</span>
 <span id="L1285"><span class="lineNum">    1285</span>              : </span>
 <span id="L1286"><span class="lineNum">    1286</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1287"><span class="lineNum">    1287</span>              :   String get privatBankToken =&gt; 'Autoclient 토큰';</span>
+<span id="L1287"><span class="lineNum">    1287</span>              :   String get peerSync =&gt; '데이터 전송';</span>
 <span id="L1288"><span class="lineNum">    1288</span>              : </span>
 <span id="L1289"><span class="lineNum">    1289</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1290"><span class="lineNum">    1290</span>              :   String get privatBankTokenSteps =&gt;</span>
-<span id="L1291"><span class="lineNum">    1291</span>              :       'Autoclient 토큰을 받는 방법:\n1. Privat24 for Business에 로그인합니다\n2. 연동(Autoclient)을 엽니다\n3. 활성화하고 토큰을 복사합니다\n4. 아래에 붙여넣고 \&quot;연결\&quot;을 누릅니다\n5. 가져올 계좌의 IBAN을 추가합니다';</span>
-<span id="L1292"><span class="lineNum">    1292</span>              : </span>
-<span id="L1293"><span class="lineNum">    1293</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1294"><span class="lineNum">    1294</span>              :   String get privatBankTokenTooltip =&gt; 'Privat24 for Business의 연동(Autoclient)에서 발급되며, 암호화되어 저장됩니다';</span>
-<span id="L1295"><span class="lineNum">    1295</span>              : </span>
-<span id="L1296"><span class="lineNum">    1296</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1297"><span class="lineNum">    1297</span>              :   String get processIsFinished =&gt; '완료!';</span>
+<span id="L1290"><span class="lineNum">    1290</span>              :   String pickFile(Object value) {</span>
+<span id="L1291"><span class="lineNum">    1291</span> <span class="tlaUNC">           0 :     return '.$value-파일 선택';</span></span>
+<span id="L1292"><span class="lineNum">    1292</span>              :   }</span>
+<span id="L1293"><span class="lineNum">    1293</span>              : </span>
+<span id="L1294"><span class="lineNum">    1294</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1295"><span class="lineNum">    1295</span>              :   String pongStatus(Object uuid) {</span>
+<span id="L1296"><span class="lineNum">    1296</span> <span class="tlaUNC">           0 :     return '$uuid 에서 요청을 받음';</span></span>
+<span id="L1297"><span class="lineNum">    1297</span>              :   }</span>
 <span id="L1298"><span class="lineNum">    1298</span>              : </span>
 <span id="L1299"><span class="lineNum">    1299</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1300"><span class="lineNum">    1300</span>              :   String progress(Object value) {</span>
-<span id="L1301"><span class="lineNum">    1301</span> <span class="tlaUNC">           0 :     return '진행 중입니다: $value%';</span></span>
-<span id="L1302"><span class="lineNum">    1302</span>              :   }</span>
-<span id="L1303"><span class="lineNum">    1303</span>              : </span>
-<span id="L1304"><span class="lineNum">    1304</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1305"><span class="lineNum">    1305</span>              :   String get raiseData =&gt; '금액 추가';</span>
-<span id="L1306"><span class="lineNum">    1306</span>              : </span>
-<span id="L1307"><span class="lineNum">    1307</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1308"><span class="lineNum">    1308</span>              :   String get recoveryHeadline =&gt; '복구';</span>
-<span id="L1309"><span class="lineNum">    1309</span>              : </span>
-<span id="L1310"><span class="lineNum">    1310</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1311"><span class="lineNum">    1311</span>              :   String get recoveryTooltip =&gt; '복구 대상';</span>
-<span id="L1312"><span class="lineNum">    1312</span>              : </span>
-<span id="L1313"><span class="lineNum">    1313</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1314"><span class="lineNum">    1314</span>              :   String get releases =&gt; '릴리스';</span>
-<span id="L1315"><span class="lineNum">    1315</span>              : </span>
-<span id="L1316"><span class="lineNum">    1316</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1317"><span class="lineNum">    1317</span>              :   String get reset =&gt; '재설정';</span>
-<span id="L1318"><span class="lineNum">    1318</span>              : </span>
-<span id="L1319"><span class="lineNum">    1319</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1320"><span class="lineNum">    1320</span>              :   String get returnBack =&gt; '뒤로 돌아가기';</span>
-<span id="L1321"><span class="lineNum">    1321</span>              : </span>
-<span id="L1322"><span class="lineNum">    1322</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1323"><span class="lineNum">    1323</span>              :   String get roadmap =&gt; '로드맵';</span>
-<span id="L1324"><span class="lineNum">    1324</span>              : </span>
-<span id="L1325"><span class="lineNum">    1325</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1326"><span class="lineNum">    1326</span>              :   String get saveNotification =&gt; '변경 사항이 저장되었습니다!';</span>
-<span id="L1327"><span class="lineNum">    1327</span>              : </span>
-<span id="L1328"><span class="lineNum">    1328</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1329"><span class="lineNum">    1329</span>              :   String get saveSettingsTooltip =&gt; '저장';</span>
-<span id="L1330"><span class="lineNum">    1330</span>              : </span>
-<span id="L1331"><span class="lineNum">    1331</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1332"><span class="lineNum">    1332</span>              :   String get saveTooltip =&gt; '저장 대상';</span>
-<span id="L1333"><span class="lineNum">    1333</span>              : </span>
-<span id="L1334"><span class="lineNum">    1334</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1335"><span class="lineNum">    1335</span>              :   String search(Object value) {</span>
-<span id="L1336"><span class="lineNum">    1336</span> <span class="tlaUNC">           0 :     return '\'$value\' 패턴으로 표시';</span></span>
-<span id="L1337"><span class="lineNum">    1337</span>              :   }</span>
+<span id="L1300"><span class="lineNum">    1300</span>              :   String get privatBankAdd =&gt; '계좌 추가';</span>
+<span id="L1301"><span class="lineNum">    1301</span>              : </span>
+<span id="L1302"><span class="lineNum">    1302</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1303"><span class="lineNum">    1303</span>              :   String get privatBankDescription =&gt;</span>
+<span id="L1304"><span class="lineNum">    1304</span>              :       'Autoclient 토큰으로 Privat24 for Business의 사업자 계좌(개인사업자 및 법인)의 잔액과 거래 내역을 가져옵니다. 개인 계좌는 API에서 지원되지 않습니다. 읽기 전용 접근으로 결제는 이루어지지 않습니다.';</span>
+<span id="L1305"><span class="lineNum">    1305</span>              : </span>
+<span id="L1306"><span class="lineNum">    1306</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1307"><span class="lineNum">    1307</span>              :   String get privatBankHeadline =&gt; 'PrivatBank Autoclient (우크라이나)';</span>
+<span id="L1308"><span class="lineNum">    1308</span>              : </span>
+<span id="L1309"><span class="lineNum">    1309</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1310"><span class="lineNum">    1310</span>              :   String get privatBankIban =&gt; '계좌 IBAN';</span>
+<span id="L1311"><span class="lineNum">    1311</span>              : </span>
+<span id="L1312"><span class="lineNum">    1312</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1313"><span class="lineNum">    1313</span>              :   String get privatBankIbanInvalid =&gt; '우크라이나 IBAN을 입력하세요: UA 다음에 27자리 숫자';</span>
+<span id="L1314"><span class="lineNum">    1314</span>              : </span>
+<span id="L1315"><span class="lineNum">    1315</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1316"><span class="lineNum">    1316</span>              :   String get privatBankIbanTooltip =&gt; 'API는 계좌 목록을 제공하지 않습니다: 계좌의 IBAN을 하나씩 추가하세요';</span>
+<span id="L1317"><span class="lineNum">    1317</span>              : </span>
+<span id="L1318"><span class="lineNum">    1318</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1319"><span class="lineNum">    1319</span>              :   String privatBankNotReady(Object value) {</span>
+<span id="L1320"><span class="lineNum">    1320</span> <span class="tlaUNC">           0 :     return 'PrivatBank에서 거래 내역서를 준비 중입니다(단계 $value): 몇 분 후에 다시 시도하세요';</span></span>
+<span id="L1321"><span class="lineNum">    1321</span>              :   }</span>
+<span id="L1322"><span class="lineNum">    1322</span>              : </span>
+<span id="L1323"><span class="lineNum">    1323</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1324"><span class="lineNum">    1324</span>              :   String get privatBankRemove =&gt; '계좌 삭제';</span>
+<span id="L1325"><span class="lineNum">    1325</span>              : </span>
+<span id="L1326"><span class="lineNum">    1326</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1327"><span class="lineNum">    1327</span>              :   String get privatBankToken =&gt; 'Autoclient 토큰';</span>
+<span id="L1328"><span class="lineNum">    1328</span>              : </span>
+<span id="L1329"><span class="lineNum">    1329</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1330"><span class="lineNum">    1330</span>              :   String get privatBankTokenSteps =&gt;</span>
+<span id="L1331"><span class="lineNum">    1331</span>              :       'Autoclient 토큰을 받는 방법:\n1. Privat24 for Business에 로그인합니다\n2. 연동(Autoclient)을 엽니다\n3. 활성화하고 토큰을 복사합니다\n4. 아래에 붙여넣고 \&quot;연결\&quot;을 누릅니다\n5. 가져올 계좌의 IBAN을 추가합니다';</span>
+<span id="L1332"><span class="lineNum">    1332</span>              : </span>
+<span id="L1333"><span class="lineNum">    1333</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1334"><span class="lineNum">    1334</span>              :   String get privatBankTokenTooltip =&gt; 'Privat24 for Business의 연동(Autoclient)에서 발급되며, 암호화되어 저장됩니다';</span>
+<span id="L1335"><span class="lineNum">    1335</span>              : </span>
+<span id="L1336"><span class="lineNum">    1336</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1337"><span class="lineNum">    1337</span>              :   String get processIsFinished =&gt; '완료!';</span>
 <span id="L1338"><span class="lineNum">    1338</span>              : </span>
 <span id="L1339"><span class="lineNum">    1339</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1340"><span class="lineNum">    1340</span>              :   String get searchTooltip =&gt; '찾다';</span>
-<span id="L1341"><span class="lineNum">    1341</span>              : </span>
-<span id="L1342"><span class="lineNum">    1342</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1343"><span class="lineNum">    1343</span>              :   String get secureBioNotMatch =&gt; '인증에 실패했습니다! 다시 시도해주세요';</span>
-<span id="L1344"><span class="lineNum">    1344</span>              : </span>
-<span id="L1345"><span class="lineNum">    1345</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1346"><span class="lineNum">    1346</span>              :   String get secureBioPromptReason =&gt; '계속하려면 인증해주세요';</span>
-<span id="L1347"><span class="lineNum">    1347</span>              : </span>
-<span id="L1348"><span class="lineNum">    1348</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1349"><span class="lineNum">    1349</span>              :   String get secureBioPromptTitle =&gt; '생체 인증';</span>
-<span id="L1350"><span class="lineNum">    1350</span>              : </span>
-<span id="L1351"><span class="lineNum">    1351</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1352"><span class="lineNum">    1352</span>              :   String get secureOtpCode =&gt; '일회용 비밀번호 코드';</span>
-<span id="L1353"><span class="lineNum">    1353</span>              : </span>
-<span id="L1354"><span class="lineNum">    1354</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1355"><span class="lineNum">    1355</span>              :   String get secureOtpCodeInvalid =&gt; '유효하지 않은 코드입니다! 새로운 코드를 받아서 입력해주세요.';</span>
-<span id="L1356"><span class="lineNum">    1356</span>              : </span>
-<span id="L1357"><span class="lineNum">    1357</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1358"><span class="lineNum">    1358</span>              :   String get secureOtpDeactivated =&gt; '비밀번호 보호가 비활성화되었습니다';</span>
-<span id="L1359"><span class="lineNum">    1359</span>              : </span>
-<span id="L1360"><span class="lineNum">    1360</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1361"><span class="lineNum">    1361</span>              :   String get securePassword =&gt; '비밀번호 (복구 문구)';</span>
-<span id="L1362"><span class="lineNum">    1362</span>              : </span>
-<span id="L1363"><span class="lineNum">    1363</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1364"><span class="lineNum">    1364</span>              :   String get securePasswordEmpty =&gt; '비밀번호를 비워 둘 수 없습니다!';</span>
-<span id="L1365"><span class="lineNum">    1365</span>              : </span>
-<span id="L1366"><span class="lineNum">    1366</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1367"><span class="lineNum">    1367</span>              :   String get securePasswordNotMatch =&gt; '비밀번호가 일치하지 않습니다!';</span>
-<span id="L1368"><span class="lineNum">    1368</span>              : </span>
-<span id="L1369"><span class="lineNum">    1369</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1370"><span class="lineNum">    1370</span>              :   String get securePasswordRepeat =&gt; '비밀번호 재입력';</span>
-<span id="L1371"><span class="lineNum">    1371</span>              : </span>
-<span id="L1372"><span class="lineNum">    1372</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1373"><span class="lineNum">    1373</span>              :   String get securityHeadline =&gt; '보안';</span>
-<span id="L1374"><span class="lineNum">    1374</span>              : </span>
-<span id="L1375"><span class="lineNum">    1375</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1376"><span class="lineNum">    1376</span>              :   String get settingsBaseHeadline =&gt; '기본 사항';</span>
-<span id="L1377"><span class="lineNum">    1377</span>              : </span>
-<span id="L1378"><span class="lineNum">    1378</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1379"><span class="lineNum">    1379</span>              :   String get settingsHeadline =&gt; '설정';</span>
-<span id="L1380"><span class="lineNum">    1380</span>              : </span>
-<span id="L1381"><span class="lineNum">    1381</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1382"><span class="lineNum">    1382</span>              :   String get settingsSaved =&gt; '설정이 저장되었습니다!';</span>
-<span id="L1383"><span class="lineNum">    1383</span>              : </span>
-<span id="L1384"><span class="lineNum">    1384</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1385"><span class="lineNum">    1385</span>              :   String get simpleFinDescription =&gt;</span>
-<span id="L1386"><span class="lineNum">    1386</span>              :       'SimpleFIN Bridge를 통해 미국 은행 및 카드 발급사의 잔액과 거래 내역을 가져옵니다. 읽기 전용 접근이며 결제는 이루어지지 않습니다.';</span>
+<span id="L1340"><span class="lineNum">    1340</span>              :   String progress(Object value) {</span>
+<span id="L1341"><span class="lineNum">    1341</span> <span class="tlaUNC">           0 :     return '진행 중입니다: $value%';</span></span>
+<span id="L1342"><span class="lineNum">    1342</span>              :   }</span>
+<span id="L1343"><span class="lineNum">    1343</span>              : </span>
+<span id="L1344"><span class="lineNum">    1344</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1345"><span class="lineNum">    1345</span>              :   String get raiseData =&gt; '금액 추가';</span>
+<span id="L1346"><span class="lineNum">    1346</span>              : </span>
+<span id="L1347"><span class="lineNum">    1347</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1348"><span class="lineNum">    1348</span>              :   String get recoveryHeadline =&gt; '복구';</span>
+<span id="L1349"><span class="lineNum">    1349</span>              : </span>
+<span id="L1350"><span class="lineNum">    1350</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1351"><span class="lineNum">    1351</span>              :   String get recoveryTooltip =&gt; '복구 대상';</span>
+<span id="L1352"><span class="lineNum">    1352</span>              : </span>
+<span id="L1353"><span class="lineNum">    1353</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1354"><span class="lineNum">    1354</span>              :   String get releases =&gt; '릴리스';</span>
+<span id="L1355"><span class="lineNum">    1355</span>              : </span>
+<span id="L1356"><span class="lineNum">    1356</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1357"><span class="lineNum">    1357</span>              :   String get reset =&gt; '재설정';</span>
+<span id="L1358"><span class="lineNum">    1358</span>              : </span>
+<span id="L1359"><span class="lineNum">    1359</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1360"><span class="lineNum">    1360</span>              :   String get returnBack =&gt; '뒤로 돌아가기';</span>
+<span id="L1361"><span class="lineNum">    1361</span>              : </span>
+<span id="L1362"><span class="lineNum">    1362</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1363"><span class="lineNum">    1363</span>              :   String get roadmap =&gt; '로드맵';</span>
+<span id="L1364"><span class="lineNum">    1364</span>              : </span>
+<span id="L1365"><span class="lineNum">    1365</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1366"><span class="lineNum">    1366</span>              :   String get saveNotification =&gt; '변경 사항이 저장되었습니다!';</span>
+<span id="L1367"><span class="lineNum">    1367</span>              : </span>
+<span id="L1368"><span class="lineNum">    1368</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1369"><span class="lineNum">    1369</span>              :   String get saveSettingsTooltip =&gt; '저장';</span>
+<span id="L1370"><span class="lineNum">    1370</span>              : </span>
+<span id="L1371"><span class="lineNum">    1371</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1372"><span class="lineNum">    1372</span>              :   String get saveTooltip =&gt; '저장 대상';</span>
+<span id="L1373"><span class="lineNum">    1373</span>              : </span>
+<span id="L1374"><span class="lineNum">    1374</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1375"><span class="lineNum">    1375</span>              :   String search(Object value) {</span>
+<span id="L1376"><span class="lineNum">    1376</span> <span class="tlaUNC">           0 :     return '\'$value\' 패턴으로 표시';</span></span>
+<span id="L1377"><span class="lineNum">    1377</span>              :   }</span>
+<span id="L1378"><span class="lineNum">    1378</span>              : </span>
+<span id="L1379"><span class="lineNum">    1379</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1380"><span class="lineNum">    1380</span>              :   String get searchTooltip =&gt; '찾다';</span>
+<span id="L1381"><span class="lineNum">    1381</span>              : </span>
+<span id="L1382"><span class="lineNum">    1382</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1383"><span class="lineNum">    1383</span>              :   String get secureBioNotMatch =&gt; '인증에 실패했습니다! 다시 시도해주세요';</span>
+<span id="L1384"><span class="lineNum">    1384</span>              : </span>
+<span id="L1385"><span class="lineNum">    1385</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1386"><span class="lineNum">    1386</span>              :   String get secureBioPromptReason =&gt; '계속하려면 인증해주세요';</span>
 <span id="L1387"><span class="lineNum">    1387</span>              : </span>
 <span id="L1388"><span class="lineNum">    1388</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1389"><span class="lineNum">    1389</span>              :   String get simpleFinHeadline =&gt; 'SimpleFIN Bridge (US)';</span>
+<span id="L1389"><span class="lineNum">    1389</span>              :   String get secureBioPromptTitle =&gt; '생체 인증';</span>
 <span id="L1390"><span class="lineNum">    1390</span>              : </span>
 <span id="L1391"><span class="lineNum">    1391</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1392"><span class="lineNum">    1392</span>              :   String get simpleFinNoCredentials =&gt; 'SimpleFIN Bridge가 자격 증명 없는 접근 주소를 반환했습니다';</span>
+<span id="L1392"><span class="lineNum">    1392</span>              :   String get secureOtpCode =&gt; '일회용 비밀번호 코드';</span>
 <span id="L1393"><span class="lineNum">    1393</span>              : </span>
 <span id="L1394"><span class="lineNum">    1394</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1395"><span class="lineNum">    1395</span>              :   String get simpleFinToken =&gt; 'SimpleFIN 설정 토큰';</span>
+<span id="L1395"><span class="lineNum">    1395</span>              :   String get secureOtpCodeInvalid =&gt; '유효하지 않은 코드입니다! 새로운 코드를 받아서 입력해주세요.';</span>
 <span id="L1396"><span class="lineNum">    1396</span>              : </span>
 <span id="L1397"><span class="lineNum">    1397</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1398"><span class="lineNum">    1398</span>              :   String get simpleFinTokenClaimed =&gt; '설정 토큰이 존재하지 않거나 이미 사용되었습니다';</span>
+<span id="L1398"><span class="lineNum">    1398</span>              :   String get secureOtpDeactivated =&gt; '비밀번호 보호가 비활성화되었습니다';</span>
 <span id="L1399"><span class="lineNum">    1399</span>              : </span>
 <span id="L1400"><span class="lineNum">    1400</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1401"><span class="lineNum">    1401</span>              :   String get simpleFinTokenInvalid =&gt; '잘못된 SimpleFIN 설정 토큰';</span>
+<span id="L1401"><span class="lineNum">    1401</span>              :   String get securePassword =&gt; '비밀번호 (복구 문구)';</span>
 <span id="L1402"><span class="lineNum">    1402</span>              : </span>
 <span id="L1403"><span class="lineNum">    1403</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1404"><span class="lineNum">    1404</span>              :   String get simpleFinTokenTooltip =&gt; '이 앱을 위해 SimpleFIN Bridge(예: bridge.simplefin.org)에서 생성하며 한 번만 사용할 수 있습니다';</span>
+<span id="L1404"><span class="lineNum">    1404</span>              :   String get securePasswordEmpty =&gt; '비밀번호를 비워 둘 수 없습니다!';</span>
 <span id="L1405"><span class="lineNum">    1405</span>              : </span>
 <span id="L1406"><span class="lineNum">    1406</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1407"><span class="lineNum">    1407</span>              :   String get skipFromTotals =&gt; '합계에서 제외';</span>
+<span id="L1407"><span class="lineNum">    1407</span>              :   String get securePasswordNotMatch =&gt; '비밀번호가 일치하지 않습니다!';</span>
 <span id="L1408"><span class="lineNum">    1408</span>              : </span>
 <span id="L1409"><span class="lineNum">    1409</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1410"><span class="lineNum">    1410</span>              :   String get skipTooltip =&gt; '단계 건너뛰기';</span>
+<span id="L1410"><span class="lineNum">    1410</span>              :   String get securePasswordRepeat =&gt; '비밀번호 재입력';</span>
 <span id="L1411"><span class="lineNum">    1411</span>              : </span>
 <span id="L1412"><span class="lineNum">    1412</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1413"><span class="lineNum">    1413</span>              :   String get sortTooltip =&gt; '항목 정렬';</span>
+<span id="L1413"><span class="lineNum">    1413</span>              :   String get securityHeadline =&gt; '보안';</span>
 <span id="L1414"><span class="lineNum">    1414</span>              : </span>
 <span id="L1415"><span class="lineNum">    1415</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1416"><span class="lineNum">    1416</span>              :   String get sortingAmountAsc =&gt; '금액 (오름차순)';</span>
+<span id="L1416"><span class="lineNum">    1416</span>              :   String get settingsBaseHeadline =&gt; '기본 사항';</span>
 <span id="L1417"><span class="lineNum">    1417</span>              : </span>
 <span id="L1418"><span class="lineNum">    1418</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1419"><span class="lineNum">    1419</span>              :   String get sortingAmountDesc =&gt; '금액 (내림차순)';</span>
+<span id="L1419"><span class="lineNum">    1419</span>              :   String get settingsHeadline =&gt; '설정';</span>
 <span id="L1420"><span class="lineNum">    1420</span>              : </span>
 <span id="L1421"><span class="lineNum">    1421</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1422"><span class="lineNum">    1422</span>              :   String get sortingCreatedAtAsc =&gt; '생성일 (오름차순)';</span>
+<span id="L1422"><span class="lineNum">    1422</span>              :   String get settingsSaved =&gt; '설정이 저장되었습니다!';</span>
 <span id="L1423"><span class="lineNum">    1423</span>              : </span>
 <span id="L1424"><span class="lineNum">    1424</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1425"><span class="lineNum">    1425</span>              :   String get sortingCreatedAtDesc =&gt; '생성일 (내림차순)';</span>
-<span id="L1426"><span class="lineNum">    1426</span>              : </span>
-<span id="L1427"><span class="lineNum">    1427</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1428"><span class="lineNum">    1428</span>              :   String get sortingTitleAsc =&gt; '제목 (오름차순)';</span>
-<span id="L1429"><span class="lineNum">    1429</span>              : </span>
-<span id="L1430"><span class="lineNum">    1430</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1431"><span class="lineNum">    1431</span>              :   String get sortingTitleDesc =&gt; '제목 (내림차순)';</span>
-<span id="L1432"><span class="lineNum">    1432</span>              : </span>
-<span id="L1433"><span class="lineNum">    1433</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1434"><span class="lineNum">    1434</span>              :   String get sortingUpdatedAtAsc =&gt; '업데이트 날짜 (오름차순)';</span>
-<span id="L1435"><span class="lineNum">    1435</span>              : </span>
-<span id="L1436"><span class="lineNum">    1436</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1437"><span class="lineNum">    1437</span>              :   String get sortingUpdatedAtDesc =&gt; '업데이트 날짜 (내림차순)';</span>
-<span id="L1438"><span class="lineNum">    1438</span>              : </span>
-<span id="L1439"><span class="lineNum">    1439</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1440"><span class="lineNum">    1440</span>              :   String get spent =&gt; '지출';</span>
-<span id="L1441"><span class="lineNum">    1441</span>              : </span>
-<span id="L1442"><span class="lineNum">    1442</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1443"><span class="lineNum">    1443</span>              :   String get splitCancelTooltip =&gt; '월별 분할 취소';</span>
-<span id="L1444"><span class="lineNum">    1444</span>              : </span>
-<span id="L1445"><span class="lineNum">    1445</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1446"><span class="lineNum">    1446</span>              :   String get splitHeadline =&gt; '청구서 분할';</span>
-<span id="L1447"><span class="lineNum">    1447</span>              : </span>
-<span id="L1448"><span class="lineNum">    1448</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1449"><span class="lineNum">    1449</span>              :   String get splitTooltip =&gt; '월별 한도 선언';</span>
-<span id="L1450"><span class="lineNum">    1450</span>              : </span>
-<span id="L1451"><span class="lineNum">    1451</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1452"><span class="lineNum">    1452</span>              :   String get starlingDescription =&gt;</span>
-<span id="L1453"><span class="lineNum">    1453</span>              :       '무료 개발자 계정의 개인 액세스 토큰으로 Starling Bank 계좌의 잔액과 거래를 가져옵니다. 읽기 전용 접근이며 결제는 이루어지지 않습니다.';</span>
+<span id="L1425"><span class="lineNum">    1425</span>              :   String get simpleFinDescription =&gt;</span>
+<span id="L1426"><span class="lineNum">    1426</span>              :       'SimpleFIN Bridge를 통해 미국 은행 및 카드 발급사의 잔액과 거래 내역을 가져옵니다. 읽기 전용 접근이며 결제는 이루어지지 않습니다.';</span>
+<span id="L1427"><span class="lineNum">    1427</span>              : </span>
+<span id="L1428"><span class="lineNum">    1428</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1429"><span class="lineNum">    1429</span>              :   String get simpleFinHeadline =&gt; 'SimpleFIN Bridge (US)';</span>
+<span id="L1430"><span class="lineNum">    1430</span>              : </span>
+<span id="L1431"><span class="lineNum">    1431</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1432"><span class="lineNum">    1432</span>              :   String get simpleFinNoCredentials =&gt; 'SimpleFIN Bridge가 자격 증명 없는 접근 주소를 반환했습니다';</span>
+<span id="L1433"><span class="lineNum">    1433</span>              : </span>
+<span id="L1434"><span class="lineNum">    1434</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1435"><span class="lineNum">    1435</span>              :   String get simpleFinToken =&gt; 'SimpleFIN 설정 토큰';</span>
+<span id="L1436"><span class="lineNum">    1436</span>              : </span>
+<span id="L1437"><span class="lineNum">    1437</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1438"><span class="lineNum">    1438</span>              :   String get simpleFinTokenClaimed =&gt; '설정 토큰이 존재하지 않거나 이미 사용되었습니다';</span>
+<span id="L1439"><span class="lineNum">    1439</span>              : </span>
+<span id="L1440"><span class="lineNum">    1440</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1441"><span class="lineNum">    1441</span>              :   String get simpleFinTokenInvalid =&gt; '잘못된 SimpleFIN 설정 토큰';</span>
+<span id="L1442"><span class="lineNum">    1442</span>              : </span>
+<span id="L1443"><span class="lineNum">    1443</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1444"><span class="lineNum">    1444</span>              :   String get simpleFinTokenTooltip =&gt; '이 앱을 위해 SimpleFIN Bridge(예: bridge.simplefin.org)에서 생성하며 한 번만 사용할 수 있습니다';</span>
+<span id="L1445"><span class="lineNum">    1445</span>              : </span>
+<span id="L1446"><span class="lineNum">    1446</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1447"><span class="lineNum">    1447</span>              :   String get skipFromTotals =&gt; '합계에서 제외';</span>
+<span id="L1448"><span class="lineNum">    1448</span>              : </span>
+<span id="L1449"><span class="lineNum">    1449</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1450"><span class="lineNum">    1450</span>              :   String get skipTooltip =&gt; '단계 건너뛰기';</span>
+<span id="L1451"><span class="lineNum">    1451</span>              : </span>
+<span id="L1452"><span class="lineNum">    1452</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1453"><span class="lineNum">    1453</span>              :   String get sortTooltip =&gt; '항목 정렬';</span>
 <span id="L1454"><span class="lineNum">    1454</span>              : </span>
 <span id="L1455"><span class="lineNum">    1455</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1456"><span class="lineNum">    1456</span>              :   String get starlingHeadline =&gt; 'Starling Bank Personal Access (영국)';</span>
+<span id="L1456"><span class="lineNum">    1456</span>              :   String get sortingAmountAsc =&gt; '금액 (오름차순)';</span>
 <span id="L1457"><span class="lineNum">    1457</span>              : </span>
 <span id="L1458"><span class="lineNum">    1458</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1459"><span class="lineNum">    1459</span>              :   String get starlingScopes =&gt; '토큰에 권한이 부족합니다: \&quot;account:read\&quot;, \&quot;balance:read\&quot;, \&quot;transaction:read\&quot; 범위로 토큰을 만드세요';</span>
+<span id="L1459"><span class="lineNum">    1459</span>              :   String get sortingAmountDesc =&gt; '금액 (내림차순)';</span>
 <span id="L1460"><span class="lineNum">    1460</span>              : </span>
 <span id="L1461"><span class="lineNum">    1461</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1462"><span class="lineNum">    1462</span>              :   String get starlingToken =&gt; '개인 액세스 토큰';</span>
+<span id="L1462"><span class="lineNum">    1462</span>              :   String get sortingCreatedAtAsc =&gt; '생성일 (오름차순)';</span>
 <span id="L1463"><span class="lineNum">    1463</span>              : </span>
 <span id="L1464"><span class="lineNum">    1464</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1465"><span class="lineNum">    1465</span>              :   String get starlingTokenSteps =&gt;</span>
-<span id="L1466"><span class="lineNum">    1466</span>              :       '개인 액세스 토큰 받는 방법:\n1. developer.starlingbank.com에 가입합니다(무료)\n2. Personal Access를 열고 Starling 계정을 추가한 뒤 Starling 앱에서 승인합니다\n3. \&quot;account:read\&quot;, \&quot;balance:read\&quot;, \&quot;transaction:read\&quot; 범위로 토큰을 만듭니다\n4. 아래에 붙여 넣고 \&quot;연결\&quot;을 누릅니다';</span>
-<span id="L1467"><span class="lineNum">    1467</span>              : </span>
-<span id="L1468"><span class="lineNum">    1468</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1469"><span class="lineNum">    1469</span>              :   String get starlingTokenTooltip =&gt; 'developer.starlingbank.com의 Personal Access에서 생성합니다. 암호화되어 저장됩니다';</span>
-<span id="L1470"><span class="lineNum">    1470</span>              : </span>
-<span id="L1471"><span class="lineNum">    1471</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1472"><span class="lineNum">    1472</span>              :   String get subscription =&gt;</span>
-<span id="L1473"><span class="lineNum">    1473</span>              :       '오픈소스 프로젝트이므로 구독한다고 해서 추가 기능이 제공되지는 않습니다. 하지만 애플리케이션의 지속적인 발전과 개선, 가용성 유지를 위한 투자로 활용될 수 있습니다.';</span>
-<span id="L1474"><span class="lineNum">    1474</span>              : </span>
-<span id="L1475"><span class="lineNum">    1475</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1476"><span class="lineNum">    1476</span>              :   String get subscriptionCoffee =&gt; '커피 구매';</span>
-<span id="L1477"><span class="lineNum">    1477</span>              : </span>
-<span id="L1478"><span class="lineNum">    1478</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1479"><span class="lineNum">    1479</span>              :   String get subscriptionDinner =&gt; '저녁 식사';</span>
-<span id="L1480"><span class="lineNum">    1480</span>              : </span>
-<span id="L1481"><span class="lineNum">    1481</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1482"><span class="lineNum">    1482</span>              :   String get subscriptionDonorbox =&gt; '도너박스를 통해 구독하기';</span>
-<span id="L1483"><span class="lineNum">    1483</span>              : </span>
-<span id="L1484"><span class="lineNum">    1484</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1485"><span class="lineNum">    1485</span>              :   String get subscriptionGithub =&gt; '깃허브를 통해 구독하기';</span>
-<span id="L1486"><span class="lineNum">    1486</span>              : </span>
-<span id="L1487"><span class="lineNum">    1487</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1488"><span class="lineNum">    1488</span>              :   String get subscriptionHeadline =&gt; '후원하기';</span>
-<span id="L1489"><span class="lineNum">    1489</span>              : </span>
-<span id="L1490"><span class="lineNum">    1490</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1491"><span class="lineNum">    1491</span>              :   String get subscriptionInactive =&gt; '구매 서비스 이용 불가';</span>
-<span id="L1492"><span class="lineNum">    1492</span>              : </span>
-<span id="L1493"><span class="lineNum">    1493</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1494"><span class="lineNum">    1494</span>              :   String get subscriptionPatreon =&gt; 'Patreon을 통해 구독';</span>
-<span id="L1495"><span class="lineNum">    1495</span>              : </span>
-<span id="L1496"><span class="lineNum">    1496</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1497"><span class="lineNum">    1497</span>              :   String get subscriptionPaypal =&gt; '커피 구매(PayPal)';</span>
-<span id="L1498"><span class="lineNum">    1498</span>              : </span>
-<span id="L1499"><span class="lineNum">    1499</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1500"><span class="lineNum">    1500</span>              :   String get subscriptionTiny =&gt; '행운의 코인 선물하기';</span>
-<span id="L1501"><span class="lineNum">    1501</span>              : </span>
-<span id="L1502"><span class="lineNum">    1502</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1503"><span class="lineNum">    1503</span>              :   String get subscriptionTooltip =&gt; '지원(스폰서십)';</span>
-<span id="L1504"><span class="lineNum">    1504</span>              : </span>
-<span id="L1505"><span class="lineNum">    1505</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1506"><span class="lineNum">    1506</span>              :   String get success =&gt; '성공';</span>
+<span id="L1465"><span class="lineNum">    1465</span>              :   String get sortingCreatedAtDesc =&gt; '생성일 (내림차순)';</span>
+<span id="L1466"><span class="lineNum">    1466</span>              : </span>
+<span id="L1467"><span class="lineNum">    1467</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1468"><span class="lineNum">    1468</span>              :   String get sortingTitleAsc =&gt; '제목 (오름차순)';</span>
+<span id="L1469"><span class="lineNum">    1469</span>              : </span>
+<span id="L1470"><span class="lineNum">    1470</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1471"><span class="lineNum">    1471</span>              :   String get sortingTitleDesc =&gt; '제목 (내림차순)';</span>
+<span id="L1472"><span class="lineNum">    1472</span>              : </span>
+<span id="L1473"><span class="lineNum">    1473</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1474"><span class="lineNum">    1474</span>              :   String get sortingUpdatedAtAsc =&gt; '업데이트 날짜 (오름차순)';</span>
+<span id="L1475"><span class="lineNum">    1475</span>              : </span>
+<span id="L1476"><span class="lineNum">    1476</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1477"><span class="lineNum">    1477</span>              :   String get sortingUpdatedAtDesc =&gt; '업데이트 날짜 (내림차순)';</span>
+<span id="L1478"><span class="lineNum">    1478</span>              : </span>
+<span id="L1479"><span class="lineNum">    1479</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1480"><span class="lineNum">    1480</span>              :   String get spent =&gt; '지출';</span>
+<span id="L1481"><span class="lineNum">    1481</span>              : </span>
+<span id="L1482"><span class="lineNum">    1482</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1483"><span class="lineNum">    1483</span>              :   String get splitCancelTooltip =&gt; '월별 분할 취소';</span>
+<span id="L1484"><span class="lineNum">    1484</span>              : </span>
+<span id="L1485"><span class="lineNum">    1485</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1486"><span class="lineNum">    1486</span>              :   String get splitHeadline =&gt; '청구서 분할';</span>
+<span id="L1487"><span class="lineNum">    1487</span>              : </span>
+<span id="L1488"><span class="lineNum">    1488</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1489"><span class="lineNum">    1489</span>              :   String get splitTooltip =&gt; '월별 한도 선언';</span>
+<span id="L1490"><span class="lineNum">    1490</span>              : </span>
+<span id="L1491"><span class="lineNum">    1491</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1492"><span class="lineNum">    1492</span>              :   String get starlingDescription =&gt;</span>
+<span id="L1493"><span class="lineNum">    1493</span>              :       '무료 개발자 계정의 개인 액세스 토큰으로 Starling Bank 계좌의 잔액과 거래를 가져옵니다. 읽기 전용 접근이며 결제는 이루어지지 않습니다.';</span>
+<span id="L1494"><span class="lineNum">    1494</span>              : </span>
+<span id="L1495"><span class="lineNum">    1495</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1496"><span class="lineNum">    1496</span>              :   String get starlingHeadline =&gt; 'Starling Bank Personal Access (영국)';</span>
+<span id="L1497"><span class="lineNum">    1497</span>              : </span>
+<span id="L1498"><span class="lineNum">    1498</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1499"><span class="lineNum">    1499</span>              :   String get starlingScopes =&gt; '토큰에 권한이 부족합니다: \&quot;account:read\&quot;, \&quot;balance:read\&quot;, \&quot;transaction:read\&quot; 범위로 토큰을 만드세요';</span>
+<span id="L1500"><span class="lineNum">    1500</span>              : </span>
+<span id="L1501"><span class="lineNum">    1501</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1502"><span class="lineNum">    1502</span>              :   String get starlingToken =&gt; '개인 액세스 토큰';</span>
+<span id="L1503"><span class="lineNum">    1503</span>              : </span>
+<span id="L1504"><span class="lineNum">    1504</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1505"><span class="lineNum">    1505</span>              :   String get starlingTokenSteps =&gt;</span>
+<span id="L1506"><span class="lineNum">    1506</span>              :       '개인 액세스 토큰 받는 방법:\n1. developer.starlingbank.com에 가입합니다(무료)\n2. Personal Access를 열고 Starling 계정을 추가한 뒤 Starling 앱에서 승인합니다\n3. \&quot;account:read\&quot;, \&quot;balance:read\&quot;, \&quot;transaction:read\&quot; 범위로 토큰을 만듭니다\n4. 아래에 붙여 넣고 \&quot;연결\&quot;을 누릅니다';</span>
 <span id="L1507"><span class="lineNum">    1507</span>              : </span>
 <span id="L1508"><span class="lineNum">    1508</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1509"><span class="lineNum">    1509</span>              :   String get summary =&gt; '요약';</span>
+<span id="L1509"><span class="lineNum">    1509</span>              :   String get starlingTokenTooltip =&gt; 'developer.starlingbank.com의 Personal Access에서 생성합니다. 암호화되어 저장됩니다';</span>
 <span id="L1510"><span class="lineNum">    1510</span>              : </span>
 <span id="L1511"><span class="lineNum">    1511</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1512"><span class="lineNum">    1512</span>              :   String get symbol =&gt; '기호';</span>
-<span id="L1513"><span class="lineNum">    1513</span>              : </span>
-<span id="L1514"><span class="lineNum">    1514</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1515"><span class="lineNum">    1515</span>              :   String get syncHeadline =&gt; '장치 동기화';</span>
-<span id="L1516"><span class="lineNum">    1516</span>              : </span>
-<span id="L1517"><span class="lineNum">    1517</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1518"><span class="lineNum">    1518</span>              :   String get systemMode =&gt; '시스템';</span>
-<span id="L1519"><span class="lineNum">    1519</span>              : </span>
-<span id="L1520"><span class="lineNum">    1520</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1521"><span class="lineNum">    1521</span>              :   String get tags =&gt; '태그';</span>
-<span id="L1522"><span class="lineNum">    1522</span>              : </span>
-<span id="L1523"><span class="lineNum">    1523</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1524"><span class="lineNum">    1524</span>              :   String get tagsEmpty =&gt; '선택한 태그에 해당하는 항목이 없습니다';</span>
-<span id="L1525"><span class="lineNum">    1525</span>              : </span>
-<span id="L1526"><span class="lineNum">    1526</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1527"><span class="lineNum">    1527</span>              :   String get tagsHeadline =&gt; '태그로 검색';</span>
-<span id="L1528"><span class="lineNum">    1528</span>              : </span>
-<span id="L1529"><span class="lineNum">    1529</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1530"><span class="lineNum">    1530</span>              :   String get tagsTooltip =&gt; '태그를 추가하려면 Enter 키를 누르거나 쉼표를 입력하세요';</span>
-<span id="L1531"><span class="lineNum">    1531</span>              : </span>
-<span id="L1532"><span class="lineNum">    1532</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1533"><span class="lineNum">    1533</span>              :   String get tapToOpen =&gt; '탭하여 열기';</span>
-<span id="L1534"><span class="lineNum">    1534</span>              : </span>
-<span id="L1535"><span class="lineNum">    1535</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1536"><span class="lineNum">    1536</span>              :   String get targetAmount =&gt; '목표 금액';</span>
-<span id="L1537"><span class="lineNum">    1537</span>              : </span>
-<span id="L1538"><span class="lineNum">    1538</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1539"><span class="lineNum">    1539</span>              :   String get tellerAccessToken =&gt; '액세스 토큰';</span>
-<span id="L1540"><span class="lineNum">    1540</span>              : </span>
-<span id="L1541"><span class="lineNum">    1541</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1542"><span class="lineNum">    1542</span>              :   String get tellerAccessTokenTooltip =&gt; '은행을 연결한 후 연결 페이지에 표시됩니다. Fingrom이 자동으로 열리지 않았다면 여기에 붙여 넣으세요';</span>
-<span id="L1543"><span class="lineNum">    1543</span>              : </span>
-<span id="L1544"><span class="lineNum">    1544</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1545"><span class="lineNum">    1545</span>              :   String get tellerAppId =&gt; '애플리케이션 ID';</span>
-<span id="L1546"><span class="lineNum">    1546</span>              : </span>
-<span id="L1547"><span class="lineNum">    1547</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1548"><span class="lineNum">    1548</span>              :   String get tellerAppIdTooltip =&gt; 'Teller Dashboard에 표시되며 \&quot;app_\&quot;로 시작합니다';</span>
-<span id="L1549"><span class="lineNum">    1549</span>              : </span>
-<span id="L1550"><span class="lineNum">    1550</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1551"><span class="lineNum">    1551</span>              :   String get tellerCertificate =&gt; '인증서 (PEM)';</span>
-<span id="L1552"><span class="lineNum">    1552</span>              : </span>
-<span id="L1553"><span class="lineNum">    1553</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1554"><span class="lineNum">    1554</span>              :   String get tellerCertificateInvalid =&gt; '잘못된 인증서: PEM 블록 \&quot;CERTIFICATE\&quot;가 필요합니다';</span>
-<span id="L1555"><span class="lineNum">    1555</span>              : </span>
-<span id="L1556"><span class="lineNum">    1556</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1557"><span class="lineNum">    1557</span>              :   String get tellerCertificateTooltip =&gt; 'Teller Dashboard(Certificates)에서 발급되며 암호화되어 저장됩니다. 저장된 인증서를 유지하려면 비워 두세요';</span>
-<span id="L1558"><span class="lineNum">    1558</span>              : </span>
-<span id="L1559"><span class="lineNum">    1559</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1560"><span class="lineNum">    1560</span>              :   String get tellerConnectBank =&gt; '은행 연결';</span>
-<span id="L1561"><span class="lineNum">    1561</span>              : </span>
-<span id="L1562"><span class="lineNum">    1562</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1563"><span class="lineNum">    1563</span>              :   String get tellerConnectPage =&gt; '연결 페이지';</span>
-<span id="L1564"><span class="lineNum">    1564</span>              : </span>
-<span id="L1565"><span class="lineNum">    1565</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1566"><span class="lineNum">    1566</span>              :   String get tellerConnectPageTooltip =&gt; '브라우저에서 Teller Connect를 열고 액세스 토큰을 Fingrom으로 반환합니다';</span>
-<span id="L1567"><span class="lineNum">    1567</span>              : </span>
-<span id="L1568"><span class="lineNum">    1568</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1569"><span class="lineNum">    1569</span>              :   String get tellerDescription =&gt;</span>
-<span id="L1570"><span class="lineNum">    1570</span>              :       'teller.io에 등록한 자체 애플리케이션으로 Teller를 통해 미국 은행 및 카드 발급사의 잔액과 거래 내역을 가져옵니다(무료 요금제는 실제 은행 연결 100개 허용). 읽기 전용 접근이며 결제는 이루어지지 않습니다.';</span>
+<span id="L1512"><span class="lineNum">    1512</span>              :   String get subscription =&gt;</span>
+<span id="L1513"><span class="lineNum">    1513</span>              :       '오픈소스 프로젝트이므로 구독한다고 해서 추가 기능이 제공되지는 않습니다. 하지만 애플리케이션의 지속적인 발전과 개선, 가용성 유지를 위한 투자로 활용될 수 있습니다.';</span>
+<span id="L1514"><span class="lineNum">    1514</span>              : </span>
+<span id="L1515"><span class="lineNum">    1515</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1516"><span class="lineNum">    1516</span>              :   String get subscriptionCoffee =&gt; '커피 구매';</span>
+<span id="L1517"><span class="lineNum">    1517</span>              : </span>
+<span id="L1518"><span class="lineNum">    1518</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1519"><span class="lineNum">    1519</span>              :   String get subscriptionDinner =&gt; '저녁 식사';</span>
+<span id="L1520"><span class="lineNum">    1520</span>              : </span>
+<span id="L1521"><span class="lineNum">    1521</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1522"><span class="lineNum">    1522</span>              :   String get subscriptionDonorbox =&gt; '도너박스를 통해 구독하기';</span>
+<span id="L1523"><span class="lineNum">    1523</span>              : </span>
+<span id="L1524"><span class="lineNum">    1524</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1525"><span class="lineNum">    1525</span>              :   String get subscriptionGithub =&gt; '깃허브를 통해 구독하기';</span>
+<span id="L1526"><span class="lineNum">    1526</span>              : </span>
+<span id="L1527"><span class="lineNum">    1527</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1528"><span class="lineNum">    1528</span>              :   String get subscriptionHeadline =&gt; '후원하기';</span>
+<span id="L1529"><span class="lineNum">    1529</span>              : </span>
+<span id="L1530"><span class="lineNum">    1530</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1531"><span class="lineNum">    1531</span>              :   String get subscriptionInactive =&gt; '구매 서비스 이용 불가';</span>
+<span id="L1532"><span class="lineNum">    1532</span>              : </span>
+<span id="L1533"><span class="lineNum">    1533</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1534"><span class="lineNum">    1534</span>              :   String get subscriptionPatreon =&gt; 'Patreon을 통해 구독';</span>
+<span id="L1535"><span class="lineNum">    1535</span>              : </span>
+<span id="L1536"><span class="lineNum">    1536</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1537"><span class="lineNum">    1537</span>              :   String get subscriptionPaypal =&gt; '커피 구매(PayPal)';</span>
+<span id="L1538"><span class="lineNum">    1538</span>              : </span>
+<span id="L1539"><span class="lineNum">    1539</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1540"><span class="lineNum">    1540</span>              :   String get subscriptionTiny =&gt; '행운의 코인 선물하기';</span>
+<span id="L1541"><span class="lineNum">    1541</span>              : </span>
+<span id="L1542"><span class="lineNum">    1542</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1543"><span class="lineNum">    1543</span>              :   String get subscriptionTooltip =&gt; '지원(스폰서십)';</span>
+<span id="L1544"><span class="lineNum">    1544</span>              : </span>
+<span id="L1545"><span class="lineNum">    1545</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1546"><span class="lineNum">    1546</span>              :   String get success =&gt; '성공';</span>
+<span id="L1547"><span class="lineNum">    1547</span>              : </span>
+<span id="L1548"><span class="lineNum">    1548</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1549"><span class="lineNum">    1549</span>              :   String get summary =&gt; '요약';</span>
+<span id="L1550"><span class="lineNum">    1550</span>              : </span>
+<span id="L1551"><span class="lineNum">    1551</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1552"><span class="lineNum">    1552</span>              :   String get symbol =&gt; '기호';</span>
+<span id="L1553"><span class="lineNum">    1553</span>              : </span>
+<span id="L1554"><span class="lineNum">    1554</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1555"><span class="lineNum">    1555</span>              :   String get syncHeadline =&gt; '장치 동기화';</span>
+<span id="L1556"><span class="lineNum">    1556</span>              : </span>
+<span id="L1557"><span class="lineNum">    1557</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1558"><span class="lineNum">    1558</span>              :   String get systemMode =&gt; '시스템';</span>
+<span id="L1559"><span class="lineNum">    1559</span>              : </span>
+<span id="L1560"><span class="lineNum">    1560</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1561"><span class="lineNum">    1561</span>              :   String get tags =&gt; '태그';</span>
+<span id="L1562"><span class="lineNum">    1562</span>              : </span>
+<span id="L1563"><span class="lineNum">    1563</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1564"><span class="lineNum">    1564</span>              :   String get tagsEmpty =&gt; '선택한 태그에 해당하는 항목이 없습니다';</span>
+<span id="L1565"><span class="lineNum">    1565</span>              : </span>
+<span id="L1566"><span class="lineNum">    1566</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1567"><span class="lineNum">    1567</span>              :   String get tagsHeadline =&gt; '태그로 검색';</span>
+<span id="L1568"><span class="lineNum">    1568</span>              : </span>
+<span id="L1569"><span class="lineNum">    1569</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1570"><span class="lineNum">    1570</span>              :   String get tagsTooltip =&gt; '태그를 추가하려면 Enter 키를 누르거나 쉼표를 입력하세요';</span>
 <span id="L1571"><span class="lineNum">    1571</span>              : </span>
 <span id="L1572"><span class="lineNum">    1572</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1573"><span class="lineNum">    1573</span>              :   String get tellerDisconnected =&gt; '은행 연결에 확인이 필요합니다(예: 새 로그인 또는 확인 코드). 은행을 다시 연결하세요';</span>
+<span id="L1573"><span class="lineNum">    1573</span>              :   String get tapToOpen =&gt; '탭하여 열기';</span>
 <span id="L1574"><span class="lineNum">    1574</span>              : </span>
 <span id="L1575"><span class="lineNum">    1575</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1576"><span class="lineNum">    1576</span>              :   String get tellerEnvironment =&gt; '환경';</span>
+<span id="L1576"><span class="lineNum">    1576</span>              :   String get targetAmount =&gt; '목표 금액';</span>
 <span id="L1577"><span class="lineNum">    1577</span>              : </span>
 <span id="L1578"><span class="lineNum">    1578</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1579"><span class="lineNum">    1579</span>              :   String get tellerHeadline =&gt; 'Teller (US)';</span>
+<span id="L1579"><span class="lineNum">    1579</span>              :   String get tellerAccessToken =&gt; '액세스 토큰';</span>
 <span id="L1580"><span class="lineNum">    1580</span>              : </span>
 <span id="L1581"><span class="lineNum">    1581</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1582"><span class="lineNum">    1582</span>              :   String get tellerIncomplete =&gt; '애플리케이션 ID를 입력하세요. 실제 은행 데이터에는 인증서와 개인 키가 필요합니다';</span>
+<span id="L1582"><span class="lineNum">    1582</span>              :   String get tellerAccessTokenTooltip =&gt; '은행을 연결한 후 연결 페이지에 표시됩니다. Fingrom이 자동으로 열리지 않았다면 여기에 붙여 넣으세요';</span>
 <span id="L1583"><span class="lineNum">    1583</span>              : </span>
 <span id="L1584"><span class="lineNum">    1584</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1585"><span class="lineNum">    1585</span>              :   String get tellerKey =&gt; '개인 키 (PEM)';</span>
+<span id="L1585"><span class="lineNum">    1585</span>              :   String get tellerAppId =&gt; '애플리케이션 ID';</span>
 <span id="L1586"><span class="lineNum">    1586</span>              : </span>
 <span id="L1587"><span class="lineNum">    1587</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1588"><span class="lineNum">    1588</span>              :   String get tellerKeyInvalid =&gt; '잘못된 개인 키: PEM 블록 \&quot;PRIVATE KEY\&quot;가 필요합니다';</span>
+<span id="L1588"><span class="lineNum">    1588</span>              :   String get tellerAppIdTooltip =&gt; 'Teller Dashboard에 표시되며 \&quot;app_\&quot;로 시작합니다';</span>
 <span id="L1589"><span class="lineNum">    1589</span>              : </span>
 <span id="L1590"><span class="lineNum">    1590</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1591"><span class="lineNum">    1591</span>              :   String get tellerKeyTooltip =&gt; '인증서와 함께 다운로드되며 암호화되어 저장됩니다. 저장된 키를 유지하려면 비워 두세요';</span>
+<span id="L1591"><span class="lineNum">    1591</span>              :   String get tellerCertificate =&gt; '인증서 (PEM)';</span>
 <span id="L1592"><span class="lineNum">    1592</span>              : </span>
 <span id="L1593"><span class="lineNum">    1593</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1594"><span class="lineNum">    1594</span>              :   String get tellerMissingCertificate =&gt; '클라이언트 인증서가 없어 Teller가 요청을 거부했습니다. 인증서와 개인 키를 업로드하거나 sandbox를 선택하세요';</span>
+<span id="L1594"><span class="lineNum">    1594</span>              :   String get tellerCertificateInvalid =&gt; '잘못된 인증서: PEM 블록 \&quot;CERTIFICATE\&quot;가 필요합니다';</span>
 <span id="L1595"><span class="lineNum">    1595</span>              : </span>
 <span id="L1596"><span class="lineNum">    1596</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1597"><span class="lineNum">    1597</span>              :   String get tellerSteps =&gt;</span>
-<span id="L1598"><span class="lineNum">    1598</span>              :       '연결 방법:\n1. teller.io에 가입하고 Teller Dashboard를 엽니다\n2. 애플리케이션 ID를 복사한 다음 개인 키가 포함된 인증서를 생성하여 다운로드합니다(Certificates)\n3. 아래에 입력하고 환경을 선택합니다(sandbox: 테스트 데이터, 은행에 \&quot;username\&quot;과 \&quot;password\&quot;로 로그인)\n4. \&quot;은행 연결\&quot;을 누르고 열린 페이지에서 은행에 로그인합니다\n5. 계좌와 예산 카테고리를 선택한 후 \&quot;거래 가져오기\&quot;를 누릅니다';</span>
-<span id="L1599"><span class="lineNum">    1599</span>              : </span>
-<span id="L1600"><span class="lineNum">    1600</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1601"><span class="lineNum">    1601</span>              :   String get tellerUpload =&gt; '파일 업로드';</span>
-<span id="L1602"><span class="lineNum">    1602</span>              : </span>
-<span id="L1603"><span class="lineNum">    1603</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1604"><span class="lineNum">    1604</span>              :   String get termPrivacy =&gt; '개인정보 보호정책';</span>
-<span id="L1605"><span class="lineNum">    1605</span>              : </span>
-<span id="L1606"><span class="lineNum">    1606</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1607"><span class="lineNum">    1607</span>              :   String get termUse =&gt; '이용 약관';</span>
-<span id="L1608"><span class="lineNum">    1608</span>              : </span>
-<span id="L1609"><span class="lineNum">    1609</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1610"><span class="lineNum">    1610</span>              :   String get title =&gt; '제목';</span>
+<span id="L1597"><span class="lineNum">    1597</span>              :   String get tellerCertificateTooltip =&gt; 'Teller Dashboard(Certificates)에서 발급되며 암호화되어 저장됩니다. 저장된 인증서를 유지하려면 비워 두세요';</span>
+<span id="L1598"><span class="lineNum">    1598</span>              : </span>
+<span id="L1599"><span class="lineNum">    1599</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1600"><span class="lineNum">    1600</span>              :   String get tellerConnectBank =&gt; '은행 연결';</span>
+<span id="L1601"><span class="lineNum">    1601</span>              : </span>
+<span id="L1602"><span class="lineNum">    1602</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1603"><span class="lineNum">    1603</span>              :   String get tellerConnectPage =&gt; '연결 페이지';</span>
+<span id="L1604"><span class="lineNum">    1604</span>              : </span>
+<span id="L1605"><span class="lineNum">    1605</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1606"><span class="lineNum">    1606</span>              :   String get tellerConnectPageTooltip =&gt; '브라우저에서 Teller Connect를 열고 액세스 토큰을 Fingrom으로 반환합니다';</span>
+<span id="L1607"><span class="lineNum">    1607</span>              : </span>
+<span id="L1608"><span class="lineNum">    1608</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1609"><span class="lineNum">    1609</span>              :   String get tellerDescription =&gt;</span>
+<span id="L1610"><span class="lineNum">    1610</span>              :       'teller.io에 등록한 자체 애플리케이션으로 Teller를 통해 미국 은행 및 카드 발급사의 잔액과 거래 내역을 가져옵니다(무료 요금제는 실제 은행 연결 100개 허용). 읽기 전용 접근이며 결제는 이루어지지 않습니다.';</span>
 <span id="L1611"><span class="lineNum">    1611</span>              : </span>
 <span id="L1612"><span class="lineNum">    1612</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1613"><span class="lineNum">    1613</span>              :   String get titleAccountTooltip =&gt; '계정 식별자 입력';</span>
+<span id="L1613"><span class="lineNum">    1613</span>              :   String get tellerDisconnected =&gt; '은행 연결에 확인이 필요합니다(예: 새 로그인 또는 확인 코드). 은행을 다시 연결하세요';</span>
 <span id="L1614"><span class="lineNum">    1614</span>              : </span>
 <span id="L1615"><span class="lineNum">    1615</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1616"><span class="lineNum">    1616</span>              :   String get titleBudgetTooltip =&gt; '예산 카테고리 이름 입력';</span>
+<span id="L1616"><span class="lineNum">    1616</span>              :   String get tellerEnvironment =&gt; '환경';</span>
 <span id="L1617"><span class="lineNum">    1617</span>              : </span>
 <span id="L1618"><span class="lineNum">    1618</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1619"><span class="lineNum">    1619</span>              :   String get titleGoal =&gt; '목표';</span>
+<span id="L1619"><span class="lineNum">    1619</span>              :   String get tellerHeadline =&gt; 'Teller (US)';</span>
 <span id="L1620"><span class="lineNum">    1620</span>              : </span>
 <span id="L1621"><span class="lineNum">    1621</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1622"><span class="lineNum">    1622</span>              :   String get titleGoalTooltip =&gt; '목표 설명 정의';</span>
+<span id="L1622"><span class="lineNum">    1622</span>              :   String get tellerIncomplete =&gt; '애플리케이션 ID를 입력하세요. 실제 은행 데이터에는 인증서와 개인 키가 필요합니다';</span>
 <span id="L1623"><span class="lineNum">    1623</span>              : </span>
 <span id="L1624"><span class="lineNum">    1624</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1625"><span class="lineNum">    1625</span>              :   String get to =&gt; '에';</span>
+<span id="L1625"><span class="lineNum">    1625</span>              :   String get tellerKey =&gt; '개인 키 (PEM)';</span>
 <span id="L1626"><span class="lineNum">    1626</span>              : </span>
 <span id="L1627"><span class="lineNum">    1627</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1628"><span class="lineNum">    1628</span>              :   String get total =&gt; '합계';</span>
+<span id="L1628"><span class="lineNum">    1628</span>              :   String get tellerKeyInvalid =&gt; '잘못된 개인 키: PEM 블록 \&quot;PRIVATE KEY\&quot;가 필요합니다';</span>
 <span id="L1629"><span class="lineNum">    1629</span>              : </span>
 <span id="L1630"><span class="lineNum">    1630</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1631"><span class="lineNum">    1631</span>              :   String get transactionFile =&gt; '핑프롬 트랜잭션 로그 파일(.log)';</span>
+<span id="L1631"><span class="lineNum">    1631</span>              :   String get tellerKeyTooltip =&gt; '인증서와 함께 다운로드되며 암호화되어 저장됩니다. 저장된 키를 유지하려면 비워 두세요';</span>
 <span id="L1632"><span class="lineNum">    1632</span>              : </span>
 <span id="L1633"><span class="lineNum">    1633</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1634"><span class="lineNum">    1634</span>              :   String get transferHeadline =&gt; '전송';</span>
+<span id="L1634"><span class="lineNum">    1634</span>              :   String get tellerMissingCertificate =&gt; '클라이언트 인증서가 없어 Teller가 요청을 거부했습니다. 인증서와 개인 키를 업로드하거나 sandbox를 선택하세요';</span>
 <span id="L1635"><span class="lineNum">    1635</span>              : </span>
 <span id="L1636"><span class="lineNum">    1636</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1637"><span class="lineNum">    1637</span>              :   String get transferTooltip =&gt; '전송 세부 정보 설정';</span>
-<span id="L1638"><span class="lineNum">    1638</span>              : </span>
-<span id="L1639"><span class="lineNum">    1639</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1640"><span class="lineNum">    1640</span>              :   String get transfersHeadline =&gt; '전송';</span>
-<span id="L1641"><span class="lineNum">    1641</span>              : </span>
-<span id="L1642"><span class="lineNum">    1642</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1643"><span class="lineNum">    1643</span>              :   String get typeButton =&gt; '버튼';</span>
-<span id="L1644"><span class="lineNum">    1644</span>              : </span>
-<span id="L1645"><span class="lineNum">    1645</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1646"><span class="lineNum">    1646</span>              :   String get upDescription =&gt;</span>
-<span id="L1647"><span class="lineNum">    1647</span>              :       '개인 액세스 토큰으로 Up 지출 계좌와 저축 계좌의 잔액과 거래를 가져옵니다. 연결된 Up 계좌 간 이체(Round Ups 포함)는 이체로 가져옵니다. 읽기 전용 접근이며 결제는 이루어지지 않습니다.';</span>
+<span id="L1637"><span class="lineNum">    1637</span>              :   String get tellerSteps =&gt;</span>
+<span id="L1638"><span class="lineNum">    1638</span>              :       '연결 방법:\n1. teller.io에 가입하고 Teller Dashboard를 엽니다\n2. 애플리케이션 ID를 복사한 다음 개인 키가 포함된 인증서를 생성하여 다운로드합니다(Certificates)\n3. 아래에 입력하고 환경을 선택합니다(sandbox: 테스트 데이터, 은행에 \&quot;username\&quot;과 \&quot;password\&quot;로 로그인)\n4. \&quot;은행 연결\&quot;을 누르고 열린 페이지에서 은행에 로그인합니다\n5. 계좌와 예산 카테고리를 선택한 후 \&quot;거래 가져오기\&quot;를 누릅니다';</span>
+<span id="L1639"><span class="lineNum">    1639</span>              : </span>
+<span id="L1640"><span class="lineNum">    1640</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1641"><span class="lineNum">    1641</span>              :   String get tellerUpload =&gt; '파일 업로드';</span>
+<span id="L1642"><span class="lineNum">    1642</span>              : </span>
+<span id="L1643"><span class="lineNum">    1643</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1644"><span class="lineNum">    1644</span>              :   String get termPrivacy =&gt; '개인정보 보호정책';</span>
+<span id="L1645"><span class="lineNum">    1645</span>              : </span>
+<span id="L1646"><span class="lineNum">    1646</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1647"><span class="lineNum">    1647</span>              :   String get termUse =&gt; '이용 약관';</span>
 <span id="L1648"><span class="lineNum">    1648</span>              : </span>
 <span id="L1649"><span class="lineNum">    1649</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1650"><span class="lineNum">    1650</span>              :   String get upHeadline =&gt; 'Up Banking API (호주)';</span>
+<span id="L1650"><span class="lineNum">    1650</span>              :   String get title =&gt; '제목';</span>
 <span id="L1651"><span class="lineNum">    1651</span>              : </span>
 <span id="L1652"><span class="lineNum">    1652</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1653"><span class="lineNum">    1653</span>              :   String get upToken =&gt; '개인 액세스 토큰';</span>
+<span id="L1653"><span class="lineNum">    1653</span>              :   String get titleAccountTooltip =&gt; '계정 식별자 입력';</span>
 <span id="L1654"><span class="lineNum">    1654</span>              : </span>
 <span id="L1655"><span class="lineNum">    1655</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1656"><span class="lineNum">    1656</span>              :   String get upTokenSteps =&gt;</span>
-<span id="L1657"><span class="lineNum">    1657</span>              :       '개인 액세스 토큰 받는 방법:\n1. Up 앱을 열고 Data sharing → Personal Access Token으로 이동합니다(또는 api.up.com.au에 로그인합니다)\n2. 토큰을 만들고 복사합니다(\&quot;up:yeah:\&quot;로 시작합니다). 새 토큰은 이전 토큰을 대체합니다\n3. 아래에 붙여 넣고 \&quot;연결\&quot;을 누릅니다\n4. 모든 Up 계좌(저축 계좌 포함)를 연결하면 계좌 간 이체를 이체로 가져옵니다';</span>
-<span id="L1658"><span class="lineNum">    1658</span>              : </span>
-<span id="L1659"><span class="lineNum">    1659</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1660"><span class="lineNum">    1660</span>              :   String get upTokenTooltip =&gt; 'Up 앱 또는 api.up.com.au에서 생성합니다. 암호화되어 저장됩니다. 최신 토큰만 유효합니다';</span>
-<span id="L1661"><span class="lineNum">    1661</span>              : </span>
-<span id="L1662"><span class="lineNum">    1662</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1663"><span class="lineNum">    1663</span>              :   String get updateAccountTooltip =&gt; '계정 업데이트';</span>
-<span id="L1664"><span class="lineNum">    1664</span>              : </span>
-<span id="L1665"><span class="lineNum">    1665</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1666"><span class="lineNum">    1666</span>              :   String get updateBillTooltip =&gt; '청구서 업데이트';</span>
-<span id="L1667"><span class="lineNum">    1667</span>              : </span>
-<span id="L1668"><span class="lineNum">    1668</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1669"><span class="lineNum">    1669</span>              :   String get updateBudgetTooltip =&gt; '예산 카테고리 업데이트';</span>
-<span id="L1670"><span class="lineNum">    1670</span>              : </span>
-<span id="L1671"><span class="lineNum">    1671</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1672"><span class="lineNum">    1672</span>              :   String get updateGoalTooltip =&gt; '목표 업데이트';</span>
-<span id="L1673"><span class="lineNum">    1673</span>              : </span>
-<span id="L1674"><span class="lineNum">    1674</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1675"><span class="lineNum">    1675</span>              :   String get updatePaymentTooltip =&gt; '결제 업데이트';</span>
-<span id="L1676"><span class="lineNum">    1676</span>              : </span>
-<span id="L1677"><span class="lineNum">    1677</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1678"><span class="lineNum">    1678</span>              :   String get username =&gt; '사용자 이름(계정)';</span>
-<span id="L1679"><span class="lineNum">    1679</span>              : </span>
-<span id="L1680"><span class="lineNum">    1680</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1681"><span class="lineNum">    1681</span>              :   String get uuid =&gt; '고유 거래 식별자';</span>
-<span id="L1682"><span class="lineNum">    1682</span>              : </span>
-<span id="L1683"><span class="lineNum">    1683</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1684"><span class="lineNum">    1684</span>              :   String get validTillDate =&gt; '유효 기간';</span>
-<span id="L1685"><span class="lineNum">    1685</span>              : </span>
-<span id="L1686"><span class="lineNum">    1686</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1687"><span class="lineNum">    1687</span>              :   String get webDav =&gt; '웹 분산 저작 및 버전 관리(WebDav)';</span>
+<span id="L1656"><span class="lineNum">    1656</span>              :   String get titleBudgetTooltip =&gt; '예산 카테고리 이름 입력';</span>
+<span id="L1657"><span class="lineNum">    1657</span>              : </span>
+<span id="L1658"><span class="lineNum">    1658</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1659"><span class="lineNum">    1659</span>              :   String get titleGoal =&gt; '목표';</span>
+<span id="L1660"><span class="lineNum">    1660</span>              : </span>
+<span id="L1661"><span class="lineNum">    1661</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1662"><span class="lineNum">    1662</span>              :   String get titleGoalTooltip =&gt; '목표 설명 정의';</span>
+<span id="L1663"><span class="lineNum">    1663</span>              : </span>
+<span id="L1664"><span class="lineNum">    1664</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1665"><span class="lineNum">    1665</span>              :   String get to =&gt; '에';</span>
+<span id="L1666"><span class="lineNum">    1666</span>              : </span>
+<span id="L1667"><span class="lineNum">    1667</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1668"><span class="lineNum">    1668</span>              :   String get total =&gt; '합계';</span>
+<span id="L1669"><span class="lineNum">    1669</span>              : </span>
+<span id="L1670"><span class="lineNum">    1670</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1671"><span class="lineNum">    1671</span>              :   String get transactionFile =&gt; '핑프롬 트랜잭션 로그 파일(.log)';</span>
+<span id="L1672"><span class="lineNum">    1672</span>              : </span>
+<span id="L1673"><span class="lineNum">    1673</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1674"><span class="lineNum">    1674</span>              :   String get transferHeadline =&gt; '전송';</span>
+<span id="L1675"><span class="lineNum">    1675</span>              : </span>
+<span id="L1676"><span class="lineNum">    1676</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1677"><span class="lineNum">    1677</span>              :   String get transferTooltip =&gt; '전송 세부 정보 설정';</span>
+<span id="L1678"><span class="lineNum">    1678</span>              : </span>
+<span id="L1679"><span class="lineNum">    1679</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1680"><span class="lineNum">    1680</span>              :   String get transfersHeadline =&gt; '전송';</span>
+<span id="L1681"><span class="lineNum">    1681</span>              : </span>
+<span id="L1682"><span class="lineNum">    1682</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1683"><span class="lineNum">    1683</span>              :   String get typeButton =&gt; '버튼';</span>
+<span id="L1684"><span class="lineNum">    1684</span>              : </span>
+<span id="L1685"><span class="lineNum">    1685</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1686"><span class="lineNum">    1686</span>              :   String get upDescription =&gt;</span>
+<span id="L1687"><span class="lineNum">    1687</span>              :       '개인 액세스 토큰으로 Up 지출 계좌와 저축 계좌의 잔액과 거래를 가져옵니다. 연결된 Up 계좌 간 이체(Round Ups 포함)는 이체로 가져옵니다. 읽기 전용 접근이며 결제는 이루어지지 않습니다.';</span>
 <span id="L1688"><span class="lineNum">    1688</span>              : </span>
 <span id="L1689"><span class="lineNum">    1689</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1690"><span class="lineNum">    1690</span>              :   String get wiseDescription =&gt;</span>
-<span id="L1691"><span class="lineNum">    1691</span>              :       '개인 API 토큰으로 Wise 다중 통화 계좌의 잔액과 거래를 가져옵니다. 연결된 잔액 간 환전은 이체로 가져옵니다. 읽기 전용 접근이며 결제는 이루어지지 않습니다.';</span>
-<span id="L1692"><span class="lineNum">    1692</span>              : </span>
-<span id="L1693"><span class="lineNum">    1693</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1694"><span class="lineNum">    1694</span>              :   String get wiseHeadline =&gt; 'Wise API (Global)';</span>
-<span id="L1695"><span class="lineNum">    1695</span>              : </span>
-<span id="L1696"><span class="lineNum">    1696</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1697"><span class="lineNum">    1697</span>              :   String get wiseNoProfiles =&gt; '이 토큰으로 사용할 수 있는 Wise 프로필이 없습니다';</span>
+<span id="L1690"><span class="lineNum">    1690</span>              :   String get upHeadline =&gt; 'Up Banking API (호주)';</span>
+<span id="L1691"><span class="lineNum">    1691</span>              : </span>
+<span id="L1692"><span class="lineNum">    1692</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1693"><span class="lineNum">    1693</span>              :   String get upToken =&gt; '개인 액세스 토큰';</span>
+<span id="L1694"><span class="lineNum">    1694</span>              : </span>
+<span id="L1695"><span class="lineNum">    1695</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1696"><span class="lineNum">    1696</span>              :   String get upTokenSteps =&gt;</span>
+<span id="L1697"><span class="lineNum">    1697</span>              :       '개인 액세스 토큰 받는 방법:\n1. Up 앱을 열고 Data sharing → Personal Access Token으로 이동합니다(또는 api.up.com.au에 로그인합니다)\n2. 토큰을 만들고 복사합니다(\&quot;up:yeah:\&quot;로 시작합니다). 새 토큰은 이전 토큰을 대체합니다\n3. 아래에 붙여 넣고 \&quot;연결\&quot;을 누릅니다\n4. 모든 Up 계좌(저축 계좌 포함)를 연결하면 계좌 간 이체를 이체로 가져옵니다';</span>
 <span id="L1698"><span class="lineNum">    1698</span>              : </span>
 <span id="L1699"><span class="lineNum">    1699</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1700"><span class="lineNum">    1700</span>              :   String get wiseProfile =&gt; '프로필';</span>
+<span id="L1700"><span class="lineNum">    1700</span>              :   String get upTokenTooltip =&gt; 'Up 앱 또는 api.up.com.au에서 생성합니다. 암호화되어 저장됩니다. 최신 토큰만 유효합니다';</span>
 <span id="L1701"><span class="lineNum">    1701</span>              : </span>
 <span id="L1702"><span class="lineNum">    1702</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1703"><span class="lineNum">    1703</span>              :   String get wiseScaRequired =&gt; 'Wise에서 강력한 고객 인증을 요구합니다: Wise 앱에서 이 잔액의 명세서를 연 후 다시 시도하세요';</span>
+<span id="L1703"><span class="lineNum">    1703</span>              :   String get updateAccountTooltip =&gt; '계정 업데이트';</span>
 <span id="L1704"><span class="lineNum">    1704</span>              : </span>
 <span id="L1705"><span class="lineNum">    1705</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1706"><span class="lineNum">    1706</span>              :   String get wiseToken =&gt; '개인 API 토큰';</span>
+<span id="L1706"><span class="lineNum">    1706</span>              :   String get updateBillTooltip =&gt; '청구서 업데이트';</span>
 <span id="L1707"><span class="lineNum">    1707</span>              : </span>
 <span id="L1708"><span class="lineNum">    1708</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1709"><span class="lineNum">    1709</span>              :   String get wiseTokenSteps =&gt;</span>
-<span id="L1710"><span class="lineNum">    1710</span>              :       '개인 API 토큰 받는 방법:\n1. 브라우저에서 wise.com에 로그인합니다(모바일 앱에서는 토큰을 만들 수 없음)\n2. 설정 → 연동 및 도구 → API 토큰을 엽니다\n3. \&quot;새 토큰 추가\&quot;를 선택하고 이름(예: Fingrom)을 지정한 뒤 \&quot;읽기 전용\&quot; 권한을 선택합니다\n4. 2단계 인증으로 확인하고 토큰을 복사합니다\n5. 아래에 붙여 넣고 \&quot;연결\&quot;을 누릅니다';</span>
-<span id="L1711"><span class="lineNum">    1711</span>              : </span>
-<span id="L1712"><span class="lineNum">    1712</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1713"><span class="lineNum">    1713</span>              :   String get wiseTokenTooltip =&gt; 'Wise의 설정 → API 토큰에서 생성합니다(가능하면 읽기 전용). 암호화되어 저장됩니다';</span>
-<span id="L1714"><span class="lineNum">    1714</span>              : </span>
-<span id="L1715"><span class="lineNum">    1715</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1716"><span class="lineNum">    1716</span>              :   String get zoomState =&gt; '줌인/줌아웃';</span>
-<span id="L1717"><span class="lineNum">    1717</span>              : }</span>
+<span id="L1709"><span class="lineNum">    1709</span>              :   String get updateBudgetTooltip =&gt; '예산 카테고리 업데이트';</span>
+<span id="L1710"><span class="lineNum">    1710</span>              : </span>
+<span id="L1711"><span class="lineNum">    1711</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1712"><span class="lineNum">    1712</span>              :   String get updateGoalTooltip =&gt; '목표 업데이트';</span>
+<span id="L1713"><span class="lineNum">    1713</span>              : </span>
+<span id="L1714"><span class="lineNum">    1714</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1715"><span class="lineNum">    1715</span>              :   String get updatePaymentTooltip =&gt; '결제 업데이트';</span>
+<span id="L1716"><span class="lineNum">    1716</span>              : </span>
+<span id="L1717"><span class="lineNum">    1717</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1718"><span class="lineNum">    1718</span>              :   String get username =&gt; '사용자 이름(계정)';</span>
+<span id="L1719"><span class="lineNum">    1719</span>              : </span>
+<span id="L1720"><span class="lineNum">    1720</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1721"><span class="lineNum">    1721</span>              :   String get uuid =&gt; '고유 거래 식별자';</span>
+<span id="L1722"><span class="lineNum">    1722</span>              : </span>
+<span id="L1723"><span class="lineNum">    1723</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1724"><span class="lineNum">    1724</span>              :   String get validTillDate =&gt; '유효 기간';</span>
+<span id="L1725"><span class="lineNum">    1725</span>              : </span>
+<span id="L1726"><span class="lineNum">    1726</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1727"><span class="lineNum">    1727</span>              :   String get webDav =&gt; '웹 분산 저작 및 버전 관리(WebDav)';</span>
+<span id="L1728"><span class="lineNum">    1728</span>              : </span>
+<span id="L1729"><span class="lineNum">    1729</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1730"><span class="lineNum">    1730</span>              :   String get wiseDescription =&gt;</span>
+<span id="L1731"><span class="lineNum">    1731</span>              :       '개인 API 토큰으로 Wise 다중 통화 계좌의 잔액과 거래를 가져옵니다. 연결된 잔액 간 환전은 이체로 가져옵니다. 읽기 전용 접근이며 결제는 이루어지지 않습니다.';</span>
+<span id="L1732"><span class="lineNum">    1732</span>              : </span>
+<span id="L1733"><span class="lineNum">    1733</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1734"><span class="lineNum">    1734</span>              :   String get wiseHeadline =&gt; 'Wise API (Global)';</span>
+<span id="L1735"><span class="lineNum">    1735</span>              : </span>
+<span id="L1736"><span class="lineNum">    1736</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1737"><span class="lineNum">    1737</span>              :   String get wiseNoProfiles =&gt; '이 토큰으로 사용할 수 있는 Wise 프로필이 없습니다';</span>
+<span id="L1738"><span class="lineNum">    1738</span>              : </span>
+<span id="L1739"><span class="lineNum">    1739</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1740"><span class="lineNum">    1740</span>              :   String get wiseProfile =&gt; '프로필';</span>
+<span id="L1741"><span class="lineNum">    1741</span>              : </span>
+<span id="L1742"><span class="lineNum">    1742</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1743"><span class="lineNum">    1743</span>              :   String get wiseScaRequired =&gt; 'Wise에서 강력한 고객 인증을 요구합니다: Wise 앱에서 이 잔액의 명세서를 연 후 다시 시도하세요';</span>
+<span id="L1744"><span class="lineNum">    1744</span>              : </span>
+<span id="L1745"><span class="lineNum">    1745</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1746"><span class="lineNum">    1746</span>              :   String get wiseToken =&gt; '개인 API 토큰';</span>
+<span id="L1747"><span class="lineNum">    1747</span>              : </span>
+<span id="L1748"><span class="lineNum">    1748</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1749"><span class="lineNum">    1749</span>              :   String get wiseTokenSteps =&gt;</span>
+<span id="L1750"><span class="lineNum">    1750</span>              :       '개인 API 토큰 받는 방법:\n1. 브라우저에서 wise.com에 로그인합니다(모바일 앱에서는 토큰을 만들 수 없음)\n2. 설정 → 연동 및 도구 → API 토큰을 엽니다\n3. \&quot;새 토큰 추가\&quot;를 선택하고 이름(예: Fingrom)을 지정한 뒤 \&quot;읽기 전용\&quot; 권한을 선택합니다\n4. 2단계 인증으로 확인하고 토큰을 복사합니다\n5. 아래에 붙여 넣고 \&quot;연결\&quot;을 누릅니다';</span>
+<span id="L1751"><span class="lineNum">    1751</span>              : </span>
+<span id="L1752"><span class="lineNum">    1752</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1753"><span class="lineNum">    1753</span>              :   String get wiseTokenTooltip =&gt; 'Wise의 설정 → API 토큰에서 생성합니다(가능하면 읽기 전용). 암호화되어 저장됩니다';</span>
+<span id="L1754"><span class="lineNum">    1754</span>              : </span>
+<span id="L1755"><span class="lineNum">    1755</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1756"><span class="lineNum">    1756</span>              :   String get zoomState =&gt; '줌인/줌아웃';</span>
+<span id="L1757"><span class="lineNum">    1757</span>              : }</span>
         </pre>
               </td>
             </tr>

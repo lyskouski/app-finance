@@ -31,13 +31,13 @@
             <td class="headerValue">lcov.info</td>
             <td></td>
             <td class="headerItem">Lines:</td>
-            <td class="headerCovTableEntryLo">64.8&nbsp;%</td>
+            <td class="headerCovTableEntryHi">94.4&nbsp;%</td>
             <td class="headerCovTableEntry">54</td>
-            <td class="headerCovTableEntry">35</td>
+            <td class="headerCovTableEntry">51</td>
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-12-14 17:19:31</td>
+            <td class="headerValue">2026-12-19 11:07:48</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">-</td>
@@ -120,22 +120,22 @@
 <span id="L58"><span class="lineNum">      58</span>              :     );</span>
 <span id="L59"><span class="lineNum">      59</span>              :   }</span>
 <span id="L60"><span class="lineNum">      60</span>              : </span>
-<span id="L61"><span class="lineNum">      61</span> <span class="tlaUNC">           0 :   factory AccountAppData.fromJson(Map&lt;String, dynamic&gt; json) {</span></span>
-<span id="L62"><span class="lineNum">      62</span> <span class="tlaUNC">           0 :     return AccountAppData(</span></span>
-<span id="L63"><span class="lineNum">      63</span> <span class="tlaUNC">           0 :       uuid: json['uuid'],</span></span>
-<span id="L64"><span class="lineNum">      64</span> <span class="tlaUNC">           0 :       title: json['title'],</span></span>
-<span id="L65"><span class="lineNum">      65</span> <span class="tlaUNC">           0 :       type: json['type'],</span></span>
-<span id="L66"><span class="lineNum">      66</span> <span class="tlaUNC">           0 :       details: 0.0 + json['details'],</span></span>
-<span id="L67"><span class="lineNum">      67</span> <span class="tlaUNC">           0 :       progress: 0.0 + json['progress'],</span></span>
-<span id="L68"><span class="lineNum">      68</span> <span class="tlaUNC">           0 :       description: json['description'],</span></span>
-<span id="L69"><span class="lineNum">      69</span> <span class="tlaUNC">           0 :       color: json['color'] != null ? MaterialColor(json['color'], const &lt;int, Color&gt;{}) : null,</span></span>
-<span id="L70"><span class="lineNum">      70</span> <span class="tlaUNC">           0 :       icon: (json['icon'] as int?)?.toIcon(),</span></span>
-<span id="L71"><span class="lineNum">      71</span> <span class="tlaUNC">           0 :       currency: CurrencyProvider.find(json['currency']),</span></span>
-<span id="L72"><span class="lineNum">      72</span> <span class="tlaUNC">           0 :       createdAt: DateTime.parse(json['createdAt']),</span></span>
-<span id="L73"><span class="lineNum">      73</span> <span class="tlaUNC">           0 :       updatedAt: DateTime.parse(json['updatedAt']),</span></span>
-<span id="L74"><span class="lineNum">      74</span> <span class="tlaUNC">           0 :       closedAt: DateTime.parse(json['closedAt']),</span></span>
-<span id="L75"><span class="lineNum">      75</span> <span class="tlaUNC">           0 :       hidden: json['hidden'],</span></span>
-<span id="L76"><span class="lineNum">      76</span> <span class="tlaUNC">           0 :       skip: json['skip'] ?? false,</span></span>
+<span id="L61"><span class="lineNum">      61</span> <span class="tlaGNC">           1 :   factory AccountAppData.fromJson(Map&lt;String, dynamic&gt; json) {</span></span>
+<span id="L62"><span class="lineNum">      62</span> <span class="tlaGNC">           1 :     return AccountAppData(</span></span>
+<span id="L63"><span class="lineNum">      63</span> <span class="tlaGNC">           1 :       uuid: json['uuid'],</span></span>
+<span id="L64"><span class="lineNum">      64</span> <span class="tlaGNC">           1 :       title: json['title'],</span></span>
+<span id="L65"><span class="lineNum">      65</span> <span class="tlaGNC">           1 :       type: json['type'],</span></span>
+<span id="L66"><span class="lineNum">      66</span> <span class="tlaGNC">           2 :       details: 0.0 + json['details'],</span></span>
+<span id="L67"><span class="lineNum">      67</span> <span class="tlaGNC">           2 :       progress: 0.0 + json['progress'],</span></span>
+<span id="L68"><span class="lineNum">      68</span> <span class="tlaGNC">           1 :       description: json['description'],</span></span>
+<span id="L69"><span class="lineNum">      69</span> <span class="tlaGNC">           1 :       color: json['color'] != null ? MaterialColor(json['color'], const &lt;int, Color&gt;{}) : null,</span></span>
+<span id="L70"><span class="lineNum">      70</span> <span class="tlaGNC">           1 :       icon: (json['icon'] as int?)?.toIcon(),</span></span>
+<span id="L71"><span class="lineNum">      71</span> <span class="tlaGNC">           2 :       currency: CurrencyProvider.find(json['currency']),</span></span>
+<span id="L72"><span class="lineNum">      72</span> <span class="tlaGNC">           2 :       createdAt: DateTime.parse(json['createdAt']),</span></span>
+<span id="L73"><span class="lineNum">      73</span> <span class="tlaGNC">           2 :       updatedAt: DateTime.parse(json['updatedAt']),</span></span>
+<span id="L74"><span class="lineNum">      74</span> <span class="tlaGNC">           2 :       closedAt: DateTime.parse(json['closedAt']),</span></span>
+<span id="L75"><span class="lineNum">      75</span> <span class="tlaGNC">           1 :       hidden: json['hidden'],</span></span>
+<span id="L76"><span class="lineNum">      76</span> <span class="tlaGNC">           1 :       skip: json['skip'] ?? false,</span></span>
 <span id="L77"><span class="lineNum">      77</span>              :     );</span>
 <span id="L78"><span class="lineNum">      78</span>              :   }</span>
 <span id="L79"><span class="lineNum">      79</span>              : </span>

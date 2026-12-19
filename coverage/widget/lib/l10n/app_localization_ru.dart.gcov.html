@@ -32,12 +32,12 @@
             <td></td>
             <td class="headerItem">Lines:</td>
             <td class="headerCovTableEntryLo">0.0&nbsp;%</td>
-            <td class="headerCovTableEntry">572</td>
+            <td class="headerCovTableEntry">585</td>
             <td class="headerCovTableEntry">0</td>
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-12-14 17:19:31</td>
+            <td class="headerValue">2026-12-19 11:07:48</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">-</td>
@@ -1047,763 +1047,805 @@
 <span id="L985"><span class="lineNum">     985</span>              :   String get managerHeadline =&gt; 'Менеджер';</span>
 <span id="L986"><span class="lineNum">     986</span>              : </span>
 <span id="L987"><span class="lineNum">     987</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L988"><span class="lineNum">     988</span>              :   String get meaning =&gt; 'Значение';</span>
+<span id="L988"><span class="lineNum">     988</span>              :   String get mcpCopyCommand =&gt; 'Скопировать команду для Claude Code';</span>
 <span id="L989"><span class="lineNum">     989</span>              : </span>
 <span id="L990"><span class="lineNum">     990</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L991"><span class="lineNum">     991</span>              :   String get metricsHeadline =&gt; 'Метрики';</span>
+<span id="L991"><span class="lineNum">     991</span>              :   String get mcpCopyConfig =&gt; 'Скопировать конфигурацию JSON';</span>
 <span id="L992"><span class="lineNum">     992</span>              : </span>
 <span id="L993"><span class="lineNum">     993</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L994"><span class="lineNum">     994</span>              :   String get metricsTooltip =&gt; 'Метрики';</span>
-<span id="L995"><span class="lineNum">     995</span>              : </span>
-<span id="L996"><span class="lineNum">     996</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L997"><span class="lineNum">     997</span>              :   String get milestones =&gt; 'Вехи';</span>
-<span id="L998"><span class="lineNum">     998</span>              : </span>
-<span id="L999"><span class="lineNum">     999</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1000"><span class="lineNum">    1000</span>              :   String get minute =&gt; 'Минута';</span>
-<span id="L1001"><span class="lineNum">    1001</span>              : </span>
-<span id="L1002"><span class="lineNum">    1002</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1003"><span class="lineNum">    1003</span>              :   String get missingContent =&gt; 'Файл не может быть обработан (либо отменён)';</span>
-<span id="L1004"><span class="lineNum">    1004</span>              : </span>
-<span id="L1005"><span class="lineNum">    1005</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1006"><span class="lineNum">    1006</span>              :   String get monobankCreateAccount =&gt; 'Создать счёт';</span>
-<span id="L1007"><span class="lineNum">    1007</span>              : </span>
-<span id="L1008"><span class="lineNum">    1008</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1009"><span class="lineNum">    1009</span>              :   String get monobankDescription =&gt;</span>
-<span id="L1010"><span class="lineNum">    1010</span>              :       'Импорт остатков и операций карт и банок monobank с помощью персонального токена. monobank разрешает один запрос в минуту: импорт за долгий период занимает несколько минут. Доступ только для чтения: платежи не выполняются.';</span>
-<span id="L1011"><span class="lineNum">    1011</span>              : </span>
-<span id="L1012"><span class="lineNum">    1012</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1013"><span class="lineNum">    1013</span>              :   String get monobankHeadline =&gt; 'monobank Personal API (Украина)';</span>
-<span id="L1014"><span class="lineNum">    1014</span>              : </span>
-<span id="L1015"><span class="lineNum">    1015</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1016"><span class="lineNum">    1016</span>              :   String get monobankJar =&gt; 'Банка';</span>
-<span id="L1017"><span class="lineNum">    1017</span>              : </span>
-<span id="L1018"><span class="lineNum">    1018</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1019"><span class="lineNum">    1019</span>              :   String monobankProgress(Object done, Object total) {</span>
-<span id="L1020"><span class="lineNum">    1020</span> <span class="tlaUNC">           0 :     return 'Запрос выписок: $done из $total';</span></span>
-<span id="L1021"><span class="lineNum">    1021</span>              :   }</span>
-<span id="L1022"><span class="lineNum">    1022</span>              : </span>
-<span id="L1023"><span class="lineNum">    1023</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1024"><span class="lineNum">    1024</span>              :   String monobankRateLimit(Object value) {</span>
-<span id="L1025"><span class="lineNum">    1025</span> <span class="tlaUNC">           0 :     return 'monobank разрешает один запрос в минуту: следующий через $value с';</span></span>
-<span id="L1026"><span class="lineNum">    1026</span>              :   }</span>
-<span id="L1027"><span class="lineNum">    1027</span>              : </span>
-<span id="L1028"><span class="lineNum">    1028</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1029"><span class="lineNum">    1029</span>              :   String get monobankToken =&gt; 'Персональный токен';</span>
-<span id="L1030"><span class="lineNum">    1030</span>              : </span>
-<span id="L1031"><span class="lineNum">    1031</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1032"><span class="lineNum">    1032</span>              :   String get monobankTokenSteps =&gt;</span>
-<span id="L1033"><span class="lineNum">    1033</span>              :       'Как получить персональный токен:\n1. Откройте api.monobank.ua в браузере\n2. Отсканируйте QR-код в приложении monobank и подтвердите доступ\n3. Скопируйте токен со страницы\n4. Вставьте его ниже и нажмите «Подключиться»\n5. Привяжите каждую карту или банку к счёту (или создайте его) и импортируйте';</span>
+<span id="L994"><span class="lineNum">     994</span>              :   String get mcpDescription =&gt;</span>
+<span id="L995"><span class="lineNum">     995</span>              :       'Позвольте ИИ-ассистентам, например Claude, читать ваши счета, бюджеты, цели и транзакции через Model Context Protocol. Сервер работает внутри этого приложения и принимает подключения только с этого компьютера с токеном доступа ниже. Он работает только на чтение, если вы не разрешите добавлять транзакции.';</span>
+<span id="L996"><span class="lineNum">     996</span>              : </span>
+<span id="L997"><span class="lineNum">     997</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L998"><span class="lineNum">     998</span>              :   String get mcpEnable =&gt; 'Запустить MCP-сервер';</span>
+<span id="L999"><span class="lineNum">     999</span>              : </span>
+<span id="L1000"><span class="lineNum">    1000</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1001"><span class="lineNum">    1001</span>              :   String get mcpHeadline =&gt; 'ИИ-ассистенты (MCP)';</span>
+<span id="L1002"><span class="lineNum">    1002</span>              : </span>
+<span id="L1003"><span class="lineNum">    1003</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1004"><span class="lineNum">    1004</span>              :   String get mcpPort =&gt; 'Порт';</span>
+<span id="L1005"><span class="lineNum">    1005</span>              : </span>
+<span id="L1006"><span class="lineNum">    1006</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1007"><span class="lineNum">    1007</span>              :   String get mcpPortInvalid =&gt; 'Порт должен быть числом от 1024 до 65535';</span>
+<span id="L1008"><span class="lineNum">    1008</span>              : </span>
+<span id="L1009"><span class="lineNum">    1009</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1010"><span class="lineNum">    1010</span>              :   String get mcpPrivacy =&gt;</span>
+<span id="L1011"><span class="lineNum">    1011</span>              :       'То, что читает ассистент, передаётся его поставщику. Выключайте сервер, когда не пользуетесь им.';</span>
+<span id="L1012"><span class="lineNum">    1012</span>              : </span>
+<span id="L1013"><span class="lineNum">    1013</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1014"><span class="lineNum">    1014</span>              :   String get mcpResetToken =&gt; 'Новый токен';</span>
+<span id="L1015"><span class="lineNum">    1015</span>              : </span>
+<span id="L1016"><span class="lineNum">    1016</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1017"><span class="lineNum">    1017</span>              :   String get mcpToken =&gt; 'Токен доступа';</span>
+<span id="L1018"><span class="lineNum">    1018</span>              : </span>
+<span id="L1019"><span class="lineNum">    1019</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1020"><span class="lineNum">    1020</span>              :   String get mcpUrl =&gt; 'Адрес сервера';</span>
+<span id="L1021"><span class="lineNum">    1021</span>              : </span>
+<span id="L1022"><span class="lineNum">    1022</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1023"><span class="lineNum">    1023</span>              :   String get mcpWrite =&gt; 'Разрешить добавлять расходы, доходы и переводы';</span>
+<span id="L1024"><span class="lineNum">    1024</span>              : </span>
+<span id="L1025"><span class="lineNum">    1025</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1026"><span class="lineNum">    1026</span>              :   String get mcpWriteHint =&gt;</span>
+<span id="L1027"><span class="lineNum">    1027</span>              :       'Ассистент может записывать новые транзакции; существующие никогда не изменяются. Переподключите ассистента, чтобы применить';</span>
+<span id="L1028"><span class="lineNum">    1028</span>              : </span>
+<span id="L1029"><span class="lineNum">    1029</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1030"><span class="lineNum">    1030</span>              :   String get meaning =&gt; 'Значение';</span>
+<span id="L1031"><span class="lineNum">    1031</span>              : </span>
+<span id="L1032"><span class="lineNum">    1032</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1033"><span class="lineNum">    1033</span>              :   String get metricsHeadline =&gt; 'Метрики';</span>
 <span id="L1034"><span class="lineNum">    1034</span>              : </span>
 <span id="L1035"><span class="lineNum">    1035</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1036"><span class="lineNum">    1036</span>              :   String get monobankTokenTooltip =&gt;</span>
-<span id="L1037"><span class="lineNum">    1037</span>              :       'Выдаётся на api.monobank.ua после сканирования QR-кода в приложении monobank; хранится в зашифрованном виде';</span>
-<span id="L1038"><span class="lineNum">    1038</span>              : </span>
-<span id="L1039"><span class="lineNum">    1039</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1040"><span class="lineNum">    1040</span>              :   String get monzoApprove =&gt; 'Подтвердите доступ в приложении Monzo, затем снова нажмите «Подключиться»';</span>
-<span id="L1041"><span class="lineNum">    1041</span>              : </span>
-<span id="L1042"><span class="lineNum">    1042</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1043"><span class="lineNum">    1043</span>              :   String get monzoClientId =&gt; 'ID клиента';</span>
-<span id="L1044"><span class="lineNum">    1044</span>              : </span>
-<span id="L1045"><span class="lineNum">    1045</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1046"><span class="lineNum">    1046</span>              :   String get monzoClientSecret =&gt; 'Секрет клиента';</span>
-<span id="L1047"><span class="lineNum">    1047</span>              : </span>
-<span id="L1048"><span class="lineNum">    1048</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1049"><span class="lineNum">    1049</span>              :   String get monzoClientSecretTooltip =&gt;</span>
-<span id="L1050"><span class="lineNum">    1050</span>              :       'Отображается для OAuth-клиента на developers.monzo.com; хранится в зашифрованном виде. Оставьте пустым, чтобы сохранить текущий секрет';</span>
-<span id="L1051"><span class="lineNum">    1051</span>              : </span>
-<span id="L1052"><span class="lineNum">    1052</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1053"><span class="lineNum">    1053</span>              :   String get monzoCode =&gt; 'Адрес страницы после входа';</span>
-<span id="L1054"><span class="lineNum">    1054</span>              : </span>
-<span id="L1055"><span class="lineNum">    1055</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1056"><span class="lineNum">    1056</span>              :   String get monzoCodeTooltip =&gt;</span>
-<span id="L1057"><span class="lineNum">    1057</span>              :       'Если Fingrom не открылся автоматически, скопируйте адрес из браузера и вставьте его сюда';</span>
-<span id="L1058"><span class="lineNum">    1058</span>              : </span>
-<span id="L1059"><span class="lineNum">    1059</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1060"><span class="lineNum">    1060</span>              :   String get monzoDescription =&gt;</span>
-<span id="L1061"><span class="lineNum">    1061</span>              :       'Импорт остатков и операций счетов Monzo с собственным OAuth-клиентом, зарегистрированным на developers.monzo.com (только для личного использования). Доступ только для чтения: платежи не выполняются.';</span>
-<span id="L1062"><span class="lineNum">    1062</span>              : </span>
-<span id="L1063"><span class="lineNum">    1063</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1064"><span class="lineNum">    1064</span>              :   String get monzoExpired =&gt; 'Срок доступа к Monzo истёк: подключитесь заново';</span>
-<span id="L1065"><span class="lineNum">    1065</span>              : </span>
-<span id="L1066"><span class="lineNum">    1066</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1067"><span class="lineNum">    1067</span>              :   String monzoFullHistory(Object value) {</span>
-<span id="L1068"><span class="lineNum">    1068</span> <span class="tlaUNC">           0 :     return 'Полная история доступна до $value: выберите более раннюю дату и импортируйте сейчас. Позже Monzo предоставляет только последние 90 дней';</span></span>
-<span id="L1069"><span class="lineNum">    1069</span>              :   }</span>
-<span id="L1070"><span class="lineNum">    1070</span>              : </span>
-<span id="L1071"><span class="lineNum">    1071</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1072"><span class="lineNum">    1072</span>              :   String get monzoHeadline =&gt; 'Monzo Developer API (Великобритания)';</span>
-<span id="L1073"><span class="lineNum">    1073</span>              : </span>
-<span id="L1074"><span class="lineNum">    1074</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1075"><span class="lineNum">    1075</span>              :   String monzoHistoryLimited(Object value) {</span>
-<span id="L1076"><span class="lineNum">    1076</span> <span class="tlaUNC">           0 :     return 'Monzo предоставляет только последние 90 дней: операции импортируются с $value';</span></span>
-<span id="L1077"><span class="lineNum">    1077</span>              :   }</span>
-<span id="L1078"><span class="lineNum">    1078</span>              : </span>
-<span id="L1079"><span class="lineNum">    1079</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1080"><span class="lineNum">    1080</span>              :   String get monzoIncomplete =&gt; 'Заполните ID клиента, секрет клиента и URL перенаправления';</span>
-<span id="L1081"><span class="lineNum">    1081</span>              : </span>
-<span id="L1082"><span class="lineNum">    1082</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1083"><span class="lineNum">    1083</span>              :   String get monzoRedirect =&gt; 'URL перенаправления';</span>
-<span id="L1084"><span class="lineNum">    1084</span>              : </span>
-<span id="L1085"><span class="lineNum">    1085</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1086"><span class="lineNum">    1086</span>              :   String get monzoRedirectTooltip =&gt;</span>
-<span id="L1087"><span class="lineNum">    1087</span>              :       'Укажите именно этот адрес для OAuth-клиента; после входа Monzo возвращает на него';</span>
-<span id="L1088"><span class="lineNum">    1088</span>              : </span>
-<span id="L1089"><span class="lineNum">    1089</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1090"><span class="lineNum">    1090</span>              :   String get monzoSteps =&gt;</span>
-<span id="L1091"><span class="lineNum">    1091</span>              :       'Как подключиться:\n1. Войдите на developers.monzo.com с электронной почтой вашего аккаунта Monzo\n2. Откройте Clients → New OAuth Client, выберите «Confidential» и укажите URL перенаправления, показанный ниже\n3. Скопируйте ID клиента и секрет клиента, вставьте их ниже и нажмите «Подключиться»\n4. Откройте ссылку из письма, подтвердите доступ в приложении Monzo и снова нажмите «Подключиться»\n5. Импортируйте сразу: полная история доступна только 5 минут после подтверждения, позже — только последние 90 дней';</span>
-<span id="L1092"><span class="lineNum">    1092</span>              : </span>
-<span id="L1093"><span class="lineNum">    1093</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1094"><span class="lineNum">    1094</span>              :   String get navigationTooltip =&gt; 'Открыть главное меню';</span>
-<span id="L1095"><span class="lineNum">    1095</span>              : </span>
-<span id="L1096"><span class="lineNum">    1096</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1097"><span class="lineNum">    1097</span>              :   String netProfit(Object value) {</span>
-<span id="L1098"><span class="lineNum">    1098</span> <span class="tlaUNC">           0 :     return 'Прибыль: $value';</span></span>
-<span id="L1099"><span class="lineNum">    1099</span>              :   }</span>
+<span id="L1036"><span class="lineNum">    1036</span>              :   String get metricsTooltip =&gt; 'Метрики';</span>
+<span id="L1037"><span class="lineNum">    1037</span>              : </span>
+<span id="L1038"><span class="lineNum">    1038</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1039"><span class="lineNum">    1039</span>              :   String get milestones =&gt; 'Вехи';</span>
+<span id="L1040"><span class="lineNum">    1040</span>              : </span>
+<span id="L1041"><span class="lineNum">    1041</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1042"><span class="lineNum">    1042</span>              :   String get minute =&gt; 'Минута';</span>
+<span id="L1043"><span class="lineNum">    1043</span>              : </span>
+<span id="L1044"><span class="lineNum">    1044</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1045"><span class="lineNum">    1045</span>              :   String get missingContent =&gt; 'Файл не может быть обработан (либо отменён)';</span>
+<span id="L1046"><span class="lineNum">    1046</span>              : </span>
+<span id="L1047"><span class="lineNum">    1047</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1048"><span class="lineNum">    1048</span>              :   String get monobankCreateAccount =&gt; 'Создать счёт';</span>
+<span id="L1049"><span class="lineNum">    1049</span>              : </span>
+<span id="L1050"><span class="lineNum">    1050</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1051"><span class="lineNum">    1051</span>              :   String get monobankDescription =&gt;</span>
+<span id="L1052"><span class="lineNum">    1052</span>              :       'Импорт остатков и операций карт и банок monobank с помощью персонального токена. monobank разрешает один запрос в минуту: импорт за долгий период занимает несколько минут. Доступ только для чтения: платежи не выполняются.';</span>
+<span id="L1053"><span class="lineNum">    1053</span>              : </span>
+<span id="L1054"><span class="lineNum">    1054</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1055"><span class="lineNum">    1055</span>              :   String get monobankHeadline =&gt; 'monobank Personal API (Украина)';</span>
+<span id="L1056"><span class="lineNum">    1056</span>              : </span>
+<span id="L1057"><span class="lineNum">    1057</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1058"><span class="lineNum">    1058</span>              :   String get monobankJar =&gt; 'Банка';</span>
+<span id="L1059"><span class="lineNum">    1059</span>              : </span>
+<span id="L1060"><span class="lineNum">    1060</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1061"><span class="lineNum">    1061</span>              :   String monobankProgress(Object done, Object total) {</span>
+<span id="L1062"><span class="lineNum">    1062</span> <span class="tlaUNC">           0 :     return 'Запрос выписок: $done из $total';</span></span>
+<span id="L1063"><span class="lineNum">    1063</span>              :   }</span>
+<span id="L1064"><span class="lineNum">    1064</span>              : </span>
+<span id="L1065"><span class="lineNum">    1065</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1066"><span class="lineNum">    1066</span>              :   String monobankRateLimit(Object value) {</span>
+<span id="L1067"><span class="lineNum">    1067</span> <span class="tlaUNC">           0 :     return 'monobank разрешает один запрос в минуту: следующий через $value с';</span></span>
+<span id="L1068"><span class="lineNum">    1068</span>              :   }</span>
+<span id="L1069"><span class="lineNum">    1069</span>              : </span>
+<span id="L1070"><span class="lineNum">    1070</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1071"><span class="lineNum">    1071</span>              :   String get monobankToken =&gt; 'Персональный токен';</span>
+<span id="L1072"><span class="lineNum">    1072</span>              : </span>
+<span id="L1073"><span class="lineNum">    1073</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1074"><span class="lineNum">    1074</span>              :   String get monobankTokenSteps =&gt;</span>
+<span id="L1075"><span class="lineNum">    1075</span>              :       'Как получить персональный токен:\n1. Откройте api.monobank.ua в браузере\n2. Отсканируйте QR-код в приложении monobank и подтвердите доступ\n3. Скопируйте токен со страницы\n4. Вставьте его ниже и нажмите «Подключиться»\n5. Привяжите каждую карту или банку к счёту (или создайте его) и импортируйте';</span>
+<span id="L1076"><span class="lineNum">    1076</span>              : </span>
+<span id="L1077"><span class="lineNum">    1077</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1078"><span class="lineNum">    1078</span>              :   String get monobankTokenTooltip =&gt;</span>
+<span id="L1079"><span class="lineNum">    1079</span>              :       'Выдаётся на api.monobank.ua после сканирования QR-кода в приложении monobank; хранится в зашифрованном виде';</span>
+<span id="L1080"><span class="lineNum">    1080</span>              : </span>
+<span id="L1081"><span class="lineNum">    1081</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1082"><span class="lineNum">    1082</span>              :   String get monzoApprove =&gt; 'Подтвердите доступ в приложении Monzo, затем снова нажмите «Подключиться»';</span>
+<span id="L1083"><span class="lineNum">    1083</span>              : </span>
+<span id="L1084"><span class="lineNum">    1084</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1085"><span class="lineNum">    1085</span>              :   String get monzoClientId =&gt; 'ID клиента';</span>
+<span id="L1086"><span class="lineNum">    1086</span>              : </span>
+<span id="L1087"><span class="lineNum">    1087</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1088"><span class="lineNum">    1088</span>              :   String get monzoClientSecret =&gt; 'Секрет клиента';</span>
+<span id="L1089"><span class="lineNum">    1089</span>              : </span>
+<span id="L1090"><span class="lineNum">    1090</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1091"><span class="lineNum">    1091</span>              :   String get monzoClientSecretTooltip =&gt;</span>
+<span id="L1092"><span class="lineNum">    1092</span>              :       'Отображается для OAuth-клиента на developers.monzo.com; хранится в зашифрованном виде. Оставьте пустым, чтобы сохранить текущий секрет';</span>
+<span id="L1093"><span class="lineNum">    1093</span>              : </span>
+<span id="L1094"><span class="lineNum">    1094</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1095"><span class="lineNum">    1095</span>              :   String get monzoCode =&gt; 'Адрес страницы после входа';</span>
+<span id="L1096"><span class="lineNum">    1096</span>              : </span>
+<span id="L1097"><span class="lineNum">    1097</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1098"><span class="lineNum">    1098</span>              :   String get monzoCodeTooltip =&gt;</span>
+<span id="L1099"><span class="lineNum">    1099</span>              :       'Если Fingrom не открылся автоматически, скопируйте адрес из браузера и вставьте его сюда';</span>
 <span id="L1100"><span class="lineNum">    1100</span>              : </span>
 <span id="L1101"><span class="lineNum">    1101</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1102"><span class="lineNum">    1102</span>              :   String get noChartData =&gt; 'Данные отсутствуют (или недостаточно) для отображения';</span>
-<span id="L1103"><span class="lineNum">    1103</span>              : </span>
-<span id="L1104"><span class="lineNum">    1104</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1105"><span class="lineNum">    1105</span>              :   String get notificationAccessSettings =&gt; 'Доступ к уведомлениям';</span>
-<span id="L1106"><span class="lineNum">    1106</span>              : </span>
-<span id="L1107"><span class="lineNum">    1107</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1108"><span class="lineNum">    1108</span>              :   String get notificationAccessSteps =&gt;</span>
-<span id="L1109"><span class="lineNum">    1109</span>              :       'Как предоставить доступ:\n1. Нажмите \&quot;Предоставить доступ\&quot;, чтобы открыть системные настройки\n2. Разрешите Fingrom читать уведомления\n3. Если Android сообщает об ограниченной настройке: откройте сведения о приложении Fingrom → ⋮ → \&quot;Разрешить ограниченные настройки\&quot; и повторите\n4. Вернитесь в Fingrom и выберите приложения для чтения уведомлений';</span>
-<span id="L1110"><span class="lineNum">    1110</span>              : </span>
-<span id="L1111"><span class="lineNum">    1111</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1112"><span class="lineNum">    1112</span>              :   String get notificationAccounts =&gt; 'Ключевые слова счетов';</span>
-<span id="L1113"><span class="lineNum">    1113</span>              : </span>
-<span id="L1114"><span class="lineNum">    1114</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1115"><span class="lineNum">    1115</span>              :   String get notificationAccountsTooltip =&gt;</span>
-<span id="L1116"><span class="lineNum">    1116</span>              :       'Слова, по которым в уведомлении распознаётся счёт (последние цифры карты, название кошелька): введите слово и нажмите Enter, чтобы добавить его. Иначе используется счёт по умолчанию для приложения';</span>
-<span id="L1117"><span class="lineNum">    1117</span>              : </span>
-<span id="L1118"><span class="lineNum">    1118</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1119"><span class="lineNum">    1119</span>              :   String get notificationApps =&gt; 'Приложения для чтения уведомлений';</span>
+<span id="L1102"><span class="lineNum">    1102</span>              :   String get monzoDescription =&gt;</span>
+<span id="L1103"><span class="lineNum">    1103</span>              :       'Импорт остатков и операций счетов Monzo с собственным OAuth-клиентом, зарегистрированным на developers.monzo.com (только для личного использования). Доступ только для чтения: платежи не выполняются.';</span>
+<span id="L1104"><span class="lineNum">    1104</span>              : </span>
+<span id="L1105"><span class="lineNum">    1105</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1106"><span class="lineNum">    1106</span>              :   String get monzoExpired =&gt; 'Срок доступа к Monzo истёк: подключитесь заново';</span>
+<span id="L1107"><span class="lineNum">    1107</span>              : </span>
+<span id="L1108"><span class="lineNum">    1108</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1109"><span class="lineNum">    1109</span>              :   String monzoFullHistory(Object value) {</span>
+<span id="L1110"><span class="lineNum">    1110</span> <span class="tlaUNC">           0 :     return 'Полная история доступна до $value: выберите более раннюю дату и импортируйте сейчас. Позже Monzo предоставляет только последние 90 дней';</span></span>
+<span id="L1111"><span class="lineNum">    1111</span>              :   }</span>
+<span id="L1112"><span class="lineNum">    1112</span>              : </span>
+<span id="L1113"><span class="lineNum">    1113</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1114"><span class="lineNum">    1114</span>              :   String get monzoHeadline =&gt; 'Monzo Developer API (Великобритания)';</span>
+<span id="L1115"><span class="lineNum">    1115</span>              : </span>
+<span id="L1116"><span class="lineNum">    1116</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1117"><span class="lineNum">    1117</span>              :   String monzoHistoryLimited(Object value) {</span>
+<span id="L1118"><span class="lineNum">    1118</span> <span class="tlaUNC">           0 :     return 'Monzo предоставляет только последние 90 дней: операции импортируются с $value';</span></span>
+<span id="L1119"><span class="lineNum">    1119</span>              :   }</span>
 <span id="L1120"><span class="lineNum">    1120</span>              : </span>
 <span id="L1121"><span class="lineNum">    1121</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1122"><span class="lineNum">    1122</span>              :   String notificationAutoImported(Object value) {</span>
-<span id="L1123"><span class="lineNum">    1123</span> <span class="tlaUNC">           0 :     return 'Добавлено из уведомлений: $value';</span></span>
-<span id="L1124"><span class="lineNum">    1124</span>              :   }</span>
-<span id="L1125"><span class="lineNum">    1125</span>              : </span>
-<span id="L1126"><span class="lineNum">    1126</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1127"><span class="lineNum">    1127</span>              :   String get notificationAutoTooltip =&gt;</span>
-<span id="L1128"><span class="lineNum">    1128</span>              :       'Распознанные уведомления добавляются без подтверждения: сразу, если Fingrom запущен, иначе при следующем запуске. Нераспознанные ждут проверки';</span>
-<span id="L1129"><span class="lineNum">    1129</span>              : </span>
-<span id="L1130"><span class="lineNum">    1130</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1131"><span class="lineNum">    1131</span>              :   String get notificationBalance =&gt; 'Ключевые слова баланса';</span>
-<span id="L1132"><span class="lineNum">    1132</span>              : </span>
-<span id="L1133"><span class="lineNum">    1133</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1134"><span class="lineNum">    1134</span>              :   String get notificationBalanceTooltip =&gt;</span>
-<span id="L1135"><span class="lineNum">    1135</span>              :       'Слова перед суммой, которую нужно игнорировать (баланс, лимит): введите слово и нажмите Enter, чтобы добавить его';</span>
-<span id="L1136"><span class="lineNum">    1136</span>              : </span>
-<span id="L1137"><span class="lineNum">    1137</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1138"><span class="lineNum">    1138</span>              :   String notificationCaptured(Object value) {</span>
-<span id="L1139"><span class="lineNum">    1139</span> <span class="tlaUNC">           0 :     return 'Получено уведомлений: $value';</span></span>
-<span id="L1140"><span class="lineNum">    1140</span>              :   }</span>
-<span id="L1141"><span class="lineNum">    1141</span>              : </span>
-<span id="L1142"><span class="lineNum">    1142</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1143"><span class="lineNum">    1143</span>              :   String get notificationClear =&gt; 'Очистить полученные';</span>
-<span id="L1144"><span class="lineNum">    1144</span>              : </span>
-<span id="L1145"><span class="lineNum">    1145</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1146"><span class="lineNum">    1146</span>              :   String get notificationCurrencyTooltip =&gt; 'Суммы без валюты (например, Списано 20.00) учитываются в этой валюте';</span>
-<span id="L1147"><span class="lineNum">    1147</span>              : </span>
-<span id="L1148"><span class="lineNum">    1148</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1149"><span class="lineNum">    1149</span>              :   String get notificationDefaultAccount =&gt; 'Счёт по умолчанию';</span>
-<span id="L1150"><span class="lineNum">    1150</span>              : </span>
-<span id="L1151"><span class="lineNum">    1151</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1152"><span class="lineNum">    1152</span>              :   String get notificationDescription =&gt;</span>
-<span id="L1153"><span class="lineNum">    1153</span>              :       'Создание операций из уведомлений банковских и платёжных приложений на этом устройстве. Читаются только уведомления выбранных приложений, и они хранятся на устройстве до импорта. Сумма и валюта распознаются автоматически.';</span>
-<span id="L1154"><span class="lineNum">    1154</span>              : </span>
-<span id="L1155"><span class="lineNum">    1155</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1156"><span class="lineNum">    1156</span>              :   String get notificationGrant =&gt; 'Предоставить доступ';</span>
-<span id="L1157"><span class="lineNum">    1157</span>              : </span>
-<span id="L1158"><span class="lineNum">    1158</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1159"><span class="lineNum">    1159</span>              :   String get notificationIncome =&gt; 'Ключевые слова дохода';</span>
-<span id="L1160"><span class="lineNum">    1160</span>              : </span>
-<span id="L1161"><span class="lineNum">    1161</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1162"><span class="lineNum">    1162</span>              :   String get notificationIncomeTooltip =&gt;</span>
-<span id="L1163"><span class="lineNum">    1163</span>              :       'Слова, отмечающие уведомление как доход: введите слово и нажмите Enter, чтобы добавить его';</span>
-<span id="L1164"><span class="lineNum">    1164</span>              : </span>
-<span id="L1165"><span class="lineNum">    1165</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1166"><span class="lineNum">    1166</span>              :   String get notificationMerchant =&gt; 'Метки продавца';</span>
+<span id="L1122"><span class="lineNum">    1122</span>              :   String get monzoIncomplete =&gt; 'Заполните ID клиента, секрет клиента и URL перенаправления';</span>
+<span id="L1123"><span class="lineNum">    1123</span>              : </span>
+<span id="L1124"><span class="lineNum">    1124</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1125"><span class="lineNum">    1125</span>              :   String get monzoRedirect =&gt; 'URL перенаправления';</span>
+<span id="L1126"><span class="lineNum">    1126</span>              : </span>
+<span id="L1127"><span class="lineNum">    1127</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1128"><span class="lineNum">    1128</span>              :   String get monzoRedirectTooltip =&gt;</span>
+<span id="L1129"><span class="lineNum">    1129</span>              :       'Укажите именно этот адрес для OAuth-клиента; после входа Monzo возвращает на него';</span>
+<span id="L1130"><span class="lineNum">    1130</span>              : </span>
+<span id="L1131"><span class="lineNum">    1131</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1132"><span class="lineNum">    1132</span>              :   String get monzoSteps =&gt;</span>
+<span id="L1133"><span class="lineNum">    1133</span>              :       'Как подключиться:\n1. Войдите на developers.monzo.com с электронной почтой вашего аккаунта Monzo\n2. Откройте Clients → New OAuth Client, выберите «Confidential» и укажите URL перенаправления, показанный ниже\n3. Скопируйте ID клиента и секрет клиента, вставьте их ниже и нажмите «Подключиться»\n4. Откройте ссылку из письма, подтвердите доступ в приложении Monzo и снова нажмите «Подключиться»\n5. Импортируйте сразу: полная история доступна только 5 минут после подтверждения, позже — только последние 90 дней';</span>
+<span id="L1134"><span class="lineNum">    1134</span>              : </span>
+<span id="L1135"><span class="lineNum">    1135</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1136"><span class="lineNum">    1136</span>              :   String get navigationTooltip =&gt; 'Открыть главное меню';</span>
+<span id="L1137"><span class="lineNum">    1137</span>              : </span>
+<span id="L1138"><span class="lineNum">    1138</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1139"><span class="lineNum">    1139</span>              :   String netProfit(Object value) {</span>
+<span id="L1140"><span class="lineNum">    1140</span> <span class="tlaUNC">           0 :     return 'Прибыль: $value';</span></span>
+<span id="L1141"><span class="lineNum">    1141</span>              :   }</span>
+<span id="L1142"><span class="lineNum">    1142</span>              : </span>
+<span id="L1143"><span class="lineNum">    1143</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1144"><span class="lineNum">    1144</span>              :   String get noChartData =&gt; 'Данные отсутствуют (или недостаточно) для отображения';</span>
+<span id="L1145"><span class="lineNum">    1145</span>              : </span>
+<span id="L1146"><span class="lineNum">    1146</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1147"><span class="lineNum">    1147</span>              :   String get notificationAccessSettings =&gt; 'Доступ к уведомлениям';</span>
+<span id="L1148"><span class="lineNum">    1148</span>              : </span>
+<span id="L1149"><span class="lineNum">    1149</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1150"><span class="lineNum">    1150</span>              :   String get notificationAccessSteps =&gt;</span>
+<span id="L1151"><span class="lineNum">    1151</span>              :       'Как предоставить доступ:\n1. Нажмите \&quot;Предоставить доступ\&quot;, чтобы открыть системные настройки\n2. Разрешите Fingrom читать уведомления\n3. Если Android сообщает об ограниченной настройке: откройте сведения о приложении Fingrom → ⋮ → \&quot;Разрешить ограниченные настройки\&quot; и повторите\n4. Вернитесь в Fingrom и выберите приложения для чтения уведомлений';</span>
+<span id="L1152"><span class="lineNum">    1152</span>              : </span>
+<span id="L1153"><span class="lineNum">    1153</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1154"><span class="lineNum">    1154</span>              :   String get notificationAccounts =&gt; 'Ключевые слова счетов';</span>
+<span id="L1155"><span class="lineNum">    1155</span>              : </span>
+<span id="L1156"><span class="lineNum">    1156</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1157"><span class="lineNum">    1157</span>              :   String get notificationAccountsTooltip =&gt;</span>
+<span id="L1158"><span class="lineNum">    1158</span>              :       'Слова, по которым в уведомлении распознаётся счёт (последние цифры карты, название кошелька): введите слово и нажмите Enter, чтобы добавить его. Иначе используется счёт по умолчанию для приложения';</span>
+<span id="L1159"><span class="lineNum">    1159</span>              : </span>
+<span id="L1160"><span class="lineNum">    1160</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1161"><span class="lineNum">    1161</span>              :   String get notificationApps =&gt; 'Приложения для чтения уведомлений';</span>
+<span id="L1162"><span class="lineNum">    1162</span>              : </span>
+<span id="L1163"><span class="lineNum">    1163</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1164"><span class="lineNum">    1164</span>              :   String notificationAutoImported(Object value) {</span>
+<span id="L1165"><span class="lineNum">    1165</span> <span class="tlaUNC">           0 :     return 'Добавлено из уведомлений: $value';</span></span>
+<span id="L1166"><span class="lineNum">    1166</span>              :   }</span>
 <span id="L1167"><span class="lineNum">    1167</span>              : </span>
 <span id="L1168"><span class="lineNum">    1168</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1169"><span class="lineNum">    1169</span>              :   String get notificationMerchantTooltip =&gt;</span>
-<span id="L1170"><span class="lineNum">    1170</span>              :       'Слова, за которыми следуют двоеточие и продавец (Место: Магазин): введите слово и нажмите Enter, чтобы добавить его';</span>
+<span id="L1169"><span class="lineNum">    1169</span>              :   String get notificationAutoTooltip =&gt;</span>
+<span id="L1170"><span class="lineNum">    1170</span>              :       'Распознанные уведомления добавляются без подтверждения: сразу, если Fingrom запущен, иначе при следующем запуске. Нераспознанные ждут проверки';</span>
 <span id="L1171"><span class="lineNum">    1171</span>              : </span>
 <span id="L1172"><span class="lineNum">    1172</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1173"><span class="lineNum">    1173</span>              :   String get notificationNoApps =&gt;</span>
-<span id="L1174"><span class="lineNum">    1174</span>              :       'Уведомлений ещё не было: приложения появятся здесь после того, как пришлют уведомление';</span>
-<span id="L1175"><span class="lineNum">    1175</span>              : </span>
-<span id="L1176"><span class="lineNum">    1176</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1177"><span class="lineNum">    1177</span>              :   String get notificationUnparsed =&gt; 'Не распознано';</span>
+<span id="L1173"><span class="lineNum">    1173</span>              :   String get notificationBalance =&gt; 'Ключевые слова баланса';</span>
+<span id="L1174"><span class="lineNum">    1174</span>              : </span>
+<span id="L1175"><span class="lineNum">    1175</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1176"><span class="lineNum">    1176</span>              :   String get notificationBalanceTooltip =&gt;</span>
+<span id="L1177"><span class="lineNum">    1177</span>              :       'Слова перед суммой, которую нужно игнорировать (баланс, лимит): введите слово и нажмите Enter, чтобы добавить его';</span>
 <span id="L1178"><span class="lineNum">    1178</span>              : </span>
 <span id="L1179"><span class="lineNum">    1179</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1180"><span class="lineNum">    1180</span>              :   String get notifyHeadline =&gt; 'Парсер уведомлений';</span>
-<span id="L1181"><span class="lineNum">    1181</span>              : </span>
-<span id="L1182"><span class="lineNum">    1182</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1183"><span class="lineNum">    1183</span>              :   String get ok =&gt; 'OK';</span>
-<span id="L1184"><span class="lineNum">    1184</span>              : </span>
-<span id="L1185"><span class="lineNum">    1185</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1186"><span class="lineNum">    1186</span>              :   String get orderPin =&gt; 'Приоритетный порядок';</span>
-<span id="L1187"><span class="lineNum">    1187</span>              : </span>
-<span id="L1188"><span class="lineNum">    1188</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1189"><span class="lineNum">    1189</span>              :   String get orderUnpin =&gt; 'Обобщённый порядок';</span>
-<span id="L1190"><span class="lineNum">    1190</span>              : </span>
-<span id="L1191"><span class="lineNum">    1191</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1192"><span class="lineNum">    1192</span>              :   String get outputFile =&gt; 'Расположение для файла';</span>
-<span id="L1193"><span class="lineNum">    1193</span>              : </span>
-<span id="L1194"><span class="lineNum">    1194</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1195"><span class="lineNum">    1195</span>              :   String get parseFile =&gt; 'Обработать файл';</span>
+<span id="L1180"><span class="lineNum">    1180</span>              :   String notificationCaptured(Object value) {</span>
+<span id="L1181"><span class="lineNum">    1181</span> <span class="tlaUNC">           0 :     return 'Получено уведомлений: $value';</span></span>
+<span id="L1182"><span class="lineNum">    1182</span>              :   }</span>
+<span id="L1183"><span class="lineNum">    1183</span>              : </span>
+<span id="L1184"><span class="lineNum">    1184</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1185"><span class="lineNum">    1185</span>              :   String get notificationClear =&gt; 'Очистить полученные';</span>
+<span id="L1186"><span class="lineNum">    1186</span>              : </span>
+<span id="L1187"><span class="lineNum">    1187</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1188"><span class="lineNum">    1188</span>              :   String get notificationCurrencyTooltip =&gt; 'Суммы без валюты (например, Списано 20.00) учитываются в этой валюте';</span>
+<span id="L1189"><span class="lineNum">    1189</span>              : </span>
+<span id="L1190"><span class="lineNum">    1190</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1191"><span class="lineNum">    1191</span>              :   String get notificationDefaultAccount =&gt; 'Счёт по умолчанию';</span>
+<span id="L1192"><span class="lineNum">    1192</span>              : </span>
+<span id="L1193"><span class="lineNum">    1193</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1194"><span class="lineNum">    1194</span>              :   String get notificationDescription =&gt;</span>
+<span id="L1195"><span class="lineNum">    1195</span>              :       'Создание операций из уведомлений банковских и платёжных приложений на этом устройстве. Читаются только уведомления выбранных приложений, и они хранятся на устройстве до импорта. Сумма и валюта распознаются автоматически.';</span>
 <span id="L1196"><span class="lineNum">    1196</span>              : </span>
 <span id="L1197"><span class="lineNum">    1197</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1198"><span class="lineNum">    1198</span>              :   String get password =&gt; 'Пароль';</span>
+<span id="L1198"><span class="lineNum">    1198</span>              :   String get notificationGrant =&gt; 'Предоставить доступ';</span>
 <span id="L1199"><span class="lineNum">    1199</span>              : </span>
 <span id="L1200"><span class="lineNum">    1200</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1201"><span class="lineNum">    1201</span>              :   String get path =&gt; 'Имя файла (для сохранения или загрузки)';</span>
+<span id="L1201"><span class="lineNum">    1201</span>              :   String get notificationIncome =&gt; 'Ключевые слова дохода';</span>
 <span id="L1202"><span class="lineNum">    1202</span>              : </span>
 <span id="L1203"><span class="lineNum">    1203</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1204"><span class="lineNum">    1204</span>              :   String get paymentType =&gt; 'Интервал платежа';</span>
-<span id="L1205"><span class="lineNum">    1205</span>              : </span>
-<span id="L1206"><span class="lineNum">    1206</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1207"><span class="lineNum">    1207</span>              :   String get paymentsHeadline =&gt; 'Повторяющиеся платежи';</span>
-<span id="L1208"><span class="lineNum">    1208</span>              : </span>
-<span id="L1209"><span class="lineNum">    1209</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1210"><span class="lineNum">    1210</span>              :   String get pearDisabled =&gt; '-- отключено --';</span>
-<span id="L1211"><span class="lineNum">    1211</span>              : </span>
-<span id="L1212"><span class="lineNum">    1212</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1213"><span class="lineNum">    1213</span>              :   String get pearLoading =&gt; 'В процессе...';</span>
-<span id="L1214"><span class="lineNum">    1214</span>              : </span>
-<span id="L1215"><span class="lineNum">    1215</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1216"><span class="lineNum">    1216</span>              :   String get peerAccept =&gt; 'принять';</span>
+<span id="L1204"><span class="lineNum">    1204</span>              :   String get notificationIncomeTooltip =&gt;</span>
+<span id="L1205"><span class="lineNum">    1205</span>              :       'Слова, отмечающие уведомление как доход: введите слово и нажмите Enter, чтобы добавить его';</span>
+<span id="L1206"><span class="lineNum">    1206</span>              : </span>
+<span id="L1207"><span class="lineNum">    1207</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1208"><span class="lineNum">    1208</span>              :   String get notificationMerchant =&gt; 'Метки продавца';</span>
+<span id="L1209"><span class="lineNum">    1209</span>              : </span>
+<span id="L1210"><span class="lineNum">    1210</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1211"><span class="lineNum">    1211</span>              :   String get notificationMerchantTooltip =&gt;</span>
+<span id="L1212"><span class="lineNum">    1212</span>              :       'Слова, за которыми следуют двоеточие и продавец (Место: Магазин): введите слово и нажмите Enter, чтобы добавить его';</span>
+<span id="L1213"><span class="lineNum">    1213</span>              : </span>
+<span id="L1214"><span class="lineNum">    1214</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1215"><span class="lineNum">    1215</span>              :   String get notificationNoApps =&gt;</span>
+<span id="L1216"><span class="lineNum">    1216</span>              :       'Уведомлений ещё не было: приложения появятся здесь после того, как пришлют уведомление';</span>
 <span id="L1217"><span class="lineNum">    1217</span>              : </span>
 <span id="L1218"><span class="lineNum">    1218</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1219"><span class="lineNum">    1219</span>              :   String get peerAction =&gt; 'Действие';</span>
+<span id="L1219"><span class="lineNum">    1219</span>              :   String get notificationUnparsed =&gt; 'Не распознано';</span>
 <span id="L1220"><span class="lineNum">    1220</span>              : </span>
 <span id="L1221"><span class="lineNum">    1221</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1222"><span class="lineNum">    1222</span>              :   String get peerClosed =&gt; 'прекращено';</span>
+<span id="L1222"><span class="lineNum">    1222</span>              :   String get notifyHeadline =&gt; 'Парсер уведомлений';</span>
 <span id="L1223"><span class="lineNum">    1223</span>              : </span>
 <span id="L1224"><span class="lineNum">    1224</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1225"><span class="lineNum">    1225</span>              :   String get peerConnect =&gt; 'Подключить устройство';</span>
+<span id="L1225"><span class="lineNum">    1225</span>              :   String get ok =&gt; 'OK';</span>
 <span id="L1226"><span class="lineNum">    1226</span>              : </span>
 <span id="L1227"><span class="lineNum">    1227</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1228"><span class="lineNum">    1228</span>              :   String get peerConnectBtn =&gt; 'подключить';</span>
+<span id="L1228"><span class="lineNum">    1228</span>              :   String get orderPin =&gt; 'Приоритетный порядок';</span>
 <span id="L1229"><span class="lineNum">    1229</span>              : </span>
 <span id="L1230"><span class="lineNum">    1230</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1231"><span class="lineNum">    1231</span>              :   String get peerDelete =&gt; 'удалить';</span>
+<span id="L1231"><span class="lineNum">    1231</span>              :   String get orderUnpin =&gt; 'Обобщённый порядок';</span>
 <span id="L1232"><span class="lineNum">    1232</span>              : </span>
 <span id="L1233"><span class="lineNum">    1233</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1234"><span class="lineNum">    1234</span>              :   String get peerDevice =&gt; 'Подключённые устройства';</span>
+<span id="L1234"><span class="lineNum">    1234</span>              :   String get outputFile =&gt; 'Расположение для файла';</span>
 <span id="L1235"><span class="lineNum">    1235</span>              : </span>
 <span id="L1236"><span class="lineNum">    1236</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1237"><span class="lineNum">    1237</span>              :   String get peerId =&gt; 'Идентификатор вашего устройства для подключения';</span>
+<span id="L1237"><span class="lineNum">    1237</span>              :   String get parseFile =&gt; 'Обработать файл';</span>
 <span id="L1238"><span class="lineNum">    1238</span>              : </span>
 <span id="L1239"><span class="lineNum">    1239</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1240"><span class="lineNum">    1240</span>              :   String get peerOffline =&gt; 'не в сети';</span>
+<span id="L1240"><span class="lineNum">    1240</span>              :   String get password =&gt; 'Пароль';</span>
 <span id="L1241"><span class="lineNum">    1241</span>              : </span>
 <span id="L1242"><span class="lineNum">    1242</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1243"><span class="lineNum">    1243</span>              :   String get peerOnline =&gt; 'подключено';</span>
+<span id="L1243"><span class="lineNum">    1243</span>              :   String get path =&gt; 'Имя файла (для сохранения или загрузки)';</span>
 <span id="L1244"><span class="lineNum">    1244</span>              : </span>
 <span id="L1245"><span class="lineNum">    1245</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1246"><span class="lineNum">    1246</span>              :   String get peerOtherId =&gt; 'Идентификатор устройства для подключения';</span>
+<span id="L1246"><span class="lineNum">    1246</span>              :   String get paymentType =&gt; 'Интервал платежа';</span>
 <span id="L1247"><span class="lineNum">    1247</span>              : </span>
 <span id="L1248"><span class="lineNum">    1248</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1249"><span class="lineNum">    1249</span>              :   String get peerPending =&gt; 'ожидание';</span>
+<span id="L1249"><span class="lineNum">    1249</span>              :   String get paymentsHeadline =&gt; 'Повторяющиеся платежи';</span>
 <span id="L1250"><span class="lineNum">    1250</span>              : </span>
 <span id="L1251"><span class="lineNum">    1251</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1252"><span class="lineNum">    1252</span>              :   String get peerPing =&gt; 'проверка соединения';</span>
+<span id="L1252"><span class="lineNum">    1252</span>              :   String get pearDisabled =&gt; '-- отключено --';</span>
 <span id="L1253"><span class="lineNum">    1253</span>              : </span>
 <span id="L1254"><span class="lineNum">    1254</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1255"><span class="lineNum">    1255</span>              :   String get peerSent =&gt; 'Данные передаются подключённым устройствам';</span>
+<span id="L1255"><span class="lineNum">    1255</span>              :   String get pearLoading =&gt; 'В процессе...';</span>
 <span id="L1256"><span class="lineNum">    1256</span>              : </span>
 <span id="L1257"><span class="lineNum">    1257</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1258"><span class="lineNum">    1258</span>              :   String get peerStatus =&gt; 'Статус';</span>
+<span id="L1258"><span class="lineNum">    1258</span>              :   String get peerAccept =&gt; 'принять';</span>
 <span id="L1259"><span class="lineNum">    1259</span>              : </span>
 <span id="L1260"><span class="lineNum">    1260</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1261"><span class="lineNum">    1261</span>              :   String get peerSync =&gt; 'Передать данные';</span>
+<span id="L1261"><span class="lineNum">    1261</span>              :   String get peerAction =&gt; 'Действие';</span>
 <span id="L1262"><span class="lineNum">    1262</span>              : </span>
 <span id="L1263"><span class="lineNum">    1263</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1264"><span class="lineNum">    1264</span>              :   String pickFile(Object value) {</span>
-<span id="L1265"><span class="lineNum">    1265</span> <span class="tlaUNC">           0 :     return 'Выберите .$value-файл';</span></span>
-<span id="L1266"><span class="lineNum">    1266</span>              :   }</span>
-<span id="L1267"><span class="lineNum">    1267</span>              : </span>
-<span id="L1268"><span class="lineNum">    1268</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1269"><span class="lineNum">    1269</span>              :   String pongStatus(Object uuid) {</span>
-<span id="L1270"><span class="lineNum">    1270</span> <span class="tlaUNC">           0 :     return 'Получен ответ от $uuid';</span></span>
-<span id="L1271"><span class="lineNum">    1271</span>              :   }</span>
-<span id="L1272"><span class="lineNum">    1272</span>              : </span>
-<span id="L1273"><span class="lineNum">    1273</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1274"><span class="lineNum">    1274</span>              :   String get privatBankAdd =&gt; 'Добавить счёт';</span>
-<span id="L1275"><span class="lineNum">    1275</span>              : </span>
-<span id="L1276"><span class="lineNum">    1276</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1277"><span class="lineNum">    1277</span>              :   String get privatBankDescription =&gt;</span>
-<span id="L1278"><span class="lineNum">    1278</span>              :       'Импорт остатков и операций бизнес-счетов (ФЛП и компаний) Приват24 для бизнеса с помощью токена Автоклиента. Личные счета API не поддерживает. Доступ только для чтения: платежи не выполняются.';</span>
-<span id="L1279"><span class="lineNum">    1279</span>              : </span>
-<span id="L1280"><span class="lineNum">    1280</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1281"><span class="lineNum">    1281</span>              :   String get privatBankHeadline =&gt; 'ПриватБанк Автоклиент (Украина)';</span>
-<span id="L1282"><span class="lineNum">    1282</span>              : </span>
-<span id="L1283"><span class="lineNum">    1283</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1284"><span class="lineNum">    1284</span>              :   String get privatBankIban =&gt; 'IBAN счёта';</span>
-<span id="L1285"><span class="lineNum">    1285</span>              : </span>
-<span id="L1286"><span class="lineNum">    1286</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1287"><span class="lineNum">    1287</span>              :   String get privatBankIbanInvalid =&gt; 'Введите украинский IBAN: UA и 27 цифр';</span>
-<span id="L1288"><span class="lineNum">    1288</span>              : </span>
-<span id="L1289"><span class="lineNum">    1289</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1290"><span class="lineNum">    1290</span>              :   String get privatBankIbanTooltip =&gt; 'API не предоставляет список счетов: добавьте IBAN счетов по одному';</span>
-<span id="L1291"><span class="lineNum">    1291</span>              : </span>
-<span id="L1292"><span class="lineNum">    1292</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1293"><span class="lineNum">    1293</span>              :   String privatBankNotReady(Object value) {</span>
-<span id="L1294"><span class="lineNum">    1294</span> <span class="tlaUNC">           0 :     return 'ПриватБанк готовит выписки (фаза $value): повторите попытку через несколько минут';</span></span>
-<span id="L1295"><span class="lineNum">    1295</span>              :   }</span>
-<span id="L1296"><span class="lineNum">    1296</span>              : </span>
-<span id="L1297"><span class="lineNum">    1297</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1298"><span class="lineNum">    1298</span>              :   String get privatBankRemove =&gt; 'Удалить счёт';</span>
-<span id="L1299"><span class="lineNum">    1299</span>              : </span>
-<span id="L1300"><span class="lineNum">    1300</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1301"><span class="lineNum">    1301</span>              :   String get privatBankToken =&gt; 'Токен Автоклиента';</span>
-<span id="L1302"><span class="lineNum">    1302</span>              : </span>
-<span id="L1303"><span class="lineNum">    1303</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1304"><span class="lineNum">    1304</span>              :   String get privatBankTokenSteps =&gt;</span>
-<span id="L1305"><span class="lineNum">    1305</span>              :       'Как получить токен Автоклиента:\n1. Войдите в Приват24 для бизнеса\n2. Откройте «Интеграция (Автоклиент)»\n3. Активируйте её и скопируйте токен\n4. Вставьте его ниже и нажмите «Подключиться»\n5. Добавьте IBAN счетов для импорта';</span>
-<span id="L1306"><span class="lineNum">    1306</span>              : </span>
-<span id="L1307"><span class="lineNum">    1307</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1308"><span class="lineNum">    1308</span>              :   String get privatBankTokenTooltip =&gt;</span>
-<span id="L1309"><span class="lineNum">    1309</span>              :       'Выдаётся в Приват24 для бизнеса в разделе «Интеграция (Автоклиент)»; хранится в зашифрованном виде';</span>
-<span id="L1310"><span class="lineNum">    1310</span>              : </span>
-<span id="L1311"><span class="lineNum">    1311</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1312"><span class="lineNum">    1312</span>              :   String get processIsFinished =&gt; 'Готово!';</span>
-<span id="L1313"><span class="lineNum">    1313</span>              : </span>
-<span id="L1314"><span class="lineNum">    1314</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1315"><span class="lineNum">    1315</span>              :   String progress(Object value) {</span>
-<span id="L1316"><span class="lineNum">    1316</span> <span class="tlaUNC">           0 :     return 'Прогресс: $value%';</span></span>
-<span id="L1317"><span class="lineNum">    1317</span>              :   }</span>
-<span id="L1318"><span class="lineNum">    1318</span>              : </span>
-<span id="L1319"><span class="lineNum">    1319</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1320"><span class="lineNum">    1320</span>              :   String get raiseData =&gt; 'Размер данных';</span>
+<span id="L1264"><span class="lineNum">    1264</span>              :   String get peerClosed =&gt; 'прекращено';</span>
+<span id="L1265"><span class="lineNum">    1265</span>              : </span>
+<span id="L1266"><span class="lineNum">    1266</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1267"><span class="lineNum">    1267</span>              :   String get peerConnect =&gt; 'Подключить устройство';</span>
+<span id="L1268"><span class="lineNum">    1268</span>              : </span>
+<span id="L1269"><span class="lineNum">    1269</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1270"><span class="lineNum">    1270</span>              :   String get peerConnectBtn =&gt; 'подключить';</span>
+<span id="L1271"><span class="lineNum">    1271</span>              : </span>
+<span id="L1272"><span class="lineNum">    1272</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1273"><span class="lineNum">    1273</span>              :   String get peerDelete =&gt; 'удалить';</span>
+<span id="L1274"><span class="lineNum">    1274</span>              : </span>
+<span id="L1275"><span class="lineNum">    1275</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1276"><span class="lineNum">    1276</span>              :   String get peerDevice =&gt; 'Подключённые устройства';</span>
+<span id="L1277"><span class="lineNum">    1277</span>              : </span>
+<span id="L1278"><span class="lineNum">    1278</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1279"><span class="lineNum">    1279</span>              :   String get peerId =&gt; 'Идентификатор вашего устройства для подключения';</span>
+<span id="L1280"><span class="lineNum">    1280</span>              : </span>
+<span id="L1281"><span class="lineNum">    1281</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1282"><span class="lineNum">    1282</span>              :   String get peerOffline =&gt; 'не в сети';</span>
+<span id="L1283"><span class="lineNum">    1283</span>              : </span>
+<span id="L1284"><span class="lineNum">    1284</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1285"><span class="lineNum">    1285</span>              :   String get peerOnline =&gt; 'подключено';</span>
+<span id="L1286"><span class="lineNum">    1286</span>              : </span>
+<span id="L1287"><span class="lineNum">    1287</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1288"><span class="lineNum">    1288</span>              :   String get peerOtherId =&gt; 'Идентификатор устройства для подключения';</span>
+<span id="L1289"><span class="lineNum">    1289</span>              : </span>
+<span id="L1290"><span class="lineNum">    1290</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1291"><span class="lineNum">    1291</span>              :   String get peerPending =&gt; 'ожидание';</span>
+<span id="L1292"><span class="lineNum">    1292</span>              : </span>
+<span id="L1293"><span class="lineNum">    1293</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1294"><span class="lineNum">    1294</span>              :   String get peerPing =&gt; 'проверка соединения';</span>
+<span id="L1295"><span class="lineNum">    1295</span>              : </span>
+<span id="L1296"><span class="lineNum">    1296</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1297"><span class="lineNum">    1297</span>              :   String get peerSent =&gt; 'Данные передаются подключённым устройствам';</span>
+<span id="L1298"><span class="lineNum">    1298</span>              : </span>
+<span id="L1299"><span class="lineNum">    1299</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1300"><span class="lineNum">    1300</span>              :   String get peerStatus =&gt; 'Статус';</span>
+<span id="L1301"><span class="lineNum">    1301</span>              : </span>
+<span id="L1302"><span class="lineNum">    1302</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1303"><span class="lineNum">    1303</span>              :   String get peerSync =&gt; 'Передать данные';</span>
+<span id="L1304"><span class="lineNum">    1304</span>              : </span>
+<span id="L1305"><span class="lineNum">    1305</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1306"><span class="lineNum">    1306</span>              :   String pickFile(Object value) {</span>
+<span id="L1307"><span class="lineNum">    1307</span> <span class="tlaUNC">           0 :     return 'Выберите .$value-файл';</span></span>
+<span id="L1308"><span class="lineNum">    1308</span>              :   }</span>
+<span id="L1309"><span class="lineNum">    1309</span>              : </span>
+<span id="L1310"><span class="lineNum">    1310</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1311"><span class="lineNum">    1311</span>              :   String pongStatus(Object uuid) {</span>
+<span id="L1312"><span class="lineNum">    1312</span> <span class="tlaUNC">           0 :     return 'Получен ответ от $uuid';</span></span>
+<span id="L1313"><span class="lineNum">    1313</span>              :   }</span>
+<span id="L1314"><span class="lineNum">    1314</span>              : </span>
+<span id="L1315"><span class="lineNum">    1315</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1316"><span class="lineNum">    1316</span>              :   String get privatBankAdd =&gt; 'Добавить счёт';</span>
+<span id="L1317"><span class="lineNum">    1317</span>              : </span>
+<span id="L1318"><span class="lineNum">    1318</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1319"><span class="lineNum">    1319</span>              :   String get privatBankDescription =&gt;</span>
+<span id="L1320"><span class="lineNum">    1320</span>              :       'Импорт остатков и операций бизнес-счетов (ФЛП и компаний) Приват24 для бизнеса с помощью токена Автоклиента. Личные счета API не поддерживает. Доступ только для чтения: платежи не выполняются.';</span>
 <span id="L1321"><span class="lineNum">    1321</span>              : </span>
 <span id="L1322"><span class="lineNum">    1322</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1323"><span class="lineNum">    1323</span>              :   String get recoveryHeadline =&gt; 'Восстановление';</span>
+<span id="L1323"><span class="lineNum">    1323</span>              :   String get privatBankHeadline =&gt; 'ПриватБанк Автоклиент (Украина)';</span>
 <span id="L1324"><span class="lineNum">    1324</span>              : </span>
 <span id="L1325"><span class="lineNum">    1325</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1326"><span class="lineNum">    1326</span>              :   String get recoveryTooltip =&gt; 'Восстановить из';</span>
+<span id="L1326"><span class="lineNum">    1326</span>              :   String get privatBankIban =&gt; 'IBAN счёта';</span>
 <span id="L1327"><span class="lineNum">    1327</span>              : </span>
 <span id="L1328"><span class="lineNum">    1328</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1329"><span class="lineNum">    1329</span>              :   String get releases =&gt; 'Выпуски';</span>
+<span id="L1329"><span class="lineNum">    1329</span>              :   String get privatBankIbanInvalid =&gt; 'Введите украинский IBAN: UA и 27 цифр';</span>
 <span id="L1330"><span class="lineNum">    1330</span>              : </span>
 <span id="L1331"><span class="lineNum">    1331</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1332"><span class="lineNum">    1332</span>              :   String get reset =&gt; 'сброс';</span>
+<span id="L1332"><span class="lineNum">    1332</span>              :   String get privatBankIbanTooltip =&gt; 'API не предоставляет список счетов: добавьте IBAN счетов по одному';</span>
 <span id="L1333"><span class="lineNum">    1333</span>              : </span>
 <span id="L1334"><span class="lineNum">    1334</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1335"><span class="lineNum">    1335</span>              :   String get returnBack =&gt; 'Вернуться назад';</span>
-<span id="L1336"><span class="lineNum">    1336</span>              : </span>
-<span id="L1337"><span class="lineNum">    1337</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1338"><span class="lineNum">    1338</span>              :   String get roadmap =&gt; 'Дорожная карта';</span>
-<span id="L1339"><span class="lineNum">    1339</span>              : </span>
-<span id="L1340"><span class="lineNum">    1340</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1341"><span class="lineNum">    1341</span>              :   String get saveNotification =&gt; 'Изменения сохранены!';</span>
-<span id="L1342"><span class="lineNum">    1342</span>              : </span>
-<span id="L1343"><span class="lineNum">    1343</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1344"><span class="lineNum">    1344</span>              :   String get saveSettingsTooltip =&gt; 'Сохранить';</span>
-<span id="L1345"><span class="lineNum">    1345</span>              : </span>
-<span id="L1346"><span class="lineNum">    1346</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1347"><span class="lineNum">    1347</span>              :   String get saveTooltip =&gt; 'Сохранить в';</span>
+<span id="L1335"><span class="lineNum">    1335</span>              :   String privatBankNotReady(Object value) {</span>
+<span id="L1336"><span class="lineNum">    1336</span> <span class="tlaUNC">           0 :     return 'ПриватБанк готовит выписки (фаза $value): повторите попытку через несколько минут';</span></span>
+<span id="L1337"><span class="lineNum">    1337</span>              :   }</span>
+<span id="L1338"><span class="lineNum">    1338</span>              : </span>
+<span id="L1339"><span class="lineNum">    1339</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1340"><span class="lineNum">    1340</span>              :   String get privatBankRemove =&gt; 'Удалить счёт';</span>
+<span id="L1341"><span class="lineNum">    1341</span>              : </span>
+<span id="L1342"><span class="lineNum">    1342</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1343"><span class="lineNum">    1343</span>              :   String get privatBankToken =&gt; 'Токен Автоклиента';</span>
+<span id="L1344"><span class="lineNum">    1344</span>              : </span>
+<span id="L1345"><span class="lineNum">    1345</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1346"><span class="lineNum">    1346</span>              :   String get privatBankTokenSteps =&gt;</span>
+<span id="L1347"><span class="lineNum">    1347</span>              :       'Как получить токен Автоклиента:\n1. Войдите в Приват24 для бизнеса\n2. Откройте «Интеграция (Автоклиент)»\n3. Активируйте её и скопируйте токен\n4. Вставьте его ниже и нажмите «Подключиться»\n5. Добавьте IBAN счетов для импорта';</span>
 <span id="L1348"><span class="lineNum">    1348</span>              : </span>
 <span id="L1349"><span class="lineNum">    1349</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1350"><span class="lineNum">    1350</span>              :   String search(Object value) {</span>
-<span id="L1351"><span class="lineNum">    1351</span> <span class="tlaUNC">           0 :     return 'Показать по шаблону \'$value\'';</span></span>
-<span id="L1352"><span class="lineNum">    1352</span>              :   }</span>
-<span id="L1353"><span class="lineNum">    1353</span>              : </span>
-<span id="L1354"><span class="lineNum">    1354</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1355"><span class="lineNum">    1355</span>              :   String get searchTooltip =&gt; 'Поиск';</span>
-<span id="L1356"><span class="lineNum">    1356</span>              : </span>
-<span id="L1357"><span class="lineNum">    1357</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1358"><span class="lineNum">    1358</span>              :   String get secureBioNotMatch =&gt; 'Вход не удался! Пожалуйста, попробуйте снова';</span>
-<span id="L1359"><span class="lineNum">    1359</span>              : </span>
-<span id="L1360"><span class="lineNum">    1360</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1361"><span class="lineNum">    1361</span>              :   String get secureBioPromptReason =&gt; 'Пожалуйста, авторизируйтесь для продолжения';</span>
-<span id="L1362"><span class="lineNum">    1362</span>              : </span>
-<span id="L1363"><span class="lineNum">    1363</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1364"><span class="lineNum">    1364</span>              :   String get secureBioPromptTitle =&gt; 'Биометрическая аутентификация';</span>
-<span id="L1365"><span class="lineNum">    1365</span>              : </span>
-<span id="L1366"><span class="lineNum">    1366</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1367"><span class="lineNum">    1367</span>              :   String get secureOtpCode =&gt; 'Код одноразового пароля';</span>
-<span id="L1368"><span class="lineNum">    1368</span>              : </span>
-<span id="L1369"><span class="lineNum">    1369</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1370"><span class="lineNum">    1370</span>              :   String get secureOtpCodeInvalid =&gt; 'Неверно! Пожалуйста, возьмите свежий код и введите его';</span>
-<span id="L1371"><span class="lineNum">    1371</span>              : </span>
-<span id="L1372"><span class="lineNum">    1372</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1373"><span class="lineNum">    1373</span>              :   String get secureOtpDeactivated =&gt; 'Защита паролем отключена';</span>
-<span id="L1374"><span class="lineNum">    1374</span>              : </span>
-<span id="L1375"><span class="lineNum">    1375</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1376"><span class="lineNum">    1376</span>              :   String get securePassword =&gt; 'Пароль (фраза для восстановления)';</span>
-<span id="L1377"><span class="lineNum">    1377</span>              : </span>
-<span id="L1378"><span class="lineNum">    1378</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1379"><span class="lineNum">    1379</span>              :   String get securePasswordEmpty =&gt; 'Пароль не может быть пустым!';</span>
-<span id="L1380"><span class="lineNum">    1380</span>              : </span>
-<span id="L1381"><span class="lineNum">    1381</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1382"><span class="lineNum">    1382</span>              :   String get securePasswordNotMatch =&gt; 'Пароли не совпадают!';</span>
-<span id="L1383"><span class="lineNum">    1383</span>              : </span>
-<span id="L1384"><span class="lineNum">    1384</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1385"><span class="lineNum">    1385</span>              :   String get securePasswordRepeat =&gt; 'Повторите пароль';</span>
-<span id="L1386"><span class="lineNum">    1386</span>              : </span>
-<span id="L1387"><span class="lineNum">    1387</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1388"><span class="lineNum">    1388</span>              :   String get securityHeadline =&gt; 'Безопасность';</span>
-<span id="L1389"><span class="lineNum">    1389</span>              : </span>
-<span id="L1390"><span class="lineNum">    1390</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1391"><span class="lineNum">    1391</span>              :   String get settingsBaseHeadline =&gt; 'Основы';</span>
-<span id="L1392"><span class="lineNum">    1392</span>              : </span>
-<span id="L1393"><span class="lineNum">    1393</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1394"><span class="lineNum">    1394</span>              :   String get settingsHeadline =&gt; 'Параметры';</span>
+<span id="L1350"><span class="lineNum">    1350</span>              :   String get privatBankTokenTooltip =&gt;</span>
+<span id="L1351"><span class="lineNum">    1351</span>              :       'Выдаётся в Приват24 для бизнеса в разделе «Интеграция (Автоклиент)»; хранится в зашифрованном виде';</span>
+<span id="L1352"><span class="lineNum">    1352</span>              : </span>
+<span id="L1353"><span class="lineNum">    1353</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1354"><span class="lineNum">    1354</span>              :   String get processIsFinished =&gt; 'Готово!';</span>
+<span id="L1355"><span class="lineNum">    1355</span>              : </span>
+<span id="L1356"><span class="lineNum">    1356</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1357"><span class="lineNum">    1357</span>              :   String progress(Object value) {</span>
+<span id="L1358"><span class="lineNum">    1358</span> <span class="tlaUNC">           0 :     return 'Прогресс: $value%';</span></span>
+<span id="L1359"><span class="lineNum">    1359</span>              :   }</span>
+<span id="L1360"><span class="lineNum">    1360</span>              : </span>
+<span id="L1361"><span class="lineNum">    1361</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1362"><span class="lineNum">    1362</span>              :   String get raiseData =&gt; 'Размер данных';</span>
+<span id="L1363"><span class="lineNum">    1363</span>              : </span>
+<span id="L1364"><span class="lineNum">    1364</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1365"><span class="lineNum">    1365</span>              :   String get recoveryHeadline =&gt; 'Восстановление';</span>
+<span id="L1366"><span class="lineNum">    1366</span>              : </span>
+<span id="L1367"><span class="lineNum">    1367</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1368"><span class="lineNum">    1368</span>              :   String get recoveryTooltip =&gt; 'Восстановить из';</span>
+<span id="L1369"><span class="lineNum">    1369</span>              : </span>
+<span id="L1370"><span class="lineNum">    1370</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1371"><span class="lineNum">    1371</span>              :   String get releases =&gt; 'Выпуски';</span>
+<span id="L1372"><span class="lineNum">    1372</span>              : </span>
+<span id="L1373"><span class="lineNum">    1373</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1374"><span class="lineNum">    1374</span>              :   String get reset =&gt; 'сброс';</span>
+<span id="L1375"><span class="lineNum">    1375</span>              : </span>
+<span id="L1376"><span class="lineNum">    1376</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1377"><span class="lineNum">    1377</span>              :   String get returnBack =&gt; 'Вернуться назад';</span>
+<span id="L1378"><span class="lineNum">    1378</span>              : </span>
+<span id="L1379"><span class="lineNum">    1379</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1380"><span class="lineNum">    1380</span>              :   String get roadmap =&gt; 'Дорожная карта';</span>
+<span id="L1381"><span class="lineNum">    1381</span>              : </span>
+<span id="L1382"><span class="lineNum">    1382</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1383"><span class="lineNum">    1383</span>              :   String get saveNotification =&gt; 'Изменения сохранены!';</span>
+<span id="L1384"><span class="lineNum">    1384</span>              : </span>
+<span id="L1385"><span class="lineNum">    1385</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1386"><span class="lineNum">    1386</span>              :   String get saveSettingsTooltip =&gt; 'Сохранить';</span>
+<span id="L1387"><span class="lineNum">    1387</span>              : </span>
+<span id="L1388"><span class="lineNum">    1388</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1389"><span class="lineNum">    1389</span>              :   String get saveTooltip =&gt; 'Сохранить в';</span>
+<span id="L1390"><span class="lineNum">    1390</span>              : </span>
+<span id="L1391"><span class="lineNum">    1391</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1392"><span class="lineNum">    1392</span>              :   String search(Object value) {</span>
+<span id="L1393"><span class="lineNum">    1393</span> <span class="tlaUNC">           0 :     return 'Показать по шаблону \'$value\'';</span></span>
+<span id="L1394"><span class="lineNum">    1394</span>              :   }</span>
 <span id="L1395"><span class="lineNum">    1395</span>              : </span>
 <span id="L1396"><span class="lineNum">    1396</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1397"><span class="lineNum">    1397</span>              :   String get settingsSaved =&gt; 'Параметры сохранены!';</span>
+<span id="L1397"><span class="lineNum">    1397</span>              :   String get searchTooltip =&gt; 'Поиск';</span>
 <span id="L1398"><span class="lineNum">    1398</span>              : </span>
 <span id="L1399"><span class="lineNum">    1399</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1400"><span class="lineNum">    1400</span>              :   String get simpleFinDescription =&gt;</span>
-<span id="L1401"><span class="lineNum">    1401</span>              :       'Импорт остатков и операций банков и эмитентов карт США через SimpleFIN Bridge. Доступ только для чтения: платежи не выполняются.';</span>
-<span id="L1402"><span class="lineNum">    1402</span>              : </span>
-<span id="L1403"><span class="lineNum">    1403</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1404"><span class="lineNum">    1404</span>              :   String get simpleFinHeadline =&gt; 'SimpleFIN Bridge (US)';</span>
-<span id="L1405"><span class="lineNum">    1405</span>              : </span>
-<span id="L1406"><span class="lineNum">    1406</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1407"><span class="lineNum">    1407</span>              :   String get simpleFinNoCredentials =&gt; 'SimpleFIN Bridge вернул адрес доступа без учётных данных';</span>
-<span id="L1408"><span class="lineNum">    1408</span>              : </span>
-<span id="L1409"><span class="lineNum">    1409</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1410"><span class="lineNum">    1410</span>              :   String get simpleFinToken =&gt; 'Токен настройки SimpleFIN';</span>
-<span id="L1411"><span class="lineNum">    1411</span>              : </span>
-<span id="L1412"><span class="lineNum">    1412</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1413"><span class="lineNum">    1413</span>              :   String get simpleFinTokenClaimed =&gt; 'Токен настройки не существует или уже был использован';</span>
-<span id="L1414"><span class="lineNum">    1414</span>              : </span>
-<span id="L1415"><span class="lineNum">    1415</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1416"><span class="lineNum">    1416</span>              :   String get simpleFinTokenInvalid =&gt; 'Неверный токен настройки SimpleFIN';</span>
-<span id="L1417"><span class="lineNum">    1417</span>              : </span>
-<span id="L1418"><span class="lineNum">    1418</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1419"><span class="lineNum">    1419</span>              :   String get simpleFinTokenTooltip =&gt;</span>
-<span id="L1420"><span class="lineNum">    1420</span>              :       'Создаётся в вашем SimpleFIN Bridge (например, bridge.simplefin.org) для этого приложения; используется только один раз';</span>
-<span id="L1421"><span class="lineNum">    1421</span>              : </span>
-<span id="L1422"><span class="lineNum">    1422</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1423"><span class="lineNum">    1423</span>              :   String get skipFromTotals =&gt; 'Исключить из итогов';</span>
-<span id="L1424"><span class="lineNum">    1424</span>              : </span>
-<span id="L1425"><span class="lineNum">    1425</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1426"><span class="lineNum">    1426</span>              :   String get skipTooltip =&gt; 'Пропустить шаг(и)';</span>
-<span id="L1427"><span class="lineNum">    1427</span>              : </span>
-<span id="L1428"><span class="lineNum">    1428</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1429"><span class="lineNum">    1429</span>              :   String get sortTooltip =&gt; 'Сортировать элементы';</span>
-<span id="L1430"><span class="lineNum">    1430</span>              : </span>
-<span id="L1431"><span class="lineNum">    1431</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1432"><span class="lineNum">    1432</span>              :   String get sortingAmountAsc =&gt; 'Сумма, по возрастанию';</span>
-<span id="L1433"><span class="lineNum">    1433</span>              : </span>
-<span id="L1434"><span class="lineNum">    1434</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1435"><span class="lineNum">    1435</span>              :   String get sortingAmountDesc =&gt; 'Сумма, по убыванию';</span>
-<span id="L1436"><span class="lineNum">    1436</span>              : </span>
-<span id="L1437"><span class="lineNum">    1437</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1438"><span class="lineNum">    1438</span>              :   String get sortingCreatedAtAsc =&gt; 'Создано, по возрастанию';</span>
-<span id="L1439"><span class="lineNum">    1439</span>              : </span>
-<span id="L1440"><span class="lineNum">    1440</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1441"><span class="lineNum">    1441</span>              :   String get sortingCreatedAtDesc =&gt; 'Создано, по убыванию';</span>
-<span id="L1442"><span class="lineNum">    1442</span>              : </span>
-<span id="L1443"><span class="lineNum">    1443</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1444"><span class="lineNum">    1444</span>              :   String get sortingTitleAsc =&gt; 'Название, по возрастанию';</span>
-<span id="L1445"><span class="lineNum">    1445</span>              : </span>
-<span id="L1446"><span class="lineNum">    1446</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1447"><span class="lineNum">    1447</span>              :   String get sortingTitleDesc =&gt; 'Название, по убыванию';</span>
-<span id="L1448"><span class="lineNum">    1448</span>              : </span>
-<span id="L1449"><span class="lineNum">    1449</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1450"><span class="lineNum">    1450</span>              :   String get sortingUpdatedAtAsc =&gt; 'Обновлено, по возрастанию';</span>
-<span id="L1451"><span class="lineNum">    1451</span>              : </span>
-<span id="L1452"><span class="lineNum">    1452</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1453"><span class="lineNum">    1453</span>              :   String get sortingUpdatedAtDesc =&gt; 'Обновлено, по убыванию';</span>
-<span id="L1454"><span class="lineNum">    1454</span>              : </span>
-<span id="L1455"><span class="lineNum">    1455</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1456"><span class="lineNum">    1456</span>              :   String get spent =&gt; 'потрачено';</span>
-<span id="L1457"><span class="lineNum">    1457</span>              : </span>
-<span id="L1458"><span class="lineNum">    1458</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1459"><span class="lineNum">    1459</span>              :   String get splitCancelTooltip =&gt; 'Отменить разделение';</span>
-<span id="L1460"><span class="lineNum">    1460</span>              : </span>
-<span id="L1461"><span class="lineNum">    1461</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1462"><span class="lineNum">    1462</span>              :   String get splitHeadline =&gt; 'Разделить счёт';</span>
+<span id="L1400"><span class="lineNum">    1400</span>              :   String get secureBioNotMatch =&gt; 'Вход не удался! Пожалуйста, попробуйте снова';</span>
+<span id="L1401"><span class="lineNum">    1401</span>              : </span>
+<span id="L1402"><span class="lineNum">    1402</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1403"><span class="lineNum">    1403</span>              :   String get secureBioPromptReason =&gt; 'Пожалуйста, авторизируйтесь для продолжения';</span>
+<span id="L1404"><span class="lineNum">    1404</span>              : </span>
+<span id="L1405"><span class="lineNum">    1405</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1406"><span class="lineNum">    1406</span>              :   String get secureBioPromptTitle =&gt; 'Биометрическая аутентификация';</span>
+<span id="L1407"><span class="lineNum">    1407</span>              : </span>
+<span id="L1408"><span class="lineNum">    1408</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1409"><span class="lineNum">    1409</span>              :   String get secureOtpCode =&gt; 'Код одноразового пароля';</span>
+<span id="L1410"><span class="lineNum">    1410</span>              : </span>
+<span id="L1411"><span class="lineNum">    1411</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1412"><span class="lineNum">    1412</span>              :   String get secureOtpCodeInvalid =&gt; 'Неверно! Пожалуйста, возьмите свежий код и введите его';</span>
+<span id="L1413"><span class="lineNum">    1413</span>              : </span>
+<span id="L1414"><span class="lineNum">    1414</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1415"><span class="lineNum">    1415</span>              :   String get secureOtpDeactivated =&gt; 'Защита паролем отключена';</span>
+<span id="L1416"><span class="lineNum">    1416</span>              : </span>
+<span id="L1417"><span class="lineNum">    1417</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1418"><span class="lineNum">    1418</span>              :   String get securePassword =&gt; 'Пароль (фраза для восстановления)';</span>
+<span id="L1419"><span class="lineNum">    1419</span>              : </span>
+<span id="L1420"><span class="lineNum">    1420</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1421"><span class="lineNum">    1421</span>              :   String get securePasswordEmpty =&gt; 'Пароль не может быть пустым!';</span>
+<span id="L1422"><span class="lineNum">    1422</span>              : </span>
+<span id="L1423"><span class="lineNum">    1423</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1424"><span class="lineNum">    1424</span>              :   String get securePasswordNotMatch =&gt; 'Пароли не совпадают!';</span>
+<span id="L1425"><span class="lineNum">    1425</span>              : </span>
+<span id="L1426"><span class="lineNum">    1426</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1427"><span class="lineNum">    1427</span>              :   String get securePasswordRepeat =&gt; 'Повторите пароль';</span>
+<span id="L1428"><span class="lineNum">    1428</span>              : </span>
+<span id="L1429"><span class="lineNum">    1429</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1430"><span class="lineNum">    1430</span>              :   String get securityHeadline =&gt; 'Безопасность';</span>
+<span id="L1431"><span class="lineNum">    1431</span>              : </span>
+<span id="L1432"><span class="lineNum">    1432</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1433"><span class="lineNum">    1433</span>              :   String get settingsBaseHeadline =&gt; 'Основы';</span>
+<span id="L1434"><span class="lineNum">    1434</span>              : </span>
+<span id="L1435"><span class="lineNum">    1435</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1436"><span class="lineNum">    1436</span>              :   String get settingsHeadline =&gt; 'Параметры';</span>
+<span id="L1437"><span class="lineNum">    1437</span>              : </span>
+<span id="L1438"><span class="lineNum">    1438</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1439"><span class="lineNum">    1439</span>              :   String get settingsSaved =&gt; 'Параметры сохранены!';</span>
+<span id="L1440"><span class="lineNum">    1440</span>              : </span>
+<span id="L1441"><span class="lineNum">    1441</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1442"><span class="lineNum">    1442</span>              :   String get simpleFinDescription =&gt;</span>
+<span id="L1443"><span class="lineNum">    1443</span>              :       'Импорт остатков и операций банков и эмитентов карт США через SimpleFIN Bridge. Доступ только для чтения: платежи не выполняются.';</span>
+<span id="L1444"><span class="lineNum">    1444</span>              : </span>
+<span id="L1445"><span class="lineNum">    1445</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1446"><span class="lineNum">    1446</span>              :   String get simpleFinHeadline =&gt; 'SimpleFIN Bridge (US)';</span>
+<span id="L1447"><span class="lineNum">    1447</span>              : </span>
+<span id="L1448"><span class="lineNum">    1448</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1449"><span class="lineNum">    1449</span>              :   String get simpleFinNoCredentials =&gt; 'SimpleFIN Bridge вернул адрес доступа без учётных данных';</span>
+<span id="L1450"><span class="lineNum">    1450</span>              : </span>
+<span id="L1451"><span class="lineNum">    1451</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1452"><span class="lineNum">    1452</span>              :   String get simpleFinToken =&gt; 'Токен настройки SimpleFIN';</span>
+<span id="L1453"><span class="lineNum">    1453</span>              : </span>
+<span id="L1454"><span class="lineNum">    1454</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1455"><span class="lineNum">    1455</span>              :   String get simpleFinTokenClaimed =&gt; 'Токен настройки не существует или уже был использован';</span>
+<span id="L1456"><span class="lineNum">    1456</span>              : </span>
+<span id="L1457"><span class="lineNum">    1457</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1458"><span class="lineNum">    1458</span>              :   String get simpleFinTokenInvalid =&gt; 'Неверный токен настройки SimpleFIN';</span>
+<span id="L1459"><span class="lineNum">    1459</span>              : </span>
+<span id="L1460"><span class="lineNum">    1460</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1461"><span class="lineNum">    1461</span>              :   String get simpleFinTokenTooltip =&gt;</span>
+<span id="L1462"><span class="lineNum">    1462</span>              :       'Создаётся в вашем SimpleFIN Bridge (например, bridge.simplefin.org) для этого приложения; используется только один раз';</span>
 <span id="L1463"><span class="lineNum">    1463</span>              : </span>
 <span id="L1464"><span class="lineNum">    1464</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1465"><span class="lineNum">    1465</span>              :   String get splitTooltip =&gt; 'Выставить лимиты на месяц';</span>
+<span id="L1465"><span class="lineNum">    1465</span>              :   String get skipFromTotals =&gt; 'Исключить из итогов';</span>
 <span id="L1466"><span class="lineNum">    1466</span>              : </span>
 <span id="L1467"><span class="lineNum">    1467</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1468"><span class="lineNum">    1468</span>              :   String get starlingDescription =&gt;</span>
-<span id="L1469"><span class="lineNum">    1469</span>              :       'Импорт остатков и операций счетов Starling Bank с помощью персонального токена доступа вашего бесплатного аккаунта разработчика. Доступ только для чтения: платежи не выполняются.';</span>
-<span id="L1470"><span class="lineNum">    1470</span>              : </span>
-<span id="L1471"><span class="lineNum">    1471</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1472"><span class="lineNum">    1472</span>              :   String get starlingHeadline =&gt; 'Starling Bank Personal Access (Великобритания)';</span>
-<span id="L1473"><span class="lineNum">    1473</span>              : </span>
-<span id="L1474"><span class="lineNum">    1474</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1475"><span class="lineNum">    1475</span>              :   String get starlingScopes =&gt;</span>
-<span id="L1476"><span class="lineNum">    1476</span>              :       'У токена не хватает разрешения: создайте его с областями доступа \&quot;account:read\&quot;, \&quot;balance:read\&quot; и \&quot;transaction:read\&quot;';</span>
-<span id="L1477"><span class="lineNum">    1477</span>              : </span>
-<span id="L1478"><span class="lineNum">    1478</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1479"><span class="lineNum">    1479</span>              :   String get starlingToken =&gt; 'Персональный токен доступа';</span>
-<span id="L1480"><span class="lineNum">    1480</span>              : </span>
-<span id="L1481"><span class="lineNum">    1481</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1482"><span class="lineNum">    1482</span>              :   String get starlingTokenSteps =&gt;</span>
-<span id="L1483"><span class="lineNum">    1483</span>              :       'Как получить персональный токен доступа:\n1. Зарегистрируйтесь на developer.starlingbank.com (бесплатно)\n2. Откройте Personal Access, добавьте свой аккаунт Starling и подтвердите его в приложении Starling\n3. Создайте токен с областями доступа \&quot;account:read\&quot;, \&quot;balance:read\&quot; и \&quot;transaction:read\&quot;\n4. Вставьте его ниже и нажмите «Подключиться»';</span>
+<span id="L1468"><span class="lineNum">    1468</span>              :   String get skipTooltip =&gt; 'Пропустить шаг(и)';</span>
+<span id="L1469"><span class="lineNum">    1469</span>              : </span>
+<span id="L1470"><span class="lineNum">    1470</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1471"><span class="lineNum">    1471</span>              :   String get sortTooltip =&gt; 'Сортировать элементы';</span>
+<span id="L1472"><span class="lineNum">    1472</span>              : </span>
+<span id="L1473"><span class="lineNum">    1473</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1474"><span class="lineNum">    1474</span>              :   String get sortingAmountAsc =&gt; 'Сумма, по возрастанию';</span>
+<span id="L1475"><span class="lineNum">    1475</span>              : </span>
+<span id="L1476"><span class="lineNum">    1476</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1477"><span class="lineNum">    1477</span>              :   String get sortingAmountDesc =&gt; 'Сумма, по убыванию';</span>
+<span id="L1478"><span class="lineNum">    1478</span>              : </span>
+<span id="L1479"><span class="lineNum">    1479</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1480"><span class="lineNum">    1480</span>              :   String get sortingCreatedAtAsc =&gt; 'Создано, по возрастанию';</span>
+<span id="L1481"><span class="lineNum">    1481</span>              : </span>
+<span id="L1482"><span class="lineNum">    1482</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1483"><span class="lineNum">    1483</span>              :   String get sortingCreatedAtDesc =&gt; 'Создано, по убыванию';</span>
 <span id="L1484"><span class="lineNum">    1484</span>              : </span>
 <span id="L1485"><span class="lineNum">    1485</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1486"><span class="lineNum">    1486</span>              :   String get starlingTokenTooltip =&gt;</span>
-<span id="L1487"><span class="lineNum">    1487</span>              :       'Создаётся на developer.starlingbank.com в разделе Personal Access; хранится в зашифрованном виде';</span>
-<span id="L1488"><span class="lineNum">    1488</span>              : </span>
-<span id="L1489"><span class="lineNum">    1489</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1490"><span class="lineNum">    1490</span>              :   String get subscription =&gt;</span>
-<span id="L1491"><span class="lineNum">    1491</span>              :       'Как проект с открытым исходным кодом, подписка не разблокирует никаких дополнительных функций. Однако это послужит инвестицией в непрерывное развитие и совершенствование приложения, а также в сохранение его доступности.';</span>
-<span id="L1492"><span class="lineNum">    1492</span>              : </span>
-<span id="L1493"><span class="lineNum">    1493</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1494"><span class="lineNum">    1494</span>              :   String get subscriptionCoffee =&gt; 'Купить кофе';</span>
-<span id="L1495"><span class="lineNum">    1495</span>              : </span>
-<span id="L1496"><span class="lineNum">    1496</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1497"><span class="lineNum">    1497</span>              :   String get subscriptionDinner =&gt; 'Угостить ужином';</span>
-<span id="L1498"><span class="lineNum">    1498</span>              : </span>
-<span id="L1499"><span class="lineNum">    1499</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1500"><span class="lineNum">    1500</span>              :   String get subscriptionDonorbox =&gt; 'Подписаться через Donorbox';</span>
-<span id="L1501"><span class="lineNum">    1501</span>              : </span>
-<span id="L1502"><span class="lineNum">    1502</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1503"><span class="lineNum">    1503</span>              :   String get subscriptionGithub =&gt; 'Подписаться через GitHub';</span>
-<span id="L1504"><span class="lineNum">    1504</span>              : </span>
-<span id="L1505"><span class="lineNum">    1505</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1506"><span class="lineNum">    1506</span>              :   String get subscriptionHeadline =&gt; 'Спонсорство';</span>
-<span id="L1507"><span class="lineNum">    1507</span>              : </span>
-<span id="L1508"><span class="lineNum">    1508</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1509"><span class="lineNum">    1509</span>              :   String get subscriptionInactive =&gt; 'Сервис покупки недоступен';</span>
-<span id="L1510"><span class="lineNum">    1510</span>              : </span>
-<span id="L1511"><span class="lineNum">    1511</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1512"><span class="lineNum">    1512</span>              :   String get subscriptionPatreon =&gt; 'Подписаться через Patreon';</span>
-<span id="L1513"><span class="lineNum">    1513</span>              : </span>
-<span id="L1514"><span class="lineNum">    1514</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1515"><span class="lineNum">    1515</span>              :   String get subscriptionPaypal =&gt; 'Купить кофе (PayPal)';</span>
-<span id="L1516"><span class="lineNum">    1516</span>              : </span>
-<span id="L1517"><span class="lineNum">    1517</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1518"><span class="lineNum">    1518</span>              :   String get subscriptionTiny =&gt; 'Дать счастливую монету';</span>
+<span id="L1486"><span class="lineNum">    1486</span>              :   String get sortingTitleAsc =&gt; 'Название, по возрастанию';</span>
+<span id="L1487"><span class="lineNum">    1487</span>              : </span>
+<span id="L1488"><span class="lineNum">    1488</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1489"><span class="lineNum">    1489</span>              :   String get sortingTitleDesc =&gt; 'Название, по убыванию';</span>
+<span id="L1490"><span class="lineNum">    1490</span>              : </span>
+<span id="L1491"><span class="lineNum">    1491</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1492"><span class="lineNum">    1492</span>              :   String get sortingUpdatedAtAsc =&gt; 'Обновлено, по возрастанию';</span>
+<span id="L1493"><span class="lineNum">    1493</span>              : </span>
+<span id="L1494"><span class="lineNum">    1494</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1495"><span class="lineNum">    1495</span>              :   String get sortingUpdatedAtDesc =&gt; 'Обновлено, по убыванию';</span>
+<span id="L1496"><span class="lineNum">    1496</span>              : </span>
+<span id="L1497"><span class="lineNum">    1497</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1498"><span class="lineNum">    1498</span>              :   String get spent =&gt; 'потрачено';</span>
+<span id="L1499"><span class="lineNum">    1499</span>              : </span>
+<span id="L1500"><span class="lineNum">    1500</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1501"><span class="lineNum">    1501</span>              :   String get splitCancelTooltip =&gt; 'Отменить разделение';</span>
+<span id="L1502"><span class="lineNum">    1502</span>              : </span>
+<span id="L1503"><span class="lineNum">    1503</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1504"><span class="lineNum">    1504</span>              :   String get splitHeadline =&gt; 'Разделить счёт';</span>
+<span id="L1505"><span class="lineNum">    1505</span>              : </span>
+<span id="L1506"><span class="lineNum">    1506</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1507"><span class="lineNum">    1507</span>              :   String get splitTooltip =&gt; 'Выставить лимиты на месяц';</span>
+<span id="L1508"><span class="lineNum">    1508</span>              : </span>
+<span id="L1509"><span class="lineNum">    1509</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1510"><span class="lineNum">    1510</span>              :   String get starlingDescription =&gt;</span>
+<span id="L1511"><span class="lineNum">    1511</span>              :       'Импорт остатков и операций счетов Starling Bank с помощью персонального токена доступа вашего бесплатного аккаунта разработчика. Доступ только для чтения: платежи не выполняются.';</span>
+<span id="L1512"><span class="lineNum">    1512</span>              : </span>
+<span id="L1513"><span class="lineNum">    1513</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1514"><span class="lineNum">    1514</span>              :   String get starlingHeadline =&gt; 'Starling Bank Personal Access (Великобритания)';</span>
+<span id="L1515"><span class="lineNum">    1515</span>              : </span>
+<span id="L1516"><span class="lineNum">    1516</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1517"><span class="lineNum">    1517</span>              :   String get starlingScopes =&gt;</span>
+<span id="L1518"><span class="lineNum">    1518</span>              :       'У токена не хватает разрешения: создайте его с областями доступа \&quot;account:read\&quot;, \&quot;balance:read\&quot; и \&quot;transaction:read\&quot;';</span>
 <span id="L1519"><span class="lineNum">    1519</span>              : </span>
 <span id="L1520"><span class="lineNum">    1520</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1521"><span class="lineNum">    1521</span>              :   String get subscriptionTooltip =&gt; 'Поддержка (спонсорство)';</span>
+<span id="L1521"><span class="lineNum">    1521</span>              :   String get starlingToken =&gt; 'Персональный токен доступа';</span>
 <span id="L1522"><span class="lineNum">    1522</span>              : </span>
 <span id="L1523"><span class="lineNum">    1523</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1524"><span class="lineNum">    1524</span>              :   String get success =&gt; 'Успешно';</span>
-<span id="L1525"><span class="lineNum">    1525</span>              : </span>
-<span id="L1526"><span class="lineNum">    1526</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1527"><span class="lineNum">    1527</span>              :   String get summary =&gt; 'Резюме';</span>
-<span id="L1528"><span class="lineNum">    1528</span>              : </span>
-<span id="L1529"><span class="lineNum">    1529</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1530"><span class="lineNum">    1530</span>              :   String get symbol =&gt; 'Символ';</span>
-<span id="L1531"><span class="lineNum">    1531</span>              : </span>
-<span id="L1532"><span class="lineNum">    1532</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1533"><span class="lineNum">    1533</span>              :   String get syncHeadline =&gt; 'Синхронизировать устройства';</span>
+<span id="L1524"><span class="lineNum">    1524</span>              :   String get starlingTokenSteps =&gt;</span>
+<span id="L1525"><span class="lineNum">    1525</span>              :       'Как получить персональный токен доступа:\n1. Зарегистрируйтесь на developer.starlingbank.com (бесплатно)\n2. Откройте Personal Access, добавьте свой аккаунт Starling и подтвердите его в приложении Starling\n3. Создайте токен с областями доступа \&quot;account:read\&quot;, \&quot;balance:read\&quot; и \&quot;transaction:read\&quot;\n4. Вставьте его ниже и нажмите «Подключиться»';</span>
+<span id="L1526"><span class="lineNum">    1526</span>              : </span>
+<span id="L1527"><span class="lineNum">    1527</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1528"><span class="lineNum">    1528</span>              :   String get starlingTokenTooltip =&gt;</span>
+<span id="L1529"><span class="lineNum">    1529</span>              :       'Создаётся на developer.starlingbank.com в разделе Personal Access; хранится в зашифрованном виде';</span>
+<span id="L1530"><span class="lineNum">    1530</span>              : </span>
+<span id="L1531"><span class="lineNum">    1531</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1532"><span class="lineNum">    1532</span>              :   String get subscription =&gt;</span>
+<span id="L1533"><span class="lineNum">    1533</span>              :       'Как проект с открытым исходным кодом, подписка не разблокирует никаких дополнительных функций. Однако это послужит инвестицией в непрерывное развитие и совершенствование приложения, а также в сохранение его доступности.';</span>
 <span id="L1534"><span class="lineNum">    1534</span>              : </span>
 <span id="L1535"><span class="lineNum">    1535</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1536"><span class="lineNum">    1536</span>              :   String get systemMode =&gt; 'Система';</span>
+<span id="L1536"><span class="lineNum">    1536</span>              :   String get subscriptionCoffee =&gt; 'Купить кофе';</span>
 <span id="L1537"><span class="lineNum">    1537</span>              : </span>
 <span id="L1538"><span class="lineNum">    1538</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1539"><span class="lineNum">    1539</span>              :   String get tags =&gt; 'Теги';</span>
+<span id="L1539"><span class="lineNum">    1539</span>              :   String get subscriptionDinner =&gt; 'Угостить ужином';</span>
 <span id="L1540"><span class="lineNum">    1540</span>              : </span>
 <span id="L1541"><span class="lineNum">    1541</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1542"><span class="lineNum">    1542</span>              :   String get tagsEmpty =&gt; 'По выбранным тегам ничего не найдено';</span>
+<span id="L1542"><span class="lineNum">    1542</span>              :   String get subscriptionDonorbox =&gt; 'Подписаться через Donorbox';</span>
 <span id="L1543"><span class="lineNum">    1543</span>              : </span>
 <span id="L1544"><span class="lineNum">    1544</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1545"><span class="lineNum">    1545</span>              :   String get tagsHeadline =&gt; 'Поиск по тегам';</span>
+<span id="L1545"><span class="lineNum">    1545</span>              :   String get subscriptionGithub =&gt; 'Подписаться через GitHub';</span>
 <span id="L1546"><span class="lineNum">    1546</span>              : </span>
 <span id="L1547"><span class="lineNum">    1547</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1548"><span class="lineNum">    1548</span>              :   String get tagsTooltip =&gt; 'Нажмите Enter или введите запятую, чтобы добавить тег';</span>
+<span id="L1548"><span class="lineNum">    1548</span>              :   String get subscriptionHeadline =&gt; 'Спонсорство';</span>
 <span id="L1549"><span class="lineNum">    1549</span>              : </span>
 <span id="L1550"><span class="lineNum">    1550</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1551"><span class="lineNum">    1551</span>              :   String get tapToOpen =&gt; 'Нажмите для открытия';</span>
+<span id="L1551"><span class="lineNum">    1551</span>              :   String get subscriptionInactive =&gt; 'Сервис покупки недоступен';</span>
 <span id="L1552"><span class="lineNum">    1552</span>              : </span>
 <span id="L1553"><span class="lineNum">    1553</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1554"><span class="lineNum">    1554</span>              :   String get targetAmount =&gt; 'Целевая сумма';</span>
+<span id="L1554"><span class="lineNum">    1554</span>              :   String get subscriptionPatreon =&gt; 'Подписаться через Patreon';</span>
 <span id="L1555"><span class="lineNum">    1555</span>              : </span>
 <span id="L1556"><span class="lineNum">    1556</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1557"><span class="lineNum">    1557</span>              :   String get tellerAccessToken =&gt; 'Токен доступа';</span>
+<span id="L1557"><span class="lineNum">    1557</span>              :   String get subscriptionPaypal =&gt; 'Купить кофе (PayPal)';</span>
 <span id="L1558"><span class="lineNum">    1558</span>              : </span>
 <span id="L1559"><span class="lineNum">    1559</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1560"><span class="lineNum">    1560</span>              :   String get tellerAccessTokenTooltip =&gt;</span>
-<span id="L1561"><span class="lineNum">    1561</span>              :       'Показывается на странице подключения после привязки банка: вставьте его сюда, если Fingrom не открылся автоматически';</span>
-<span id="L1562"><span class="lineNum">    1562</span>              : </span>
-<span id="L1563"><span class="lineNum">    1563</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1564"><span class="lineNum">    1564</span>              :   String get tellerAppId =&gt; 'ID приложения';</span>
-<span id="L1565"><span class="lineNum">    1565</span>              : </span>
-<span id="L1566"><span class="lineNum">    1566</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1567"><span class="lineNum">    1567</span>              :   String get tellerAppIdTooltip =&gt; 'Показан в Teller Dashboard, начинается с \&quot;app_\&quot;';</span>
-<span id="L1568"><span class="lineNum">    1568</span>              : </span>
-<span id="L1569"><span class="lineNum">    1569</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1570"><span class="lineNum">    1570</span>              :   String get tellerCertificate =&gt; 'Сертификат (PEM)';</span>
-<span id="L1571"><span class="lineNum">    1571</span>              : </span>
-<span id="L1572"><span class="lineNum">    1572</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1573"><span class="lineNum">    1573</span>              :   String get tellerCertificateInvalid =&gt; 'Неверный сертификат: ожидается PEM-блок \&quot;CERTIFICATE\&quot;';</span>
-<span id="L1574"><span class="lineNum">    1574</span>              : </span>
-<span id="L1575"><span class="lineNum">    1575</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1576"><span class="lineNum">    1576</span>              :   String get tellerCertificateTooltip =&gt;</span>
-<span id="L1577"><span class="lineNum">    1577</span>              :       'Выдаётся в Teller Dashboard (Certificates); хранится в зашифрованном виде. Оставьте пустым, чтобы сохранить текущий сертификат';</span>
-<span id="L1578"><span class="lineNum">    1578</span>              : </span>
-<span id="L1579"><span class="lineNum">    1579</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1580"><span class="lineNum">    1580</span>              :   String get tellerConnectBank =&gt; 'Подключить банк';</span>
-<span id="L1581"><span class="lineNum">    1581</span>              : </span>
-<span id="L1582"><span class="lineNum">    1582</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1583"><span class="lineNum">    1583</span>              :   String get tellerConnectPage =&gt; 'Страница подключения';</span>
-<span id="L1584"><span class="lineNum">    1584</span>              : </span>
-<span id="L1585"><span class="lineNum">    1585</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1586"><span class="lineNum">    1586</span>              :   String get tellerConnectPageTooltip =&gt; 'Открывает Teller Connect в браузере и возвращает токен доступа в Fingrom';</span>
-<span id="L1587"><span class="lineNum">    1587</span>              : </span>
-<span id="L1588"><span class="lineNum">    1588</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1589"><span class="lineNum">    1589</span>              :   String get tellerDescription =&gt;</span>
-<span id="L1590"><span class="lineNum">    1590</span>              :       'Импорт остатков и операций банков и эмитентов карт США через Teller с собственным приложением, зарегистрированным на teller.io (бесплатный тариф допускает 100 реальных подключений к банкам). Доступ только для чтения: платежи не выполняются.';</span>
+<span id="L1560"><span class="lineNum">    1560</span>              :   String get subscriptionTiny =&gt; 'Дать счастливую монету';</span>
+<span id="L1561"><span class="lineNum">    1561</span>              : </span>
+<span id="L1562"><span class="lineNum">    1562</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1563"><span class="lineNum">    1563</span>              :   String get subscriptionTooltip =&gt; 'Поддержка (спонсорство)';</span>
+<span id="L1564"><span class="lineNum">    1564</span>              : </span>
+<span id="L1565"><span class="lineNum">    1565</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1566"><span class="lineNum">    1566</span>              :   String get success =&gt; 'Успешно';</span>
+<span id="L1567"><span class="lineNum">    1567</span>              : </span>
+<span id="L1568"><span class="lineNum">    1568</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1569"><span class="lineNum">    1569</span>              :   String get summary =&gt; 'Резюме';</span>
+<span id="L1570"><span class="lineNum">    1570</span>              : </span>
+<span id="L1571"><span class="lineNum">    1571</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1572"><span class="lineNum">    1572</span>              :   String get symbol =&gt; 'Символ';</span>
+<span id="L1573"><span class="lineNum">    1573</span>              : </span>
+<span id="L1574"><span class="lineNum">    1574</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1575"><span class="lineNum">    1575</span>              :   String get syncHeadline =&gt; 'Синхронизировать устройства';</span>
+<span id="L1576"><span class="lineNum">    1576</span>              : </span>
+<span id="L1577"><span class="lineNum">    1577</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1578"><span class="lineNum">    1578</span>              :   String get systemMode =&gt; 'Система';</span>
+<span id="L1579"><span class="lineNum">    1579</span>              : </span>
+<span id="L1580"><span class="lineNum">    1580</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1581"><span class="lineNum">    1581</span>              :   String get tags =&gt; 'Теги';</span>
+<span id="L1582"><span class="lineNum">    1582</span>              : </span>
+<span id="L1583"><span class="lineNum">    1583</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1584"><span class="lineNum">    1584</span>              :   String get tagsEmpty =&gt; 'По выбранным тегам ничего не найдено';</span>
+<span id="L1585"><span class="lineNum">    1585</span>              : </span>
+<span id="L1586"><span class="lineNum">    1586</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1587"><span class="lineNum">    1587</span>              :   String get tagsHeadline =&gt; 'Поиск по тегам';</span>
+<span id="L1588"><span class="lineNum">    1588</span>              : </span>
+<span id="L1589"><span class="lineNum">    1589</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1590"><span class="lineNum">    1590</span>              :   String get tagsTooltip =&gt; 'Нажмите Enter или введите запятую, чтобы добавить тег';</span>
 <span id="L1591"><span class="lineNum">    1591</span>              : </span>
 <span id="L1592"><span class="lineNum">    1592</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1593"><span class="lineNum">    1593</span>              :   String get tellerDisconnected =&gt;</span>
-<span id="L1594"><span class="lineNum">    1594</span>              :       'Подключение к банку требует вашего внимания (например, нового входа или кода подтверждения): подключите банк заново';</span>
-<span id="L1595"><span class="lineNum">    1595</span>              : </span>
-<span id="L1596"><span class="lineNum">    1596</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1597"><span class="lineNum">    1597</span>              :   String get tellerEnvironment =&gt; 'Среда';</span>
-<span id="L1598"><span class="lineNum">    1598</span>              : </span>
-<span id="L1599"><span class="lineNum">    1599</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1600"><span class="lineNum">    1600</span>              :   String get tellerHeadline =&gt; 'Teller (US)';</span>
-<span id="L1601"><span class="lineNum">    1601</span>              : </span>
-<span id="L1602"><span class="lineNum">    1602</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1603"><span class="lineNum">    1603</span>              :   String get tellerIncomplete =&gt;</span>
-<span id="L1604"><span class="lineNum">    1604</span>              :       'Заполните ID приложения; сертификат и закрытый ключ нужны для реальных банковских данных';</span>
-<span id="L1605"><span class="lineNum">    1605</span>              : </span>
-<span id="L1606"><span class="lineNum">    1606</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1607"><span class="lineNum">    1607</span>              :   String get tellerKey =&gt; 'Закрытый ключ (PEM)';</span>
-<span id="L1608"><span class="lineNum">    1608</span>              : </span>
-<span id="L1609"><span class="lineNum">    1609</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1610"><span class="lineNum">    1610</span>              :   String get tellerKeyInvalid =&gt; 'Неверный закрытый ключ: ожидается PEM-блок \&quot;PRIVATE KEY\&quot;';</span>
-<span id="L1611"><span class="lineNum">    1611</span>              : </span>
-<span id="L1612"><span class="lineNum">    1612</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1613"><span class="lineNum">    1613</span>              :   String get tellerKeyTooltip =&gt;</span>
-<span id="L1614"><span class="lineNum">    1614</span>              :       'Скачивается вместе с сертификатом; хранится в зашифрованном виде. Оставьте пустым, чтобы сохранить текущий ключ';</span>
-<span id="L1615"><span class="lineNum">    1615</span>              : </span>
-<span id="L1616"><span class="lineNum">    1616</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1617"><span class="lineNum">    1617</span>              :   String get tellerMissingCertificate =&gt;</span>
-<span id="L1618"><span class="lineNum">    1618</span>              :       'Teller отклонил запрос без клиентского сертификата: загрузите сертификат и закрытый ключ или выберите sandbox';</span>
-<span id="L1619"><span class="lineNum">    1619</span>              : </span>
-<span id="L1620"><span class="lineNum">    1620</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1621"><span class="lineNum">    1621</span>              :   String get tellerSteps =&gt;</span>
-<span id="L1622"><span class="lineNum">    1622</span>              :       'Как подключиться:\n1. Зарегистрируйтесь на teller.io и откройте Teller Dashboard\n2. Скопируйте ID приложения, затем создайте и скачайте сертификат с закрытым ключом (Certificates)\n3. Заполните их ниже и выберите среду (sandbox: тестовые данные, вход в банк как \&quot;username\&quot; с паролем \&quot;password\&quot;)\n4. Нажмите «Подключить банк» и войдите в свой банк на открывшейся странице\n5. Выберите счёт и категорию бюджета, затем нажмите «Импортировать операции»';</span>
+<span id="L1593"><span class="lineNum">    1593</span>              :   String get tapToOpen =&gt; 'Нажмите для открытия';</span>
+<span id="L1594"><span class="lineNum">    1594</span>              : </span>
+<span id="L1595"><span class="lineNum">    1595</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1596"><span class="lineNum">    1596</span>              :   String get targetAmount =&gt; 'Целевая сумма';</span>
+<span id="L1597"><span class="lineNum">    1597</span>              : </span>
+<span id="L1598"><span class="lineNum">    1598</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1599"><span class="lineNum">    1599</span>              :   String get tellerAccessToken =&gt; 'Токен доступа';</span>
+<span id="L1600"><span class="lineNum">    1600</span>              : </span>
+<span id="L1601"><span class="lineNum">    1601</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1602"><span class="lineNum">    1602</span>              :   String get tellerAccessTokenTooltip =&gt;</span>
+<span id="L1603"><span class="lineNum">    1603</span>              :       'Показывается на странице подключения после привязки банка: вставьте его сюда, если Fingrom не открылся автоматически';</span>
+<span id="L1604"><span class="lineNum">    1604</span>              : </span>
+<span id="L1605"><span class="lineNum">    1605</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1606"><span class="lineNum">    1606</span>              :   String get tellerAppId =&gt; 'ID приложения';</span>
+<span id="L1607"><span class="lineNum">    1607</span>              : </span>
+<span id="L1608"><span class="lineNum">    1608</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1609"><span class="lineNum">    1609</span>              :   String get tellerAppIdTooltip =&gt; 'Показан в Teller Dashboard, начинается с \&quot;app_\&quot;';</span>
+<span id="L1610"><span class="lineNum">    1610</span>              : </span>
+<span id="L1611"><span class="lineNum">    1611</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1612"><span class="lineNum">    1612</span>              :   String get tellerCertificate =&gt; 'Сертификат (PEM)';</span>
+<span id="L1613"><span class="lineNum">    1613</span>              : </span>
+<span id="L1614"><span class="lineNum">    1614</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1615"><span class="lineNum">    1615</span>              :   String get tellerCertificateInvalid =&gt; 'Неверный сертификат: ожидается PEM-блок \&quot;CERTIFICATE\&quot;';</span>
+<span id="L1616"><span class="lineNum">    1616</span>              : </span>
+<span id="L1617"><span class="lineNum">    1617</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1618"><span class="lineNum">    1618</span>              :   String get tellerCertificateTooltip =&gt;</span>
+<span id="L1619"><span class="lineNum">    1619</span>              :       'Выдаётся в Teller Dashboard (Certificates); хранится в зашифрованном виде. Оставьте пустым, чтобы сохранить текущий сертификат';</span>
+<span id="L1620"><span class="lineNum">    1620</span>              : </span>
+<span id="L1621"><span class="lineNum">    1621</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1622"><span class="lineNum">    1622</span>              :   String get tellerConnectBank =&gt; 'Подключить банк';</span>
 <span id="L1623"><span class="lineNum">    1623</span>              : </span>
 <span id="L1624"><span class="lineNum">    1624</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1625"><span class="lineNum">    1625</span>              :   String get tellerUpload =&gt; 'Загрузить файл';</span>
+<span id="L1625"><span class="lineNum">    1625</span>              :   String get tellerConnectPage =&gt; 'Страница подключения';</span>
 <span id="L1626"><span class="lineNum">    1626</span>              : </span>
 <span id="L1627"><span class="lineNum">    1627</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1628"><span class="lineNum">    1628</span>              :   String get termPrivacy =&gt; 'Политика конфиденциальности';</span>
+<span id="L1628"><span class="lineNum">    1628</span>              :   String get tellerConnectPageTooltip =&gt; 'Открывает Teller Connect в браузере и возвращает токен доступа в Fingrom';</span>
 <span id="L1629"><span class="lineNum">    1629</span>              : </span>
 <span id="L1630"><span class="lineNum">    1630</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1631"><span class="lineNum">    1631</span>              :   String get termUse =&gt; 'Условия использования';</span>
-<span id="L1632"><span class="lineNum">    1632</span>              : </span>
-<span id="L1633"><span class="lineNum">    1633</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1634"><span class="lineNum">    1634</span>              :   String get title =&gt; 'Название';</span>
-<span id="L1635"><span class="lineNum">    1635</span>              : </span>
-<span id="L1636"><span class="lineNum">    1636</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1637"><span class="lineNum">    1637</span>              :   String get titleAccountTooltip =&gt; 'Введите идентификатор счёта';</span>
-<span id="L1638"><span class="lineNum">    1638</span>              : </span>
-<span id="L1639"><span class="lineNum">    1639</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1640"><span class="lineNum">    1640</span>              :   String get titleBudgetTooltip =&gt; 'Введите имя категории бюджета';</span>
-<span id="L1641"><span class="lineNum">    1641</span>              : </span>
-<span id="L1642"><span class="lineNum">    1642</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1643"><span class="lineNum">    1643</span>              :   String get titleGoal =&gt; 'Цель';</span>
-<span id="L1644"><span class="lineNum">    1644</span>              : </span>
-<span id="L1645"><span class="lineNum">    1645</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1646"><span class="lineNum">    1646</span>              :   String get titleGoalTooltip =&gt; 'Определите описание цели';</span>
+<span id="L1631"><span class="lineNum">    1631</span>              :   String get tellerDescription =&gt;</span>
+<span id="L1632"><span class="lineNum">    1632</span>              :       'Импорт остатков и операций банков и эмитентов карт США через Teller с собственным приложением, зарегистрированным на teller.io (бесплатный тариф допускает 100 реальных подключений к банкам). Доступ только для чтения: платежи не выполняются.';</span>
+<span id="L1633"><span class="lineNum">    1633</span>              : </span>
+<span id="L1634"><span class="lineNum">    1634</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1635"><span class="lineNum">    1635</span>              :   String get tellerDisconnected =&gt;</span>
+<span id="L1636"><span class="lineNum">    1636</span>              :       'Подключение к банку требует вашего внимания (например, нового входа или кода подтверждения): подключите банк заново';</span>
+<span id="L1637"><span class="lineNum">    1637</span>              : </span>
+<span id="L1638"><span class="lineNum">    1638</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1639"><span class="lineNum">    1639</span>              :   String get tellerEnvironment =&gt; 'Среда';</span>
+<span id="L1640"><span class="lineNum">    1640</span>              : </span>
+<span id="L1641"><span class="lineNum">    1641</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1642"><span class="lineNum">    1642</span>              :   String get tellerHeadline =&gt; 'Teller (US)';</span>
+<span id="L1643"><span class="lineNum">    1643</span>              : </span>
+<span id="L1644"><span class="lineNum">    1644</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1645"><span class="lineNum">    1645</span>              :   String get tellerIncomplete =&gt;</span>
+<span id="L1646"><span class="lineNum">    1646</span>              :       'Заполните ID приложения; сертификат и закрытый ключ нужны для реальных банковских данных';</span>
 <span id="L1647"><span class="lineNum">    1647</span>              : </span>
 <span id="L1648"><span class="lineNum">    1648</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1649"><span class="lineNum">    1649</span>              :   String get to =&gt; 'на';</span>
+<span id="L1649"><span class="lineNum">    1649</span>              :   String get tellerKey =&gt; 'Закрытый ключ (PEM)';</span>
 <span id="L1650"><span class="lineNum">    1650</span>              : </span>
 <span id="L1651"><span class="lineNum">    1651</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1652"><span class="lineNum">    1652</span>              :   String get total =&gt; 'всего';</span>
+<span id="L1652"><span class="lineNum">    1652</span>              :   String get tellerKeyInvalid =&gt; 'Неверный закрытый ключ: ожидается PEM-блок \&quot;PRIVATE KEY\&quot;';</span>
 <span id="L1653"><span class="lineNum">    1653</span>              : </span>
 <span id="L1654"><span class="lineNum">    1654</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1655"><span class="lineNum">    1655</span>              :   String get transactionFile =&gt; 'Файл журнала транзакций Фингром (.log)';</span>
-<span id="L1656"><span class="lineNum">    1656</span>              : </span>
-<span id="L1657"><span class="lineNum">    1657</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1658"><span class="lineNum">    1658</span>              :   String get transferHeadline =&gt; 'Перевод';</span>
-<span id="L1659"><span class="lineNum">    1659</span>              : </span>
-<span id="L1660"><span class="lineNum">    1660</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1661"><span class="lineNum">    1661</span>              :   String get transferTooltip =&gt; 'Установить детали перевода';</span>
-<span id="L1662"><span class="lineNum">    1662</span>              : </span>
-<span id="L1663"><span class="lineNum">    1663</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1664"><span class="lineNum">    1664</span>              :   String get transfersHeadline =&gt; 'Переводы';</span>
+<span id="L1655"><span class="lineNum">    1655</span>              :   String get tellerKeyTooltip =&gt;</span>
+<span id="L1656"><span class="lineNum">    1656</span>              :       'Скачивается вместе с сертификатом; хранится в зашифрованном виде. Оставьте пустым, чтобы сохранить текущий ключ';</span>
+<span id="L1657"><span class="lineNum">    1657</span>              : </span>
+<span id="L1658"><span class="lineNum">    1658</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1659"><span class="lineNum">    1659</span>              :   String get tellerMissingCertificate =&gt;</span>
+<span id="L1660"><span class="lineNum">    1660</span>              :       'Teller отклонил запрос без клиентского сертификата: загрузите сертификат и закрытый ключ или выберите sandbox';</span>
+<span id="L1661"><span class="lineNum">    1661</span>              : </span>
+<span id="L1662"><span class="lineNum">    1662</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1663"><span class="lineNum">    1663</span>              :   String get tellerSteps =&gt;</span>
+<span id="L1664"><span class="lineNum">    1664</span>              :       'Как подключиться:\n1. Зарегистрируйтесь на teller.io и откройте Teller Dashboard\n2. Скопируйте ID приложения, затем создайте и скачайте сертификат с закрытым ключом (Certificates)\n3. Заполните их ниже и выберите среду (sandbox: тестовые данные, вход в банк как \&quot;username\&quot; с паролем \&quot;password\&quot;)\n4. Нажмите «Подключить банк» и войдите в свой банк на открывшейся странице\n5. Выберите счёт и категорию бюджета, затем нажмите «Импортировать операции»';</span>
 <span id="L1665"><span class="lineNum">    1665</span>              : </span>
 <span id="L1666"><span class="lineNum">    1666</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1667"><span class="lineNum">    1667</span>              :   String get typeButton =&gt; 'Кнопка';</span>
+<span id="L1667"><span class="lineNum">    1667</span>              :   String get tellerUpload =&gt; 'Загрузить файл';</span>
 <span id="L1668"><span class="lineNum">    1668</span>              : </span>
 <span id="L1669"><span class="lineNum">    1669</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1670"><span class="lineNum">    1670</span>              :   String get upDescription =&gt;</span>
-<span id="L1671"><span class="lineNum">    1671</span>              :       'Импорт остатков и операций расходных и накопительных счетов Up с помощью персонального токена доступа. Переводы между связанными счетами Up (включая Round Ups) импортируются как переводы. Доступ только для чтения: платежи не выполняются.';</span>
-<span id="L1672"><span class="lineNum">    1672</span>              : </span>
-<span id="L1673"><span class="lineNum">    1673</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1674"><span class="lineNum">    1674</span>              :   String get upHeadline =&gt; 'Up Banking API (Австралия)';</span>
-<span id="L1675"><span class="lineNum">    1675</span>              : </span>
-<span id="L1676"><span class="lineNum">    1676</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1677"><span class="lineNum">    1677</span>              :   String get upToken =&gt; 'Персональный токен доступа';</span>
-<span id="L1678"><span class="lineNum">    1678</span>              : </span>
-<span id="L1679"><span class="lineNum">    1679</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1680"><span class="lineNum">    1680</span>              :   String get upTokenSteps =&gt;</span>
-<span id="L1681"><span class="lineNum">    1681</span>              :       'Как получить персональный токен доступа:\n1. Откройте приложение Up и перейдите в Data sharing → Personal Access Token (или войдите на api.up.com.au)\n2. Создайте токен и скопируйте его (он начинается с \&quot;up:yeah:\&quot;); новый токен заменяет предыдущий\n3. Вставьте его ниже и нажмите «Подключиться»\n4. Свяжите все счета Up (включая накопительные), чтобы переводы между ними импортировались как переводы';</span>
-<span id="L1682"><span class="lineNum">    1682</span>              : </span>
-<span id="L1683"><span class="lineNum">    1683</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1684"><span class="lineNum">    1684</span>              :   String get upTokenTooltip =&gt;</span>
-<span id="L1685"><span class="lineNum">    1685</span>              :       'Создаётся в приложении Up или на api.up.com.au; хранится в зашифрованном виде. Действует только последний токен';</span>
+<span id="L1670"><span class="lineNum">    1670</span>              :   String get termPrivacy =&gt; 'Политика конфиденциальности';</span>
+<span id="L1671"><span class="lineNum">    1671</span>              : </span>
+<span id="L1672"><span class="lineNum">    1672</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1673"><span class="lineNum">    1673</span>              :   String get termUse =&gt; 'Условия использования';</span>
+<span id="L1674"><span class="lineNum">    1674</span>              : </span>
+<span id="L1675"><span class="lineNum">    1675</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1676"><span class="lineNum">    1676</span>              :   String get title =&gt; 'Название';</span>
+<span id="L1677"><span class="lineNum">    1677</span>              : </span>
+<span id="L1678"><span class="lineNum">    1678</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1679"><span class="lineNum">    1679</span>              :   String get titleAccountTooltip =&gt; 'Введите идентификатор счёта';</span>
+<span id="L1680"><span class="lineNum">    1680</span>              : </span>
+<span id="L1681"><span class="lineNum">    1681</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1682"><span class="lineNum">    1682</span>              :   String get titleBudgetTooltip =&gt; 'Введите имя категории бюджета';</span>
+<span id="L1683"><span class="lineNum">    1683</span>              : </span>
+<span id="L1684"><span class="lineNum">    1684</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1685"><span class="lineNum">    1685</span>              :   String get titleGoal =&gt; 'Цель';</span>
 <span id="L1686"><span class="lineNum">    1686</span>              : </span>
 <span id="L1687"><span class="lineNum">    1687</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1688"><span class="lineNum">    1688</span>              :   String get updateAccountTooltip =&gt; 'Обновить счёт';</span>
+<span id="L1688"><span class="lineNum">    1688</span>              :   String get titleGoalTooltip =&gt; 'Определите описание цели';</span>
 <span id="L1689"><span class="lineNum">    1689</span>              : </span>
 <span id="L1690"><span class="lineNum">    1690</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1691"><span class="lineNum">    1691</span>              :   String get updateBillTooltip =&gt; 'Обновить чек';</span>
+<span id="L1691"><span class="lineNum">    1691</span>              :   String get to =&gt; 'на';</span>
 <span id="L1692"><span class="lineNum">    1692</span>              : </span>
 <span id="L1693"><span class="lineNum">    1693</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1694"><span class="lineNum">    1694</span>              :   String get updateBudgetTooltip =&gt; 'Обновить категорию бюджета';</span>
+<span id="L1694"><span class="lineNum">    1694</span>              :   String get total =&gt; 'всего';</span>
 <span id="L1695"><span class="lineNum">    1695</span>              : </span>
 <span id="L1696"><span class="lineNum">    1696</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1697"><span class="lineNum">    1697</span>              :   String get updateGoalTooltip =&gt; 'Обновить цель';</span>
+<span id="L1697"><span class="lineNum">    1697</span>              :   String get transactionFile =&gt; 'Файл журнала транзакций Фингром (.log)';</span>
 <span id="L1698"><span class="lineNum">    1698</span>              : </span>
 <span id="L1699"><span class="lineNum">    1699</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1700"><span class="lineNum">    1700</span>              :   String get updatePaymentTooltip =&gt; 'Обновить платёж';</span>
+<span id="L1700"><span class="lineNum">    1700</span>              :   String get transferHeadline =&gt; 'Перевод';</span>
 <span id="L1701"><span class="lineNum">    1701</span>              : </span>
 <span id="L1702"><span class="lineNum">    1702</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1703"><span class="lineNum">    1703</span>              :   String get username =&gt; 'Имя пользователя (счёт)';</span>
+<span id="L1703"><span class="lineNum">    1703</span>              :   String get transferTooltip =&gt; 'Установить детали перевода';</span>
 <span id="L1704"><span class="lineNum">    1704</span>              : </span>
 <span id="L1705"><span class="lineNum">    1705</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1706"><span class="lineNum">    1706</span>              :   String get uuid =&gt; 'Уникальный идентификатор транзакции';</span>
+<span id="L1706"><span class="lineNum">    1706</span>              :   String get transfersHeadline =&gt; 'Переводы';</span>
 <span id="L1707"><span class="lineNum">    1707</span>              : </span>
 <span id="L1708"><span class="lineNum">    1708</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1709"><span class="lineNum">    1709</span>              :   String get validTillDate =&gt; 'Действительно до';</span>
+<span id="L1709"><span class="lineNum">    1709</span>              :   String get typeButton =&gt; 'Кнопка';</span>
 <span id="L1710"><span class="lineNum">    1710</span>              : </span>
 <span id="L1711"><span class="lineNum">    1711</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1712"><span class="lineNum">    1712</span>              :   String get webDav =&gt; 'Веб-распределённое версионирование (WebDav)';</span>
-<span id="L1713"><span class="lineNum">    1713</span>              : </span>
-<span id="L1714"><span class="lineNum">    1714</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1715"><span class="lineNum">    1715</span>              :   String get wiseDescription =&gt;</span>
-<span id="L1716"><span class="lineNum">    1716</span>              :       'Импорт остатков и операций мультивалютных счетов Wise с помощью персонального API-токена. Конвертации между связанными балансами импортируются как переводы. Доступ только для чтения: платежи не выполняются.';</span>
+<span id="L1712"><span class="lineNum">    1712</span>              :   String get upDescription =&gt;</span>
+<span id="L1713"><span class="lineNum">    1713</span>              :       'Импорт остатков и операций расходных и накопительных счетов Up с помощью персонального токена доступа. Переводы между связанными счетами Up (включая Round Ups) импортируются как переводы. Доступ только для чтения: платежи не выполняются.';</span>
+<span id="L1714"><span class="lineNum">    1714</span>              : </span>
+<span id="L1715"><span class="lineNum">    1715</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1716"><span class="lineNum">    1716</span>              :   String get upHeadline =&gt; 'Up Banking API (Австралия)';</span>
 <span id="L1717"><span class="lineNum">    1717</span>              : </span>
 <span id="L1718"><span class="lineNum">    1718</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1719"><span class="lineNum">    1719</span>              :   String get wiseHeadline =&gt; 'Wise API (Global)';</span>
+<span id="L1719"><span class="lineNum">    1719</span>              :   String get upToken =&gt; 'Персональный токен доступа';</span>
 <span id="L1720"><span class="lineNum">    1720</span>              : </span>
 <span id="L1721"><span class="lineNum">    1721</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1722"><span class="lineNum">    1722</span>              :   String get wiseNoProfiles =&gt; 'Для токена нет доступных профилей Wise';</span>
-<span id="L1723"><span class="lineNum">    1723</span>              : </span>
-<span id="L1724"><span class="lineNum">    1724</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1725"><span class="lineNum">    1725</span>              :   String get wiseProfile =&gt; 'Профиль';</span>
-<span id="L1726"><span class="lineNum">    1726</span>              : </span>
-<span id="L1727"><span class="lineNum">    1727</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1728"><span class="lineNum">    1728</span>              :   String get wiseScaRequired =&gt;</span>
-<span id="L1729"><span class="lineNum">    1729</span>              :       'Wise требует строгой аутентификации клиента: откройте выписку по этому балансу в приложении Wise и повторите попытку';</span>
-<span id="L1730"><span class="lineNum">    1730</span>              : </span>
-<span id="L1731"><span class="lineNum">    1731</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1732"><span class="lineNum">    1732</span>              :   String get wiseToken =&gt; 'Персональный API-токен';</span>
-<span id="L1733"><span class="lineNum">    1733</span>              : </span>
-<span id="L1734"><span class="lineNum">    1734</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1735"><span class="lineNum">    1735</span>              :   String get wiseTokenSteps =&gt;</span>
-<span id="L1736"><span class="lineNum">    1736</span>              :       'Как получить персональный API-токен:\n1. Войдите на wise.com в браузере (в мобильном приложении токены не создаются)\n2. Откройте Настройки → Интеграции и инструменты → API-токены\n3. Нажмите «Добавить токен», задайте имя (например, Fingrom) и выберите доступ «Только чтение»\n4. Подтвердите двухэтапной проверкой и скопируйте токен\n5. Вставьте его ниже и нажмите «Подключиться»';</span>
+<span id="L1722"><span class="lineNum">    1722</span>              :   String get upTokenSteps =&gt;</span>
+<span id="L1723"><span class="lineNum">    1723</span>              :       'Как получить персональный токен доступа:\n1. Откройте приложение Up и перейдите в Data sharing → Personal Access Token (или войдите на api.up.com.au)\n2. Создайте токен и скопируйте его (он начинается с \&quot;up:yeah:\&quot;); новый токен заменяет предыдущий\n3. Вставьте его ниже и нажмите «Подключиться»\n4. Свяжите все счета Up (включая накопительные), чтобы переводы между ними импортировались как переводы';</span>
+<span id="L1724"><span class="lineNum">    1724</span>              : </span>
+<span id="L1725"><span class="lineNum">    1725</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1726"><span class="lineNum">    1726</span>              :   String get upTokenTooltip =&gt;</span>
+<span id="L1727"><span class="lineNum">    1727</span>              :       'Создаётся в приложении Up или на api.up.com.au; хранится в зашифрованном виде. Действует только последний токен';</span>
+<span id="L1728"><span class="lineNum">    1728</span>              : </span>
+<span id="L1729"><span class="lineNum">    1729</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1730"><span class="lineNum">    1730</span>              :   String get updateAccountTooltip =&gt; 'Обновить счёт';</span>
+<span id="L1731"><span class="lineNum">    1731</span>              : </span>
+<span id="L1732"><span class="lineNum">    1732</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1733"><span class="lineNum">    1733</span>              :   String get updateBillTooltip =&gt; 'Обновить чек';</span>
+<span id="L1734"><span class="lineNum">    1734</span>              : </span>
+<span id="L1735"><span class="lineNum">    1735</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1736"><span class="lineNum">    1736</span>              :   String get updateBudgetTooltip =&gt; 'Обновить категорию бюджета';</span>
 <span id="L1737"><span class="lineNum">    1737</span>              : </span>
 <span id="L1738"><span class="lineNum">    1738</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1739"><span class="lineNum">    1739</span>              :   String get wiseTokenTooltip =&gt;</span>
-<span id="L1740"><span class="lineNum">    1740</span>              :       'Создаётся в Wise в разделе Настройки → API-токены (только для чтения, если доступно); хранится в зашифрованном виде';</span>
-<span id="L1741"><span class="lineNum">    1741</span>              : </span>
-<span id="L1742"><span class="lineNum">    1742</span> <span class="tlaUNC">           0 :   @override</span></span>
-<span id="L1743"><span class="lineNum">    1743</span>              :   String get zoomState =&gt; 'Увеличить / Уменьшить';</span>
-<span id="L1744"><span class="lineNum">    1744</span>              : }</span>
+<span id="L1739"><span class="lineNum">    1739</span>              :   String get updateGoalTooltip =&gt; 'Обновить цель';</span>
+<span id="L1740"><span class="lineNum">    1740</span>              : </span>
+<span id="L1741"><span class="lineNum">    1741</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1742"><span class="lineNum">    1742</span>              :   String get updatePaymentTooltip =&gt; 'Обновить платёж';</span>
+<span id="L1743"><span class="lineNum">    1743</span>              : </span>
+<span id="L1744"><span class="lineNum">    1744</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1745"><span class="lineNum">    1745</span>              :   String get username =&gt; 'Имя пользователя (счёт)';</span>
+<span id="L1746"><span class="lineNum">    1746</span>              : </span>
+<span id="L1747"><span class="lineNum">    1747</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1748"><span class="lineNum">    1748</span>              :   String get uuid =&gt; 'Уникальный идентификатор транзакции';</span>
+<span id="L1749"><span class="lineNum">    1749</span>              : </span>
+<span id="L1750"><span class="lineNum">    1750</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1751"><span class="lineNum">    1751</span>              :   String get validTillDate =&gt; 'Действительно до';</span>
+<span id="L1752"><span class="lineNum">    1752</span>              : </span>
+<span id="L1753"><span class="lineNum">    1753</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1754"><span class="lineNum">    1754</span>              :   String get webDav =&gt; 'Веб-распределённое версионирование (WebDav)';</span>
+<span id="L1755"><span class="lineNum">    1755</span>              : </span>
+<span id="L1756"><span class="lineNum">    1756</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1757"><span class="lineNum">    1757</span>              :   String get wiseDescription =&gt;</span>
+<span id="L1758"><span class="lineNum">    1758</span>              :       'Импорт остатков и операций мультивалютных счетов Wise с помощью персонального API-токена. Конвертации между связанными балансами импортируются как переводы. Доступ только для чтения: платежи не выполняются.';</span>
+<span id="L1759"><span class="lineNum">    1759</span>              : </span>
+<span id="L1760"><span class="lineNum">    1760</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1761"><span class="lineNum">    1761</span>              :   String get wiseHeadline =&gt; 'Wise API (Global)';</span>
+<span id="L1762"><span class="lineNum">    1762</span>              : </span>
+<span id="L1763"><span class="lineNum">    1763</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1764"><span class="lineNum">    1764</span>              :   String get wiseNoProfiles =&gt; 'Для токена нет доступных профилей Wise';</span>
+<span id="L1765"><span class="lineNum">    1765</span>              : </span>
+<span id="L1766"><span class="lineNum">    1766</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1767"><span class="lineNum">    1767</span>              :   String get wiseProfile =&gt; 'Профиль';</span>
+<span id="L1768"><span class="lineNum">    1768</span>              : </span>
+<span id="L1769"><span class="lineNum">    1769</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1770"><span class="lineNum">    1770</span>              :   String get wiseScaRequired =&gt;</span>
+<span id="L1771"><span class="lineNum">    1771</span>              :       'Wise требует строгой аутентификации клиента: откройте выписку по этому балансу в приложении Wise и повторите попытку';</span>
+<span id="L1772"><span class="lineNum">    1772</span>              : </span>
+<span id="L1773"><span class="lineNum">    1773</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1774"><span class="lineNum">    1774</span>              :   String get wiseToken =&gt; 'Персональный API-токен';</span>
+<span id="L1775"><span class="lineNum">    1775</span>              : </span>
+<span id="L1776"><span class="lineNum">    1776</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1777"><span class="lineNum">    1777</span>              :   String get wiseTokenSteps =&gt;</span>
+<span id="L1778"><span class="lineNum">    1778</span>              :       'Как получить персональный API-токен:\n1. Войдите на wise.com в браузере (в мобильном приложении токены не создаются)\n2. Откройте Настройки → Интеграции и инструменты → API-токены\n3. Нажмите «Добавить токен», задайте имя (например, Fingrom) и выберите доступ «Только чтение»\n4. Подтвердите двухэтапной проверкой и скопируйте токен\n5. Вставьте его ниже и нажмите «Подключиться»';</span>
+<span id="L1779"><span class="lineNum">    1779</span>              : </span>
+<span id="L1780"><span class="lineNum">    1780</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1781"><span class="lineNum">    1781</span>              :   String get wiseTokenTooltip =&gt;</span>
+<span id="L1782"><span class="lineNum">    1782</span>              :       'Создаётся в Wise в разделе Настройки → API-токены (только для чтения, если доступно); хранится в зашифрованном виде';</span>
+<span id="L1783"><span class="lineNum">    1783</span>              : </span>
+<span id="L1784"><span class="lineNum">    1784</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L1785"><span class="lineNum">    1785</span>              :   String get zoomState =&gt; 'Увеличить / Уменьшить';</span>
+<span id="L1786"><span class="lineNum">    1786</span>              : }</span>
         </pre>
               </td>
             </tr>

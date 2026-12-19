@@ -37,7 +37,7 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-12-14 17:17:38</td>
+            <td class="headerValue">2026-12-19 11:06:01</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">-</td>
@@ -76,7 +76,7 @@
 <span id="L14"><span class="lineNum">      14</span>              :   DateTime _closedAt;</span>
 <span id="L15"><span class="lineNum">      15</span>              :   String type;</span>
 <span id="L16"><span class="lineNum">      16</span>              : </span>
-<span id="L17"><span class="lineNum">      17</span> <span class="tlaGNC">           3 :   AccountAppData({</span></span>
+<span id="L17"><span class="lineNum">      17</span> <span class="tlaGNC">           4 :   AccountAppData({</span></span>
 <span id="L18"><span class="lineNum">      18</span>              :     required super.title,</span>
 <span id="L19"><span class="lineNum">      19</span>              :     required this.type,</span>
 <span id="L20"><span class="lineNum">      20</span>              :     super.uuid,</span>
@@ -93,7 +93,7 @@
 <span id="L31"><span class="lineNum">      31</span>              :     String? closedAtFormatted,</span>
 <span id="L32"><span class="lineNum">      32</span>              :     super.hidden,</span>
 <span id="L33"><span class="lineNum">      33</span>              :     super.skip,</span>
-<span id="L34"><span class="lineNum">      34</span> <span class="tlaGNC">           3 :   }) : _closedAt = closedAt ?? (closedAtFormatted != null ? DateTime.parse(closedAtFormatted) : DateTime.now());</span></span>
+<span id="L34"><span class="lineNum">      34</span> <span class="tlaGNC">           4 :   }) : _closedAt = closedAt ?? (closedAtFormatted != null ? DateTime.parse(closedAtFormatted) : DateTime.now());</span></span>
 <span id="L35"><span class="lineNum">      35</span>              : </span>
 <span id="L36"><span class="lineNum">      36</span> <span class="tlaUNC">           0 :   @override</span></span>
 <span id="L37"><span class="lineNum">      37</span>              :   String getClassName() =&gt; 'AccountAppData';</span>
@@ -147,7 +147,7 @@
 <span id="L85"><span class="lineNum">      85</span>              :       };</span>
 <span id="L86"><span class="lineNum">      86</span>              : </span>
 <span id="L87"><span class="lineNum">      87</span>              :   // ignore: unnecessary_getters_setters</span>
-<span id="L88"><span class="lineNum">      88</span> <span class="tlaGNC">           2 :   DateTime get closedAt =&gt; _closedAt;</span></span>
+<span id="L88"><span class="lineNum">      88</span> <span class="tlaGNC">           4 :   DateTime get closedAt =&gt; _closedAt;</span></span>
 <span id="L89"><span class="lineNum">      89</span> <span class="tlaUNC">           0 :   set closedAt(DateTime value) =&gt; _closedAt = value;</span></span>
 <span id="L90"><span class="lineNum">      90</span> <span class="tlaUNC">           0 :   String get closedAtFormatted =&gt; _closedAt.yearMonth();</span></span>
 <span id="L91"><span class="lineNum">      91</span> <span class="tlaUNC">           0 :   set closedAtFormatted(String value) =&gt; _closedAt = DateTime.parse(value);</span></span>

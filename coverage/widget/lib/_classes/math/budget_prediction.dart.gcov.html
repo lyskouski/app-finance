@@ -31,13 +31,13 @@
             <td class="headerValue">lcov.info</td>
             <td></td>
             <td class="headerItem">Lines:</td>
-            <td class="headerCovTableEntryHi">94.3&nbsp;%</td>
+            <td class="headerCovTableEntryHi">100.0&nbsp;%</td>
             <td class="headerCovTableEntry">53</td>
-            <td class="headerCovTableEntry">50</td>
+            <td class="headerCovTableEntry">53</td>
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-12-14 17:19:31</td>
+            <td class="headerValue">2026-12-19 11:07:48</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">-</td>
@@ -78,8 +78,8 @@
 <span id="L16"><span class="lineNum">      16</span> <span class="tlaGNC">           2 :     if (value &gt; 0) {</span></span>
 <span id="L17"><span class="lineNum">      17</span> <span class="tlaGNC">           2 :       scope[category] = value;</span></span>
 <span id="L18"><span class="lineNum">      18</span>              :     } else {</span>
-<span id="L19"><span class="lineNum">      19</span> <span class="tlaUNC">           0 :       scope.remove(category);</span></span>
-<span id="L20"><span class="lineNum">      20</span> <span class="tlaUNC">           0 :       if (scope.isEmpty) _counts.remove(key);</span></span>
+<span id="L19"><span class="lineNum">      19</span> <span class="tlaGNC">           1 :       scope.remove(category);</span></span>
+<span id="L20"><span class="lineNum">      20</span> <span class="tlaGNC">           3 :       if (scope.isEmpty) _counts.remove(key);</span></span>
 <span id="L21"><span class="lineNum">      21</span>              :     }</span>
 <span id="L22"><span class="lineNum">      22</span>              :   }</span>
 <span id="L23"><span class="lineNum">      23</span>              : </span>
@@ -129,7 +129,7 @@
 <span id="L67"><span class="lineNum">      67</span> <span class="tlaGNC">           2 :   void remove(BillAppData item) {</span></span>
 <span id="L68"><span class="lineNum">      68</span> <span class="tlaGNC">           8 :     final previous = item.uuid != null ? _samples.remove(item.uuid) : null;</span></span>
 <span id="L69"><span class="lineNum">      69</span>              :     if (previous != null) {</span>
-<span id="L70"><span class="lineNum">      70</span> <span class="tlaUNC">           0 :       _apply(previous, -1);</span></span>
+<span id="L70"><span class="lineNum">      70</span> <span class="tlaGNC">           2 :       _apply(previous, -1);</span></span>
 <span id="L71"><span class="lineNum">      71</span>              :     }</span>
 <span id="L72"><span class="lineNum">      72</span>              :   }</span>
 <span id="L73"><span class="lineNum">      73</span>              : </span>

@@ -88,6 +88,7 @@ Která uživatelům umožní bez námahy spravovat své finance a zároveň zaji
   - PrivatBank Autoclient (Ukrajina)
   - monobank Personal API (Ukrajina)
 - Parser oznámení (Android): transakce z oznámení bankovních a platebních aplikací
+- AI asistenti (MCP, desktop): lokální server, přes který Claude a další asistenti čtou účty, rozpočty, cíle a transakce a volitelně přidávají výdaje, příjmy a převody
 - Export do souboru `XLSX` aplikace Excel
 - Šifrování dat
 - Lokalizace

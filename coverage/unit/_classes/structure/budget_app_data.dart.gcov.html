@@ -37,7 +37,7 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-12-14 17:17:38</td>
+            <td class="headerValue">2026-12-19 11:06:01</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">-</td>
@@ -85,7 +85,7 @@
 <span id="L23"><span class="lineNum">      23</span>              :   String type;</span>
 <span id="L24"><span class="lineNum">      24</span>              :   final int _month = DateTime.now().month;</span>
 <span id="L25"><span class="lineNum">      25</span>              : </span>
-<span id="L26"><span class="lineNum">      26</span> <span class="tlaGNC">           4 :   BudgetAppData({</span></span>
+<span id="L26"><span class="lineNum">      26</span> <span class="tlaGNC">           5 :   BudgetAppData({</span></span>
 <span id="L27"><span class="lineNum">      27</span>              :     required super.title,</span>
 <span id="L28"><span class="lineNum">      28</span>              :     super.uuid,</span>
 <span id="L29"><span class="lineNum">      29</span>              :     super.progress = 0.0,</span>
@@ -101,7 +101,7 @@
 <span id="L39"><span class="lineNum">      39</span>              :     this.type = '',</span>
 <span id="L40"><span class="lineNum">      40</span>              :     super.hidden,</span>
 <span id="L41"><span class="lineNum">      41</span>              :     super.skip,</span>
-<span id="L42"><span class="lineNum">      42</span> <span class="tlaGNC">           4 :   }) : super(</span></span>
+<span id="L42"><span class="lineNum">      42</span> <span class="tlaGNC">           5 :   }) : super(</span></span>
 <span id="L43"><span class="lineNum">      43</span>              :           details: amountLimit,</span>
 <span id="L44"><span class="lineNum">      44</span>              :         );</span>
 <span id="L45"><span class="lineNum">      45</span>              : </span>
@@ -199,9 +199,9 @@
 <span id="L137"><span class="lineNum">     137</span>              : </span>
 <span id="L138"><span class="lineNum">     138</span> <span class="tlaUNC">           0 :   double get progressLeft =&gt; progress &lt; 1 ? 1 - progress : 0.0;</span></span>
 <span id="L139"><span class="lineNum">     139</span>              : </span>
-<span id="L140"><span class="lineNum">     140</span> <span class="tlaGNC">          12 :   double get multiplication =&gt; amountSet[_month] ?? 1.0;</span></span>
+<span id="L140"><span class="lineNum">     140</span> <span class="tlaGNC">          16 :   double get multiplication =&gt; amountSet[_month] ?? 1.0;</span></span>
 <span id="L141"><span class="lineNum">     141</span>              : </span>
-<span id="L142"><span class="lineNum">     142</span> <span class="tlaGNC">          12 :   double get amountLimit =&gt; super.details * multiplication;</span></span>
+<span id="L142"><span class="lineNum">     142</span> <span class="tlaGNC">          16 :   double get amountLimit =&gt; super.details * multiplication;</span></span>
 <span id="L143"><span class="lineNum">     143</span> <span class="tlaGNC">           2 :   set amountLimit(double value) =&gt; super.details = value;</span></span>
 <span id="L144"><span class="lineNum">     144</span>              : </span>
 <span id="L145"><span class="lineNum">     145</span> <span class="tlaGNC">           1 :   DateTime getDateBoundary() {</span></span>

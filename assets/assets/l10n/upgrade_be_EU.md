@@ -5,6 +5,10 @@ Kali prahrama akazałasia karysnaj, nie zabudźciesia jaje acanić:
 
 _Poŭny spis abnaŭlieńniaŭ možna prahliadzieć u navihacyjnym punkcie «Ab Dadatku» na knopcy «Padkazki»._
 
+### 8.7.0
+- Dadadzieny ŠI-pamočniki (MCP) na kampjutary: lakaĺny server, abaronieny tokienam, dazvaliaje Claude i inšym ŠI-pamočnikam čytać rachunki, biudžety, mety i aperacyi
+- Dazvol (pa vybary) dlia pamočnika dadavać vydatki, dachody i pieravody
+
 ### 8.6.0
 - Dadadzieny Tehi: adviolnyja mietki dla vydatkaŭ, dachodaŭ i pieravodaŭ, dadajucca pa Enter abo praz kosku
 - Dadadziena staronka "Pošuk pa tehach": vydatki i dachody, paznačanyja abranymi tehami

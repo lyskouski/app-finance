@@ -88,6 +88,7 @@ Isso permite que os usuários gerenciem suas finanças sem esforço, garantindo 
   - PrivatBank Autoclient (Ucrânia)
   - monobank Personal API (Ucrânia)
 - Analisador de notificações (Android): transações a partir de notificações de aplicativos bancários e de pagamento
+- Assistentes de IA (MCP, desktop): servidor local para o Claude e outros assistentes lerem contas, orçamentos, metas e transações e, opcionalmente, adicionarem despesas, receitas e transferências
 - Exportar para arquivo Excel `XLSX`
 - Criptografia de dados
 - Localização

@@ -88,6 +88,7 @@ Bu, kullanıcıların mali durumlarını zahmetsizce yönetmelerini sağlarken k
   - PrivatBank Autoclient (Ukrayna)
   - monobank Personal API (Ukrayna)
 - Bildirim Ayrıştırıcı (Android): bankacılık ve ödeme uygulamalarının bildirimlerinden işlemler
+- Yapay zekâ asistanları (MCP, masaüstü): Claude ve diğer asistanların hesapları, bütçeleri, hedefleri ve işlemleri okuması, isteğe bağlı olarak giderler, gelirler ve transferler eklemesi için yerel sunucu
 - Excel `XLSX` dosyasına aktarın
 - Veri şifreleme
 - Yerelleştirme
