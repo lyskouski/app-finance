@@ -84,8 +84,7 @@ import 'app_localization_zh.dart';
 /// be consistent with the languages listed in the AppLocalizations.supportedLocales
 /// property.
 abstract class AppLocalizations {
-  AppLocalizations(String locale)
-      : localeName = intl.Intl.canonicalizedLocale(locale.toString());
+  AppLocalizations(String locale) : localeName = intl.Intl.canonicalizedLocale(locale.toString());
 
   final String localeName;
 
@@ -93,8 +92,7 @@ abstract class AppLocalizations {
     return Localizations.of<AppLocalizations>(context, AppLocalizations);
   }
 
-  static const LocalizationsDelegate<AppLocalizations> delegate =
-      _AppLocalizationsDelegate();
+  static const LocalizationsDelegate<AppLocalizations> delegate = _AppLocalizationsDelegate();
 
   /// A list of this localizations delegate along with the default localizations
   /// delegates.
@@ -106,8 +104,7 @@ abstract class AppLocalizations {
   /// Additional delegates can be added by appending to this list in
   /// MaterialApp. This list does not have to be used at all if a custom list
   /// of delegates is preferred or required.
-  static const List<LocalizationsDelegate<dynamic>> localizationsDelegates =
-      <LocalizationsDelegate<dynamic>>[
+  static const List<LocalizationsDelegate<dynamic>> localizationsDelegates = <LocalizationsDelegate<dynamic>>[
     delegate,
     GlobalMaterialLocalizations.delegate,
     GlobalCupertinoLocalizations.delegate,
@@ -1993,6 +1990,72 @@ abstract class AppLocalizations {
   /// **'Manager'**
   String get managerHeadline;
 
+  /// No description provided for @mcpCopyCommand.
+  ///
+  /// In en, this message translates to:
+  /// **'Copy Command for Claude Code'**
+  String get mcpCopyCommand;
+
+  /// No description provided for @mcpCopyConfig.
+  ///
+  /// In en, this message translates to:
+  /// **'Copy JSON Configuration'**
+  String get mcpCopyConfig;
+
+  /// No description provided for @mcpDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Let AI assistants such as Claude read your accounts, budgets, goals and transactions through the Model Context Protocol. The server runs inside this application, accepts connections from this computer only with the access token below, and is read-only: it cannot change your data.'**
+  String get mcpDescription;
+
+  /// No description provided for @mcpEnable.
+  ///
+  /// In en, this message translates to:
+  /// **'Run MCP Server'**
+  String get mcpEnable;
+
+  /// No description provided for @mcpHeadline.
+  ///
+  /// In en, this message translates to:
+  /// **'AI Assistants (MCP)'**
+  String get mcpHeadline;
+
+  /// No description provided for @mcpPort.
+  ///
+  /// In en, this message translates to:
+  /// **'Port'**
+  String get mcpPort;
+
+  /// No description provided for @mcpPortInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'Port must be a number from 1024 to 65535'**
+  String get mcpPortInvalid;
+
+  /// No description provided for @mcpPrivacy.
+  ///
+  /// In en, this message translates to:
+  /// **'What an assistant reads is sent to its provider. Turn the server off when you do not use it.'**
+  String get mcpPrivacy;
+
+  /// No description provided for @mcpResetToken.
+  ///
+  /// In en, this message translates to:
+  /// **'New Token'**
+  String get mcpResetToken;
+
+  /// No description provided for @mcpToken.
+  ///
+  /// In en, this message translates to:
+  /// **'Access Token'**
+  String get mcpToken;
+
+  /// No description provided for @mcpUrl.
+  ///
+  /// In en, this message translates to:
+  /// **'Server Address'**
+  String get mcpUrl;
+
   /// No description provided for @meaning.
   ///
   /// In en, this message translates to:
@@ -3380,8 +3443,7 @@ abstract class AppLocalizations {
   String get zoomState;
 }
 
-class _AppLocalizationsDelegate
-    extends LocalizationsDelegate<AppLocalizations> {
+class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {
   const _AppLocalizationsDelegate();
 
   @override
@@ -3502,8 +3564,7 @@ AppLocalizations lookupAppLocalizations(Locale locale) {
       return AppLocalizationsZh();
   }
 
-  throw FlutterError(
-      'AppLocalizations.delegate failed to load unsupported locale "$locale". This is likely '
+  throw FlutterError('AppLocalizations.delegate failed to load unsupported locale "$locale". This is likely '
       'an issue with the localizations generation tool. Please file an issue '
       'on GitHub with a reproducible sample app and the gen-l10n configuration '
       'that was used.');

@@ -3,6 +3,7 @@
 
 import 'package:app_finance/_classes/controller/deep_link/deep_link_handler.dart';
 import 'package:app_finance/_classes/herald/app_locale.dart';
+import 'package:app_finance/_classes/integration/mcp/mcp_controller.dart';
 import 'package:app_finance/_classes/integration/notification/notification_channel.dart';
 import 'package:app_finance/_configs/theme_helper.dart';
 import 'package:app_finance/_ext/build_context_ext.dart';
@@ -11,6 +12,7 @@ import 'package:app_finance/pages/integration/widgets/akahu_widget.dart';
 import 'package:app_finance/pages/integration/widgets/enablebanking_widget.dart';
 import 'package:app_finance/pages/integration/widgets/fints_widget.dart';
 import 'package:app_finance/pages/integration/widgets/investec_widget.dart';
+import 'package:app_finance/pages/integration/widgets/mcp_widget.dart';
 import 'package:app_finance/pages/integration/widgets/monobank_widget.dart';
 import 'package:app_finance/pages/integration/widgets/monzo_widget.dart';
 import 'package:app_finance/pages/integration/widgets/notification_widget.dart';
@@ -155,14 +157,22 @@ class IntegrationPageState extends AbstractPageState<IntegrationPage> {
       children: [
         for (final item in getProtocols()) buildItem(context, item),
         Divider(key: const ValueKey('integration_divider'), height: indent * 4),
-        if (NotificationChannel.isSupported) ...[
+        if (NotificationChannel.isSupported)
           buildItem(context, (
             id: 'notification',
             title: AppLocale.labels.notifyHeadline,
             icon: Icons.notifications_active_outlined,
             builder: (_) => const NotificationWidget(),
           )),
-          Divider(key: const ValueKey('integration_divider_end'), height: indent * 4),
+        if (McpController.isSupported)
+          buildItem(context, (
+            id: 'mcp',
+            title: AppLocale.labels.mcpHeadline,
+            icon: Icons.smart_toy_outlined,
+            builder: (_) => const McpWidget(),
+          )),
+        if (McpController.isSupported || NotificationChannel.isSupported) ...[
+          Divider(key: const ValueKey('integration_divider_services'), height: indent * 4),
         ],
         for (final item in getServices()) buildItem(context, item),
       ],

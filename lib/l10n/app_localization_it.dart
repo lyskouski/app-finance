@@ -9,8 +9,7 @@ class AppLocalizationsIt extends AppLocalizations {
   AppLocalizationsIt([String locale = 'it']) : super(locale);
 
   @override
-  String get a =>
-      'RUN `dart run grinder sort-translations --quiet` FOR ORDERING';
+  String get a => 'RUN `dart run grinder sort-translations --quiet` FOR ORDERING';
 
   @override
   String get aboutHeadline => 'Informazioni su';
@@ -73,12 +72,10 @@ class AppLocalizationsIt extends AppLocalizations {
   String get akahuHeadline => 'Akahu Personal App (Nuova Zelanda)';
 
   @override
-  String get akahuInactive =>
-      'Akahu ha perso l’accesso a questo conto: ricollegalo su my.akahu.nz/connections';
+  String get akahuInactive => 'Akahu ha perso l’accesso a questo conto: ricollegalo su my.akahu.nz/connections';
 
   @override
-  String get akahuIncomplete =>
-      'Compila il token App ID e il token di accesso utente';
+  String get akahuIncomplete => 'Compila il token App ID e il token di accesso utente';
 
   @override
   String get akahuRefresh => 'Aggiorna dati';
@@ -92,8 +89,7 @@ class AppLocalizationsIt extends AppLocalizations {
       'Come ottenere i token:\n1. Registrati su my.akahu.nz e collega le tue banche\n2. Apri la pagina «Developers», accetta i termini per sviluppatori e configura l’autenticazione a più fattori\n3. Copia il token App ID e il token di accesso utente\n4. Incollali qui sotto e premi «Connetti»';
 
   @override
-  String get akahuTokenTooltip =>
-      'Mostrato nella pagina «Developers» di my.akahu.nz; memorizzato cifrato';
+  String get akahuTokenTooltip => 'Mostrato nella pagina «Developers» di my.akahu.nz; memorizzato cifrato';
 
   @override
   String get akahuUserToken => 'Token di accesso utente';
@@ -139,8 +135,7 @@ class AppLocalizationsIt extends AppLocalizations {
   String get balanceDate => 'Aggiornamento della data del saldo';
 
   @override
-  String get balanceDateTooltip =>
-      'I risultati e le entrate precedenti a questa data non influiscono sul saldo.';
+  String get balanceDateTooltip => 'I risultati e le entrate precedenti a questa data non influiscono sul saldo.';
 
   @override
   String get balanceTooltip => 'Impostare il saldo';
@@ -359,8 +354,7 @@ class AppLocalizationsIt extends AppLocalizations {
   String get confirmHeader => 'Confermare l\'azione';
 
   @override
-  String get confirmTooltip =>
-      'Siete sicuri? Questa azione non può essere annullata.';
+  String get confirmTooltip => 'Siete sicuri? Questa azione non può essere annullata.';
 
   @override
   String get contributors => 'Contribuenti';
@@ -641,8 +635,7 @@ class AppLocalizationsIt extends AppLocalizations {
   String get enableBankingBank => 'Banca';
 
   @override
-  String get enableBankingCode =>
-      'Indirizzo della pagina aperta dopo l\'autorizzazione';
+  String get enableBankingCode => 'Indirizzo della pagina aperta dopo l\'autorizzazione';
 
   @override
   String get enableBankingCodeTooltip =>
@@ -666,12 +659,10 @@ class AppLocalizationsIt extends AppLocalizations {
   String get enableBankingKey => 'Chiave privata (PEM)';
 
   @override
-  String get enableBankingKeyInvalid =>
-      'Chiave privata non valida: è previsto un blocco PEM \"PRIVATE KEY\"';
+  String get enableBankingKeyInvalid => 'Chiave privata non valida: è previsto un blocco PEM \"PRIVATE KEY\"';
 
   @override
-  String get enableBankingKeyNotRsa =>
-      'Chiave privata non valida: è prevista una chiave RSA';
+  String get enableBankingKeyNotRsa => 'Chiave privata non valida: è prevista una chiave RSA';
 
   @override
   String get enableBankingKeyTooltip =>
@@ -681,12 +672,10 @@ class AppLocalizationsIt extends AppLocalizations {
   String get enableBankingLoadBanks => 'Carica banche';
 
   @override
-  String get enableBankingNoAuthPage =>
-      'Enable Banking non ha restituito alcuna pagina di autorizzazione';
+  String get enableBankingNoAuthPage => 'Enable Banking non ha restituito alcuna pagina di autorizzazione';
 
   @override
-  String get enableBankingNoCode =>
-      'Nessun codice di autorizzazione trovato nell\'indirizzo';
+  String get enableBankingNoCode => 'Nessun codice di autorizzazione trovato nell\'indirizzo';
 
   @override
   String get enableBankingRedirect => 'URL di reindirizzamento';
@@ -696,8 +685,7 @@ class AppLocalizationsIt extends AppLocalizations {
       'Registrato per l\'applicazione; la banca vi ritorna dopo l\'autorizzazione';
 
   @override
-  String get enableBankingStateMismatch =>
-      'L\'indirizzo appartiene a un\'altra autorizzazione, connettiti di nuovo';
+  String get enableBankingStateMismatch => 'L\'indirizzo appartiene a un\'altra autorizzazione, connettiti di nuovo';
 
   @override
   String get encryptionMode => 'Crittografia dei dati';
@@ -779,8 +767,7 @@ class AppLocalizationsIt extends AppLocalizations {
   String get finTsProductId => 'Numero di registrazione del prodotto';
 
   @override
-  String get finTsProductIdTooltip =>
-      'Rilasciato dalla Deutsche Kreditwirtschaft al produttore dell\'applicazione';
+  String get finTsProductIdTooltip => 'Rilasciato dalla Deutsche Kreditwirtschaft al produttore dell\'applicazione';
 
   @override
   String get finTsTan => 'TAN';
@@ -831,15 +818,13 @@ class AppLocalizationsIt extends AppLocalizations {
   }
 
   @override
-  String get goalProfitTooltip =>
-      'Profitto rispetto all\'obiettivo degli obiettivi';
+  String get goalProfitTooltip => 'Profitto rispetto all\'obiettivo degli obiettivi';
 
   @override
   String get goalTooltip => 'Obiettivi aperti';
 
   @override
-  String get hasEncrypted =>
-      'Una volta impostati, non possono essere modificati';
+  String get hasEncrypted => 'Una volta impostati, non possono essere modificati';
 
   @override
   String get helpTooltip => '[Mostra la descrizione della pagina';
@@ -878,8 +863,7 @@ class AppLocalizationsIt extends AppLocalizations {
   String get incomeTooltip => 'Imposta i dettagli del reddito';
 
   @override
-  String get integrationAccessDenied =>
-      'L\'accesso è stato revocato o le credenziali non sono corrette';
+  String get integrationAccessDenied => 'L\'accesso è stato revocato o le credenziali non sono corrette';
 
   @override
   String get integrationConnect => 'Connetti';
@@ -888,8 +872,7 @@ class AppLocalizationsIt extends AppLocalizations {
   String get integrationDateFrom => 'Importa movimenti dal';
 
   @override
-  String get integrationDefaultBudgetCategory =>
-      'Categoria di budget predefinita';
+  String get integrationDefaultBudgetCategory => 'Categoria di budget predefinita';
 
   @override
   String get integrationDisconnect => 'Disconnetti';
@@ -906,8 +889,7 @@ class AppLocalizationsIt extends AppLocalizations {
   }
 
   @override
-  String get integrationHttpsRequired =>
-      'Sono consentiti solo indirizzi sicuri (HTTPS)';
+  String get integrationHttpsRequired => 'Sono consentiti solo indirizzi sicuri (HTTPS)';
 
   @override
   String get integrationImport => 'Importa movimenti';
@@ -926,12 +908,10 @@ class AppLocalizationsIt extends AppLocalizations {
   String get integrationNoAccounts => 'La banca non ha fornito alcun conto';
 
   @override
-  String get integrationPaymentRequired =>
-      'Il servizio richiede un pagamento per l\'accesso';
+  String get integrationPaymentRequired => 'Il servizio richiede un pagamento per l\'accesso';
 
   @override
-  String get integrationSelectTarget =>
-      'Seleziona il conto e la categoria di budget per l\'importazione';
+  String get integrationSelectTarget => 'Seleziona il conto e la categoria di budget per l\'importazione';
 
   @override
   String integrationServiceError(Object value) {
@@ -959,8 +939,7 @@ class AppLocalizationsIt extends AppLocalizations {
   String get investecHeadline => 'Investec Programmable Banking (Sudafrica)';
 
   @override
-  String get investecIncomplete =>
-      'Compila l’ID client, il segreto e la chiave API';
+  String get investecIncomplete => 'Compila l’ID client, il segreto e la chiave API';
 
   @override
   String get investecSandbox => 'Sandbox (dati di prova)';
@@ -987,8 +966,7 @@ class AppLocalizationsIt extends AppLocalizations {
   String get isCreated => 'Già creato, seguire i passi successivi!';
 
   @override
-  String get isEncrypted =>
-      'Il file è crittografato (per impostazione predefinita)';
+  String get isEncrypted => 'Il file è crittografato (per impostazione predefinita)';
 
   @override
   String get isRequired => 'richiesto';
@@ -1007,6 +985,41 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get managerHeadline => 'Gestore';
+
+  @override
+  String get mcpCopyCommand => 'Copia comando per Claude Code';
+
+  @override
+  String get mcpCopyConfig => 'Copia configurazione JSON';
+
+  @override
+  String get mcpDescription =>
+      'Consenti ad assistenti IA come Claude di leggere conti, budget, obiettivi e transazioni tramite il Model Context Protocol. Il server è eseguito in questa applicazione, accetta connessioni solo da questo computer con il token di accesso qui sotto ed è in sola lettura: non può modificare i tuoi dati.';
+
+  @override
+  String get mcpEnable => 'Esegui server MCP';
+
+  @override
+  String get mcpHeadline => 'Assistenti IA (MCP)';
+
+  @override
+  String get mcpPort => 'Porta';
+
+  @override
+  String get mcpPortInvalid => 'La porta deve essere un numero da 1024 a 65535';
+
+  @override
+  String get mcpPrivacy =>
+      'Ciò che un assistente legge viene inviato al suo fornitore. Spegni il server quando non lo usi.';
+
+  @override
+  String get mcpResetToken => 'Nuovo token';
+
+  @override
+  String get mcpToken => 'Token di accesso';
+
+  @override
+  String get mcpUrl => 'Indirizzo del server';
 
   @override
   String get meaning => 'Significato';
@@ -1061,8 +1074,7 @@ class AppLocalizationsIt extends AppLocalizations {
       'Rilasciato su api.monobank.ua dopo la scansione del codice QR nell’app monobank; conservato cifrato';
 
   @override
-  String get monzoApprove =>
-      'Approva l’accesso nell’app Monzo, poi premi di nuovo «Connetti»';
+  String get monzoApprove => 'Approva l’accesso nell’app Monzo, poi premi di nuovo «Connetti»';
 
   @override
   String get monzoClientId => 'ID client';
@@ -1102,8 +1114,7 @@ class AppLocalizationsIt extends AppLocalizations {
   }
 
   @override
-  String get monzoIncomplete =>
-      'Compila l’ID client, il segreto client e l’URL di reindirizzamento';
+  String get monzoIncomplete => 'Compila l’ID client, il segreto client e l’URL di reindirizzamento';
 
   @override
   String get monzoRedirect => 'URL di reindirizzamento';
@@ -1311,8 +1322,7 @@ class AppLocalizationsIt extends AppLocalizations {
   String get privatBankIban => 'IBAN del conto';
 
   @override
-  String get privatBankIbanInvalid =>
-      'Inserisci un IBAN ucraino: UA seguito da 27 cifre';
+  String get privatBankIbanInvalid => 'Inserisci un IBAN ucraino: UA seguito da 27 cifre';
 
   @override
   String get privatBankIbanTooltip =>
@@ -1396,8 +1406,7 @@ class AppLocalizationsIt extends AppLocalizations {
   String get secureOtpCode => 'Codice password monouso';
 
   @override
-  String get secureOtpCodeInvalid =>
-      'Codice non valido! Per favore, genera un nuovo codice e inseriscilo';
+  String get secureOtpCodeInvalid => 'Codice non valido! Per favore, genera un nuovo codice e inseriscilo';
 
   @override
   String get secureOtpDeactivated => 'La protezione con password è disattivata';
@@ -1434,19 +1443,16 @@ class AppLocalizationsIt extends AppLocalizations {
   String get simpleFinHeadline => 'SimpleFIN Bridge (US)';
 
   @override
-  String get simpleFinNoCredentials =>
-      'Il SimpleFIN Bridge ha restituito un indirizzo di accesso senza credenziali';
+  String get simpleFinNoCredentials => 'Il SimpleFIN Bridge ha restituito un indirizzo di accesso senza credenziali';
 
   @override
   String get simpleFinToken => 'Token di configurazione SimpleFIN';
 
   @override
-  String get simpleFinTokenClaimed =>
-      'Il token di configurazione non esiste o è già stato utilizzato';
+  String get simpleFinTokenClaimed => 'Il token di configurazione non esiste o è già stato utilizzato';
 
   @override
-  String get simpleFinTokenInvalid =>
-      'Token di configurazione SimpleFIN non valido';
+  String get simpleFinTokenInvalid => 'Token di configurazione SimpleFIN non valido';
 
   @override
   String get simpleFinTokenTooltip =>
@@ -1516,8 +1522,7 @@ class AppLocalizationsIt extends AppLocalizations {
       'Come ottenere un token di accesso personale:\n1. Registrati su developer.starlingbank.com (gratis)\n2. Apri Personal Access, aggiungi il tuo conto Starling e approvalo nell’app Starling\n3. Crea un token con gli ambiti \"account:read\", \"balance:read\" e \"transaction:read\"\n4. Incollalo qui sotto e premi «Connetti»';
 
   @override
-  String get starlingTokenTooltip =>
-      'Creato su developer.starlingbank.com in Personal Access; memorizzato cifrato';
+  String get starlingTokenTooltip => 'Creato su developer.starlingbank.com in Personal Access; memorizzato cifrato';
 
   @override
   String get subscription =>
@@ -1578,8 +1583,7 @@ class AppLocalizationsIt extends AppLocalizations {
   String get tagsHeadline => 'Cerca per tag';
 
   @override
-  String get tagsTooltip =>
-      'Premi Invio o digita una virgola per aggiungere un tag';
+  String get tagsTooltip => 'Premi Invio o digita una virgola per aggiungere un tag';
 
   @override
   String get tapToOpen => 'Toccare per aprire';
@@ -1598,15 +1602,13 @@ class AppLocalizationsIt extends AppLocalizations {
   String get tellerAppId => 'ID dell\'applicazione';
 
   @override
-  String get tellerAppIdTooltip =>
-      'Mostrato nel Teller Dashboard, inizia con \"app_\"';
+  String get tellerAppIdTooltip => 'Mostrato nel Teller Dashboard, inizia con \"app_\"';
 
   @override
   String get tellerCertificate => 'Certificato (PEM)';
 
   @override
-  String get tellerCertificateInvalid =>
-      'Certificato non valido: è previsto un blocco PEM \"CERTIFICATE\"';
+  String get tellerCertificateInvalid => 'Certificato non valido: è previsto un blocco PEM \"CERTIFICATE\"';
 
   @override
   String get tellerCertificateTooltip =>
@@ -1644,8 +1646,7 @@ class AppLocalizationsIt extends AppLocalizations {
   String get tellerKey => 'Chiave privata (PEM)';
 
   @override
-  String get tellerKeyInvalid =>
-      'Chiave privata non valida: è previsto un blocco PEM \"PRIVATE KEY\"';
+  String get tellerKeyInvalid => 'Chiave privata non valida: è previsto un blocco PEM \"PRIVATE KEY\"';
 
   @override
   String get tellerKeyTooltip =>
@@ -1675,8 +1676,7 @@ class AppLocalizationsIt extends AppLocalizations {
   String get titleAccountTooltip => 'Inserire l\'identificativo del conto';
 
   @override
-  String get titleBudgetTooltip =>
-      'Inserire il nome della categoria di bilancio';
+  String get titleBudgetTooltip => 'Inserire il nome della categoria di bilancio';
 
   @override
   String get titleGoal => 'Obiettivo';
@@ -1691,8 +1691,7 @@ class AppLocalizationsIt extends AppLocalizations {
   String get total => 'totale';
 
   @override
-  String get transactionFile =>
-      'File di registro delle transazioni Fingrom (.log)';
+  String get transactionFile => 'File di registro delle transazioni Fingrom (.log)';
 
   @override
   String get transferHeadline => 'Trasferimento';
@@ -1749,8 +1748,7 @@ class AppLocalizationsIt extends AppLocalizations {
   String get validTillDate => 'Scadenza valida';
 
   @override
-  String get webDav =>
-      'Autenticazione e versionamento distribuiti via web (WebDav)';
+  String get webDav => 'Autenticazione e versionamento distribuiti via web (WebDav)';
 
   @override
   String get wiseDescription =>

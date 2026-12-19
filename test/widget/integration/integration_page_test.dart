@@ -2,6 +2,7 @@
 // Use of this source code is governed by a CC BY-NC-ND 4.0 license that can be found in the LICENSE file.
 
 import 'dart:convert';
+import 'dart:io';
 
 import 'package:app_finance/_classes/controller/deep_link/deep_link_handler.dart';
 import 'package:app_finance/_classes/integration/akahu/akahu_client.dart';
@@ -10,6 +11,8 @@ import 'package:app_finance/_classes/integration/enablebanking/enablebanking_cli
 import 'package:app_finance/_classes/integration/enablebanking/enablebanking_settings.dart';
 import 'package:app_finance/_classes/integration/fints/fints_settings.dart';
 import 'package:app_finance/_classes/integration/investec/investec_settings.dart';
+import 'package:app_finance/_classes/integration/mcp/mcp_controller.dart';
+import 'package:app_finance/_classes/integration/mcp/mcp_settings.dart';
 import 'package:app_finance/_classes/integration/notification/notification_channel.dart';
 import 'package:app_finance/_classes/integration/notification/notification_controller.dart';
 import 'package:app_finance/_classes/integration/monobank/monobank_client.dart';
@@ -44,6 +47,7 @@ import 'package:app_finance/pages/integration/widgets/akahu_widget.dart';
 import 'package:app_finance/pages/integration/widgets/enablebanking_widget.dart';
 import 'package:app_finance/pages/integration/widgets/fints_widget.dart';
 import 'package:app_finance/pages/integration/widgets/investec_widget.dart';
+import 'package:app_finance/pages/integration/widgets/mcp_widget.dart';
 import 'package:app_finance/pages/integration/widgets/monobank_widget.dart';
 import 'package:app_finance/pages/integration/widgets/monzo_widget.dart';
 import 'package:app_finance/pages/integration/widgets/notification_widget.dart';
@@ -58,14 +62,18 @@ import 'package:flutter/services.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:package_info_plus/package_info_plus.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:provider/provider.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../pump_main.dart';
 import '../../pump_main.wrapper.dart';
 import '../../unit/_classes/integration/enablebanking_test_keys.dart';
 
 const _iban = 'DE02120300000000202051';
+
+class _RealHttpOverrides extends HttpOverrides {}
 
 class FakeFinTsClient implements FinTsClient {
   final FinTsClientOptions options;
@@ -2054,5 +2062,80 @@ void main() {
     expect(notifications.map((e) => e['id']), ['n3']);
     expect(state.getList(AppDataType.bills, false).length, bills + 2);
     await tester.pump(const Duration(seconds: 10));
+  });
+
+  testWidgets('MCP server shares the accounts with an AI assistant on this computer', (WidgetTester tester) async {
+    // Real I/O (runAsync) completes the platform calls of the home page as well
+    PackageInfo.setMockInitialValues(
+        appName: 'Fingrom', packageName: 'fingrom', version: '1.2.3', buildNumber: '1', buildSignature: '');
+    SharedPreferences.setMockInitialValues({});
+    await PumpMain.init(tester);
+    final memory = <String, String>{};
+    final pref = AppPreferences.pref as WrapperMockSharedPreferences;
+    pref.mockGetString = (key) => memory[key] ?? (key == AppPreferences.prefCurrency ? 'USD' : null);
+    pref.mockSetString = (key, value) async {
+      memory[key!] = value!;
+      return true;
+    };
+    final state = Provider.of<AppData>(tester.element(find.byType(Scaffold).first), listen: false);
+    state.add(AccountAppData(title: 'MCP Wallet', type: AppAccountType.cash.toString(), details: 42.0, hidden: false));
+    // A port free at the moment
+    final port = (await tester.runAsync(() async {
+      final probe = await ServerSocket.bind(InternetAddress.loopbackIPv4, 0);
+      final value = probe.port;
+      await probe.close();
+      return value;
+    }))!;
+
+    Navigator.of(tester.element(find.byType(Scaffold).first)).push(MaterialPageRoute(
+      builder: (_) => const Scaffold(body: SingleChildScrollView(child: McpWidget())),
+    ));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const ValueKey('mcp_url')), findsNothing);
+
+    await tester.enterText(find.byType(TextField).first, '80');
+    final widgetState = tester.state<McpWidgetState>(find.byType(McpWidget));
+    await tester.runAsync(() => widgetState.toggle(true));
+    await tester.pumpAndSettle();
+    expect(find.text('Port must be a number from 1024 to 65535'), findsOneWidget);
+    expect(McpController.state.value.isRunning, false);
+
+    await tester.enterText(find.byType(TextField).first, '$port');
+    await tester.runAsync(() => widgetState.toggle(true));
+    await tester.pumpAndSettle();
+    expect(McpController.state.value.isRunning, true);
+    expect(McpSettings.load().isEnabled, true);
+    expect(find.text('http://127.0.0.1:$port/mcp'), findsOneWidget);
+    expect(find.byKey(const ValueKey('mcp_copy_command')), findsOneWidget);
+
+    final token = widgetState.token!;
+    // The test binding replaces HttpClient by a fake one: the base overrides create a real client
+    final reply = await tester.runAsync(() => HttpOverrides.runWithHttpOverrides(() async {
+          final client = HttpClient();
+          try {
+            final request = await client.postUrl(Uri.parse('http://127.0.0.1:$port/mcp'));
+            request.headers
+              ..set(HttpHeaders.authorizationHeader, 'Bearer $token')
+              ..contentType = ContentType.json;
+            request.write(jsonEncode({
+              'jsonrpc': '2.0',
+              'id': 1,
+              'method': 'tools/call',
+              'params': {'name': 'list_accounts'},
+            }));
+            final response = await request.close();
+            return jsonDecode(await response.transform(utf8.decoder).join());
+          } finally {
+            client.close(force: true);
+          }
+        }, _RealHttpOverrides()));
+    final accounts = reply['result']['structuredContent']['accounts'] as List;
+    expect(accounts.where((e) => e['title'] == 'MCP Wallet').single['balance'], 42.0);
+
+    await tester.runAsync(() => widgetState.toggle(false));
+    await tester.pumpAndSettle();
+    expect(McpController.state.value.isRunning, false);
+    expect(McpSettings.load().isEnabled, false);
+    expect(find.byKey(const ValueKey('mcp_url')), findsNothing);
   });
 }

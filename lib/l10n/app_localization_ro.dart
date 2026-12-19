@@ -9,8 +9,7 @@ class AppLocalizationsRo extends AppLocalizations {
   AppLocalizationsRo([String locale = 'ro']) : super(locale);
 
   @override
-  String get a =>
-      'RUN `dart run grinder sort-translations --quiet` FOR ORDERING';
+  String get a => 'RUN `dart run grinder sort-translations --quiet` FOR ORDERING';
 
   @override
   String get aboutHeadline => 'Despre';
@@ -73,12 +72,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get akahuHeadline => 'Akahu Personal App (Noua Zeelandă)';
 
   @override
-  String get akahuInactive =>
-      'Akahu a pierdut accesul la acest cont: reconectați-l pe my.akahu.nz/connections';
+  String get akahuInactive => 'Akahu a pierdut accesul la acest cont: reconectați-l pe my.akahu.nz/connections';
 
   @override
-  String get akahuIncomplete =>
-      'Completați tokenul App ID și tokenul de acces al utilizatorului';
+  String get akahuIncomplete => 'Completați tokenul App ID și tokenul de acces al utilizatorului';
 
   @override
   String get akahuRefresh => 'Reîmprospătare date';
@@ -92,8 +89,7 @@ class AppLocalizationsRo extends AppLocalizations {
       'Cum obțineți tokenurile:\n1. Înregistrați-vă pe my.akahu.nz și conectați-vă băncile\n2. Deschideți pagina „Developers”, acceptați condițiile pentru dezvoltatori și configurați autentificarea multifactor\n3. Copiați tokenul App ID și tokenul de acces al utilizatorului\n4. Lipiți-le mai jos și apăsați „Conectare”';
 
   @override
-  String get akahuTokenTooltip =>
-      'Afișat pe pagina „Developers” de pe my.akahu.nz; stocat criptat';
+  String get akahuTokenTooltip => 'Afișat pe pagina „Developers” de pe my.akahu.nz; stocat criptat';
 
   @override
   String get akahuUserToken => 'Token de acces al utilizatorului';
@@ -139,8 +135,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get balanceDate => 'Data actualizării soldului';
 
   @override
-  String get balanceDateTooltip =>
-      'Rezultatele și veniturile anterioare acestei date nu vor afecta soldul';
+  String get balanceDateTooltip => 'Rezultatele și veniturile anterioare acestei date nu vor afecta soldul';
 
   @override
   String get balanceTooltip => 'Setați soldul';
@@ -359,8 +354,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get confirmHeader => 'Confirmați acțiunea';
 
   @override
-  String get confirmTooltip =>
-      'Sunteți sigur? Această acțiune nu poate fi anulată.';
+  String get confirmTooltip => 'Sunteți sigur? Această acțiune nu poate fi anulată.';
 
   @override
   String get contributors => 'Contributori';
@@ -658,19 +652,16 @@ class AppLocalizationsRo extends AppLocalizations {
   String get enableBankingHeadline => 'Enable Banking (EU)';
 
   @override
-  String get enableBankingIncomplete =>
-      'Completați ID-ul aplicației, cheia privată, URL-ul de redirecționare și țara';
+  String get enableBankingIncomplete => 'Completați ID-ul aplicației, cheia privată, URL-ul de redirecționare și țara';
 
   @override
   String get enableBankingKey => 'Cheie privată (PEM)';
 
   @override
-  String get enableBankingKeyInvalid =>
-      'Cheie privată nevalidă: se așteaptă un bloc PEM \"PRIVATE KEY\"';
+  String get enableBankingKeyInvalid => 'Cheie privată nevalidă: se așteaptă un bloc PEM \"PRIVATE KEY\"';
 
   @override
-  String get enableBankingKeyNotRsa =>
-      'Cheie privată nevalidă: se așteaptă o cheie RSA';
+  String get enableBankingKeyNotRsa => 'Cheie privată nevalidă: se așteaptă o cheie RSA';
 
   @override
   String get enableBankingKeyTooltip =>
@@ -680,23 +671,19 @@ class AppLocalizationsRo extends AppLocalizations {
   String get enableBankingLoadBanks => 'Încarcă băncile';
 
   @override
-  String get enableBankingNoAuthPage =>
-      'Enable Banking nu a returnat nicio pagină de autorizare';
+  String get enableBankingNoAuthPage => 'Enable Banking nu a returnat nicio pagină de autorizare';
 
   @override
-  String get enableBankingNoCode =>
-      'Nu s-a găsit niciun cod de autorizare în adresă';
+  String get enableBankingNoCode => 'Nu s-a găsit niciun cod de autorizare în adresă';
 
   @override
   String get enableBankingRedirect => 'URL de redirecționare';
 
   @override
-  String get enableBankingRedirectTooltip =>
-      'Înregistrat pentru aplicație; banca revine la el după autorizare';
+  String get enableBankingRedirectTooltip => 'Înregistrat pentru aplicație; banca revine la el după autorizare';
 
   @override
-  String get enableBankingStateMismatch =>
-      'Adresa aparține altei autorizări, conectați-vă din nou';
+  String get enableBankingStateMismatch => 'Adresa aparține altei autorizări, conectați-vă din nou';
 
   @override
   String get encryptionMode => 'Criptarea datelor';
@@ -710,8 +697,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get errorExpired => 'Card expirat';
 
   @override
-  String get errorNegative =>
-      'Nu poate fi negativ! Vă rugăm, corectați eroarea';
+  String get errorNegative => 'Nu poate fi negativ! Vă rugăm, corectați eroarea';
 
   @override
   String get example => 'Exemplu';
@@ -746,8 +732,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get finTsBankCode => 'Cod bancar (BLZ)';
 
   @override
-  String get finTsCustomerId =>
-      'ID client (dacă diferă de ID-ul de utilizator)';
+  String get finTsCustomerId => 'ID client (dacă diferă de ID-ul de utilizator)';
 
   @override
   String get finTsDescription =>
@@ -774,15 +759,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get finTsPin => 'PIN';
 
   @override
-  String get finTsPinHint =>
-      'Folosit doar pentru această sesiune și niciodată salvat';
+  String get finTsPinHint => 'Folosit doar pentru această sesiune și niciodată salvat';
 
   @override
   String get finTsProductId => 'Număr de înregistrare al produsului';
 
   @override
-  String get finTsProductIdTooltip =>
-      'Emis de Deutsche Kreditwirtschaft producătorului aplicației';
+  String get finTsProductIdTooltip => 'Emis de Deutsche Kreditwirtschaft producătorului aplicației';
 
   @override
   String get finTsTan => 'TAN';
@@ -878,8 +861,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get incomeTooltip => 'Setați detaliile privind venitul';
 
   @override
-  String get integrationAccessDenied =>
-      'Accesul a fost revocat sau datele de autentificare sunt incorecte';
+  String get integrationAccessDenied => 'Accesul a fost revocat sau datele de autentificare sunt incorecte';
 
   @override
   String get integrationConnect => 'Conectare';
@@ -905,8 +887,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get integrationHttpsRequired =>
-      'Sunt permise doar adrese securizate (HTTPS)';
+  String get integrationHttpsRequired => 'Sunt permise doar adrese securizate (HTTPS)';
 
   @override
   String get integrationImport => 'Importă tranzacții';
@@ -925,12 +906,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get integrationNoAccounts => 'Banca nu a furnizat niciun cont';
 
   @override
-  String get integrationPaymentRequired =>
-      'Serviciul solicită o plată pentru acces';
+  String get integrationPaymentRequired => 'Serviciul solicită o plată pentru acces';
 
   @override
-  String get integrationSelectTarget =>
-      'Selectați contul și categoria de buget pentru import';
+  String get integrationSelectTarget => 'Selectați contul și categoria de buget pentru import';
 
   @override
   String integrationServiceError(Object value) {
@@ -938,8 +917,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get integrationUnexpectedResponse =>
-      'Răspuns neașteptat al serviciului';
+  String get integrationUnexpectedResponse => 'Răspuns neașteptat al serviciului';
 
   @override
   String get investecApiKey => 'Cheie API';
@@ -948,20 +926,17 @@ class AppLocalizationsRo extends AppLocalizations {
   String get investecClientId => 'ID client';
 
   @override
-  String get investecCredentialsTooltip =>
-      'Creat în Investec Online în Investec Developer → API keys; stocat criptat';
+  String get investecCredentialsTooltip => 'Creat în Investec Online în Investec Developer → API keys; stocat criptat';
 
   @override
   String get investecDescription =>
       'Importă soldurile și tranzacțiile conturilor Investec Private Banking (Africa de Sud) prin Programmable Banking API cu propriile chei API. Accesul este doar pentru citire: nu se efectuează plăți.';
 
   @override
-  String get investecHeadline =>
-      'Investec Programmable Banking (Africa de Sud)';
+  String get investecHeadline => 'Investec Programmable Banking (Africa de Sud)';
 
   @override
-  String get investecIncomplete =>
-      'Completați ID-ul clientului, secretul și cheia API';
+  String get investecIncomplete => 'Completați ID-ul clientului, secretul și cheia API';
 
   @override
   String get investecSandbox => 'Sandbox (date de test)';
@@ -1007,6 +982,40 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get managerHeadline => 'Manager';
+
+  @override
+  String get mcpCopyCommand => 'Copiază comanda pentru Claude Code';
+
+  @override
+  String get mcpCopyConfig => 'Copiază configurația JSON';
+
+  @override
+  String get mcpDescription =>
+      'Permiteți asistenților AI precum Claude să citească conturile, bugetele, obiectivele și tranzacțiile prin Model Context Protocol. Serverul rulează în această aplicație, acceptă conexiuni doar de pe acest computer cu tokenul de acces de mai jos și este doar pentru citire: nu vă poate modifica datele.';
+
+  @override
+  String get mcpEnable => 'Rulează serverul MCP';
+
+  @override
+  String get mcpHeadline => 'Asistenți AI (MCP)';
+
+  @override
+  String get mcpPort => 'Port';
+
+  @override
+  String get mcpPortInvalid => 'Portul trebuie să fie un număr între 1024 și 65535';
+
+  @override
+  String get mcpPrivacy => 'Ce citește un asistent este trimis furnizorului său. Opriți serverul când nu îl folosiți.';
+
+  @override
+  String get mcpResetToken => 'Token nou';
+
+  @override
+  String get mcpToken => 'Token de acces';
+
+  @override
+  String get mcpUrl => 'Adresa serverului';
 
   @override
   String get meaning => 'Înțeles';
@@ -1061,8 +1070,7 @@ class AppLocalizationsRo extends AppLocalizations {
       'Emis pe api.monobank.ua după scanarea codului QR în aplicația monobank; stocat criptat';
 
   @override
-  String get monzoApprove =>
-      'Aprobați accesul în aplicația Monzo, apoi apăsați din nou „Conectare”';
+  String get monzoApprove => 'Aprobați accesul în aplicația Monzo, apoi apăsați din nou „Conectare”';
 
   @override
   String get monzoClientId => 'ID client';
@@ -1078,8 +1086,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get monzoCode => 'Adresa paginii deschise după autentificare';
 
   @override
-  String get monzoCodeTooltip =>
-      'Dacă Fingrom nu s-a deschis automat, copiați adresa din browser și lipiți-o aici';
+  String get monzoCodeTooltip => 'Dacă Fingrom nu s-a deschis automat, copiați adresa din browser și lipiți-o aici';
 
   @override
   String get monzoDescription =>
@@ -1102,8 +1109,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get monzoIncomplete =>
-      'Completați ID-ul clientului, secretul clientului și URL-ul de redirecționare';
+  String get monzoIncomplete => 'Completați ID-ul clientului, secretul clientului și URL-ul de redirecționare';
 
   @override
   String get monzoRedirect => 'URL de redirecționare';
@@ -1125,8 +1131,7 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get noChartData =>
-      'Datele lipsesc (sau nu sunt suficiente) pentru a fi afișate';
+  String get noChartData => 'Datele lipsesc (sau nu sunt suficiente) pentru a fi afișate';
 
   @override
   String get notificationAccessSettings => 'Acces la notificări';
@@ -1170,8 +1175,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get notificationClear => 'Șterge capturate';
 
   @override
-  String get notificationCurrencyTooltip =>
-      'Sumele fără monedă (de ex. Debit 20,00) sunt luate în această monedă';
+  String get notificationCurrencyTooltip => 'Sumele fără monedă (de ex. Debit 20,00) sunt luate în această monedă';
 
   @override
   String get notificationDefaultAccount => 'Cont implicit';
@@ -1198,8 +1202,7 @@ class AppLocalizationsRo extends AppLocalizations {
       'Cuvinte urmate de două puncte și un comerciant (Locație: Magazin): tastați un cuvânt și apăsați Enter pentru a-l adăuga';
 
   @override
-  String get notificationNoApps =>
-      'Nu s-au primit încă notificări: aplicațiile apar aici după ce trimit o notificare';
+  String get notificationNoApps => 'Nu s-au primit încă notificări: aplicațiile apar aici după ce trimit o notificare';
 
   @override
   String get notificationUnparsed => 'Nerecunoscut';
@@ -1226,8 +1229,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get password => 'Parolă';
 
   @override
-  String get path =>
-      'Numele fișierului (în care se salvează sau din care se încarcă)';
+  String get path => 'Numele fișierului (în care se salvează sau din care se încarcă)';
 
   @override
   String get paymentType => 'Interval de plată';
@@ -1281,8 +1283,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get peerPing => 'ping';
 
   @override
-  String get peerSent =>
-      'Datele sunt transferate către dispozitivele conectate';
+  String get peerSent => 'Datele sunt transferate către dispozitivele conectate';
 
   @override
   String get peerStatus => 'Stare';
@@ -1314,8 +1315,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get privatBankIban => 'IBAN-ul contului';
 
   @override
-  String get privatBankIbanInvalid =>
-      'Introduceți un IBAN ucrainean: UA urmat de 27 de cifre';
+  String get privatBankIbanInvalid => 'Introduceți un IBAN ucrainean: UA urmat de 27 de cifre';
 
   @override
   String get privatBankIbanTooltip =>
@@ -1337,8 +1337,7 @@ class AppLocalizationsRo extends AppLocalizations {
       'Cum obțineți un token Autoclient:\n1. Autentificați-vă în Privat24 for Business\n2. Deschideți Integrare (Autoclient)\n3. Activați-o și copiați tokenul\n4. Lipiți-l mai jos și apăsați „Conectare”\n5. Adăugați IBAN-urile conturilor de importat';
 
   @override
-  String get privatBankTokenTooltip =>
-      'Emis în Privat24 for Business la Integrare (Autoclient); stocat criptat';
+  String get privatBankTokenTooltip => 'Emis în Privat24 for Business la Integrare (Autoclient); stocat criptat';
 
   @override
   String get processIsFinished => 'Terminat!';
@@ -1387,12 +1386,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get searchTooltip => 'Căutare';
 
   @override
-  String get secureBioNotMatch =>
-      'Autentificare eșuată! Vă rugăm să încercați din nou';
+  String get secureBioNotMatch => 'Autentificare eșuată! Vă rugăm să încercați din nou';
 
   @override
-  String get secureBioPromptReason =>
-      'Vă rugăm să vă autentificați pentru a continua';
+  String get secureBioPromptReason => 'Vă rugăm să vă autentificați pentru a continua';
 
   @override
   String get secureBioPromptTitle => 'Autentificare biometrică';
@@ -1401,8 +1398,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get secureOtpCode => 'Cod parolă unică';
 
   @override
-  String get secureOtpCodeInvalid =>
-      'Cod invalid! Vă rugăm să generați un cod nou și să-l introduceți';
+  String get secureOtpCodeInvalid => 'Cod invalid! Vă rugăm să generați un cod nou și să-l introduceți';
 
   @override
   String get secureOtpDeactivated => 'Protecția cu parolă este dezactivată';
@@ -1439,15 +1435,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get simpleFinHeadline => 'SimpleFIN Bridge (US)';
 
   @override
-  String get simpleFinNoCredentials =>
-      'SimpleFIN Bridge a returnat o adresă de acces fără date de autentificare';
+  String get simpleFinNoCredentials => 'SimpleFIN Bridge a returnat o adresă de acces fără date de autentificare';
 
   @override
   String get simpleFinToken => 'Token de configurare SimpleFIN';
 
   @override
-  String get simpleFinTokenClaimed =>
-      'Tokenul de configurare nu există sau a fost deja folosit';
+  String get simpleFinTokenClaimed => 'Tokenul de configurare nu există sau a fost deja folosit';
 
   @override
   String get simpleFinTokenInvalid => 'Token de configurare SimpleFIN nevalid';
@@ -1520,8 +1514,7 @@ class AppLocalizationsRo extends AppLocalizations {
       'Cum obțineți un token de acces personal:\n1. Înregistrați-vă pe developer.starlingbank.com (gratuit)\n2. Deschideți Personal Access, adăugați contul Starling și aprobați-l în aplicația Starling\n3. Creați un token cu domeniile \"account:read\", \"balance:read\" și \"transaction:read\"\n4. Lipiți-l mai jos și apăsați „Conectare”';
 
   @override
-  String get starlingTokenTooltip =>
-      'Creat pe developer.starlingbank.com în Personal Access; stocat criptat';
+  String get starlingTokenTooltip => 'Creat pe developer.starlingbank.com în Personal Access; stocat criptat';
 
   @override
   String get subscription =>
@@ -1582,8 +1575,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get tagsHeadline => 'Căutare după etichete';
 
   @override
-  String get tagsTooltip =>
-      'Apăsați Enter sau tastați o virgulă pentru a adăuga o etichetă';
+  String get tagsTooltip => 'Apăsați Enter sau tastați o virgulă pentru a adăuga o etichetă';
 
   @override
   String get tapToOpen => 'Atingeți pentru a deschide';
@@ -1602,15 +1594,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get tellerAppId => 'ID aplicație';
 
   @override
-  String get tellerAppIdTooltip =>
-      'Afișat în Teller Dashboard, începe cu \"app_\"';
+  String get tellerAppIdTooltip => 'Afișat în Teller Dashboard, începe cu \"app_\"';
 
   @override
   String get tellerCertificate => 'Certificat (PEM)';
 
   @override
-  String get tellerCertificateInvalid =>
-      'Certificat nevalid: se așteaptă un bloc PEM \"CERTIFICATE\"';
+  String get tellerCertificateInvalid => 'Certificat nevalid: se așteaptă un bloc PEM \"CERTIFICATE\"';
 
   @override
   String get tellerCertificateTooltip =>
@@ -1648,8 +1638,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get tellerKey => 'Cheie privată (PEM)';
 
   @override
-  String get tellerKeyInvalid =>
-      'Cheie privată nevalidă: se așteaptă un bloc PEM \"PRIVATE KEY\"';
+  String get tellerKeyInvalid => 'Cheie privată nevalidă: se așteaptă un bloc PEM \"PRIVATE KEY\"';
 
   @override
   String get tellerKeyTooltip =>
@@ -1694,8 +1683,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get total => 'total';
 
   @override
-  String get transactionFile =>
-      'Fișierul jurnal al tranzacțiilor Fingrom (.log)';
+  String get transactionFile => 'Fișierul jurnal al tranzacțiilor Fingrom (.log)';
 
   @override
   String get transferHeadline => 'Transfer';
@@ -1762,8 +1750,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get wiseHeadline => 'Wise API (Global)';
 
   @override
-  String get wiseNoProfiles =>
-      'Nu există profiluri Wise disponibile pentru token';
+  String get wiseNoProfiles => 'Nu există profiluri Wise disponibile pentru token';
 
   @override
   String get wiseProfile => 'Profil';

@@ -9,8 +9,7 @@ class AppLocalizationsCs extends AppLocalizations {
   AppLocalizationsCs([String locale = 'cs']) : super(locale);
 
   @override
-  String get a =>
-      'RUN `dart run grinder sort-translations --quiet` FOR ORDERING';
+  String get a => 'RUN `dart run grinder sort-translations --quiet` FOR ORDERING';
 
   @override
   String get aboutHeadline => 'O stránkách';
@@ -73,12 +72,10 @@ class AppLocalizationsCs extends AppLocalizations {
   String get akahuHeadline => 'Akahu Personal App (Nový Zéland)';
 
   @override
-  String get akahuInactive =>
-      'Akahu ztratilo přístup k tomuto účtu: znovu jej připojte na my.akahu.nz/connections';
+  String get akahuInactive => 'Akahu ztratilo přístup k tomuto účtu: znovu jej připojte na my.akahu.nz/connections';
 
   @override
-  String get akahuIncomplete =>
-      'Vyplňte token App ID a uživatelský přístupový token';
+  String get akahuIncomplete => 'Vyplňte token App ID a uživatelský přístupový token';
 
   @override
   String get akahuRefresh => 'Obnovit data';
@@ -92,8 +89,7 @@ class AppLocalizationsCs extends AppLocalizations {
       'Jak získat tokeny:\n1. Zaregistrujte se na my.akahu.nz a připojte své banky\n2. Otevřete stránku „Developers“, přijměte podmínky pro vývojáře a nastavte vícefaktorové ověřování\n3. Zkopírujte token App ID a uživatelský přístupový token\n4. Vložte je níže a stiskněte „Připojit“';
 
   @override
-  String get akahuTokenTooltip =>
-      'Zobrazuje se na stránce „Developers“ na my.akahu.nz; ukládá se šifrovaně';
+  String get akahuTokenTooltip => 'Zobrazuje se na stránce „Developers“ na my.akahu.nz; ukládá se šifrovaně';
 
   @override
   String get akahuUserToken => 'Uživatelský přístupový token';
@@ -139,8 +135,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get balanceDate => 'Datum aktualizace zůstatku';
 
   @override
-  String get balanceDateTooltip =>
-      'Výnosy a příjmy před tímto datem zůstatek neovlivní.';
+  String get balanceDateTooltip => 'Výnosy a příjmy před tímto datem zůstatek neovlivní.';
 
   @override
   String get balanceTooltip => 'Nastavení zůstatku';
@@ -657,19 +652,16 @@ class AppLocalizationsCs extends AppLocalizations {
   String get enableBankingHeadline => 'Enable Banking (EU)';
 
   @override
-  String get enableBankingIncomplete =>
-      'Vyplňte ID aplikace, soukromý klíč, URL přesměrování a zemi';
+  String get enableBankingIncomplete => 'Vyplňte ID aplikace, soukromý klíč, URL přesměrování a zemi';
 
   @override
   String get enableBankingKey => 'Soukromý klíč (PEM)';
 
   @override
-  String get enableBankingKeyInvalid =>
-      'Neplatný soukromý klíč: očekává se blok PEM \"PRIVATE KEY\"';
+  String get enableBankingKeyInvalid => 'Neplatný soukromý klíč: očekává se blok PEM \"PRIVATE KEY\"';
 
   @override
-  String get enableBankingKeyNotRsa =>
-      'Neplatný soukromý klíč: očekává se klíč RSA';
+  String get enableBankingKeyNotRsa => 'Neplatný soukromý klíč: očekává se klíč RSA';
 
   @override
   String get enableBankingKeyTooltip =>
@@ -679,8 +671,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get enableBankingLoadBanks => 'Načíst banky';
 
   @override
-  String get enableBankingNoAuthPage =>
-      'Enable Banking nevrátil stránku autorizace';
+  String get enableBankingNoAuthPage => 'Enable Banking nevrátil stránku autorizace';
 
   @override
   String get enableBankingNoCode => 'V adrese nebyl nalezen autorizační kód';
@@ -689,12 +680,10 @@ class AppLocalizationsCs extends AppLocalizations {
   String get enableBankingRedirect => 'URL přesměrování';
 
   @override
-  String get enableBankingRedirectTooltip =>
-      'Registrována pro aplikaci; banka se na ni po autorizaci vrátí';
+  String get enableBankingRedirectTooltip => 'Registrována pro aplikaci; banka se na ni po autorizaci vrátí';
 
   @override
-  String get enableBankingStateMismatch =>
-      'Adresa patří k jiné autorizaci, připojte se znovu';
+  String get enableBankingStateMismatch => 'Adresa patří k jiné autorizaci, připojte se znovu';
 
   @override
   String get encryptionMode => 'Šifrování dat';
@@ -753,8 +742,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get finTsHeadline => 'Financial Transaction Services (FinTS 4.1)';
 
   @override
-  String get finTsIncomplete =>
-      'Vyplňte URL serveru, kód banky, ID uživatele a registrační číslo produktu';
+  String get finTsIncomplete => 'Vyplňte URL serveru, kód banky, ID uživatele a registrační číslo produktu';
 
   @override
   String finTsLoginChanged(Object value) {
@@ -770,15 +758,13 @@ class AppLocalizationsCs extends AppLocalizations {
   String get finTsPin => 'PIN';
 
   @override
-  String get finTsPinHint =>
-      'Použije se pouze pro tuto relaci a nikdy se neukládá';
+  String get finTsPinHint => 'Použije se pouze pro tuto relaci a nikdy se neukládá';
 
   @override
   String get finTsProductId => 'Registrační číslo produktu';
 
   @override
-  String get finTsProductIdTooltip =>
-      'Vydává Deutsche Kreditwirtschaft výrobci aplikace';
+  String get finTsProductIdTooltip => 'Vydává Deutsche Kreditwirtschaft výrobci aplikace';
 
   @override
   String get finTsTan => 'TAN';
@@ -874,8 +860,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get incomeTooltip => 'Nastavení podrobností o příjmech';
 
   @override
-  String get integrationAccessDenied =>
-      'Přístup byl odvolán nebo jsou přihlašovací údaje nesprávné';
+  String get integrationAccessDenied => 'Přístup byl odvolán nebo jsou přihlašovací údaje nesprávné';
 
   @override
   String get integrationConnect => 'Připojit';
@@ -901,8 +886,7 @@ class AppLocalizationsCs extends AppLocalizations {
   }
 
   @override
-  String get integrationHttpsRequired =>
-      'Povoleny jsou pouze zabezpečené adresy (HTTPS)';
+  String get integrationHttpsRequired => 'Povoleny jsou pouze zabezpečené adresy (HTTPS)';
 
   @override
   String get integrationImport => 'Importovat transakce';
@@ -924,8 +908,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get integrationPaymentRequired => 'Služba vyžaduje za přístup platbu';
 
   @override
-  String get integrationSelectTarget =>
-      'Vyberte účet a kategorii rozpočtu pro import';
+  String get integrationSelectTarget => 'Vyberte účet a kategorii rozpočtu pro import';
 
   @override
   String integrationServiceError(Object value) {
@@ -950,8 +933,7 @@ class AppLocalizationsCs extends AppLocalizations {
       'Import zůstatků a transakcí účtů Investec Private Banking (Jihoafrická republika) přes Programmable Banking API s vlastními klíči API. Přístup pouze pro čtení: neprovádějí se žádné platby.';
 
   @override
-  String get investecHeadline =>
-      'Investec Programmable Banking (Jihoafrická republika)';
+  String get investecHeadline => 'Investec Programmable Banking (Jihoafrická republika)';
 
   @override
   String get investecIncomplete => 'Vyplňte ID klienta, tajný klíč a klíč API';
@@ -1000,6 +982,40 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get managerHeadline => 'Správce';
+
+  @override
+  String get mcpCopyCommand => 'Kopírovat příkaz pro Claude Code';
+
+  @override
+  String get mcpCopyConfig => 'Kopírovat konfiguraci JSON';
+
+  @override
+  String get mcpDescription =>
+      'Umožněte AI asistentům, jako je Claude, číst vaše účty, rozpočty, cíle a transakce přes Model Context Protocol. Server běží uvnitř této aplikace, přijímá připojení pouze z tohoto počítače s přístupovým tokenem níže a je jen pro čtení: nemůže měnit vaše data.';
+
+  @override
+  String get mcpEnable => 'Spustit MCP server';
+
+  @override
+  String get mcpHeadline => 'AI asistenti (MCP)';
+
+  @override
+  String get mcpPort => 'Port';
+
+  @override
+  String get mcpPortInvalid => 'Port musí být číslo od 1024 do 65535';
+
+  @override
+  String get mcpPrivacy => 'Co asistent přečte, je odesláno jeho poskytovateli. Když server nepoužíváte, vypněte jej.';
+
+  @override
+  String get mcpResetToken => 'Nový token';
+
+  @override
+  String get mcpToken => 'Přístupový token';
+
+  @override
+  String get mcpUrl => 'Adresa serveru';
 
   @override
   String get meaning => 'Význam';
@@ -1054,8 +1070,7 @@ class AppLocalizationsCs extends AppLocalizations {
       'Vydává se na api.monobank.ua po naskenování QR kódu v aplikaci monobank; uložen šifrovaně';
 
   @override
-  String get monzoApprove =>
-      'Schvalte přístup v aplikaci Monzo a poté znovu stiskněte „Připojit“';
+  String get monzoApprove => 'Schvalte přístup v aplikaci Monzo a poté znovu stiskněte „Připojit“';
 
   @override
   String get monzoClientId => 'ID klienta';
@@ -1095,8 +1110,7 @@ class AppLocalizationsCs extends AppLocalizations {
   }
 
   @override
-  String get monzoIncomplete =>
-      'Vyplňte ID klienta, tajný klíč klienta a URL přesměrování';
+  String get monzoIncomplete => 'Vyplňte ID klienta, tajný klíč klienta a URL přesměrování';
 
   @override
   String get monzoRedirect => 'URL přesměrování';
@@ -1118,8 +1132,7 @@ class AppLocalizationsCs extends AppLocalizations {
   }
 
   @override
-  String get noChartData =>
-      'Chybí údaje (nebo jich není dostatek), aby se zobrazily';
+  String get noChartData => 'Chybí údaje (nebo jich není dostatek), aby se zobrazily';
 
   @override
   String get notificationAccessSettings => 'Přístup k oznámením';
@@ -1163,8 +1176,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get notificationClear => 'Vymazat zachycená';
 
   @override
-  String get notificationCurrencyTooltip =>
-      'Částky bez měny (např. Debit 20.00) se berou v této měně';
+  String get notificationCurrencyTooltip => 'Částky bez měny (např. Debit 20.00) se berou v této měně';
 
   @override
   String get notificationDefaultAccount => 'Výchozí účet';
@@ -1308,8 +1320,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get privatBankIbanInvalid => 'Zadejte ukrajinský IBAN: UA a 27 číslic';
 
   @override
-  String get privatBankIbanTooltip =>
-      'API neposkytuje seznam účtů: přidejte IBAN účtů jeden po druhém';
+  String get privatBankIbanTooltip => 'API neposkytuje seznam účtů: přidejte IBAN účtů jeden po druhém';
 
   @override
   String privatBankNotReady(Object value) {
@@ -1377,8 +1388,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get searchTooltip => 'Vyhledávání';
 
   @override
-  String get secureBioNotMatch =>
-      'Ověření se nezdařilo! Zkuste to prosím znovu';
+  String get secureBioNotMatch => 'Ověření se nezdařilo! Zkuste to prosím znovu';
 
   @override
   String get secureBioPromptReason => 'Pro pokračování se prosím ověřte';
@@ -1390,8 +1400,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get secureOtpCode => 'Jednorázové heslo';
 
   @override
-  String get secureOtpCodeInvalid =>
-      'Neplatné! Získejte nový kód a zadejte jej.';
+  String get secureOtpCodeInvalid => 'Neplatné! Získejte nový kód a zadejte jej.';
 
   @override
   String get secureOtpDeactivated => 'Ochrana heslem je deaktivována';
@@ -1428,15 +1437,13 @@ class AppLocalizationsCs extends AppLocalizations {
   String get simpleFinHeadline => 'SimpleFIN Bridge (US)';
 
   @override
-  String get simpleFinNoCredentials =>
-      'SimpleFIN Bridge vrátil přístupovou adresu bez přihlašovacích údajů';
+  String get simpleFinNoCredentials => 'SimpleFIN Bridge vrátil přístupovou adresu bez přihlašovacích údajů';
 
   @override
   String get simpleFinToken => 'Instalační token SimpleFIN';
 
   @override
-  String get simpleFinTokenClaimed =>
-      'Instalační token neexistuje nebo již byl použit';
+  String get simpleFinTokenClaimed => 'Instalační token neexistuje nebo již byl použit';
 
   @override
   String get simpleFinTokenInvalid => 'Neplatný instalační token SimpleFIN';
@@ -1495,8 +1502,7 @@ class AppLocalizationsCs extends AppLocalizations {
       'Import zůstatků a transakcí účtů Starling Bank pomocí osobního přístupového tokenu z vašeho bezplatného vývojářského účtu. Přístup pouze pro čtení: neprovádějí se žádné platby.';
 
   @override
-  String get starlingHeadline =>
-      'Starling Bank Personal Access (Spojené království)';
+  String get starlingHeadline => 'Starling Bank Personal Access (Spojené království)';
 
   @override
   String get starlingScopes =>
@@ -1572,8 +1578,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get tagsHeadline => 'Hledat podle štítků';
 
   @override
-  String get tagsTooltip =>
-      'Stiskněte Enter nebo napište čárku pro přidání štítku';
+  String get tagsTooltip => 'Stiskněte Enter nebo napište čárku pro přidání štítku';
 
   @override
   String get tapToOpen => 'Klepnutím otevřete';
@@ -1592,15 +1597,13 @@ class AppLocalizationsCs extends AppLocalizations {
   String get tellerAppId => 'ID aplikace';
 
   @override
-  String get tellerAppIdTooltip =>
-      'Zobrazeno v Teller Dashboard, začíná na \"app_\"';
+  String get tellerAppIdTooltip => 'Zobrazeno v Teller Dashboard, začíná na \"app_\"';
 
   @override
   String get tellerCertificate => 'Certifikát (PEM)';
 
   @override
-  String get tellerCertificateInvalid =>
-      'Neplatný certifikát: očekává se blok PEM \"CERTIFICATE\"';
+  String get tellerCertificateInvalid => 'Neplatný certifikát: očekává se blok PEM \"CERTIFICATE\"';
 
   @override
   String get tellerCertificateTooltip =>
@@ -1613,8 +1616,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get tellerConnectPage => 'Stránka připojení';
 
   @override
-  String get tellerConnectPageTooltip =>
-      'Otevře Teller Connect v prohlížeči a vrátí přístupový token do Fingrom';
+  String get tellerConnectPageTooltip => 'Otevře Teller Connect v prohlížeči a vrátí přístupový token do Fingrom';
 
   @override
   String get tellerDescription =>
@@ -1638,8 +1640,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get tellerKey => 'Soukromý klíč (PEM)';
 
   @override
-  String get tellerKeyInvalid =>
-      'Neplatný soukromý klíč: očekává se blok PEM \"PRIVATE KEY\"';
+  String get tellerKeyInvalid => 'Neplatný soukromý klíč: očekává se blok PEM \"PRIVATE KEY\"';
 
   @override
   String get tellerKeyTooltip =>
@@ -1751,8 +1752,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get wiseHeadline => 'Wise API (Global)';
 
   @override
-  String get wiseNoProfiles =>
-      'Pro token nejsou k dispozici žádné profily Wise';
+  String get wiseNoProfiles => 'Pro token nejsou k dispozici žádné profily Wise';
 
   @override
   String get wiseProfile => 'Profil';

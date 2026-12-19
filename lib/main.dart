@@ -16,6 +16,8 @@ import 'package:app_finance/_classes/herald/app_sync.dart';
 import 'package:app_finance/_classes/herald/app_theme.dart';
 import 'package:app_finance/_classes/herald/app_start_of_week.dart';
 import 'package:app_finance/_classes/herald/app_zoom.dart';
+import 'package:app_finance/_classes/integration/mcp/mcp_controller.dart';
+import 'package:app_finance/_classes/integration/mcp/mcp_source.dart';
 import 'package:app_finance/_classes/integration/notification/notification_background.dart';
 import 'package:app_finance/_classes/storage/app_preferences.dart';
 import 'package:app_finance/_classes/structure/navigation/app_page_route.dart';
@@ -200,6 +202,12 @@ class MyApp extends StatefulWidget {
 }
 
 class MyAppState extends State<MyApp> {
+  @override
+  void initState() {
+    super.initState();
+    McpController.restore(() => AppDataSource(context.read<AppData>()));
+  }
+
   WidgetBuilder? getPage(String route, Object? arguments) {
     AppRoute.current = route;
     final args = arguments as Map<String, dynamic>?;

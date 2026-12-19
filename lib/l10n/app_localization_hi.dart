@@ -9,8 +9,7 @@ class AppLocalizationsHi extends AppLocalizations {
   AppLocalizationsHi([String locale = 'hi']) : super(locale);
 
   @override
-  String get a =>
-      'RUN `dart run grinder sort-translations --quiet` FOR ORDERING';
+  String get a => 'RUN `dart run grinder sort-translations --quiet` FOR ORDERING';
 
   @override
   String get aboutHeadline => 'के बारे में';
@@ -73,8 +72,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String get akahuHeadline => 'Akahu Personal App (न्यूज़ीलैंड)';
 
   @override
-  String get akahuInactive =>
-      'Akahu ने इस खाते तक पहुँच खो दी है: इसे my.akahu.nz/connections पर फिर से कनेक्ट करें';
+  String get akahuInactive => 'Akahu ने इस खाते तक पहुँच खो दी है: इसे my.akahu.nz/connections पर फिर से कनेक्ट करें';
 
   @override
   String get akahuIncomplete => 'App ID टोकन और उपयोगकर्ता एक्सेस टोकन भरें';
@@ -91,8 +89,7 @@ class AppLocalizationsHi extends AppLocalizations {
       'टोकन कैसे प्राप्त करें:\n1. my.akahu.nz पर साइन अप करें और अपने बैंक कनेक्ट करें\n2. \"Developers\" पेज खोलें, डेवलपर शर्तें स्वीकार करें और मल्टी-फ़ैक्टर ऑथेंटिकेशन सेट करें\n3. App ID टोकन और उपयोगकर्ता एक्सेस टोकन कॉपी करें\n4. इन्हें नीचे चिपकाएँ और \"कनेक्ट करें\" दबाएँ';
 
   @override
-  String get akahuTokenTooltip =>
-      'my.akahu.nz के \"Developers\" पेज पर दिखाया जाता है; एन्क्रिप्ट करके संग्रहीत';
+  String get akahuTokenTooltip => 'my.akahu.nz के \"Developers\" पेज पर दिखाया जाता है; एन्क्रिप्ट करके संग्रहीत';
 
   @override
   String get akahuUserToken => 'उपयोगकर्ता एक्सेस टोकन';
@@ -138,8 +135,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String get balanceDate => 'शेष तिथि अद्यतन';
 
   @override
-  String get balanceDateTooltip =>
-      'इस तिथि से पहले के परिणाम और आय शेष राशि को प्रभावित नहीं करेंगे';
+  String get balanceDateTooltip => 'इस तिथि से पहले के परिणाम और आय शेष राशि को प्रभावित नहीं करेंगे';
 
   @override
   String get balanceTooltip => 'संतुलन स्थापित करें';
@@ -358,8 +354,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String get confirmHeader => 'कार्रवाई की पुष्टि करें';
 
   @override
-  String get confirmTooltip =>
-      'क्या आपको यकीन है? इस एक्शन को वापस नहीं किया जा सकता।';
+  String get confirmTooltip => 'क्या आपको यकीन है? इस एक्शन को वापस नहीं किया जा सकता।';
 
   @override
   String get contributors => 'योगदानकर्ताओं';
@@ -643,8 +638,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String get enableBankingCode => 'प्राधिकरण के बाद खुले पृष्ठ का पता';
 
   @override
-  String get enableBankingCodeTooltip =>
-      'बैंक में पहुँच की पुष्टि करें, फिर ब्राउज़र से पता कॉपी करके यहाँ पेस्ट करें';
+  String get enableBankingCodeTooltip => 'बैंक में पहुँच की पुष्टि करें, फिर ब्राउज़र से पता कॉपी करके यहाँ पेस्ट करें';
 
   @override
   String get enableBankingCountry => 'देश (ISO कोड, जैसे DE)';
@@ -657,19 +651,16 @@ class AppLocalizationsHi extends AppLocalizations {
   String get enableBankingHeadline => 'Enable Banking (EU)';
 
   @override
-  String get enableBankingIncomplete =>
-      'ऐप्लिकेशन आईडी, निजी कुंजी, रीडायरेक्ट URL और देश भरें';
+  String get enableBankingIncomplete => 'ऐप्लिकेशन आईडी, निजी कुंजी, रीडायरेक्ट URL और देश भरें';
 
   @override
   String get enableBankingKey => 'निजी कुंजी (PEM)';
 
   @override
-  String get enableBankingKeyInvalid =>
-      'अमान्य निजी कुंजी: PEM ब्लॉक \"PRIVATE KEY\" अपेक्षित है';
+  String get enableBankingKeyInvalid => 'अमान्य निजी कुंजी: PEM ब्लॉक \"PRIVATE KEY\" अपेक्षित है';
 
   @override
-  String get enableBankingKeyNotRsa =>
-      'अमान्य निजी कुंजी: RSA कुंजी अपेक्षित है';
+  String get enableBankingKeyNotRsa => 'अमान्य निजी कुंजी: RSA कुंजी अपेक्षित है';
 
   @override
   String get enableBankingKeyTooltip =>
@@ -679,8 +670,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String get enableBankingLoadBanks => 'बैंक लोड करें';
 
   @override
-  String get enableBankingNoAuthPage =>
-      'Enable Banking ने कोई प्राधिकरण पृष्ठ नहीं लौटाया';
+  String get enableBankingNoAuthPage => 'Enable Banking ने कोई प्राधिकरण पृष्ठ नहीं लौटाया';
 
   @override
   String get enableBankingNoCode => 'पते में कोई प्राधिकरण कोड नहीं मिला';
@@ -689,12 +679,10 @@ class AppLocalizationsHi extends AppLocalizations {
   String get enableBankingRedirect => 'रीडायरेक्ट URL';
 
   @override
-  String get enableBankingRedirectTooltip =>
-      'ऐप्लिकेशन के लिए पंजीकृत; प्राधिकरण के बाद बैंक इसी पर लौटता है';
+  String get enableBankingRedirectTooltip => 'ऐप्लिकेशन के लिए पंजीकृत; प्राधिकरण के बाद बैंक इसी पर लौटता है';
 
   @override
-  String get enableBankingStateMismatch =>
-      'यह पता किसी अन्य प्राधिकरण का है, फिर से कनेक्ट करें';
+  String get enableBankingStateMismatch => 'यह पता किसी अन्य प्राधिकरण का है, फिर से कनेक्ट करें';
 
   @override
   String get encryptionMode => 'डेटा एन्क्रिप्शन';
@@ -753,8 +741,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String get finTsHeadline => 'Financial Transaction Services (FinTS 4.1)';
 
   @override
-  String get finTsIncomplete =>
-      'सर्वर URL, बैंक कोड, उपयोगकर्ता आईडी और उत्पाद पंजीकरण संख्या भरें';
+  String get finTsIncomplete => 'सर्वर URL, बैंक कोड, उपयोगकर्ता आईडी और उत्पाद पंजीकरण संख्या भरें';
 
   @override
   String finTsLoginChanged(Object value) {
@@ -770,15 +757,13 @@ class AppLocalizationsHi extends AppLocalizations {
   String get finTsPin => 'PIN';
 
   @override
-  String get finTsPinHint =>
-      'केवल इस सत्र के लिए उपयोग होता है और कभी संग्रहीत नहीं किया जाता';
+  String get finTsPinHint => 'केवल इस सत्र के लिए उपयोग होता है और कभी संग्रहीत नहीं किया जाता';
 
   @override
   String get finTsProductId => 'उत्पाद पंजीकरण संख्या';
 
   @override
-  String get finTsProductIdTooltip =>
-      'Deutsche Kreditwirtschaft द्वारा ऐप निर्माता को जारी की जाती है';
+  String get finTsProductIdTooltip => 'Deutsche Kreditwirtschaft द्वारा ऐप निर्माता को जारी की जाती है';
 
   @override
   String get finTsTan => 'TAN';
@@ -874,8 +859,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String get incomeTooltip => 'आय विवरण निर्धारित करें';
 
   @override
-  String get integrationAccessDenied =>
-      'पहुँच रद्द कर दी गई है या क्रेडेंशियल गलत हैं';
+  String get integrationAccessDenied => 'पहुँच रद्द कर दी गई है या क्रेडेंशियल गलत हैं';
 
   @override
   String get integrationConnect => 'कनेक्ट करें';
@@ -901,8 +885,7 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get integrationHttpsRequired =>
-      'केवल सुरक्षित (HTTPS) पतों की अनुमति है';
+  String get integrationHttpsRequired => 'केवल सुरक्षित (HTTPS) पतों की अनुमति है';
 
   @override
   String get integrationImport => 'लेनदेन आयात करें';
@@ -949,8 +932,7 @@ class AppLocalizationsHi extends AppLocalizations {
       'अपनी API कुंजियों से Programmable Banking API के माध्यम से Investec Private Banking खातों (दक्षिण अफ्रीका) के बैलेंस और लेन-देन इम्पोर्ट करें। एक्सेस केवल पढ़ने के लिए है: कोई भुगतान नहीं किया जाता।';
 
   @override
-  String get investecHeadline =>
-      'Investec Programmable Banking (दक्षिण अफ्रीका)';
+  String get investecHeadline => 'Investec Programmable Banking (दक्षिण अफ्रीका)';
 
   @override
   String get investecIncomplete => 'क्लाइंट आईडी, सीक्रेट और API कुंजी भरें';
@@ -1001,6 +983,40 @@ class AppLocalizationsHi extends AppLocalizations {
   String get managerHeadline => 'प्रबंधक';
 
   @override
+  String get mcpCopyCommand => 'Claude Code के लिए कमांड कॉपी करें';
+
+  @override
+  String get mcpCopyConfig => 'JSON कॉन्फ़िगरेशन कॉपी करें';
+
+  @override
+  String get mcpDescription =>
+      'Claude जैसे AI सहायकों को Model Context Protocol के माध्यम से आपके खाते, बजट, लक्ष्य और लेनदेन पढ़ने दें। सर्वर इसी एप्लिकेशन के भीतर चलता है, केवल इसी कंप्यूटर से नीचे दिए गए एक्सेस टोकन के साथ कनेक्शन स्वीकार करता है, और केवल-पढ़ने के लिए है: यह आपका डेटा नहीं बदल सकता।';
+
+  @override
+  String get mcpEnable => 'MCP सर्वर चलाएँ';
+
+  @override
+  String get mcpHeadline => 'AI सहायक (MCP)';
+
+  @override
+  String get mcpPort => 'पोर्ट';
+
+  @override
+  String get mcpPortInvalid => 'पोर्ट 1024 से 65535 तक की संख्या होनी चाहिए';
+
+  @override
+  String get mcpPrivacy => 'सहायक जो पढ़ता है वह उसके प्रदाता को भेजा जाता है। उपयोग न करने पर सर्वर बंद कर दें।';
+
+  @override
+  String get mcpResetToken => 'नया टोकन';
+
+  @override
+  String get mcpToken => 'एक्सेस टोकन';
+
+  @override
+  String get mcpUrl => 'सर्वर पता';
+
+  @override
   String get meaning => 'अर्थ';
 
   @override
@@ -1016,8 +1032,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String get minute => 'मिनट';
 
   @override
-  String get missingContent =>
-      'फ़ाइल संसाधित नहीं की जा सकती (या तो रद्द की गई)';
+  String get missingContent => 'फ़ाइल संसाधित नहीं की जा सकती (या तो रद्द की गई)';
 
   @override
   String get monobankCreateAccount => 'खाता बनाएँ';
@@ -1054,8 +1069,7 @@ class AppLocalizationsHi extends AppLocalizations {
       'monobank ऐप में QR कोड स्कैन करने के बाद api.monobank.ua पर जारी किया जाता है; एन्क्रिप्टेड रूप में संग्रहीत';
 
   @override
-  String get monzoApprove =>
-      'Monzo ऐप में पहुँच को स्वीकृत करें, फिर \"कनेक्ट करें\" दोबारा दबाएँ';
+  String get monzoApprove => 'Monzo ऐप में पहुँच को स्वीकृत करें, फिर \"कनेक्ट करें\" दोबारा दबाएँ';
 
   @override
   String get monzoClientId => 'क्लाइंट आईडी';
@@ -1071,16 +1085,14 @@ class AppLocalizationsHi extends AppLocalizations {
   String get monzoCode => 'साइन-इन के बाद खुले पृष्ठ का पता';
 
   @override
-  String get monzoCodeTooltip =>
-      'यदि Fingrom अपने आप नहीं खुला है, तो ब्राउज़र से पता कॉपी करके यहाँ पेस्ट करें';
+  String get monzoCodeTooltip => 'यदि Fingrom अपने आप नहीं खुला है, तो ब्राउज़र से पता कॉपी करके यहाँ पेस्ट करें';
 
   @override
   String get monzoDescription =>
       'developers.monzo.com पर पंजीकृत अपने स्वयं के OAuth क्लाइंट के साथ Monzo खातों के बैलेंस और लेन-देन इम्पोर्ट करें (केवल व्यक्तिगत उपयोग के लिए)। एक्सेस केवल पढ़ने के लिए है: कोई भुगतान नहीं किया जाता।';
 
   @override
-  String get monzoExpired =>
-      'Monzo तक पहुँच की अवधि समाप्त हो गई है: फिर से कनेक्ट करें';
+  String get monzoExpired => 'Monzo तक पहुँच की अवधि समाप्त हो गई है: फिर से कनेक्ट करें';
 
   @override
   String monzoFullHistory(Object value) {
@@ -1096,15 +1108,13 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get monzoIncomplete =>
-      'क्लाइंट आईडी, क्लाइंट सीक्रेट और रीडायरेक्ट URL भरें';
+  String get monzoIncomplete => 'क्लाइंट आईडी, क्लाइंट सीक्रेट और रीडायरेक्ट URL भरें';
 
   @override
   String get monzoRedirect => 'रीडायरेक्ट URL';
 
   @override
-  String get monzoRedirectTooltip =>
-      'OAuth क्लाइंट के लिए ठीक यही पता सेट करें; साइन-इन के बाद Monzo इसी पर लौटता है';
+  String get monzoRedirectTooltip => 'OAuth क्लाइंट के लिए ठीक यही पता सेट करें; साइन-इन के बाद Monzo इसी पर लौटता है';
 
   @override
   String get monzoSteps =>
@@ -1163,8 +1173,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String get notificationClear => 'प्राप्त सूचनाएँ साफ़ करें';
 
   @override
-  String get notificationCurrencyTooltip =>
-      'बिना मुद्रा वाली राशियाँ (जैसे डेबिट 20.00) इस मुद्रा में ली जाती हैं';
+  String get notificationCurrencyTooltip => 'बिना मुद्रा वाली राशियाँ (जैसे डेबिट 20.00) इस मुद्रा में ली जाती हैं';
 
   @override
   String get notificationDefaultAccount => 'डिफ़ॉल्ट खाता';
@@ -1191,8 +1200,7 @@ class AppLocalizationsHi extends AppLocalizations {
       'शब्द जिनके बाद कोलन और व्यापारी आता है (स्थान: दुकान): शब्द लिखें और जोड़ने के लिए Enter दबाएँ';
 
   @override
-  String get notificationNoApps =>
-      'अभी तक कोई सूचना प्राप्त नहीं हुई: ऐप्स सूचना भेजने के बाद यहाँ दिखाई देंगे';
+  String get notificationNoApps => 'अभी तक कोई सूचना प्राप्त नहीं हुई: ऐप्स सूचना भेजने के बाद यहाँ दिखाई देंगे';
 
   @override
   String get notificationUnparsed => 'पहचाना नहीं गया';
@@ -1273,8 +1281,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String get peerPing => 'गुनगुनाहट';
 
   @override
-  String get peerSent =>
-      'डेटा को कनेक्टेड डिवाइसेस में स्थानांतरित किया जाता है';
+  String get peerSent => 'डेटा को कनेक्टेड डिवाइसेस में स्थानांतरित किया जाता है';
 
   @override
   String get peerStatus => 'स्थिति';
@@ -1306,12 +1313,10 @@ class AppLocalizationsHi extends AppLocalizations {
   String get privatBankIban => 'खाते का IBAN';
 
   @override
-  String get privatBankIbanInvalid =>
-      'यूक्रेनी IBAN दर्ज करें: UA के बाद 27 अंक';
+  String get privatBankIbanInvalid => 'यूक्रेनी IBAN दर्ज करें: UA के बाद 27 अंक';
 
   @override
-  String get privatBankIbanTooltip =>
-      'API खातों की सूची नहीं देता: खातों के IBAN एक-एक करके जोड़ें';
+  String get privatBankIbanTooltip => 'API खातों की सूची नहीं देता: खातों के IBAN एक-एक करके जोड़ें';
 
   @override
   String privatBankNotReady(Object value) {
@@ -1391,8 +1396,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String get secureOtpCode => 'एक बार के लिए पासवर्ड कोड';
 
   @override
-  String get secureOtpCodeInvalid =>
-      'अमान्य! कृपया एक नया कोड प्राप्त करें और इसे दर्ज करें';
+  String get secureOtpCodeInvalid => 'अमान्य! कृपया एक नया कोड प्राप्त करें और इसे दर्ज करें';
 
   @override
   String get secureOtpDeactivated => 'पासवर्ड सुरक्षा अक्षम है';
@@ -1429,15 +1433,13 @@ class AppLocalizationsHi extends AppLocalizations {
   String get simpleFinHeadline => 'SimpleFIN Bridge (US)';
 
   @override
-  String get simpleFinNoCredentials =>
-      'SimpleFIN Bridge ने क्रेडेंशियल के बिना पहुँच पता लौटाया';
+  String get simpleFinNoCredentials => 'SimpleFIN Bridge ने क्रेडेंशियल के बिना पहुँच पता लौटाया';
 
   @override
   String get simpleFinToken => 'SimpleFIN सेटअप टोकन';
 
   @override
-  String get simpleFinTokenClaimed =>
-      'सेटअप टोकन मौजूद नहीं है या पहले ही उपयोग किया जा चुका है';
+  String get simpleFinTokenClaimed => 'सेटअप टोकन मौजूद नहीं है या पहले ही उपयोग किया जा चुका है';
 
   @override
   String get simpleFinTokenInvalid => 'अमान्य SimpleFIN सेटअप टोकन';
@@ -1496,8 +1498,7 @@ class AppLocalizationsHi extends AppLocalizations {
       'अपने मुफ़्त डेवलपर खाते के व्यक्तिगत एक्सेस टोकन से Starling Bank खातों के बैलेंस और लेन-देन इम्पोर्ट करें। एक्सेस केवल पढ़ने के लिए है: कोई भुगतान नहीं किया जाता।';
 
   @override
-  String get starlingHeadline =>
-      'Starling Bank Personal Access (यूनाइटेड किंगडम)';
+  String get starlingHeadline => 'Starling Bank Personal Access (यूनाइटेड किंगडम)';
 
   @override
   String get starlingScopes =>
@@ -1592,15 +1593,13 @@ class AppLocalizationsHi extends AppLocalizations {
   String get tellerAppId => 'ऐप्लिकेशन आईडी';
 
   @override
-  String get tellerAppIdTooltip =>
-      'Teller Dashboard में दिखाई जाती है, \"app_\" से शुरू होती है';
+  String get tellerAppIdTooltip => 'Teller Dashboard में दिखाई जाती है, \"app_\" से शुरू होती है';
 
   @override
   String get tellerCertificate => 'प्रमाणपत्र (PEM)';
 
   @override
-  String get tellerCertificateInvalid =>
-      'अमान्य प्रमाणपत्र: PEM ब्लॉक \"CERTIFICATE\" अपेक्षित है';
+  String get tellerCertificateInvalid => 'अमान्य प्रमाणपत्र: PEM ब्लॉक \"CERTIFICATE\" अपेक्षित है';
 
   @override
   String get tellerCertificateTooltip =>
@@ -1613,8 +1612,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String get tellerConnectPage => 'कनेक्शन पेज';
 
   @override
-  String get tellerConnectPageTooltip =>
-      'ब्राउज़र में Teller Connect खोलता है और एक्सेस टोकन Fingrom को लौटाता है';
+  String get tellerConnectPageTooltip => 'ब्राउज़र में Teller Connect खोलता है और एक्सेस टोकन Fingrom को लौटाता है';
 
   @override
   String get tellerDescription =>
@@ -1631,15 +1629,13 @@ class AppLocalizationsHi extends AppLocalizations {
   String get tellerHeadline => 'Teller (US)';
 
   @override
-  String get tellerIncomplete =>
-      'ऐप्लिकेशन आईडी भरें; वास्तविक बैंक डेटा के लिए प्रमाणपत्र और निजी कुंजी आवश्यक हैं';
+  String get tellerIncomplete => 'ऐप्लिकेशन आईडी भरें; वास्तविक बैंक डेटा के लिए प्रमाणपत्र और निजी कुंजी आवश्यक हैं';
 
   @override
   String get tellerKey => 'निजी कुंजी (PEM)';
 
   @override
-  String get tellerKeyInvalid =>
-      'अमान्य निजी कुंजी: PEM ब्लॉक \"PRIVATE KEY\" अपेक्षित है';
+  String get tellerKeyInvalid => 'अमान्य निजी कुंजी: PEM ब्लॉक \"PRIVATE KEY\" अपेक्षित है';
 
   @override
   String get tellerKeyTooltip =>
@@ -1751,8 +1747,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String get wiseHeadline => 'Wise API (Global)';
 
   @override
-  String get wiseNoProfiles =>
-      'इस टोकन के लिए कोई Wise प्रोफ़ाइल उपलब्ध नहीं है';
+  String get wiseNoProfiles => 'इस टोकन के लिए कोई Wise प्रोफ़ाइल उपलब्ध नहीं है';
 
   @override
   String get wiseProfile => 'प्रोफ़ाइल';

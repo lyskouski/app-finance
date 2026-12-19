@@ -9,8 +9,7 @@ class AppLocalizationsUz extends AppLocalizations {
   AppLocalizationsUz([String locale = 'uz']) : super(locale);
 
   @override
-  String get a =>
-      'RUN `dart run grinder sort-translations --quiet` FOR ORDERING';
+  String get a => 'RUN `dart run grinder sort-translations --quiet` FOR ORDERING';
 
   @override
   String get aboutHeadline => 'Haqida';
@@ -55,8 +54,7 @@ class AppLocalizationsUz extends AppLocalizations {
   String get addGoalTooltip => 'Yangi maqsad qo\'shing';
 
   @override
-  String get addMainTooltip =>
-      'Hisob-kitob, daromad yoki pul o\'tkazmasini qo\'shing';
+  String get addMainTooltip => 'Hisob-kitob, daromad yoki pul o\'tkazmasini qo\'shing';
 
   @override
   String afterNDays(Object value) {
@@ -78,8 +76,7 @@ class AppLocalizationsUz extends AppLocalizations {
       'Akahu bu hisobga kirish huquqini yo‘qotdi: uni my.akahu.nz/connections sahifasida qayta ulang';
 
   @override
-  String get akahuIncomplete =>
-      'App ID tokeni va foydalanuvchi kirish tokenini to‘ldiring';
+  String get akahuIncomplete => 'App ID tokeni va foydalanuvchi kirish tokenini to‘ldiring';
 
   @override
   String get akahuRefresh => 'Ma’lumotlarni yangilash';
@@ -140,8 +137,7 @@ class AppLocalizationsUz extends AppLocalizations {
   String get balanceDate => 'Balans sanasini yangilash';
 
   @override
-  String get balanceDateTooltip =>
-      'Ushbu sanadan oldingi natijalar va daromadlar balansga ta\'sir qilmaydi';
+  String get balanceDateTooltip => 'Ushbu sanadan oldingi natijalar va daromadlar balansga ta\'sir qilmaydi';
 
   @override
   String get balanceTooltip => 'Balansni o\'rnatish';
@@ -360,8 +356,7 @@ class AppLocalizationsUz extends AppLocalizations {
   String get confirmHeader => 'Amalni tasdiqlang';
 
   @override
-  String get confirmTooltip =>
-      'Ishonchingiz komilmi? Bu amalni ortga qaytarib bo‘lmaydi.';
+  String get confirmTooltip => 'Ishonchingiz komilmi? Bu amalni ortga qaytarib bo‘lmaydi.';
 
   @override
   String get contributors => 'Himoyachilar';
@@ -642,8 +637,7 @@ class AppLocalizationsUz extends AppLocalizations {
   String get enableBankingBank => 'Bank';
 
   @override
-  String get enableBankingCode =>
-      'Avtorizatsiyadan keyin ochilgan sahifa manzili';
+  String get enableBankingCode => 'Avtorizatsiyadan keyin ochilgan sahifa manzili';
 
   @override
   String get enableBankingCodeTooltip =>
@@ -660,19 +654,16 @@ class AppLocalizationsUz extends AppLocalizations {
   String get enableBankingHeadline => 'Enable Banking (EU)';
 
   @override
-  String get enableBankingIncomplete =>
-      'Ilova ID, maxfiy kalit, yo\'naltirish URL manzili va mamlakatni to\'ldiring';
+  String get enableBankingIncomplete => 'Ilova ID, maxfiy kalit, yo\'naltirish URL manzili va mamlakatni to\'ldiring';
 
   @override
   String get enableBankingKey => 'Maxfiy kalit (PEM)';
 
   @override
-  String get enableBankingKeyInvalid =>
-      'Noto\'g\'ri maxfiy kalit: \"PRIVATE KEY\" PEM bloki kutilmoqda';
+  String get enableBankingKeyInvalid => 'Noto\'g\'ri maxfiy kalit: \"PRIVATE KEY\" PEM bloki kutilmoqda';
 
   @override
-  String get enableBankingKeyNotRsa =>
-      'Noto\'g\'ri maxfiy kalit: RSA kaliti kutilmoqda';
+  String get enableBankingKeyNotRsa => 'Noto\'g\'ri maxfiy kalit: RSA kaliti kutilmoqda';
 
   @override
   String get enableBankingKeyTooltip =>
@@ -682,8 +673,7 @@ class AppLocalizationsUz extends AppLocalizations {
   String get enableBankingLoadBanks => 'Banklarni yuklash';
 
   @override
-  String get enableBankingNoAuthPage =>
-      'Enable Banking avtorizatsiya sahifasini qaytarmadi';
+  String get enableBankingNoAuthPage => 'Enable Banking avtorizatsiya sahifasini qaytarmadi';
 
   @override
   String get enableBankingNoCode => 'Manzilda avtorizatsiya kodi topilmadi';
@@ -696,8 +686,7 @@ class AppLocalizationsUz extends AppLocalizations {
       'Ilova uchun ro\'yxatdan o\'tkazilgan; avtorizatsiyadan so\'ng bank unga qaytaradi';
 
   @override
-  String get enableBankingStateMismatch =>
-      'Manzil boshqa avtorizatsiyaga tegishli, qayta ulaning';
+  String get enableBankingStateMismatch => 'Manzil boshqa avtorizatsiyaga tegishli, qayta ulaning';
 
   @override
   String get encryptionMode => 'Ma\'lumotlarni shifrlash';
@@ -711,8 +700,7 @@ class AppLocalizationsUz extends AppLocalizations {
   String get errorExpired => 'Karta muddati tugagan';
 
   @override
-  String get errorNegative =>
-      'Salbiy bo\'lishi mumkin emas! Iltimos, xatoni tuzating';
+  String get errorNegative => 'Salbiy bo\'lishi mumkin emas! Iltimos, xatoni tuzating';
 
   @override
   String get example => 'Misol';
@@ -774,15 +762,13 @@ class AppLocalizationsUz extends AppLocalizations {
   String get finTsPin => 'PIN';
 
   @override
-  String get finTsPinHint =>
-      'Faqat shu seans uchun ishlatiladi va hech qachon saqlanmaydi';
+  String get finTsPinHint => 'Faqat shu seans uchun ishlatiladi va hech qachon saqlanmaydi';
 
   @override
   String get finTsProductId => 'Mahsulot ro\'yxatdan o\'tish raqami';
 
   @override
-  String get finTsProductIdTooltip =>
-      'Deutsche Kreditwirtschaft tomonidan ilova ishlab chiqaruvchisiga beriladi';
+  String get finTsProductIdTooltip => 'Deutsche Kreditwirtschaft tomonidan ilova ishlab chiqaruvchisiga beriladi';
 
   @override
   String get finTsTan => 'TAN';
@@ -839,8 +825,7 @@ class AppLocalizationsUz extends AppLocalizations {
   String get goalTooltip => 'Ochiq maqsadlar';
 
   @override
-  String get hasEncrypted =>
-      'Bir marta o\'rnatilsa, uni o\'zgartirib bo\'lmaydi';
+  String get hasEncrypted => 'Bir marta o\'rnatilsa, uni o\'zgartirib bo\'lmaydi';
 
   @override
   String get helpTooltip => '[Yordam] Sahifaning tavsifini ko\'rsatish';
@@ -879,15 +864,13 @@ class AppLocalizationsUz extends AppLocalizations {
   String get incomeTooltip => 'Daromad tafsilotlarini o\'rnating';
 
   @override
-  String get integrationAccessDenied =>
-      'Kirish bekor qilingan yoki hisob ma\'lumotlari noto\'g\'ri';
+  String get integrationAccessDenied => 'Kirish bekor qilingan yoki hisob ma\'lumotlari noto\'g\'ri';
 
   @override
   String get integrationConnect => 'Ulanish';
 
   @override
-  String get integrationDateFrom =>
-      'Tranzaksiyalarni shu sanadan import qilish';
+  String get integrationDateFrom => 'Tranzaksiyalarni shu sanadan import qilish';
 
   @override
   String get integrationDefaultBudgetCategory => 'Standart byudjet toifasi';
@@ -907,8 +890,7 @@ class AppLocalizationsUz extends AppLocalizations {
   }
 
   @override
-  String get integrationHttpsRequired =>
-      'Faqat xavfsiz (HTTPS) manzillarga ruxsat beriladi';
+  String get integrationHttpsRequired => 'Faqat xavfsiz (HTTPS) manzillarga ruxsat beriladi';
 
   @override
   String get integrationImport => 'Tranzaksiyalarni import qilish';
@@ -927,12 +909,10 @@ class AppLocalizationsUz extends AppLocalizations {
   String get integrationNoAccounts => 'Bank hech qanday hisob taqdim etmadi';
 
   @override
-  String get integrationPaymentRequired =>
-      'Xizmat kirish uchun to\'lov talab qiladi';
+  String get integrationPaymentRequired => 'Xizmat kirish uchun to\'lov talab qiladi';
 
   @override
-  String get integrationSelectTarget =>
-      'Import uchun hisob va byudjet toifasini tanlang';
+  String get integrationSelectTarget => 'Import uchun hisob va byudjet toifasini tanlang';
 
   @override
   String integrationServiceError(Object value) {
@@ -957,12 +937,10 @@ class AppLocalizationsUz extends AppLocalizations {
       'O‘z API kalitlaringiz bilan Programmable Banking API orqali Investec Private Banking hisoblarining (Janubiy Afrika) qoldiqlari va tranzaksiyalarini import qiling. Kirish faqat o‘qish uchun: to‘lovlar amalga oshirilmaydi.';
 
   @override
-  String get investecHeadline =>
-      'Investec Programmable Banking (Janubiy Afrika)';
+  String get investecHeadline => 'Investec Programmable Banking (Janubiy Afrika)';
 
   @override
-  String get investecIncomplete =>
-      'Mijoz ID, maxfiy kod va API kalitini to‘ldiring';
+  String get investecIncomplete => 'Mijoz ID, maxfiy kod va API kalitini to‘ldiring';
 
   @override
   String get investecSandbox => 'Sandbox (test ma’lumotlari)';
@@ -986,8 +964,7 @@ class AppLocalizationsUz extends AppLocalizations {
   String get isCleaned => 'Mavjud ma\'lumotlarni olib tashlang';
 
   @override
-  String get isCreated =>
-      'Allaqachon yaratilgan, keyingi bosqichlarni bajaring!';
+  String get isCreated => 'Allaqachon yaratilgan, keyingi bosqichlarni bajaring!';
 
   @override
   String get isEncrypted => 'Fayl shifrlangan (sukut bo\'yicha)';
@@ -1011,6 +988,41 @@ class AppLocalizationsUz extends AppLocalizations {
   String get managerHeadline => 'Menejer';
 
   @override
+  String get mcpCopyCommand => 'Claude Code uchun buyruqni nusxalash';
+
+  @override
+  String get mcpCopyConfig => 'JSON sozlamasini nusxalash';
+
+  @override
+  String get mcpDescription =>
+      'Claude kabi SI yordamchilariga hisoblaringiz, byudjetlaringiz, maqsadlaringiz va tranzaksiyalaringizni Model Context Protocol orqali o\'qishga ruxsat bering. Server ushbu ilova ichida ishlaydi, faqat shu kompyuterdan quyidagi kirish tokeni bilan ulanishlarni qabul qiladi va faqat o\'qish uchun: ma\'lumotlaringizni o\'zgartira olmaydi.';
+
+  @override
+  String get mcpEnable => 'MCP serverini ishga tushirish';
+
+  @override
+  String get mcpHeadline => 'SI yordamchilari (MCP)';
+
+  @override
+  String get mcpPort => 'Port';
+
+  @override
+  String get mcpPortInvalid => 'Port 1024 dan 65535 gacha son bo\'lishi kerak';
+
+  @override
+  String get mcpPrivacy =>
+      'Yordamchi o\'qigan ma\'lumot uning provayderiga yuboriladi. Foydalanmaganingizda serverni o\'chiring.';
+
+  @override
+  String get mcpResetToken => 'Yangi token';
+
+  @override
+  String get mcpToken => 'Kirish tokeni';
+
+  @override
+  String get mcpUrl => 'Server manzili';
+
+  @override
   String get meaning => 'Ma\'nosi';
 
   @override
@@ -1026,8 +1038,7 @@ class AppLocalizationsUz extends AppLocalizations {
   String get minute => 'Daqiqa';
 
   @override
-  String get missingContent =>
-      'Faylni qayta ishlash mumkin emas (yoki bekor qilinadi)';
+  String get missingContent => 'Faylni qayta ishlash mumkin emas (yoki bekor qilinadi)';
 
   @override
   String get monobankCreateAccount => 'Hisob yaratish';
@@ -1064,8 +1075,7 @@ class AppLocalizationsUz extends AppLocalizations {
       'monobank ilovasida QR kod skanerlangandan so‘ng api.monobank.ua da beriladi; shifrlangan holda saqlanadi';
 
   @override
-  String get monzoApprove =>
-      'Monzo ilovasida kirishni tasdiqlang, so‘ng yana «Ulanish» tugmasini bosing';
+  String get monzoApprove => 'Monzo ilovasida kirishni tasdiqlang, so‘ng yana «Ulanish» tugmasini bosing';
 
   @override
   String get monzoClientId => 'Mijoz ID';
@@ -1105,8 +1115,7 @@ class AppLocalizationsUz extends AppLocalizations {
   }
 
   @override
-  String get monzoIncomplete =>
-      'Mijoz ID, mijoz maxfiy kodi va yo‘naltirish URL manzilini to‘ldiring';
+  String get monzoIncomplete => 'Mijoz ID, mijoz maxfiy kodi va yo‘naltirish URL manzilini to‘ldiring';
 
   @override
   String get monzoRedirect => 'Yo\'naltirish URL manzili';
@@ -1128,8 +1137,7 @@ class AppLocalizationsUz extends AppLocalizations {
   }
 
   @override
-  String get noChartData =>
-      'Koʻrsatish uchun maʼlumotlar yetishmayapti (yoki yetarli emas).';
+  String get noChartData => 'Koʻrsatish uchun maʼlumotlar yetishmayapti (yoki yetarli emas).';
 
   @override
   String get notificationAccessSettings => 'Bildirishnomalarga ruxsat';
@@ -1173,8 +1181,7 @@ class AppLocalizationsUz extends AppLocalizations {
   String get notificationClear => 'Olinganlarni tozalash';
 
   @override
-  String get notificationCurrencyTooltip =>
-      'Valyutasiz summalar (masalan, Yechildi 20.00) shu valyutada olinadi';
+  String get notificationCurrencyTooltip => 'Valyutasiz summalar (masalan, Yechildi 20.00) shu valyutada olinadi';
 
   @override
   String get notificationDefaultAccount => 'Standart hisob';
@@ -1315,8 +1322,7 @@ class AppLocalizationsUz extends AppLocalizations {
   String get privatBankIban => 'Hisob IBAN raqami';
 
   @override
-  String get privatBankIbanInvalid =>
-      'Ukraina IBAN raqamini kiriting: UA va 27 ta raqam';
+  String get privatBankIbanInvalid => 'Ukraina IBAN raqamini kiriting: UA va 27 ta raqam';
 
   @override
   String get privatBankIbanTooltip =>
@@ -1388,12 +1394,10 @@ class AppLocalizationsUz extends AppLocalizations {
   String get searchTooltip => 'Qidiruv';
 
   @override
-  String get secureBioNotMatch =>
-      'Autentifikatsiya muvaffaqiyatsiz! Iltimos, qayta urinib ko\'ring';
+  String get secureBioNotMatch => 'Autentifikatsiya muvaffaqiyatsiz! Iltimos, qayta urinib ko\'ring';
 
   @override
-  String get secureBioPromptReason =>
-      'Iltimos, davom etish uchun autentifikatsiya qiling';
+  String get secureBioPromptReason => 'Iltimos, davom etish uchun autentifikatsiya qiling';
 
   @override
   String get secureBioPromptTitle => 'Biometrik autentifikatsiya';
@@ -1402,8 +1406,7 @@ class AppLocalizationsUz extends AppLocalizations {
   String get secureOtpCode => 'Bir martalik parol kodi';
 
   @override
-  String get secureOtpCodeInvalid =>
-      'Noto\'g\'ri! Iltimos, yangi kod oling va uni kiriting';
+  String get secureOtpCodeInvalid => 'Noto\'g\'ri! Iltimos, yangi kod oling va uni kiriting';
 
   @override
   String get secureOtpDeactivated => 'Parol himoyasi o\'chirilgan';
@@ -1440,15 +1443,13 @@ class AppLocalizationsUz extends AppLocalizations {
   String get simpleFinHeadline => 'SimpleFIN Bridge (US)';
 
   @override
-  String get simpleFinNoCredentials =>
-      'SimpleFIN Bridge hisob ma\'lumotlarisiz kirish manzilini qaytardi';
+  String get simpleFinNoCredentials => 'SimpleFIN Bridge hisob ma\'lumotlarisiz kirish manzilini qaytardi';
 
   @override
   String get simpleFinToken => 'SimpleFIN sozlash tokeni';
 
   @override
-  String get simpleFinTokenClaimed =>
-      'Sozlash tokeni mavjud emas yoki allaqachon ishlatilgan';
+  String get simpleFinTokenClaimed => 'Sozlash tokeni mavjud emas yoki allaqachon ishlatilgan';
 
   @override
   String get simpleFinTokenInvalid => 'Noto\'g\'ri SimpleFIN sozlash tokeni';
@@ -1507,8 +1508,7 @@ class AppLocalizationsUz extends AppLocalizations {
       'Bepul dasturchi hisobingizning shaxsiy kirish tokeni orqali Starling Bank hisoblarining qoldiqlari va tranzaksiyalarini import qiling. Kirish faqat o‘qish uchun: to‘lovlar amalga oshirilmaydi.';
 
   @override
-  String get starlingHeadline =>
-      'Starling Bank Personal Access (Buyuk Britaniya)';
+  String get starlingHeadline => 'Starling Bank Personal Access (Buyuk Britaniya)';
 
   @override
   String get starlingScopes =>
@@ -1584,8 +1584,7 @@ class AppLocalizationsUz extends AppLocalizations {
   String get tagsHeadline => 'Teglar bo\'yicha qidirish';
 
   @override
-  String get tagsTooltip =>
-      'Teg qo\'shish uchun Enter tugmasini bosing yoki vergul yozing';
+  String get tagsTooltip => 'Teg qo\'shish uchun Enter tugmasini bosing yoki vergul yozing';
 
   @override
   String get tapToOpen => 'Ochish uchun bosing';
@@ -1604,15 +1603,13 @@ class AppLocalizationsUz extends AppLocalizations {
   String get tellerAppId => 'Ilova ID';
 
   @override
-  String get tellerAppIdTooltip =>
-      'Teller Dashboard\'da ko\'rsatiladi, \"app_\" bilan boshlanadi';
+  String get tellerAppIdTooltip => 'Teller Dashboard\'da ko\'rsatiladi, \"app_\" bilan boshlanadi';
 
   @override
   String get tellerCertificate => 'Sertifikat (PEM)';
 
   @override
-  String get tellerCertificateInvalid =>
-      'Noto\'g\'ri sertifikat: \"CERTIFICATE\" PEM bloki kutilmoqda';
+  String get tellerCertificateInvalid => 'Noto\'g\'ri sertifikat: \"CERTIFICATE\" PEM bloki kutilmoqda';
 
   @override
   String get tellerCertificateTooltip =>
@@ -1625,8 +1622,7 @@ class AppLocalizationsUz extends AppLocalizations {
   String get tellerConnectPage => 'Ulanish sahifasi';
 
   @override
-  String get tellerConnectPageTooltip =>
-      'Teller Connect\'ni brauzerda ochadi va kirish tokenini Fingrom\'ga qaytaradi';
+  String get tellerConnectPageTooltip => 'Teller Connect\'ni brauzerda ochadi va kirish tokenini Fingrom\'ga qaytaradi';
 
   @override
   String get tellerDescription =>
@@ -1650,8 +1646,7 @@ class AppLocalizationsUz extends AppLocalizations {
   String get tellerKey => 'Maxfiy kalit (PEM)';
 
   @override
-  String get tellerKeyInvalid =>
-      'Noto\'g\'ri maxfiy kalit: \"PRIVATE KEY\" PEM bloki kutilmoqda';
+  String get tellerKeyInvalid => 'Noto\'g\'ri maxfiy kalit: \"PRIVATE KEY\" PEM bloki kutilmoqda';
 
   @override
   String get tellerKeyTooltip =>
@@ -1753,8 +1748,7 @@ class AppLocalizationsUz extends AppLocalizations {
   String get validTillDate => 'Qachon amal qiladi';
 
   @override
-  String get webDav =>
-      'Internetda tarqatilgan mualliflik va versiyalarni yaratish (WebDav)';
+  String get webDav => 'Internetda tarqatilgan mualliflik va versiyalarni yaratish (WebDav)';
 
   @override
   String get wiseDescription =>

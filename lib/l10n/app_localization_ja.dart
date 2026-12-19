@@ -9,8 +9,7 @@ class AppLocalizationsJa extends AppLocalizations {
   AppLocalizationsJa([String locale = 'ja']) : super(locale);
 
   @override
-  String get a =>
-      'RUN `dart run grinder sort-translations --quiet` FOR ORDERING';
+  String get a => 'RUN `dart run grinder sort-translations --quiet` FOR ORDERING';
 
   @override
   String get aboutHeadline => 'ご注文について';
@@ -73,8 +72,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get akahuHeadline => 'Akahu Personal App（ニュージーランド）';
 
   @override
-  String get akahuInactive =>
-      'Akahu がこの口座へのアクセスを失いました。my.akahu.nz/connections で再接続してください';
+  String get akahuInactive => 'Akahu がこの口座へのアクセスを失いました。my.akahu.nz/connections で再接続してください';
 
   @override
   String get akahuIncomplete => 'App ID トークンとユーザーアクセストークンを入力してください';
@@ -83,16 +81,14 @@ class AppLocalizationsJa extends AppLocalizations {
   String get akahuRefresh => 'データを更新';
 
   @override
-  String get akahuRefreshed =>
-      'Akahu に銀行から新しいデータを取得するよう依頼しました。数分後にインポートを再試行してください（1 時間に 1 回まで）';
+  String get akahuRefreshed => 'Akahu に銀行から新しいデータを取得するよう依頼しました。数分後にインポートを再試行してください（1 時間に 1 回まで）';
 
   @override
   String get akahuSteps =>
       'トークンの取得方法:\n1. my.akahu.nz で登録し、銀行を接続します\n2. 「Developers」ページを開き、開発者規約に同意して多要素認証を設定します\n3. App ID トークンとユーザーアクセストークンをコピーします\n4. 下に貼り付けて「接続」を押します';
 
   @override
-  String get akahuTokenTooltip =>
-      'my.akahu.nz の「Developers」ページに表示されます。暗号化して保存されます';
+  String get akahuTokenTooltip => 'my.akahu.nz の「Developers」ページに表示されます。暗号化して保存されます';
 
   @override
   String get akahuUserToken => 'ユーザーアクセストークン';
@@ -641,8 +637,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get enableBankingCode => '認可後に開いたページのアドレス';
 
   @override
-  String get enableBankingCodeTooltip =>
-      '銀行でアクセスを承認した後、ブラウザーのアドレスをコピーしてここに貼り付けてください';
+  String get enableBankingCodeTooltip => '銀行でアクセスを承認した後、ブラウザーのアドレスをコピーしてここに貼り付けてください';
 
   @override
   String get enableBankingCountry => '国（ISOコード、例: DE）';
@@ -738,8 +733,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get finTsCustomerId => '顧客ID（ユーザーIDと異なる場合）';
 
   @override
-  String get finTsDescription =>
-      'FinTS 4.1（PIN/TAN）対応の銀行から残高と取引をインポートします。アクセスは読み取り専用で、支払いは行われません。';
+  String get finTsDescription => 'FinTS 4.1（PIN/TAN）対応の銀行から残高と取引をインポートします。アクセスは読み取り専用で、支払いは行われません。';
 
   @override
   String get finTsHeadline => 'Financial Transaction Services (FinTS 4.1)';
@@ -767,8 +761,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get finTsProductId => '製品登録番号';
 
   @override
-  String get finTsProductIdTooltip =>
-      'Deutsche Kreditwirtschaft がアプリの開発元に発行します';
+  String get finTsProductIdTooltip => 'Deutsche Kreditwirtschaft がアプリの開発元に発行します';
 
   @override
   String get finTsTan => 'TAN';
@@ -792,8 +785,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get finTsVersion => 'プロトコルバージョン';
 
   @override
-  String get finTsWebUnsupported =>
-      '銀行のサーバーはブラウザーからのアクセスを許可していません。デスクトップ版またはモバイル版アプリを使用してください。';
+  String get finTsWebUnsupported => '銀行のサーバーはブラウザーからのアクセスを許可していません。デスクトップ版またはモバイル版アプリを使用してください。';
 
   @override
   String get flowTypeInvoice => '請求書';
@@ -929,8 +921,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get investecClientId => 'クライアント ID';
 
   @override
-  String get investecCredentialsTooltip =>
-      'Investec Online の Investec Developer → API keys で作成します。暗号化して保存されます';
+  String get investecCredentialsTooltip => 'Investec Online の Investec Developer → API keys で作成します。暗号化して保存されます';
 
   @override
   String get investecDescription =>
@@ -988,6 +979,40 @@ class AppLocalizationsJa extends AppLocalizations {
   String get managerHeadline => 'マネージャー';
 
   @override
+  String get mcpCopyCommand => 'Claude Code 用コマンドをコピー';
+
+  @override
+  String get mcpCopyConfig => 'JSON 設定をコピー';
+
+  @override
+  String get mcpDescription =>
+      'Claude などの AI アシスタントが Model Context Protocol を通じて口座、予算、目標、取引を読み取れるようにします。サーバーはこのアプリ内で動作し、このコンピューターから下のアクセストークンを使った接続のみを受け付け、読み取り専用です。データを変更することはできません。';
+
+  @override
+  String get mcpEnable => 'MCP サーバーを実行';
+
+  @override
+  String get mcpHeadline => 'AIアシスタント (MCP)';
+
+  @override
+  String get mcpPort => 'ポート';
+
+  @override
+  String get mcpPortInvalid => 'ポートは 1024 から 65535 までの数値にしてください';
+
+  @override
+  String get mcpPrivacy => 'アシスタントが読み取った内容はその提供元に送信されます。使用しないときはサーバーをオフにしてください。';
+
+  @override
+  String get mcpResetToken => '新しいトークン';
+
+  @override
+  String get mcpToken => 'アクセストークン';
+
+  @override
+  String get mcpUrl => 'サーバーアドレス';
+
+  @override
   String get meaning => '意味';
 
   @override
@@ -1036,8 +1061,7 @@ class AppLocalizationsJa extends AppLocalizations {
       '個人トークンの取得方法：\n1. ブラウザで api.monobank.ua を開く\n2. monobank アプリで QR コードをスキャンしてアクセスを承認\n3. ページからトークンをコピー\n4. 下に貼り付けて「接続」を押す\n5. 各カードまたは貯金箱を口座に紐付け（または作成）してインポート';
 
   @override
-  String get monobankTokenTooltip =>
-      'monobank アプリで QR コードをスキャンすると api.monobank.ua で発行されます。暗号化して保存されます';
+  String get monobankTokenTooltip => 'monobank アプリで QR コードをスキャンすると api.monobank.ua で発行されます。暗号化して保存されます';
 
   @override
   String get monzoApprove => 'Monzo アプリでアクセスを承認してから、もう一度「接続」を押してください';
@@ -1056,8 +1080,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get monzoCode => 'サインイン後に開いたページのアドレス';
 
   @override
-  String get monzoCodeTooltip =>
-      'Fingrom が自動的に開かなかった場合は、ブラウザーのアドレスをコピーしてここに貼り付けてください';
+  String get monzoCodeTooltip => 'Fingrom が自動的に開かなかった場合は、ブラウザーのアドレスをコピーしてここに貼り付けてください';
 
   @override
   String get monzoDescription =>
@@ -1086,8 +1109,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get monzoRedirect => 'リダイレクトURL';
 
   @override
-  String get monzoRedirectTooltip =>
-      'OAuth クライアントにこのアドレスをそのまま設定してください。サインイン後、Monzo はここに戻ります';
+  String get monzoRedirectTooltip => 'OAuth クライアントにこのアドレスをそのまま設定してください。サインイン後、Monzo はここに戻ります';
 
   @override
   String get monzoSteps =>
@@ -1127,15 +1149,13 @@ class AppLocalizationsJa extends AppLocalizations {
   }
 
   @override
-  String get notificationAutoTooltip =>
-      '認識された通知は確認なしで追加されます：Fingrom の実行中は即時、それ以外は次回起動時。認識されない通知は確認待ちになります';
+  String get notificationAutoTooltip => '認識された通知は確認なしで追加されます：Fingrom の実行中は即時、それ以外は次回起動時。認識されない通知は確認待ちになります';
 
   @override
   String get notificationBalance => '残高キーワード';
 
   @override
-  String get notificationBalanceTooltip =>
-      '無視する金額（残高、限度額）の前に置かれる語句：語句を入力し、Enterキーで追加します';
+  String get notificationBalanceTooltip => '無視する金額（残高、限度額）の前に置かれる語句：語句を入力し、Enterキーで追加します';
 
   @override
   String notificationCaptured(Object value) {
@@ -1168,8 +1188,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get notificationMerchant => '加盟店ラベル';
 
   @override
-  String get notificationMerchantTooltip =>
-      'コロンと加盟店名が続く語（場所: 店舗）：語を入力し Enter キーで追加します';
+  String get notificationMerchantTooltip => 'コロンと加盟店名が続く語（場所: 店舗）：語を入力し Enter キーで追加します';
 
   @override
   String get notificationNoApps => 'まだ通知を受信していません：アプリは通知を送信した後にここに表示されます';
@@ -1306,8 +1325,7 @@ class AppLocalizationsJa extends AppLocalizations {
       'Autoclientトークンの取得方法：\n1. Privat24 for Businessにサインインします\n2. 「連携（Autoclient）」を開きます\n3. 有効にしてトークンをコピーします\n4. 下に貼り付けて「接続」を押します\n5. インポートする口座のIBANを追加します';
 
   @override
-  String get privatBankTokenTooltip =>
-      'Privat24 for Businessの「連携（Autoclient）」で発行されます。暗号化して保存されます';
+  String get privatBankTokenTooltip => 'Privat24 for Businessの「連携（Autoclient）」で発行されます。暗号化して保存されます';
 
   @override
   String get processIsFinished => '終了しました！';
@@ -1398,15 +1416,13 @@ class AppLocalizationsJa extends AppLocalizations {
   String get settingsSaved => '設定が保存されました！';
 
   @override
-  String get simpleFinDescription =>
-      'SimpleFIN Bridge を通じて米国の銀行やカード発行会社から残高と取引をインポートします。アクセスは読み取り専用で、支払いは行われません。';
+  String get simpleFinDescription => 'SimpleFIN Bridge を通じて米国の銀行やカード発行会社から残高と取引をインポートします。アクセスは読み取り専用で、支払いは行われません。';
 
   @override
   String get simpleFinHeadline => 'SimpleFIN Bridge (US)';
 
   @override
-  String get simpleFinNoCredentials =>
-      'SimpleFIN Bridge が認証情報のないアクセスアドレスを返しました';
+  String get simpleFinNoCredentials => 'SimpleFIN Bridge が認証情報のないアクセスアドレスを返しました';
 
   @override
   String get simpleFinToken => 'SimpleFIN セットアップトークン';
@@ -1418,8 +1434,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get simpleFinTokenInvalid => '無効な SimpleFIN セットアップトークン';
 
   @override
-  String get simpleFinTokenTooltip =>
-      'このアプリ用に SimpleFIN Bridge（例: bridge.simplefin.org）で作成します。使用できるのは1回のみです';
+  String get simpleFinTokenTooltip => 'このアプリ用に SimpleFIN Bridge（例: bridge.simplefin.org）で作成します。使用できるのは1回のみです';
 
   @override
   String get skipFromTotals => '合計から除外する';
@@ -1467,8 +1482,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get splitTooltip => '月ごとの制限を宣言する';
 
   @override
-  String get starlingDescription =>
-      '無料の開発者アカウントの個人用アクセストークンで Starling Bank 口座の残高と取引をインポートします。アクセスは読み取り専用で、支払いは行われません。';
+  String get starlingDescription => '無料の開発者アカウントの個人用アクセストークンで Starling Bank 口座の残高と取引をインポートします。アクセスは読み取り専用で、支払いは行われません。';
 
   @override
   String get starlingHeadline => 'Starling Bank Personal Access（英国）';
@@ -1485,8 +1499,7 @@ class AppLocalizationsJa extends AppLocalizations {
       '個人用アクセストークンの取得方法:\n1. developer.starlingbank.com で登録します（無料）\n2. Personal Access を開き、Starling アカウントを追加して Starling アプリで承認します\n3. \"account:read\"、\"balance:read\"、\"transaction:read\" のスコープでトークンを作成します\n4. 下に貼り付けて「接続」を押します';
 
   @override
-  String get starlingTokenTooltip =>
-      'developer.starlingbank.com の Personal Access で作成します。暗号化して保存されます';
+  String get starlingTokenTooltip => 'developer.starlingbank.com の Personal Access で作成します。暗号化して保存されます';
 
   @override
   String get subscription =>
@@ -1559,8 +1572,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get tellerAccessToken => 'アクセストークン';
 
   @override
-  String get tellerAccessTokenTooltip =>
-      '銀行の連携後に接続ページに表示されます。Fingrom が自動的に開かなかった場合はここに貼り付けてください';
+  String get tellerAccessTokenTooltip => '銀行の連携後に接続ページに表示されます。Fingrom が自動的に開かなかった場合はここに貼り付けてください';
 
   @override
   String get tellerAppId => 'アプリケーションID';
@@ -1575,8 +1587,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get tellerCertificateInvalid => '無効な証明書: PEM ブロック「CERTIFICATE」が必要です';
 
   @override
-  String get tellerCertificateTooltip =>
-      'Teller Dashboard（Certificates）で発行され、暗号化して保存されます。保存済みの証明書を使う場合は空欄のままにしてください';
+  String get tellerCertificateTooltip => 'Teller Dashboard（Certificates）で発行され、暗号化して保存されます。保存済みの証明書を使う場合は空欄のままにしてください';
 
   @override
   String get tellerConnectBank => '銀行を接続';
@@ -1585,16 +1596,14 @@ class AppLocalizationsJa extends AppLocalizations {
   String get tellerConnectPage => '接続ページ';
 
   @override
-  String get tellerConnectPageTooltip =>
-      'ブラウザで Teller Connect を開き、アクセストークンを Fingrom に返します';
+  String get tellerConnectPageTooltip => 'ブラウザで Teller Connect を開き、アクセストークンを Fingrom に返します';
 
   @override
   String get tellerDescription =>
       'teller.io に登録した独自のアプリケーションを使い、Teller を通じて米国の銀行やカード発行会社から残高と取引をインポートします（無料プランでは 100 件の実際の銀行接続が可能）。アクセスは読み取り専用で、支払いは行われません。';
 
   @override
-  String get tellerDisconnected =>
-      '銀行との接続に対応が必要です（新しいログインや確認コードなど）。銀行を再度接続してください';
+  String get tellerDisconnected => '銀行との接続に対応が必要です（新しいログインや確認コードなど）。銀行を再度接続してください';
 
   @override
   String get tellerEnvironment => '環境';
@@ -1612,12 +1621,10 @@ class AppLocalizationsJa extends AppLocalizations {
   String get tellerKeyInvalid => '無効な秘密鍵: PEM ブロック「PRIVATE KEY」が必要です';
 
   @override
-  String get tellerKeyTooltip =>
-      '証明書と一緒にダウンロードされ、暗号化して保存されます。保存済みの鍵を使う場合は空欄のままにしてください';
+  String get tellerKeyTooltip => '証明書と一緒にダウンロードされ、暗号化して保存されます。保存済みの鍵を使う場合は空欄のままにしてください';
 
   @override
-  String get tellerMissingCertificate =>
-      'クライアント証明書がないため Teller がリクエストを拒否しました。証明書と秘密鍵をアップロードするか、sandbox を選択してください';
+  String get tellerMissingCertificate => 'クライアント証明書がないため Teller がリクエストを拒否しました。証明書と秘密鍵をアップロードするか、sandbox を選択してください';
 
   @override
   String get tellerSteps =>
@@ -1683,8 +1690,7 @@ class AppLocalizationsJa extends AppLocalizations {
       '個人用アクセストークンの取得方法:\n1. Up アプリを開き、Data sharing → Personal Access Token に移動します（または api.up.com.au でサインインします）\n2. トークンを作成してコピーします（\"up:yeah:\" で始まります）。新しいトークンは以前のトークンを置き換えます\n3. 下に貼り付けて「接続」を押します\n4. すべての Up 口座（貯蓄口座を含む）を連携すると、口座間の振替が振替としてインポートされます';
 
   @override
-  String get upTokenTooltip =>
-      'Up アプリまたは api.up.com.au で作成します。暗号化して保存されます。有効なのは最新のトークンのみです';
+  String get upTokenTooltip => 'Up アプリまたは api.up.com.au で作成します。暗号化して保存されます。有効なのは最新のトークンのみです';
 
   @override
   String get updateAccountTooltip => 'アカウントの更新';
@@ -1727,8 +1733,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get wiseProfile => 'プロフィール';
 
   @override
-  String get wiseScaRequired =>
-      'Wise で強力な顧客認証が必要です。Wise アプリでこの残高の明細を開いてから再試行してください';
+  String get wiseScaRequired => 'Wise で強力な顧客認証が必要です。Wise アプリでこの残高の明細を開いてから再試行してください';
 
   @override
   String get wiseToken => '個人用 API トークン';
@@ -1738,8 +1743,7 @@ class AppLocalizationsJa extends AppLocalizations {
       '個人用 API トークンの取得方法:\n1. ブラウザで wise.com にログインします（モバイルアプリではトークンを作成できません）\n2. 設定 → 連携とツール → API トークン を開きます\n3. 「新しいトークンを追加」を選び、名前（例: Fingrom）を付けて「読み取り専用」アクセスを選択します\n4. 2 段階認証で確認し、トークンをコピーします\n5. 下に貼り付けて「接続」を押します';
 
   @override
-  String get wiseTokenTooltip =>
-      'Wise の 設定 → API トークン で作成します（可能であれば読み取り専用）。暗号化して保存されます';
+  String get wiseTokenTooltip => 'Wise の 設定 → API トークン で作成します（可能であれば読み取り専用）。暗号化して保存されます';
 
   @override
   String get zoomState => 'ズームイン/ズームアウト';
