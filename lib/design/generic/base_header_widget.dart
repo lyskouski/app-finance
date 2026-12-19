@@ -44,6 +44,17 @@ class BaseHeaderWidget extends StatelessWidget {
     this.sortRoute,
   }) : assert(hasExpand && expand != null || !hasExpand);
 
+  double getHeight(BuildContext context) {
+    final textTheme = context.textTheme;
+    final isWide = Provider.of<AppZoom>(context, listen: false).value > 1.5;
+    final subStyle = isWide ? textTheme.bodySmall : textTheme.headlineSmall;
+    final numStyle = isWide ? textTheme.numberSmall : textTheme.numberLarge;
+    final subHeight = ThemeHelper.getTextHeight(Text(title, style: subStyle));
+    final numHeight = ThemeHelper.getTextHeight(Text(total.toString(), style: numStyle));
+    final indent = ThemeHelper.getIndent();
+    return numHeight + subHeight + (hasMetrics ? indent : -indent - 2);
+  }
+
   @override
   Widget build(BuildContext context) {
     double indent = ThemeHelper.getIndent();
@@ -56,7 +67,6 @@ class BaseHeaderWidget extends StatelessWidget {
     final subStyle = isWide ? textTheme.bodySmall : textTheme.headlineSmall;
     final subHeight = ThemeHelper.getTextHeight(Text(title, style: subStyle));
     final numStyle = isWide ? textTheme.numberSmall : textTheme.numberLarge;
-    final numHeight = ThemeHelper.getTextHeight(Text(total.toString(), style: numStyle));
     final isSearchRoute = searchRoute != null && searchRoute!.isNotEmpty;
     final isSortRoute = sortRoute != null && sortRoute!.isNotEmpty;
     return TapWidget(
@@ -64,7 +74,7 @@ class BaseHeaderWidget extends StatelessWidget {
       route: RouteSettings(name: route),
       child: Container(
         padding: EdgeInsets.all(indent / 2),
-        height: numHeight + subHeight + (hasMetrics ? indent : -indent - 2),
+        height: getHeight(context),
         width: double.infinity,
         color: colorScheme.inverseSurface.withValues(alpha: 0.1),
         child: GridContainer(

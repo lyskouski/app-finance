@@ -120,41 +120,50 @@ class BaseWidget extends StatelessWidget {
   }
 
   Widget buildFull(BuildContext context) {
+    final header = BaseHeaderWidget(
+      route: route,
+      width: width,
+      total: state.total,
+      title: title,
+      tooltip: tooltip,
+      hasExpand: hasExpand,
+      hasMetrics: limit != null && limit! > 0,
+      toExpand: (toExpand ?? '') == '' || toExpand != title,
+      expand: _expand,
+    );
     return Expanded(
       child: Container(
         margin: margin,
-        child: Column(
-          crossAxisAlignment: AppDesign.getAlignment(),
-          children: [
-            BaseHeaderWidget(
-              route: route,
-              width: width,
-              total: state.total,
-              title: title,
-              tooltip: tooltip,
-              hasExpand: hasExpand,
-              hasMetrics: limit != null && limit! > 0,
-              toExpand: (toExpand ?? '') == '' || toExpand != title,
-              expand: _expand,
-            ),
-            Expanded(
-              child: limit != null
-                  ? BaseListLimitedWidget(
-                      route: route,
-                      state: state.list,
-                      limit: limit,
-                      routeList: routeList,
-                      width: width,
-                      buildListWidget: buildListWidget,
-                    )
-                  : BaseListInfiniteWidget(
-                      stream: state.stream as IteratorReverseController,
-                      width: width,
-                      buildListWidget: buildListWidget,
-                    ),
-            ),
-          ],
-        ),
+        child: LayoutBuilder(builder: (context, constraints) {
+          if (constraints.maxHeight < header.getHeight(context)) {
+            return SingleChildScrollView(
+              physics: const NeverScrollableScrollPhysics(),
+              child: header,
+            );
+          }
+          return Column(
+            crossAxisAlignment: AppDesign.getAlignment(),
+            children: [
+              header,
+              Expanded(
+                child: limit != null
+                    ? BaseListLimitedWidget(
+                        route: route,
+                        state: state.list,
+                        limit: limit,
+                        routeList: routeList,
+                        width: width,
+                        buildListWidget: buildListWidget,
+                      )
+                    : BaseListInfiniteWidget(
+                        stream: state.stream as IteratorReverseController,
+                        width: width,
+                        buildListWidget: buildListWidget,
+                      ),
+              ),
+            ],
+          );
+        }),
       ),
     );
   }
