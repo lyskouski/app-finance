@@ -89,6 +89,7 @@ zurückgelassen wird.
   - PrivatBank Autoclient (Ukraine)
   - monobank Personal API (Ukraine)
 - Benachrichtigungen Parser (Android): Umsätze aus Benachrichtigungen von Banking- und Zahlungs-Apps
+- KI-Assistenten (MCP, Desktop): lokaler Server, über den Claude und andere Assistenten Konten, Budgets, Ziele und Buchungen lesen und optional Ausgaben, Einnahmen und Überweisungen hinzufügen
 - Exportieren in die Excel-Datei `XLSX`
 - Verschlüsselung der Daten
 - Lokalisierung

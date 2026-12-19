@@ -5,6 +5,10 @@ Si l’application vous est utile, n’oubliez pas de la noter :
 
 _La liste complète des mises à jour peut être consultée via l'élément de navigation "À propos" du bouton "Conseils"._
 
+### 8.7.0
+- Ajout des Assistants IA (MCP) sur ordinateur : un serveur local protégé par jeton permet à Claude et à d'autres assistants IA de lire comptes, budgets, objectifs et opérations
+- Autorisation facultative pour qu'un assistant ajoute des dépenses, revenus et virements
+
 ### 8.6.0
 - Ajout des Étiquettes : libellés libres pour les dépenses, revenus et virements, ajoutés avec Entrée ou une virgule
 - Ajout de la page « Rechercher par étiquettes » : dépenses et revenus marqués par les étiquettes sélectionnées

@@ -5,6 +5,10 @@ Uygulamayı faydalı bulduysanız, puan vermeyi unutmayın:
 
 _Güncellemelerin tam listesi “İpuçları” düğmesindeki “Hakkında” gezinti öğesi aracılığıyla görüntülenebilir._
 
+### 8.7.0
+- Masaüstünde yapay zekâ asistanları (MCP) eklendi: belirteçle korunan yerel sunucu, Claude ve diğer yapay zekâ asistanlarının hesapları, bütçeleri, hedefleri ve işlemleri okumasını sağlar
+- Asistanın giderler, gelirler ve transferler eklemesi için isteğe bağlı izin
+
 ### 8.6.0
 - Etiketler eklendi: giderler, gelirler ve transferler için serbest etiketler, Enter veya virgülle eklenir
 - "Etiketlere göre ara" sayfası eklendi: seçilen etiketlerle işaretlenmiş giderler ve gelirler

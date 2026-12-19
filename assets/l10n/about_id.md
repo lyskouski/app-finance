@@ -88,6 +88,7 @@ Yang memberdayakan pengguna untuk mengelola keuangan mereka dengan mudah sambil 
   - PrivatBank Autoclient (Ukraina)
   - monobank Personal API (Ukraina)
 - Pengurai Notifikasi (Android): transaksi dari notifikasi aplikasi perbankan dan pembayaran
+- Asisten AI (MCP, desktop): server lokal agar Claude dan asisten lain dapat membaca akun, anggaran, tujuan, dan transaksi, serta opsional menambahkan pengeluaran, pemasukan, dan transfer
 - Ekspor ke file Excel `XLSX`
 - Enkripsi data
 - Lokalisasi

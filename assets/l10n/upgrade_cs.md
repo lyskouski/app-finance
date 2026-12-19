@@ -5,6 +5,10 @@ Pokud je pro vás aplikace užitečná, nezapomeňte ji ohodnotit:
 
 _Úplný seznam aktualizací si můžete prohlédnout v navigační položce „O aplikaci“ na tlačítku „Tipy“._
 
+### 8.7.0
+- Přidáni AI asistenti (MCP) na desktopu: lokální server chráněný tokenem umožňuje Claude a dalším AI asistentům číst účty, rozpočty, cíle a transakce
+- Volitelné povolení pro asistenta přidávat výdaje, příjmy a převody
+
 ### 8.6.0
 - Přidány Štítky: volné značky pro výdaje, příjmy a převody, přidávané klávesou Enter nebo čárkou
 - Přidána stránka "Hledat podle štítků": výdaje a příjmy označené vybranými štítky

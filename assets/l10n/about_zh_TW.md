@@ -88,6 +88,7 @@
   - PrivatBank Autoclient（烏克蘭）
   - monobank Personal API（烏克蘭）
 - 通知解析器 (Android)：根據銀行與支付應用程式的通知建立交易
+- AI 助理（MCP，桌面版）：本機伺服器，供 Claude 等助理讀取帳戶、預算、目標和交易，並可選擇新增支出、收入與轉帳
 - 匯出到 Excel「XLSX」文件
 - 資料加密
 - 本地化
