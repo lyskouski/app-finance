@@ -991,7 +991,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get mcpDescription =>
-      'Izinkan asisten AI seperti Claude membaca akun, anggaran, tujuan, dan transaksi Anda melalui Model Context Protocol. Server berjalan di dalam aplikasi ini, hanya menerima koneksi dari komputer ini dengan token akses di bawah, dan hanya-baca: tidak dapat mengubah data Anda.';
+      'Izinkan asisten AI seperti Claude membaca akun, anggaran, tujuan, dan transaksi Anda melalui Model Context Protocol. Server berjalan di dalam aplikasi ini dan hanya menerima koneksi dari komputer ini dengan token akses di bawah. Server hanya-baca, kecuali Anda mengizinkan penambahan transaksi.';
 
   @override
   String get mcpEnable => 'Jalankan Server MCP';
@@ -1016,6 +1016,13 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get mcpUrl => 'Alamat Server';
+
+  @override
+  String get mcpWrite => 'Izinkan Menambah Pengeluaran, Pemasukan, dan Transfer';
+
+  @override
+  String get mcpWriteHint =>
+      'Asisten dapat mencatat transaksi baru; transaksi yang ada tidak pernah diubah. Sambungkan ulang asisten untuk menerapkan';
 
   @override
   String get meaning => 'Arti';

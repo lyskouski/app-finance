@@ -995,7 +995,7 @@ class AppLocalizationsUz extends AppLocalizations {
 
   @override
   String get mcpDescription =>
-      'Claude kabi SI yordamchilariga hisoblaringiz, byudjetlaringiz, maqsadlaringiz va tranzaksiyalaringizni Model Context Protocol orqali o\'qishga ruxsat bering. Server ushbu ilova ichida ishlaydi, faqat shu kompyuterdan quyidagi kirish tokeni bilan ulanishlarni qabul qiladi va faqat o\'qish uchun: ma\'lumotlaringizni o\'zgartira olmaydi.';
+      'Claude kabi SI yordamchilariga hisoblaringiz, byudjetlaringiz, maqsadlaringiz va tranzaksiyalaringizni Model Context Protocol orqali o\'qishga ruxsat bering. Server ushbu ilova ichida ishlaydi va faqat shu kompyuterdan quyidagi kirish tokeni bilan ulanishlarni qabul qiladi. Tranzaksiya qo\'shishga ruxsat bermasangiz, faqat o\'qish uchun.';
 
   @override
   String get mcpEnable => 'MCP serverini ishga tushirish';
@@ -1021,6 +1021,13 @@ class AppLocalizationsUz extends AppLocalizations {
 
   @override
   String get mcpUrl => 'Server manzili';
+
+  @override
+  String get mcpWrite => 'Xarajat, daromad va o\'tkazmalarni qo\'shishga ruxsat berish';
+
+  @override
+  String get mcpWriteHint =>
+      'Yordamchi yangi tranzaksiyalarni yozishi mumkin; mavjudlari hech qachon o\'zgartirilmaydi. Qo\'llash uchun yordamchini qayta ulang';
 
   @override
   String get meaning => 'Ma\'nosi';

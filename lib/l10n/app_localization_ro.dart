@@ -991,7 +991,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get mcpDescription =>
-      'Permiteți asistenților AI precum Claude să citească conturile, bugetele, obiectivele și tranzacțiile prin Model Context Protocol. Serverul rulează în această aplicație, acceptă conexiuni doar de pe acest computer cu tokenul de acces de mai jos și este doar pentru citire: nu vă poate modifica datele.';
+      'Permiteți asistenților AI precum Claude să citească conturile, bugetele, obiectivele și tranzacțiile prin Model Context Protocol. Serverul rulează în această aplicație și acceptă conexiuni doar de pe acest computer cu tokenul de acces de mai jos. Este doar pentru citire, cu excepția cazului în care permiteți adăugarea de tranzacții.';
 
   @override
   String get mcpEnable => 'Rulează serverul MCP';
@@ -1016,6 +1016,13 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get mcpUrl => 'Adresa serverului';
+
+  @override
+  String get mcpWrite => 'Permite adăugarea de cheltuieli, venituri și transferuri';
+
+  @override
+  String get mcpWriteHint =>
+      'Un asistent poate înregistra tranzacții noi; cele existente nu sunt modificate niciodată. Reconectați asistentul pentru a aplica';
 
   @override
   String get meaning => 'Înțeles';

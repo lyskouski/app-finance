@@ -992,7 +992,7 @@ class AppLocalizationsBe extends AppLocalizations {
 
   @override
   String get mcpDescription =>
-      'Дазвольце ШІ-памочнікам, такім як Claude, чытаць вашыя рахункі, бюджэты, мэты і транзакцыі праз Model Context Protocol. Сервер працуе ўнутры гэтай праграмы, прымае злучэнні толькі з гэтага камп\'ютара з токенам доступу ніжэй і працуе толькі на чытанне: ён не можа змяніць вашыя даныя.';
+      'Дазвольце ШІ-памочнікам, такім як Claude, чытаць вашыя рахункі, бюджэты, мэты і транзакцыі праз Model Context Protocol. Сервер працуе ўнутры гэтай праграмы і прымае злучэнні толькі з гэтага камп\'ютара з токенам доступу ніжэй. Ён працуе толькі на чытанне, калі вы не дазволіце дадаваць транзакцыі.';
 
   @override
   String get mcpEnable => 'Запусціць MCP-сервер';
@@ -1018,6 +1018,13 @@ class AppLocalizationsBe extends AppLocalizations {
 
   @override
   String get mcpUrl => 'Адрас сервера';
+
+  @override
+  String get mcpWrite => 'Дазволіць дадаваць выдаткі, даходы і пераводы';
+
+  @override
+  String get mcpWriteHint =>
+      'Памочнік можа запісваць новыя транзакцыі; існуючыя ніколі не змяняюцца. Перападключыце памочніка, каб ужыць';
 
   @override
   String get meaning => 'Сэнс';
@@ -2765,7 +2772,7 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
 
   @override
   String get mcpDescription =>
-      'Dazvoĺcie ŠI-pamočnikam, takim jak Claude, čytać vašyja rachunki, biudžety, mety i tranzakcyi praz Model Context Protocol. Server pracuje ŭnutry hetaj prahramy, prymaje zlučenni tolki z hetaha kampjutara z tokienam dostupu nižej i pracuje tolki na čytannie: jon nie moža zmianić vašyja danyja.';
+      'Dazvoĺcie ŠI-pamočnikam, takim jak Claude, čytać vašyja rachunki, biudžety, mety i tranzakcyi praz Model Context Protocol. Server pracuje ŭnutry hetaj prahramy i prymaje zlučenni tolki z hetaha kampjutara z tokienam dostupu nižej. Jon pracuje tolki na čytannie, kali vy nie dazvolicie dadavać tranzakcyi.';
 
   @override
   String get mcpEnable => 'Zapuscić MCP-server';
@@ -2791,6 +2798,13 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
 
   @override
   String get mcpUrl => 'Adras servera';
+
+  @override
+  String get mcpWrite => 'Dazvolić dadavać vydatki, dachody i pieravody';
+
+  @override
+  String get mcpWriteHint =>
+      'Pamočnik moža zapisvać novyja tranzakcyi; isnujučyja nikoli nie zmianiajucca. Pierapadkliučycie pamočnika, kab užyć';
 
   @override
   String get meaning => 'Sens';

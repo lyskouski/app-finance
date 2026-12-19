@@ -35,7 +35,7 @@ class McpController {
       // Default version
     }
     final server = McpServer(
-      protocol: McpProtocol(McpTools(source), version: version),
+      protocol: McpProtocol(McpTools(source, canWrite: () => McpSettings.load().allowWrite), version: version),
       token: await McpSettings.loadToken(),
       port: settings.port,
     );

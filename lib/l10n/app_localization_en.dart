@@ -992,7 +992,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get mcpDescription =>
-      'Let AI assistants such as Claude read your accounts, budgets, goals and transactions through the Model Context Protocol. The server runs inside this application, accepts connections from this computer only with the access token below, and is read-only: it cannot change your data.';
+      'Let AI assistants such as Claude read your accounts, budgets, goals and transactions through the Model Context Protocol. The server runs inside this application and accepts connections from this computer only with the access token below. It is read-only unless you allow adding transactions.';
 
   @override
   String get mcpEnable => 'Run MCP Server';
@@ -1018,6 +1018,13 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get mcpUrl => 'Server Address';
+
+  @override
+  String get mcpWrite => 'Allow Adding Expenses, Income and Transfers';
+
+  @override
+  String get mcpWriteHint =>
+      'An assistant can record new transactions; existing ones are never changed. Reconnect the assistant to apply';
 
   @override
   String get meaning => 'Meaning';

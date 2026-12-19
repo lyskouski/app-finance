@@ -986,7 +986,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get mcpDescription =>
-      'Claude などの AI アシスタントが Model Context Protocol を通じて口座、予算、目標、取引を読み取れるようにします。サーバーはこのアプリ内で動作し、このコンピューターから下のアクセストークンを使った接続のみを受け付け、読み取り専用です。データを変更することはできません。';
+      'Claude などの AI アシスタントが Model Context Protocol を通じて口座、予算、目標、取引を読み取れるようにします。サーバーはこのアプリ内で動作し、このコンピューターから下のアクセストークンを使った接続のみを受け付けます。取引の追加を許可しない限り、読み取り専用です。';
 
   @override
   String get mcpEnable => 'MCP サーバーを実行';
@@ -1011,6 +1011,12 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get mcpUrl => 'サーバーアドレス';
+
+  @override
+  String get mcpWrite => '支出・収入・振替の追加を許可';
+
+  @override
+  String get mcpWriteHint => 'アシスタントは新しい取引を記録できます。既存の取引は変更されません。反映するにはアシスタントを再接続してください';
 
   @override
   String get meaning => '意味';

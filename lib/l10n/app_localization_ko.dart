@@ -986,7 +986,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get mcpDescription =>
-      'Claude와 같은 AI 어시스턴트가 Model Context Protocol을 통해 계좌, 예산, 목표, 거래를 읽을 수 있도록 합니다. 서버는 이 앱 안에서 실행되며, 아래 액세스 토큰을 사용하는 이 컴퓨터의 연결만 허용하고 읽기 전용입니다. 데이터를 변경할 수 없습니다.';
+      'Claude와 같은 AI 어시스턴트가 Model Context Protocol을 통해 계좌, 예산, 목표, 거래를 읽을 수 있도록 합니다. 서버는 이 앱 안에서 실행되며, 아래 액세스 토큰을 사용하는 이 컴퓨터의 연결만 허용합니다. 거래 추가를 허용하지 않는 한 읽기 전용입니다.';
 
   @override
   String get mcpEnable => 'MCP 서버 실행';
@@ -1011,6 +1011,12 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get mcpUrl => '서버 주소';
+
+  @override
+  String get mcpWrite => '지출, 수입, 이체 추가 허용';
+
+  @override
+  String get mcpWriteHint => '어시스턴트가 새 거래를 기록할 수 있으며, 기존 거래는 절대 변경되지 않습니다. 적용하려면 어시스턴트를 다시 연결하세요';
 
   @override
   String get meaning => '의미';

@@ -989,7 +989,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get mcpDescription =>
-      'اسمح لمساعدي الذكاء الاصطناعي مثل Claude بقراءة حساباتك وميزانياتك وأهدافك ومعاملاتك عبر Model Context Protocol. يعمل الخادم داخل هذا التطبيق، ويقبل الاتصالات من هذا الحاسوب فقط باستخدام رمز الوصول أدناه، وهو للقراءة فقط: لا يمكنه تغيير بياناتك.';
+      'اسمح لمساعدي الذكاء الاصطناعي مثل Claude بقراءة حساباتك وميزانياتك وأهدافك ومعاملاتك عبر Model Context Protocol. يعمل الخادم داخل هذا التطبيق ويقبل الاتصالات من هذا الحاسوب فقط باستخدام رمز الوصول أدناه. وهو للقراءة فقط ما لم تسمح بإضافة المعاملات.';
 
   @override
   String get mcpEnable => 'تشغيل خادم MCP';
@@ -1014,6 +1014,13 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get mcpUrl => 'عنوان الخادم';
+
+  @override
+  String get mcpWrite => 'السماح بإضافة المصروفات والدخل والتحويلات';
+
+  @override
+  String get mcpWriteHint =>
+      'يمكن للمساعد تسجيل معاملات جديدة؛ ولا تُغيَّر المعاملات الموجودة أبدًا. أعد توصيل المساعد للتطبيق';
 
   @override
   String get meaning => 'المعنى';

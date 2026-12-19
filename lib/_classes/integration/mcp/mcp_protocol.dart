@@ -19,14 +19,14 @@ class McpProtocol {
 
   static const instructions = 'Fingrom is a personal finance application. These tools read the user\'s '
       'accounts, budget categories, goals, exchange rates and transactions (expenses, income and transfers). '
-      'Access is read-only. Start with `get_summary` for the default currency and today\'s date.';
+      'If the user allowed it in Fingrom, `add_expense`, `add_income` and `add_transfer` record new transactions: '
+      'confirm the details with the user first. Start with `get_summary` for the default currency and today\'s date.';
 
   final McpTools tools;
   final String version;
 
   McpProtocol(this.tools, {this.version = '1.0.0'});
 
-  // Response to a raw message, or null when nothing is to be sent back (notifications, responses)
   String? handleRaw(String body) {
     final Object? message;
     try {
@@ -35,7 +35,6 @@ class McpProtocol {
       return jsonEncode(_error(null, parseError, 'Parse error: ${e.message}'));
     }
     if (message is List) {
-      // Batching was removed from the protocol since 2025-06-18
       return jsonEncode(_error(null, invalidRequest, 'Batch requests are not supported'));
     }
     if (message is! Map<String, dynamic>) {
@@ -51,7 +50,6 @@ class McpProtocol {
     if (message['jsonrpc'] != '2.0' || (method == null && id == null)) {
       return _error(id, invalidRequest, 'Invalid request');
     }
-    // A notification or a response from the client: nothing to answer
     if (method == null || !message.containsKey('id')) {
       return null;
     }
@@ -61,7 +59,7 @@ class McpProtocol {
       return switch (method) {
         'initialize' => _result(id, _initialize(params)),
         'ping' => _result(id, {}),
-        'tools/list' => _result(id, {'tools': tools.tools.map(_describe).toList()}),
+        'tools/list' => _result(id, {'tools': tools.available.map(_describe).toList()}),
         'tools/call' => _callTool(id, params),
         _ => _error(id, methodNotFound, 'Method not found: $method'),
       };
@@ -82,19 +80,22 @@ class McpProtocol {
     };
   }
 
-  static Map<String, dynamic> _describe(McpTool tool) => {
-        'name': tool.name,
+  Map<String, dynamic> _describe(McpTool tool) {
+    final isWrite = tools.isWrite(tool);
+    return {
+      'name': tool.name,
+      'title': tool.title,
+      'description': tool.description,
+      'inputSchema': tool.inputSchema,
+      'annotations': {
         'title': tool.title,
-        'description': tool.description,
-        'inputSchema': tool.inputSchema,
-        'annotations': {
-          'title': tool.title,
-          'readOnlyHint': true,
-          'destructiveHint': false,
-          'idempotentHint': true,
-          'openWorldHint': false,
-        },
-      };
+        'readOnlyHint': !isWrite,
+        'destructiveHint': false,
+        'idempotentHint': !isWrite,
+        'openWorldHint': false,
+      },
+    };
+  }
 
   Map<String, dynamic> _callTool(dynamic id, Map<String, dynamic> params) {
     final tool = tools.find(params['name']?.toString() ?? '');

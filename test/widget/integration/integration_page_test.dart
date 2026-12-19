@@ -2064,7 +2064,8 @@ void main() {
     await tester.pump(const Duration(seconds: 10));
   });
 
-  testWidgets('MCP server shares the accounts with an AI assistant on this computer', (WidgetTester tester) async {
+  testWidgets('MCP server shares the accounts with an AI assistant on this computer, and records transactions',
+      (WidgetTester tester) async {
     // Real I/O (runAsync) completes the platform calls of the home page as well
     PackageInfo.setMockInitialValues(
         appName: 'Fingrom', packageName: 'fingrom', version: '1.2.3', buildNumber: '1', buildSignature: '');
@@ -2078,7 +2079,13 @@ void main() {
       return true;
     };
     final state = Provider.of<AppData>(tester.element(find.byType(Scaffold).first), listen: false);
-    state.add(AccountAppData(title: 'MCP Wallet', type: AppAccountType.cash.toString(), details: 42.0, hidden: false));
+    final wallet = state.add(
+      AccountAppData(title: 'MCP Wallet', type: AppAccountType.cash.toString(), details: 42.0, hidden: false),
+    ) as AccountAppData;
+    final bank = state.add(
+      AccountAppData(title: 'MCP Bank', type: AppAccountType.account.toString(), details: 0.0, hidden: false),
+    ) as AccountAppData;
+    final budget = state.add(BudgetAppData(title: 'MCP Food', hidden: false)) as BudgetAppData;
     // A port free at the moment
     final port = (await tester.runAsync(() async {
       final probe = await ServerSocket.bind(InternetAddress.loopbackIPv4, 0);
@@ -2109,28 +2116,62 @@ void main() {
     expect(find.byKey(const ValueKey('mcp_copy_command')), findsOneWidget);
 
     final token = widgetState.token!;
-    // The test binding replaces HttpClient by a fake one: the base overrides create a real client
-    final reply = await tester.runAsync(() => HttpOverrides.runWithHttpOverrides(() async {
-          final client = HttpClient();
-          try {
-            final request = await client.postUrl(Uri.parse('http://127.0.0.1:$port/mcp'));
-            request.headers
-              ..set(HttpHeaders.authorizationHeader, 'Bearer $token')
-              ..contentType = ContentType.json;
-            request.write(jsonEncode({
-              'jsonrpc': '2.0',
-              'id': 1,
-              'method': 'tools/call',
-              'params': {'name': 'list_accounts'},
-            }));
-            final response = await request.close();
-            return jsonDecode(await response.transform(utf8.decoder).join());
-          } finally {
-            client.close(force: true);
-          }
-        }, _RealHttpOverrides()));
-    final accounts = reply['result']['structuredContent']['accounts'] as List;
+    Future<Map<String, dynamic>> callTool(String name, [Map<String, dynamic> args = const {}]) async =>
+        (await tester.runAsync(() => HttpOverrides.runWithHttpOverrides(() async {
+                  final client = HttpClient();
+                  try {
+                    final request = await client.postUrl(Uri.parse('http://127.0.0.1:$port/mcp'));
+                    request.headers
+                      ..set(HttpHeaders.authorizationHeader, 'Bearer $token')
+                      ..contentType = ContentType.json;
+                    request.write(jsonEncode({
+                      'jsonrpc': '2.0',
+                      'id': 1,
+                      'method': 'tools/call',
+                      'params': {'name': name, 'arguments': args},
+                    }));
+                    final response = await request.close();
+                    return jsonDecode(await response.transform(utf8.decoder).join())['result'];
+                  } finally {
+                    client.close(force: true);
+                  }
+                }, _RealHttpOverrides())))!
+            .cast<String, dynamic>();
+
+    final accounts = (await callTool('list_accounts'))['structuredContent']['accounts'] as List;
     expect(accounts.where((e) => e['title'] == 'MCP Wallet').single['balance'], 42.0);
+
+    final expense = {'title': 'Lunch', 'amount': 12.5, 'account': 'MCP Wallet', 'category': 'MCP Food'};
+    expect((await callTool('add_expense', expense))['isError'], true);
+
+    Iterable<BillAppData> lunches() =>
+        state.getList(AppDataType.bills, false).whereType<BillAppData>().where((e) => e.account == wallet.uuid);
+    expect(lunches(), isEmpty);
+
+    if (find.byType(BottomSheet).evaluate().isNotEmpty) {
+      Navigator.of(tester.element(find.byType(BottomSheet))).pop();
+      await tester.pumpAndSettle();
+    }
+    await tester.ensureVisible(find.byKey(const ValueKey('mcp_write')));
+    await tester.tap(find.byKey(const ValueKey('mcp_write')));
+    await tester.pumpAndSettle();
+    expect(McpSettings.load().allowWrite, true);
+
+    final added = await callTool('add_expense', expense);
+    expect(added['isError'], false);
+    expect(added['structuredContent']['balances'].single['balance'], 29.5);
+    await tester.pumpAndSettle();
+    final bill = lunches().single;
+    expect(bill.uuid, added['structuredContent']['created']['uuid']);
+    expect(bill.title, 'Lunch');
+    expect(bill.category, budget.uuid);
+    expect((state.getByUuid(wallet.uuid!) as AccountAppData).details, 29.5);
+
+    final moved = await callTool('add_transfer', {'amount': 9.5, 'fromAccount': 'MCP Wallet', 'toAccount': 'MCP Bank'});
+    expect(moved['isError'], false);
+    await tester.pumpAndSettle();
+    expect((state.getByUuid(wallet.uuid!) as AccountAppData).details, 20.0);
+    expect((state.getByUuid(bank.uuid!) as AccountAppData).details, 9.5);
 
     await tester.runAsync(() => widgetState.toggle(false));
     await tester.pumpAndSettle();

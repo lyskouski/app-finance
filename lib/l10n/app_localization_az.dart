@@ -992,7 +992,7 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get mcpDescription =>
-      'Claude kimi süni intellekt köməkçilərinə hesablarınızı, büdcələrinizi, məqsədlərinizi və əməliyyatlarınızı Model Context Protocol vasitəsilə oxumağa icazə verin. Server bu tətbiqin daxilində işləyir, yalnız bu kompüterdən aşağıdakı giriş tokeni ilə qoşulmaları qəbul edir və yalnız oxumaq üçündür: məlumatlarınızı dəyişə bilməz.';
+      'Claude kimi süni intellekt köməkçilərinə hesablarınızı, büdcələrinizi, məqsədlərinizi və əməliyyatlarınızı Model Context Protocol vasitəsilə oxumağa icazə verin. Server bu tətbiqin daxilində işləyir və yalnız bu kompüterdən aşağıdakı giriş tokeni ilə qoşulmaları qəbul edir. Əməliyyat əlavə etməyə icazə verməsəniz, yalnız oxumaq üçündür.';
 
   @override
   String get mcpEnable => 'MCP serverini işə sal';
@@ -1018,6 +1018,13 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get mcpUrl => 'Server ünvanı';
+
+  @override
+  String get mcpWrite => 'Xərc, gəlir və köçürmə əlavə etməyə icazə ver';
+
+  @override
+  String get mcpWriteHint =>
+      'Köməkçi yeni əməliyyatlar qeyd edə bilər; mövcud olanlar heç vaxt dəyişdirilmir. Tətbiq etmək üçün köməkçini yenidən qoşun';
 
   @override
   String get meaning => 'Məna';

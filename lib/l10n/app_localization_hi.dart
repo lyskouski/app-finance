@@ -990,7 +990,7 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get mcpDescription =>
-      'Claude जैसे AI सहायकों को Model Context Protocol के माध्यम से आपके खाते, बजट, लक्ष्य और लेनदेन पढ़ने दें। सर्वर इसी एप्लिकेशन के भीतर चलता है, केवल इसी कंप्यूटर से नीचे दिए गए एक्सेस टोकन के साथ कनेक्शन स्वीकार करता है, और केवल-पढ़ने के लिए है: यह आपका डेटा नहीं बदल सकता।';
+      'Claude जैसे AI सहायकों को Model Context Protocol के माध्यम से आपके खाते, बजट, लक्ष्य और लेनदेन पढ़ने दें। सर्वर इसी एप्लिकेशन के भीतर चलता है और केवल इसी कंप्यूटर से नीचे दिए गए एक्सेस टोकन के साथ कनेक्शन स्वीकार करता है। जब तक आप लेनदेन जोड़ने की अनुमति नहीं देते, यह केवल-पढ़ने के लिए है।';
 
   @override
   String get mcpEnable => 'MCP सर्वर चलाएँ';
@@ -1015,6 +1015,13 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get mcpUrl => 'सर्वर पता';
+
+  @override
+  String get mcpWrite => 'खर्च, आय और ट्रांसफ़र जोड़ने की अनुमति दें';
+
+  @override
+  String get mcpWriteHint =>
+      'सहायक नए लेनदेन दर्ज कर सकता है; मौजूदा लेनदेन कभी नहीं बदले जाते। लागू करने के लिए सहायक को फिर से कनेक्ट करें';
 
   @override
   String get meaning => 'अर्थ';

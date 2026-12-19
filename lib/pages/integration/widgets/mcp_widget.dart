@@ -96,6 +96,11 @@ class McpWidgetState extends State<McpWidget> {
         }
       });
 
+  Future<void> setWrite(bool allowWrite) => _run(() async {
+        settings = settings.copyWith(allowWrite: allowWrite);
+        await settings.save();
+      });
+
   Future<void> resetToken() => _run(() async {
         final store = source;
         token = await McpSettings.resetToken();
@@ -200,6 +205,14 @@ class McpWidgetState extends State<McpWidget> {
               title: Text(AppLocale.labels.mcpEnable),
               value: state.isRunning,
               onChanged: isLoading ? null : toggle,
+            ),
+            SwitchListTile(
+              key: const ValueKey('mcp_write'),
+              contentPadding: EdgeInsets.zero,
+              title: Text(AppLocale.labels.mcpWrite),
+              subtitle: Text(AppLocale.labels.mcpWriteHint),
+              value: settings.allowWrite,
+              onChanged: isLoading ? null : setWrite,
             ),
             if (failure != null) ...[
               Text(failure, style: textTheme.bodyLarge?.copyWith(color: colorScheme.error)),

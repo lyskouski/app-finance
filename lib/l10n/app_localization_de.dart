@@ -994,7 +994,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get mcpDescription =>
-      'KI-Assistenten wie Claude können Ihre Konten, Budgets, Ziele und Buchungen über das Model Context Protocol lesen. Der Server läuft in dieser Anwendung, nimmt nur Verbindungen von diesem Computer mit dem unten stehenden Zugriffstoken an und ist nur lesend: Er kann Ihre Daten nicht ändern.';
+      'KI-Assistenten wie Claude können Ihre Konten, Budgets, Ziele und Buchungen über das Model Context Protocol lesen. Der Server läuft in dieser Anwendung und nimmt nur Verbindungen von diesem Computer mit dem unten stehenden Zugriffstoken an. Er ist nur lesend, solange Sie das Hinzufügen von Buchungen nicht erlauben.';
 
   @override
   String get mcpEnable => 'MCP-Server ausführen';
@@ -1020,6 +1020,13 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get mcpUrl => 'Serveradresse';
+
+  @override
+  String get mcpWrite => 'Hinzufügen von Ausgaben, Einnahmen und Überweisungen erlauben';
+
+  @override
+  String get mcpWriteHint =>
+      'Ein Assistent kann neue Buchungen erfassen; bestehende werden nie geändert. Verbinden Sie den Assistenten neu, um es zu übernehmen';
 
   @override
   String get meaning => 'Bedeutung';

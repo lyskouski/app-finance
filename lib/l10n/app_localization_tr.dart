@@ -991,7 +991,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get mcpDescription =>
-      'Claude gibi yapay zekâ asistanlarının hesaplarınızı, bütçelerinizi, hedeflerinizi ve işlemlerinizi Model Context Protocol üzerinden okumasına izin verin. Sunucu bu uygulamanın içinde çalışır, yalnızca bu bilgisayardan aşağıdaki erişim belirteciyle gelen bağlantıları kabul eder ve salt okunurdur: verilerinizi değiştiremez.';
+      'Claude gibi yapay zekâ asistanlarının hesaplarınızı, bütçelerinizi, hedeflerinizi ve işlemlerinizi Model Context Protocol üzerinden okumasına izin verin. Sunucu bu uygulamanın içinde çalışır ve yalnızca bu bilgisayardan aşağıdaki erişim belirteciyle gelen bağlantıları kabul eder. İşlem eklemeye izin vermediğiniz sürece salt okunurdur.';
 
   @override
   String get mcpEnable => 'MCP Sunucusunu Çalıştır';
@@ -1016,6 +1016,13 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get mcpUrl => 'Sunucu adresi';
+
+  @override
+  String get mcpWrite => 'Gider, gelir ve transfer eklemeye izin ver';
+
+  @override
+  String get mcpWriteHint =>
+      'Bir asistan yeni işlemler kaydedebilir; mevcut işlemler asla değiştirilmez. Uygulamak için asistanı yeniden bağlayın';
 
   @override
   String get meaning => 'Anlamı';

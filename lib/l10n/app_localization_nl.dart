@@ -993,7 +993,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get mcpDescription =>
-      'Laat AI-assistenten zoals Claude je rekeningen, budgetten, doelen en transacties lezen via het Model Context Protocol. De server draait in deze applicatie, accepteert alleen verbindingen vanaf deze computer met het toegangstoken hieronder en is alleen-lezen: hij kan je gegevens niet wijzigen.';
+      'Laat AI-assistenten zoals Claude je rekeningen, budgetten, doelen en transacties lezen via het Model Context Protocol. De server draait in deze applicatie en accepteert alleen verbindingen vanaf deze computer met het toegangstoken hieronder. Hij is alleen-lezen, tenzij je het toevoegen van transacties toestaat.';
 
   @override
   String get mcpEnable => 'MCP-server uitvoeren';
@@ -1019,6 +1019,13 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get mcpUrl => 'Serveradres';
+
+  @override
+  String get mcpWrite => 'Toevoegen van uitgaven, inkomsten en overboekingen toestaan';
+
+  @override
+  String get mcpWriteHint =>
+      'Een assistent kan nieuwe transacties vastleggen; bestaande worden nooit gewijzigd. Verbind de assistent opnieuw om dit toe te passen';
 
   @override
   String get meaning => 'Betekenis';

@@ -3,9 +3,9 @@
 
 import 'package:app_finance/_classes/storage/app_data.dart';
 import 'package:app_finance/_classes/structure/currency/exchange.dart';
+import 'package:app_finance/_classes/structure/interface_app_data.dart';
 import 'package:flutter_currency_picker/flutter_currency_picker.dart';
 
-// Read-only view on the application's state, exposed through MCP tools
 abstract class McpSource {
   bool get isLoading;
 
@@ -16,6 +16,8 @@ abstract class McpSource {
   dynamic getByUuid(String uuid);
 
   double getTotal(AppDataType type);
+
+  dynamic add(InterfaceAppData value);
 }
 
 class AppDataSource implements McpSource {
@@ -37,4 +39,7 @@ class AppDataSource implements McpSource {
 
   @override
   double getTotal(AppDataType type) => store.getTotal(type);
+
+  @override
+  dynamic add(InterfaceAppData value) => store.add(value);
 }

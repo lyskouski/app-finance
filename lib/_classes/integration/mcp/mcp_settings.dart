@@ -13,20 +13,25 @@ class McpSettings {
 
   final bool isEnabled;
   final int port;
+  final bool allowWrite;
 
-  const McpSettings({this.isEnabled = false, this.port = defaultPort});
+  const McpSettings({this.isEnabled = false, this.port = defaultPort, this.allowWrite = false});
 
   String get url => 'http://127.0.0.1:$port$path';
 
-  Map<String, dynamic> toJson() => {'enabled': isEnabled, 'port': port};
+  Map<String, dynamic> toJson() => {'enabled': isEnabled, 'port': port, 'write': allowWrite};
 
   factory McpSettings.fromJson(Map<String, dynamic> json) => McpSettings(
         isEnabled: json['enabled'] == true,
         port: json['port'] is int ? json['port'] : defaultPort,
+        allowWrite: json['write'] == true,
       );
 
-  McpSettings copyWith({bool? isEnabled, int? port}) =>
-      McpSettings(isEnabled: isEnabled ?? this.isEnabled, port: port ?? this.port);
+  McpSettings copyWith({bool? isEnabled, int? port, bool? allowWrite}) => McpSettings(
+        isEnabled: isEnabled ?? this.isEnabled,
+        port: port ?? this.port,
+        allowWrite: allowWrite ?? this.allowWrite,
+      );
 
   static McpSettings load() {
     final value = AppPreferences.get(AppPreferences.prefMcp);

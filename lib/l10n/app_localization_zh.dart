@@ -985,7 +985,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get mcpDescription =>
-      '允许 Claude 等 AI 助手通过 Model Context Protocol 读取您的账户、预算、目标和交易。服务器在本应用内运行，仅接受来自本机并携带下方访问令牌的连接，且为只读：无法更改您的数据。';
+      '允许 Claude 等 AI 助手通过 Model Context Protocol 读取您的账户、预算、目标和交易。服务器在本应用内运行，仅接受来自本机并携带下方访问令牌的连接。除非您允许添加交易，否则为只读。';
 
   @override
   String get mcpEnable => '运行 MCP 服务器';
@@ -1010,6 +1010,12 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get mcpUrl => '服务器地址';
+
+  @override
+  String get mcpWrite => '允许添加支出、收入和转账';
+
+  @override
+  String get mcpWriteHint => '助手可以记录新交易；现有交易绝不会被更改。重新连接助手后生效';
 
   @override
   String get meaning => '意义';
@@ -2720,7 +2726,7 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
 
   @override
   String get mcpDescription =>
-      '允許 Claude 等 AI 助理透過 Model Context Protocol 讀取您的帳戶、預算、目標和交易。伺服器在本應用程式內執行，僅接受來自本機並附帶下方存取權杖的連線，且為唯讀：無法變更您的資料。';
+      '允許 Claude 等 AI 助理透過 Model Context Protocol 讀取您的帳戶、預算、目標和交易。伺服器在本應用程式內執行，僅接受來自本機並附帶下方存取權杖的連線。除非您允許新增交易，否則為唯讀。';
 
   @override
   String get mcpEnable => '執行 MCP 伺服器';
@@ -2745,6 +2751,12 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
 
   @override
   String get mcpUrl => '伺服器位址';
+
+  @override
+  String get mcpWrite => '允許新增支出、收入和轉帳';
+
+  @override
+  String get mcpWriteHint => '助理可以記錄新交易；現有交易絕不會被變更。重新連線助理後生效';
 
   @override
   String get meaning => '意義';

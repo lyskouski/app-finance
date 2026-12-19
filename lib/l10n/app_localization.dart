@@ -2005,7 +2005,7 @@ abstract class AppLocalizations {
   /// No description provided for @mcpDescription.
   ///
   /// In en, this message translates to:
-  /// **'Let AI assistants such as Claude read your accounts, budgets, goals and transactions through the Model Context Protocol. The server runs inside this application, accepts connections from this computer only with the access token below, and is read-only: it cannot change your data.'**
+  /// **'Let AI assistants such as Claude read your accounts, budgets, goals and transactions through the Model Context Protocol. The server runs inside this application and accepts connections from this computer only with the access token below. It is read-only unless you allow adding transactions.'**
   String get mcpDescription;
 
   /// No description provided for @mcpEnable.
@@ -2055,6 +2055,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Server Address'**
   String get mcpUrl;
+
+  /// No description provided for @mcpWrite.
+  ///
+  /// In en, this message translates to:
+  /// **'Allow Adding Expenses, Income and Transfers'**
+  String get mcpWrite;
+
+  /// No description provided for @mcpWriteHint.
+  ///
+  /// In en, this message translates to:
+  /// **'An assistant can record new transactions; existing ones are never changed. Reconnect the assistant to apply'**
+  String get mcpWriteHint;
 
   /// No description provided for @meaning.
   ///

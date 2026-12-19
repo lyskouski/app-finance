@@ -9,6 +9,7 @@ import 'package:app_finance/_classes/structure/budget_app_data.dart';
 import 'package:app_finance/_classes/structure/currency_app_data.dart';
 import 'package:app_finance/_classes/structure/goal_app_data.dart';
 import 'package:app_finance/_classes/structure/invoice_app_data.dart';
+import 'package:flutter_currency_picker/flutter_currency_picker.dart';
 
 class McpToolException implements Exception {
   final String message;
@@ -30,11 +31,20 @@ typedef McpTool = ({
 class McpTools {
   static const defaultLimit = 50;
   static const maxLimit = 500;
+  static const maxTitle = 255;
 
   final McpSource source;
   final DateTime Function() now;
 
-  McpTools(this.source, {DateTime Function()? now}) : now = now ?? DateTime.now;
+  final bool Function() canWrite;
+
+  McpTools(this.source, {DateTime Function()? now, bool Function()? canWrite})
+      : now = now ?? DateTime.now,
+        canWrite = canWrite ?? (() => false);
+
+  List<McpTool> get available => [...tools, if (canWrite()) ...writeTools];
+
+  bool isWrite(McpTool tool) => writeTools.contains(tool);
 
   static const _dateSchema = {
     'type': 'string',
@@ -127,7 +137,81 @@ class McpTools {
     ),
   ];
 
-  McpTool? find(String name) => tools.where((tool) => tool.name == name).firstOrNull;
+  static const _writeSchema = {
+    'title': {'type': 'string', 'maxLength': maxTitle, 'description': 'Description, e.g. the payee'},
+    'amount': {'type': 'number', 'exclusiveMinimum': 0, 'description': 'Positive amount'},
+    'currency': {
+      'type': 'string',
+      'description': 'ISO 4217 code; default is the currency of the (source) account. '
+          'Another currency needs an exchange rate to the accounts (and category) in `list_currencies`',
+    },
+    'date': {
+      'type': 'string',
+      'description': 'Date as YYYY-MM-DD (or a full ISO 8601 timestamp); default is now',
+    },
+    'tags': {
+      'type': 'array',
+      'items': {'type': 'string'},
+      'description': 'Tags, without `#`',
+    },
+  };
+
+  late final List<McpTool> writeTools = [
+    (
+      name: 'add_expense',
+      title: 'Add expense',
+      description: 'Records an expense (bill) paid from an account in a budget category. '
+          'The account balance and the budget are updated. Returns the transaction and the new balance. '
+          'Confirm the details with the user before calling: it is not undone automatically.',
+      inputSchema: {
+        'type': 'object',
+        'properties': {
+          ..._writeSchema,
+          'account': {'type': 'string', 'description': 'Account uuid or name, paid from'},
+          'category': {'type': 'string', 'description': 'Budget category uuid or name'},
+        },
+        'required': ['title', 'amount', 'account', 'category'],
+      },
+      call: addExpense,
+    ),
+    (
+      name: 'add_income',
+      title: 'Add income',
+      description: 'Records income received to an account. The account balance is updated. '
+          'Returns the transaction and the new balance. '
+          'Confirm the details with the user before calling: it is not undone automatically.',
+      inputSchema: {
+        'type': 'object',
+        'properties': {
+          ..._writeSchema,
+          'account': {'type': 'string', 'description': 'Account uuid or name, received to'},
+        },
+        'required': ['title', 'amount', 'account'],
+      },
+      call: addIncome,
+    ),
+    (
+      name: 'add_transfer',
+      title: 'Add transfer',
+      description: 'Records a transfer of money between two accounts. Both balances are updated. '
+          'Returns the transaction and the new balances. '
+          'Confirm the details with the user before calling: it is not undone automatically.',
+      inputSchema: {
+        'type': 'object',
+        'properties': {
+          ..._writeSchema,
+          'title': {..._writeSchema['title']!, 'description': 'Description, optional'},
+          'fromAccount': {'type': 'string', 'description': 'Account uuid or name, sent from'},
+          'toAccount': {'type': 'string', 'description': 'Account uuid or name, received to'},
+        },
+        'required': ['amount', 'fromAccount', 'toAccount'],
+      },
+      call: addTransfer,
+    ),
+  ];
+
+  // Write tools are found even when not allowed: their call explains how to allow them
+  McpTool? find(String name) => [...tools, ...writeTools].where((tool) => tool.name == name).firstOrNull;
 
   static double _round(num value) => double.parse(value.toStringAsFixed(2));
 
@@ -345,6 +429,182 @@ class McpTools {
       'from': _date(from),
       'to': _date(to),
       'categories': result,
+    };
+  }
+
+  String _resolveOne(AppDataType type, dynamic ref, String key) {
+    final value = ref?.toString().trim() ?? '';
+    if (value.isEmpty) {
+      throw McpToolException('`$key` is required');
+    }
+    final scope = _resolve(type, value, key);
+    if (scope.length > 1) {
+      throw McpToolException('Several items match `$key` = `$value`, use the uuid');
+    }
+    return scope.first;
+  }
+
+  static String _text(Map<String, dynamic> args, String key, {bool isRequired = true}) {
+    final value = args[key]?.toString().trim() ?? '';
+    if (isRequired && value.isEmpty) {
+      throw McpToolException('`$key` is required');
+    }
+    if (value.length > maxTitle) {
+      throw McpToolException('`$key` is longer than $maxTitle characters');
+    }
+    return value;
+  }
+
+  static double _amount(Map<String, dynamic> args) {
+    final value = args['amount'];
+    if (value is! num || !value.isFinite || value <= 0) {
+      throw McpToolException('`amount` must be a positive number');
+    }
+    return value.toDouble();
+  }
+
+  static Currency? _currency(Map<String, dynamic> args, Currency? fallback) {
+    final code = args['currency']?.toString().trim().toUpperCase() ?? '';
+    if (code.isEmpty) {
+      return fallback;
+    }
+    final currency = CurrencyProvider.find(code);
+    if (currency == null) {
+      throw McpToolException('Unknown currency: $code');
+    }
+    return currency;
+  }
+
+  // Without a rate, the application would assume 1:1 and store it: refused instead
+  void _checkRate(Currency? from, Currency? to) {
+    if (from == null || to == null || from.code == to.code) {
+      return;
+    }
+    if (source.getByUuid('${from.code}-${to.code}') == null) {
+      throw McpToolException('No exchange rate ${from.code} to ${to.code} in Fingrom: '
+          'record the amount in ${to.code}, or ask the user to add the rate');
+    }
+  }
+
+  DateTime _createdAt(Map<String, dynamic> args) {
+    final date = _parseDate(args, 'date');
+    if (date == null) {
+      return now();
+    }
+    final today = now();
+    if (args['date'].toString().length <= 10 &&
+        date.year == today.year &&
+        date.month == today.month &&
+        date.day == today.day) {
+      return today;
+    }
+    return date;
+  }
+
+  static List<String> _tags(Map<String, dynamic> args) {
+    final value = args['tags'];
+    if (value == null) {
+      return [];
+    }
+    if (value is! List) {
+      throw McpToolException('`tags` must be a list of strings');
+    }
+    return value.map((e) => e.toString().trim().replaceFirst('#', '')).where((e) => e.isNotEmpty).toSet().toList();
+  }
+
+  Map<String, dynamic> _balance(String uuid) {
+    final AccountAppData account = source.getByUuid(uuid);
+    return {
+      'uuid': account.uuid,
+      'title': account.title,
+      'balance': _round(account.details),
+      'currency': account.currency?.code,
+    };
+  }
+
+  void _checkWrite() {
+    if (!canWrite()) {
+      throw McpToolException('Adding transactions is not allowed: the user can allow it in Fingrom, '
+          'Integrations, AI Assistants (MCP)');
+    }
+  }
+
+  Map<String, dynamic> addExpense(Map<String, dynamic> args) {
+    _checkWrite();
+    final title = _text(args, 'title');
+    final amount = _amount(args);
+    final accountId = _resolveOne(AppDataType.accounts, args['account'], 'account');
+    final categoryId = _resolveOne(AppDataType.budgets, args['category'], 'category');
+    final AccountAppData account = source.getByUuid(accountId);
+    final BudgetAppData budget = source.getByUuid(categoryId);
+    final currency = _currency(args, account.currency);
+    _checkRate(currency, account.currency);
+    _checkRate(currency, budget.currency);
+    final created = source.add(BillAppData(
+      account: accountId,
+      category: categoryId,
+      title: title,
+      details: amount,
+      currency: currency,
+      createdAt: _createdAt(args),
+      tags: _tags(args),
+    ));
+    return {
+      'created': _transaction(created),
+      'balances': [_balance(accountId)],
+    };
+  }
+
+  Map<String, dynamic> addIncome(Map<String, dynamic> args) {
+    _checkWrite();
+    final title = _text(args, 'title');
+    final amount = _amount(args);
+    final accountId = _resolveOne(AppDataType.accounts, args['account'], 'account');
+    final AccountAppData account = source.getByUuid(accountId);
+    final currency = _currency(args, account.currency);
+    _checkRate(currency, account.currency);
+    final created = source.add(InvoiceAppData(
+      title: title,
+      color: account.color,
+      account: accountId,
+      details: amount,
+      currency: currency,
+      createdAt: _createdAt(args),
+      tags: _tags(args),
+    ));
+    return {
+      'created': _transaction(created),
+      'balances': [_balance(accountId)],
+    };
+  }
+
+  Map<String, dynamic> addTransfer(Map<String, dynamic> args) {
+    _checkWrite();
+    final title = _text(args, 'title', isRequired: false);
+    final amount = _amount(args);
+    final fromId = _resolveOne(AppDataType.accounts, args['fromAccount'], 'fromAccount');
+    final toId = _resolveOne(AppDataType.accounts, args['toAccount'], 'toAccount');
+    if (fromId == toId) {
+      throw McpToolException('`fromAccount` and `toAccount` must differ');
+    }
+    final AccountAppData from = source.getByUuid(fromId);
+    final AccountAppData to = source.getByUuid(toId);
+    final currency = _currency(args, from.currency);
+    _checkRate(currency, from.currency);
+    _checkRate(currency, to.currency);
+    final created = source.add(InvoiceAppData(
+      title: title,
+      color: from.color,
+      account: toId,
+      accountFrom: fromId,
+      details: amount,
+      currency: currency,
+      createdAt: _createdAt(args),
+      tags: _tags(args),
+    ));
+    return {
+      'created': _transaction(created),
+      'balances': [_balance(fromId), _balance(toId)],
     };
   }
 }

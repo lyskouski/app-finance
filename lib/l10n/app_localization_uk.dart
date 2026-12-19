@@ -992,7 +992,7 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get mcpDescription =>
-      'Дозвольте ШІ-асистентам, як-от Claude, читати ваші рахунки, бюджети, цілі та транзакції через Model Context Protocol. Сервер працює всередині цього застосунку, приймає з\'єднання лише з цього комп\'ютера з токеном доступу нижче і працює лише на читання: він не може змінити ваші дані.';
+      'Дозвольте ШІ-асистентам, як-от Claude, читати ваші рахунки, бюджети, цілі та транзакції через Model Context Protocol. Сервер працює всередині цього застосунку і приймає з\'єднання лише з цього комп\'ютера з токеном доступу нижче. Він працює лише на читання, якщо ви не дозволите додавати транзакції.';
 
   @override
   String get mcpEnable => 'Запустити MCP-сервер';
@@ -1018,6 +1018,13 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get mcpUrl => 'Адреса сервера';
+
+  @override
+  String get mcpWrite => 'Дозволити додавати витрати, доходи й перекази';
+
+  @override
+  String get mcpWriteHint =>
+      'Асистент може записувати нові транзакції; наявні ніколи не змінюються. Перепідключіть асистента, щоб застосувати';
 
   @override
   String get meaning => 'Сенс';

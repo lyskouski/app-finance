@@ -993,7 +993,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get mcpDescription =>
-      'Permita que assistentes de IA como o Claude leiam as suas contas, orçamentos, metas e transações através do Model Context Protocol. O servidor é executado nesta aplicação, aceita ligações apenas deste computador com o token de acesso abaixo e é só de leitura: não pode alterar os seus dados.';
+      'Permita que assistentes de IA como o Claude leiam as suas contas, orçamentos, metas e transações através do Model Context Protocol. O servidor é executado nesta aplicação e aceita ligações apenas deste computador com o token de acesso abaixo. É só de leitura, a menos que permita adicionar transações.';
 
   @override
   String get mcpEnable => 'Executar servidor MCP';
@@ -1019,6 +1019,13 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get mcpUrl => 'Endereço do servidor';
+
+  @override
+  String get mcpWrite => 'Permitir adicionar despesas, receitas e transferências';
+
+  @override
+  String get mcpWriteHint =>
+      'Um assistente pode registar novas transações; as existentes nunca são alteradas. Volte a ligar o assistente para aplicar';
 
   @override
   String get meaning => 'Significado';
@@ -2768,7 +2775,7 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
 
   @override
   String get mcpDescription =>
-      'Permita que assistentes de IA como o Claude leiam suas contas, orçamentos, metas e transações pelo Model Context Protocol. O servidor roda dentro deste aplicativo, aceita conexões apenas deste computador com o token de acesso abaixo e é somente leitura: não pode alterar seus dados.';
+      'Permita que assistentes de IA como o Claude leiam suas contas, orçamentos, metas e transações pelo Model Context Protocol. O servidor roda dentro deste aplicativo e aceita conexões apenas deste computador com o token de acesso abaixo. É somente leitura, a menos que você permita adicionar transações.';
 
   @override
   String get mcpEnable => 'Executar servidor MCP';
@@ -2794,6 +2801,13 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
 
   @override
   String get mcpUrl => 'Endereço do servidor';
+
+  @override
+  String get mcpWrite => 'Permitir adicionar despesas, receitas e transferências';
+
+  @override
+  String get mcpWriteHint =>
+      'Um assistente pode registrar novas transações; as existentes nunca são alteradas. Reconecte o assistente para aplicar';
 
   @override
   String get meaning => 'Significado';

@@ -993,7 +993,7 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get mcpDescription =>
-      'اجازه دهید دستیارهای هوش مصنوعی مانند Claude حساب‌ها، بودجه‌ها، اهداف و تراکنش‌های شما را از طریق Model Context Protocol بخوانند. سرور درون همین برنامه اجرا می‌شود، فقط اتصال‌های این رایانه را با توکن دسترسی زیر می‌پذیرد و فقط‌خواندنی است: نمی‌تواند داده‌های شما را تغییر دهد.';
+      'اجازه دهید دستیارهای هوش مصنوعی مانند Claude حساب‌ها، بودجه‌ها، اهداف و تراکنش‌های شما را از طریق Model Context Protocol بخوانند. سرور درون همین برنامه اجرا می‌شود و فقط اتصال‌های این رایانه را با توکن دسترسی زیر می‌پذیرد. تا وقتی افزودن تراکنش را مجاز نکنید، فقط‌خواندنی است.';
 
   @override
   String get mcpEnable => 'اجرای سرور MCP';
@@ -1019,6 +1019,13 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get mcpUrl => 'نشانی سرور';
+
+  @override
+  String get mcpWrite => 'اجازهٔ افزودن هزینه، درآمد و انتقال';
+
+  @override
+  String get mcpWriteHint =>
+      'دستیار می‌تواند تراکنش‌های جدید ثبت کند؛ تراکنش‌های موجود هرگز تغییر نمی‌کنند. برای اعمال، دستیار را دوباره وصل کنید';
 
   @override
   String get meaning => 'معنی';
