@@ -9,7 +9,8 @@ class AppLocalizationsBe extends AppLocalizations {
   AppLocalizationsBe([String locale = 'be']) : super(locale);
 
   @override
-  String get a => 'RUN `dart run grinder sort-translations --quiet` FOR ORDERING';
+  String get a =>
+      'RUN `dart run grinder sort-translations --quiet` FOR ORDERING';
 
   @override
   String get aboutHeadline => 'Аб дадатку';
@@ -72,10 +73,12 @@ class AppLocalizationsBe extends AppLocalizations {
   String get akahuHeadline => 'Akahu Personal App (Новая Зеландыя)';
 
   @override
-  String get akahuInactive => 'Akahu страціў доступ да гэтага рахунку: падлучыце яго зноў на my.akahu.nz/connections';
+  String get akahuInactive =>
+      'Akahu страціў доступ да гэтага рахунку: падлучыце яго зноў на my.akahu.nz/connections';
 
   @override
-  String get akahuIncomplete => 'Запоўніце токен App ID і токен доступу карыстальніка';
+  String get akahuIncomplete =>
+      'Запоўніце токен App ID і токен доступу карыстальніка';
 
   @override
   String get akahuRefresh => 'Абнавіць даныя';
@@ -136,7 +139,8 @@ class AppLocalizationsBe extends AppLocalizations {
   String get balanceDate => 'Дата аднаўленьня балансу';
 
   @override
-  String get balanceDateTooltip => 'Вылікі і прыбыткі да гэтай даты не паўплываюць на баланс';
+  String get balanceDateTooltip =>
+      'Вылікі і прыбыткі да гэтай даты не паўплываюць на баланс';
 
   @override
   String get balanceTooltip => 'Усталяваць баланс';
@@ -653,16 +657,19 @@ class AppLocalizationsBe extends AppLocalizations {
   String get enableBankingHeadline => 'Enable Banking (EU)';
 
   @override
-  String get enableBankingIncomplete => 'Запоўніце ID праграмы, закрыты ключ, URL перанакіравання і краіну';
+  String get enableBankingIncomplete =>
+      'Запоўніце ID праграмы, закрыты ключ, URL перанакіравання і краіну';
 
   @override
   String get enableBankingKey => 'Закрыты ключ (PEM)';
 
   @override
-  String get enableBankingKeyInvalid => 'Няправільны закрыты ключ: чакаецца PEM-блок \"PRIVATE KEY\"';
+  String get enableBankingKeyInvalid =>
+      'Няправільны закрыты ключ: чакаецца PEM-блок \"PRIVATE KEY\"';
 
   @override
-  String get enableBankingKeyNotRsa => 'Няправільны закрыты ключ: чакаецца ключ RSA';
+  String get enableBankingKeyNotRsa =>
+      'Няправільны закрыты ключ: чакаецца ключ RSA';
 
   @override
   String get enableBankingKeyTooltip =>
@@ -672,7 +679,8 @@ class AppLocalizationsBe extends AppLocalizations {
   String get enableBankingLoadBanks => 'Загрузіць банкі';
 
   @override
-  String get enableBankingNoAuthPage => 'Enable Banking не вярнуў старонку аўтарызацыі';
+  String get enableBankingNoAuthPage =>
+      'Enable Banking не вярнуў старонку аўтарызацыі';
 
   @override
   String get enableBankingNoCode => 'У адрасе не знойдзены код аўтарызацыі';
@@ -681,10 +689,12 @@ class AppLocalizationsBe extends AppLocalizations {
   String get enableBankingRedirect => 'URL перанакіравання';
 
   @override
-  String get enableBankingRedirectTooltip => 'Зарэгістраваны для праграмы; пасля аўтарызацыі банк вяртае на яго';
+  String get enableBankingRedirectTooltip =>
+      'Зарэгістраваны для праграмы; пасля аўтарызацыі банк вяртае на яго';
 
   @override
-  String get enableBankingStateMismatch => 'Адрас належыць да іншай аўтарызацыі, падлучыцеся зноў';
+  String get enableBankingStateMismatch =>
+      'Адрас належыць да іншай аўтарызацыі, падлучыцеся зноў';
 
   @override
   String get encryptionMode => 'Шыфраваньне дадьзеных';
@@ -698,7 +708,8 @@ class AppLocalizationsBe extends AppLocalizations {
   String get errorExpired => 'Тэрмін дьзеяньня карты скончыўся';
 
   @override
-  String get errorNegative => 'Ня можа быць адмоўным! Калі ласка, выпраўце памылку';
+  String get errorNegative =>
+      'Ня можа быць адмоўным! Калі ласка, выпраўце памылку';
 
   @override
   String get example => 'Прыклад';
@@ -733,7 +744,8 @@ class AppLocalizationsBe extends AppLocalizations {
   String get finTsBankCode => 'Код банка (BLZ)';
 
   @override
-  String get finTsCustomerId => 'ID кліента (калі адрозніваецца ад ID карыстальніка)';
+  String get finTsCustomerId =>
+      'ID кліента (калі адрозніваецца ад ID карыстальніка)';
 
   @override
   String get finTsDescription =>
@@ -743,7 +755,8 @@ class AppLocalizationsBe extends AppLocalizations {
   String get finTsHeadline => 'Financial Transaction Services (FinTS 4.1)';
 
   @override
-  String get finTsIncomplete => 'Запоўніце URL сервера, код банка, ID карыстальніка і рэгістрацыйны нумар прадукту';
+  String get finTsIncomplete =>
+      'Запоўніце URL сервера, код банка, ID карыстальніка і рэгістрацыйны нумар прадукту';
 
   @override
   String finTsLoginChanged(Object value) {
@@ -759,13 +772,15 @@ class AppLocalizationsBe extends AppLocalizations {
   String get finTsPin => 'PIN';
 
   @override
-  String get finTsPinHint => 'Выкарыстоўваецца толькі ў гэтым сеансе і ніколі не захоўваецца';
+  String get finTsPinHint =>
+      'Выкарыстоўваецца толькі ў гэтым сеансе і ніколі не захоўваецца';
 
   @override
   String get finTsProductId => 'Рэгістрацыйны нумар прадукту';
 
   @override
-  String get finTsProductIdTooltip => 'Выдаецца Deutsche Kreditwirtschaft распрацоўшчыку праграмы';
+  String get finTsProductIdTooltip =>
+      'Выдаецца Deutsche Kreditwirtschaft распрацоўшчыку праграмы';
 
   @override
   String get finTsTan => 'TAN';
@@ -861,7 +876,8 @@ class AppLocalizationsBe extends AppLocalizations {
   String get incomeTooltip => 'Усталюйце звесткі аб даходах';
 
   @override
-  String get integrationAccessDenied => 'Доступ адкліканы або ўліковыя даныя няправільныя';
+  String get integrationAccessDenied =>
+      'Доступ адкліканы або ўліковыя даныя няправільныя';
 
   @override
   String get integrationConnect => 'Падлучыцца';
@@ -870,7 +886,8 @@ class AppLocalizationsBe extends AppLocalizations {
   String get integrationDateFrom => 'Імпартаваць аперацыі з';
 
   @override
-  String get integrationDefaultBudgetCategory => 'Катэгорыя бюджэту па змаўчанні';
+  String get integrationDefaultBudgetCategory =>
+      'Катэгорыя бюджэту па змаўчанні';
 
   @override
   String get integrationDisconnect => 'Адлучыцца';
@@ -887,7 +904,8 @@ class AppLocalizationsBe extends AppLocalizations {
   }
 
   @override
-  String get integrationHttpsRequired => 'Дазволены толькі абароненыя адрасы (HTTPS)';
+  String get integrationHttpsRequired =>
+      'Дазволены толькі абароненыя адрасы (HTTPS)';
 
   @override
   String get integrationImport => 'Імпартаваць аперацыі';
@@ -909,7 +927,8 @@ class AppLocalizationsBe extends AppLocalizations {
   String get integrationPaymentRequired => 'Сэрвіс патрабуе аплаты доступу';
 
   @override
-  String get integrationSelectTarget => 'Абярыце рахунак і катэгорыю бюджэту для імпарту';
+  String get integrationSelectTarget =>
+      'Абярыце рахунак і катэгорыю бюджэту для імпарту';
 
   @override
   String integrationServiceError(Object value) {
@@ -934,7 +953,8 @@ class AppLocalizationsBe extends AppLocalizations {
       'Імпарт рэшткаў і аперацый рахункаў Investec Private Banking (Паўднёвая Афрыка) праз Programmable Banking API з уласнымі API-ключамі. Доступ толькі для чытання: плацяжы не выконваюцца.';
 
   @override
-  String get investecHeadline => 'Investec Programmable Banking (Паўднёвая Афрыка)';
+  String get investecHeadline =>
+      'Investec Programmable Banking (Паўднёвая Афрыка)';
 
   @override
   String get investecIncomplete => 'Запоўніце ID кліента, сакрэт і API-ключ';
@@ -1079,7 +1099,8 @@ class AppLocalizationsBe extends AppLocalizations {
       'Выдаецца на api.monobank.ua пасля сканавання QR-кода ў дадатку monobank; захоўваецца ў зашыфраваным выглядзе';
 
   @override
-  String get monzoApprove => 'Пацвердзіце доступ у праграме Monzo, потым зноў націсніце «Падлучыцца»';
+  String get monzoApprove =>
+      'Пацвердзіце доступ у праграме Monzo, потым зноў націсніце «Падлучыцца»';
 
   @override
   String get monzoClientId => 'ID кліента';
@@ -1095,14 +1116,16 @@ class AppLocalizationsBe extends AppLocalizations {
   String get monzoCode => 'Адрас старонкі пасля ўваходу';
 
   @override
-  String get monzoCodeTooltip => 'Калі Fingrom не адкрыўся аўтаматычна, скапіруйце адрас з браўзера і ўстаўце яго сюды';
+  String get monzoCodeTooltip =>
+      'Калі Fingrom не адкрыўся аўтаматычна, скапіруйце адрас з браўзера і ўстаўце яго сюды';
 
   @override
   String get monzoDescription =>
       'Імпарт рэшткаў і аперацый рахункаў Monzo з уласным OAuth-кліентам, зарэгістраваным на developers.monzo.com (толькі для асабістага выкарыстання). Доступ толькі для чытання: плацяжы не выконваюцца.';
 
   @override
-  String get monzoExpired => 'Тэрмін доступу да Monzo скончыўся: падлучыцеся зноў';
+  String get monzoExpired =>
+      'Тэрмін доступу да Monzo скончыўся: падлучыцеся зноў';
 
   @override
   String monzoFullHistory(Object value) {
@@ -1118,13 +1141,15 @@ class AppLocalizationsBe extends AppLocalizations {
   }
 
   @override
-  String get monzoIncomplete => 'Запоўніце ID кліента, сакрэт кліента і URL перанакіравання';
+  String get monzoIncomplete =>
+      'Запоўніце ID кліента, сакрэт кліента і URL перанакіравання';
 
   @override
   String get monzoRedirect => 'URL перанакіравання';
 
   @override
-  String get monzoRedirectTooltip => 'Задайце менавіта гэты адрас для OAuth-кліента; пасля ўваходу Monzo вяртае на яго';
+  String get monzoRedirectTooltip =>
+      'Задайце менавіта гэты адрас для OAuth-кліента; пасля ўваходу Monzo вяртае на яго';
 
   @override
   String get monzoSteps =>
@@ -1139,7 +1164,8 @@ class AppLocalizationsBe extends AppLocalizations {
   }
 
   @override
-  String get noChartData => 'Адсутнічаюць (або недастаткова) дадьзеныя для паказу';
+  String get noChartData =>
+      'Адсутнічаюць (або недастаткова) дадьзеныя для паказу';
 
   @override
   String get notificationAccessSettings => 'Доступ да апавяшчэньняў';
@@ -1183,7 +1209,8 @@ class AppLocalizationsBe extends AppLocalizations {
   String get notificationClear => 'Ачысьціць атрыманыя';
 
   @override
-  String get notificationCurrencyTooltip => 'Сумы без валюты (напрыклад, Спісана 20.00) улічваюцца ў гэтай валюце';
+  String get notificationCurrencyTooltip =>
+      'Сумы без валюты (напрыклад, Спісана 20.00) улічваюцца ў гэтай валюце';
 
   @override
   String get notificationDefaultAccount => 'Рахунак па змаўчанні';
@@ -1327,7 +1354,8 @@ class AppLocalizationsBe extends AppLocalizations {
   String get privatBankIbanInvalid => 'Увядзіце ўкраінскі IBAN: UA і 27 лічбаў';
 
   @override
-  String get privatBankIbanTooltip => 'API не дае спісу рахункаў: дадайце IBAN рахункаў па адным';
+  String get privatBankIbanTooltip =>
+      'API не дае спісу рахункаў: дадайце IBAN рахункаў па адным';
 
   @override
   String privatBankNotReady(Object value) {
@@ -1395,10 +1423,12 @@ class AppLocalizationsBe extends AppLocalizations {
   String get searchTooltip => 'Пошук';
 
   @override
-  String get secureBioNotMatch => 'Памылка аўтэнтыфікацыі! Паспрабуйце яшчэ раз';
+  String get secureBioNotMatch =>
+      'Памылка аўтэнтыфікацыі! Паспрабуйце яшчэ раз';
 
   @override
-  String get secureBioPromptReason => 'Калі ласка, прайдзіце аўтэнтыфікацыю, каб працягнуць';
+  String get secureBioPromptReason =>
+      'Калі ласка, прайдзіце аўтэнтыфікацыю, каб працягнуць';
 
   @override
   String get secureBioPromptTitle => 'Біяметрычная аўтэнтыфікацыя';
@@ -1407,7 +1437,8 @@ class AppLocalizationsBe extends AppLocalizations {
   String get secureOtpCode => 'Аднаразовы пароль';
 
   @override
-  String get secureOtpCodeInvalid => 'Няправільны! Калі ласка, вазьміце новы код і ўвядзіце яго.';
+  String get secureOtpCodeInvalid =>
+      'Няправільны! Калі ласка, вазьміце новы код і ўвядзіце яго.';
 
   @override
   String get secureOtpDeactivated => 'Абарона паролем адключана';
@@ -1444,13 +1475,15 @@ class AppLocalizationsBe extends AppLocalizations {
   String get simpleFinHeadline => 'SimpleFIN Bridge (US)';
 
   @override
-  String get simpleFinNoCredentials => 'SimpleFIN Bridge вярнуў адрас доступу без уліковых даных';
+  String get simpleFinNoCredentials =>
+      'SimpleFIN Bridge вярнуў адрас доступу без уліковых даных';
 
   @override
   String get simpleFinToken => 'Токен наладкі SimpleFIN';
 
   @override
-  String get simpleFinTokenClaimed => 'Токен наладкі не існуе або ўжо быў выкарыстаны';
+  String get simpleFinTokenClaimed =>
+      'Токен наладкі не існуе або ўжо быў выкарыстаны';
 
   @override
   String get simpleFinTokenInvalid => 'Няправільны токен наладкі SimpleFIN';
@@ -1509,7 +1542,8 @@ class AppLocalizationsBe extends AppLocalizations {
       'Імпарт рэшткаў і аперацый рахункаў Starling Bank з дапамогай персанальнага токена доступу вашага бясплатнага акаўнта распрацоўшчыка. Доступ толькі для чытання: плацяжы не выконваюцца.';
 
   @override
-  String get starlingHeadline => 'Starling Bank Personal Access (Вялікабрытанія)';
+  String get starlingHeadline =>
+      'Starling Bank Personal Access (Вялікабрытанія)';
 
   @override
   String get starlingScopes =>
@@ -1585,7 +1619,8 @@ class AppLocalizationsBe extends AppLocalizations {
   String get tagsHeadline => 'Пошук па тэгах';
 
   @override
-  String get tagsTooltip => 'Націсніце Enter або ўвядзіце коску, каб дадаць тэг';
+  String get tagsTooltip =>
+      'Націсніце Enter або ўвядзіце коску, каб дадаць тэг';
 
   @override
   String get tapToOpen => 'Націсьніце, каб адкрыць';
@@ -1604,13 +1639,15 @@ class AppLocalizationsBe extends AppLocalizations {
   String get tellerAppId => 'ID праграмы';
 
   @override
-  String get tellerAppIdTooltip => 'Паказаны ў Teller Dashboard, пачынаецца з \"app_\"';
+  String get tellerAppIdTooltip =>
+      'Паказаны ў Teller Dashboard, пачынаецца з \"app_\"';
 
   @override
   String get tellerCertificate => 'Сертыфікат (PEM)';
 
   @override
-  String get tellerCertificateInvalid => 'Няправільны сертыфікат: чакаецца PEM-блок \"CERTIFICATE\"';
+  String get tellerCertificateInvalid =>
+      'Няправільны сертыфікат: чакаецца PEM-блок \"CERTIFICATE\"';
 
   @override
   String get tellerCertificateTooltip =>
@@ -1623,7 +1660,8 @@ class AppLocalizationsBe extends AppLocalizations {
   String get tellerConnectPage => 'Старонка падлучэння';
 
   @override
-  String get tellerConnectPageTooltip => 'Адкрывае Teller Connect у браўзеры і вяртае токен доступу ў Fingrom';
+  String get tellerConnectPageTooltip =>
+      'Адкрывае Teller Connect у браўзеры і вяртае токен доступу ў Fingrom';
 
   @override
   String get tellerDescription =>
@@ -1647,7 +1685,8 @@ class AppLocalizationsBe extends AppLocalizations {
   String get tellerKey => 'Закрыты ключ (PEM)';
 
   @override
-  String get tellerKeyInvalid => 'Няправільны закрыты ключ: чакаецца PEM-блок \"PRIVATE KEY\"';
+  String get tellerKeyInvalid =>
+      'Няправільны закрыты ключ: чакаецца PEM-блок \"PRIVATE KEY\"';
 
   @override
   String get tellerKeyTooltip =>
@@ -1749,7 +1788,8 @@ class AppLocalizationsBe extends AppLocalizations {
   String get validTillDate => 'Дьзейнічае да';
 
   @override
-  String get webDav => 'Вэб-размеркаванае стварэньне і кіраваньне версіямі (WebDav)';
+  String get webDav =>
+      'Вэб-размеркаванае стварэньне і кіраваньне версіямі (WebDav)';
 
   @override
   String get wiseDescription =>
@@ -1788,7 +1828,8 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
   AppLocalizationsBeEu() : super('be_EU');
 
   @override
-  String get a => 'RUN `dart run grinder sort-translations --quiet` FOR ORDERING';
+  String get a =>
+      'RUN `dart run grinder sort-translations --quiet` FOR ORDERING';
 
   @override
   String get aboutHeadline => 'Ab Dadatku';
@@ -1855,7 +1896,8 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
       'Akahu straciŭ dostup da hetaha rachunku: padłučycie jaho znoŭ na my.akahu.nz/connections';
 
   @override
-  String get akahuIncomplete => 'Zapoŭnicie tokien App ID i tokien dostupu karystaĺnika';
+  String get akahuIncomplete =>
+      'Zapoŭnicie tokien App ID i tokien dostupu karystaĺnika';
 
   @override
   String get akahuRefresh => 'Abnavić danyja';
@@ -1916,7 +1958,8 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
   String get balanceDate => 'Data Adnaŭlieńnia Balansu';
 
   @override
-  String get balanceDateTooltip => 'Vyliki i Prybytki da hetaj daty nie paŭplyvajuć na balans';
+  String get balanceDateTooltip =>
+      'Vyliki i Prybytki da hetaj daty nie paŭplyvajuć na balans';
 
   @override
   String get balanceTooltip => 'Ustaliavać Balans';
@@ -2433,16 +2476,19 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
   String get enableBankingHeadline => 'Enable Banking (EU)';
 
   @override
-  String get enableBankingIncomplete => 'Zapoŭnicie ID prahramy, zakryty kluč, URL pieranakiravannia i krainu';
+  String get enableBankingIncomplete =>
+      'Zapoŭnicie ID prahramy, zakryty kluč, URL pieranakiravannia i krainu';
 
   @override
   String get enableBankingKey => 'Zakryty kluč (PEM)';
 
   @override
-  String get enableBankingKeyInvalid => 'Niapraviĺny zakryty kluč: čakajecca PEM-błok \"PRIVATE KEY\"';
+  String get enableBankingKeyInvalid =>
+      'Niapraviĺny zakryty kluč: čakajecca PEM-błok \"PRIVATE KEY\"';
 
   @override
-  String get enableBankingKeyNotRsa => 'Niapraviĺny zakryty kluč: čakajecca kluč RSA';
+  String get enableBankingKeyNotRsa =>
+      'Niapraviĺny zakryty kluč: čakajecca kluč RSA';
 
   @override
   String get enableBankingKeyTooltip =>
@@ -2452,7 +2498,8 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
   String get enableBankingLoadBanks => 'Zahruzić banki';
 
   @override
-  String get enableBankingNoAuthPage => 'Enable Banking nie viarnuŭ staronku aŭtaryzacyi';
+  String get enableBankingNoAuthPage =>
+      'Enable Banking nie viarnuŭ staronku aŭtaryzacyi';
 
   @override
   String get enableBankingNoCode => 'U adrasie nie znojdzieny kod aŭtaryzacyi';
@@ -2461,10 +2508,12 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
   String get enableBankingRedirect => 'URL pieranakiravannia';
 
   @override
-  String get enableBankingRedirectTooltip => 'Zarehistravany dlia prahramy; paslia aŭtaryzacyi bank viartaje na jaho';
+  String get enableBankingRedirectTooltip =>
+      'Zarehistravany dlia prahramy; paslia aŭtaryzacyi bank viartaje na jaho';
 
   @override
-  String get enableBankingStateMismatch => 'Adras naliežyć da inšaj aŭtaryzacyi, padłučycieśsia znoŭ';
+  String get enableBankingStateMismatch =>
+      'Adras naliežyć da inšaj aŭtaryzacyi, padłučycieśsia znoŭ';
 
   @override
   String get encryptionMode => 'Šyfravańnie Dad́zienych';
@@ -2478,7 +2527,8 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
   String get errorExpired => 'Termin d́ziejańnia Karty skončyŭsia';
 
   @override
-  String get errorNegative => 'Nia moža być admoŭnym! Kali laska, vypraŭcie pamylku';
+  String get errorNegative =>
+      'Nia moža być admoŭnym! Kali laska, vypraŭcie pamylku';
 
   @override
   String get example => 'Pryklad';
@@ -2513,7 +2563,8 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
   String get finTsBankCode => 'Kod banka (BLZ)';
 
   @override
-  String get finTsCustomerId => 'ID klijenta (kali adroznivajecca ad ID karystaĺnika)';
+  String get finTsCustomerId =>
+      'ID klijenta (kali adroznivajecca ad ID karystaĺnika)';
 
   @override
   String get finTsDescription =>
@@ -2523,7 +2574,8 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
   String get finTsHeadline => 'Financial Transaction Services (FinTS 4.1)';
 
   @override
-  String get finTsIncomplete => 'Zapoŭnicie URL sierviera, kod banka, ID karystaĺnika i rehistracyjny numar praduktu';
+  String get finTsIncomplete =>
+      'Zapoŭnicie URL sierviera, kod banka, ID karystaĺnika i rehistracyjny numar praduktu';
 
   @override
   String finTsLoginChanged(Object value) {
@@ -2539,13 +2591,15 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
   String get finTsPin => 'PIN';
 
   @override
-  String get finTsPinHint => 'Vykarystoŭvajecca toĺki ŭ hetym sieansie i nikoli nie zachoŭvajecca';
+  String get finTsPinHint =>
+      'Vykarystoŭvajecca toĺki ŭ hetym sieansie i nikoli nie zachoŭvajecca';
 
   @override
   String get finTsProductId => 'Rehistracyjny numar praduktu';
 
   @override
-  String get finTsProductIdTooltip => 'Vydajecca Deutsche Kreditwirtschaft raspracoŭščyku prahramy';
+  String get finTsProductIdTooltip =>
+      'Vydajecca Deutsche Kreditwirtschaft raspracoŭščyku prahramy';
 
   @override
   String get finTsTan => 'TAN';
@@ -2641,7 +2695,8 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
   String get incomeTooltip => 'Ustaliujcie Zviestki ab Dachodach';
 
   @override
-  String get integrationAccessDenied => 'Dostup adklikany abo ŭlikovyja danyja niapraviĺnyja';
+  String get integrationAccessDenied =>
+      'Dostup adklikany abo ŭlikovyja danyja niapraviĺnyja';
 
   @override
   String get integrationConnect => 'Padłučycca';
@@ -2650,7 +2705,8 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
   String get integrationDateFrom => 'Impartavać aperacyi z';
 
   @override
-  String get integrationDefaultBudgetCategory => 'Katehoryja biudžetu pa zmaŭčanni';
+  String get integrationDefaultBudgetCategory =>
+      'Katehoryja biudžetu pa zmaŭčanni';
 
   @override
   String get integrationDisconnect => 'Adłučycca';
@@ -2667,7 +2723,8 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
   }
 
   @override
-  String get integrationHttpsRequired => 'Dazvolieny toĺki abaronienyja adrasy (HTTPS)';
+  String get integrationHttpsRequired =>
+      'Dazvolieny toĺki abaronienyja adrasy (HTTPS)';
 
   @override
   String get integrationImport => 'Impartavać aperacyi';
@@ -2689,7 +2746,8 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
   String get integrationPaymentRequired => 'Servis patrabuje apłaty dostupu';
 
   @override
-  String get integrationSelectTarget => 'Abiarycie rachunak i katehoryju biudžetu dla impartu';
+  String get integrationSelectTarget =>
+      'Abiarycie rachunak i katehoryju biudžetu dla impartu';
 
   @override
   String integrationServiceError(Object value) {
@@ -2714,7 +2772,8 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
       'Impart reštkaŭ i aperacyj rachunkaŭ Investec Private Banking (Paŭdniovaja Afryka) praz Programmable Banking API z ułasnymi API-klučami. Dostup toĺki dla čytannia: płaciažy nie vykonvajucca.';
 
   @override
-  String get investecHeadline => 'Investec Programmable Banking (Paŭdniovaja Afryka)';
+  String get investecHeadline =>
+      'Investec Programmable Banking (Paŭdniovaja Afryka)';
 
   @override
   String get investecIncomplete => 'Zapoŭnicie ID klijenta, sakret i API-kluč';
@@ -2859,7 +2918,8 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
       'Vydajecca na api.monobank.ua paślia skanavannia QR-koda ŭ dadatku monobank; zachoŭvajecca ŭ zašyfravanym vyhladzie';
 
   @override
-  String get monzoApprove => 'Paćvierdzicie dostup u prahramie Monzo, potym znoŭ naciśnicie «Padłučycca»';
+  String get monzoApprove =>
+      'Paćvierdzicie dostup u prahramie Monzo, potym znoŭ naciśnicie «Padłučycca»';
 
   @override
   String get monzoClientId => 'ID klijenta';
@@ -2883,7 +2943,8 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
       'Impart reštkaŭ i aperacyj rachunkaŭ Monzo z ułasnym OAuth-klijentam, zarehistravanym na developers.monzo.com (toĺki dla asabistaha vykarystannia). Dostup toĺki dla čytannia: płaciažy nie vykonvajucca.';
 
   @override
-  String get monzoExpired => 'Termin dostupu da Monzo skončyŭsia: padłučycieśsia znoŭ';
+  String get monzoExpired =>
+      'Termin dostupu da Monzo skončyŭsia: padłučycieśsia znoŭ';
 
   @override
   String monzoFullHistory(Object value) {
@@ -2899,7 +2960,8 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
   }
 
   @override
-  String get monzoIncomplete => 'Zapoŭnicie ID klijenta, sakret klijenta i URL pieranakiravannia';
+  String get monzoIncomplete =>
+      'Zapoŭnicie ID klijenta, sakret klijenta i URL pieranakiravannia';
 
   @override
   String get monzoRedirect => 'URL pieranakiravannia';
@@ -2921,7 +2983,8 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
   }
 
   @override
-  String get noChartData => 'Adsutničajuć (abo niedastatkova) dad́zienyja dlia pakazu';
+  String get noChartData =>
+      'Adsutničajuć (abo niedastatkova) dad́zienyja dlia pakazu';
 
   @override
   String get notificationAccessSettings => 'Dostup da apaviaščeńniaŭ';
@@ -2965,7 +3028,8 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
   String get notificationClear => 'Ačyścić atrymanyja';
 
   @override
-  String get notificationCurrencyTooltip => 'Sumy biez valiuty (napryklad, Spisana 20.00) uličvajucca ŭ hetaj valiucie';
+  String get notificationCurrencyTooltip =>
+      'Sumy biez valiuty (napryklad, Spisana 20.00) uličvajucca ŭ hetaj valiucie';
 
   @override
   String get notificationDefaultAccount => 'Rachunak pa zmaŭčanni';
@@ -3106,10 +3170,12 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
   String get privatBankIban => 'IBAN rachunku';
 
   @override
-  String get privatBankIbanInvalid => 'Uviadzicie ŭkrainski IBAN: UA i 27 ličbaŭ';
+  String get privatBankIbanInvalid =>
+      'Uviadzicie ŭkrainski IBAN: UA i 27 ličbaŭ';
 
   @override
-  String get privatBankIbanTooltip => 'API nie daje spisu rachunkaŭ: dadajcie IBAN rachunkaŭ pa adnym';
+  String get privatBankIbanTooltip =>
+      'API nie daje spisu rachunkaŭ: dadajcie IBAN rachunkaŭ pa adnym';
 
   @override
   String privatBankNotReady(Object value) {
@@ -3177,10 +3243,12 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
   String get searchTooltip => 'Pošuk';
 
   @override
-  String get secureBioNotMatch => 'Pamylka aŭtentyfikacyi! Pasprabujcie jašče raz';
+  String get secureBioNotMatch =>
+      'Pamylka aŭtentyfikacyi! Pasprabujcie jašče raz';
 
   @override
-  String get secureBioPromptReason => 'Kali laska, prajdzicie aŭtentyfikacyju, kab praciahnuć';
+  String get secureBioPromptReason =>
+      'Kali laska, prajdzicie aŭtentyfikacyju, kab praciahnuć';
 
   @override
   String get secureBioPromptTitle => 'Bijamietryčnaja aŭtentyfikacyja';
@@ -3189,7 +3257,8 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
   String get secureOtpCode => 'Adnarazovy paroĺ';
 
   @override
-  String get secureOtpCodeInvalid => 'Niapraviĺny! Kali laska, vaźmicie novy kod i ŭviadzicie jaho';
+  String get secureOtpCodeInvalid =>
+      'Niapraviĺny! Kali laska, vaźmicie novy kod i ŭviadzicie jaho';
 
   @override
   String get secureOtpDeactivated => 'Abarona paroliem adkliučana';
@@ -3226,13 +3295,15 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
   String get simpleFinHeadline => 'SimpleFIN Bridge (US)';
 
   @override
-  String get simpleFinNoCredentials => 'SimpleFIN Bridge viarnuŭ adras dostupu biez ulikovych danych';
+  String get simpleFinNoCredentials =>
+      'SimpleFIN Bridge viarnuŭ adras dostupu biez ulikovych danych';
 
   @override
   String get simpleFinToken => 'Tokien naładki SimpleFIN';
 
   @override
-  String get simpleFinTokenClaimed => 'Tokien naładki nie isnuje abo ŭžo byŭ vykarystany';
+  String get simpleFinTokenClaimed =>
+      'Tokien naładki nie isnuje abo ŭžo byŭ vykarystany';
 
   @override
   String get simpleFinTokenInvalid => 'Niapraviĺny tokien naładki SimpleFIN';
@@ -3291,7 +3362,8 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
       'Impart reštkaŭ i aperacyj rachunkaŭ Starling Bank z dapamohaj persanaĺnaha tokiena dostupu vašaha biaspłatnaha akaŭnta raspracoŭščyka. Dostup toĺki dla čytannia: płaciažy nie vykonvajucca.';
 
   @override
-  String get starlingHeadline => 'Starling Bank Personal Access (Vialikabrytanija)';
+  String get starlingHeadline =>
+      'Starling Bank Personal Access (Vialikabrytanija)';
 
   @override
   String get starlingScopes =>
@@ -3367,7 +3439,8 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
   String get tagsHeadline => 'Pošuk pa tehach';
 
   @override
-  String get tagsTooltip => 'Naciśnicie Enter albo ŭviadzicie kosku, kab dadać teh';
+  String get tagsTooltip =>
+      'Naciśnicie Enter albo ŭviadzicie kosku, kab dadać teh';
 
   @override
   String get tapToOpen => 'Naciśnicie, kab Adkryć';
@@ -3386,13 +3459,15 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
   String get tellerAppId => 'ID prahramy';
 
   @override
-  String get tellerAppIdTooltip => 'Pakazany ŭ Teller Dashboard, pačynajecca z \"app_\"';
+  String get tellerAppIdTooltip =>
+      'Pakazany ŭ Teller Dashboard, pačynajecca z \"app_\"';
 
   @override
   String get tellerCertificate => 'Sertyfikat (PEM)';
 
   @override
-  String get tellerCertificateInvalid => 'Niapraviĺny sertyfikat: čakajecca PEM-błok \"CERTIFICATE\"';
+  String get tellerCertificateInvalid =>
+      'Niapraviĺny sertyfikat: čakajecca PEM-błok \"CERTIFICATE\"';
 
   @override
   String get tellerCertificateTooltip =>
@@ -3405,7 +3480,8 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
   String get tellerConnectPage => 'Staronka padłučeńnia';
 
   @override
-  String get tellerConnectPageTooltip => 'Adkryvaje Teller Connect u braŭziery i viartaje tokien dostupu ŭ Fingrom';
+  String get tellerConnectPageTooltip =>
+      'Adkryvaje Teller Connect u braŭziery i viartaje tokien dostupu ŭ Fingrom';
 
   @override
   String get tellerDescription =>
@@ -3429,7 +3505,8 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
   String get tellerKey => 'Zakryty kluč (PEM)';
 
   @override
-  String get tellerKeyInvalid => 'Niapraviĺny zakryty kluč: čakajecca PEM-błok \"PRIVATE KEY\"';
+  String get tellerKeyInvalid =>
+      'Niapraviĺny zakryty kluč: čakajecca PEM-błok \"PRIVATE KEY\"';
 
   @override
   String get tellerKeyTooltip =>
@@ -3531,7 +3608,8 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
   String get validTillDate => 'D́ziejničaje da';
 
   @override
-  String get webDav => 'Veb-razmierkavanaje Stvareńnie i Kiravańnie Viersijami (WebDav)';
+  String get webDav =>
+      'Veb-razmierkavanaje Stvareńnie i Kiravańnie Viersijami (WebDav)';
 
   @override
   String get wiseDescription =>

@@ -9,7 +9,8 @@ class AppLocalizationsUk extends AppLocalizations {
   AppLocalizationsUk([String locale = 'uk']) : super(locale);
 
   @override
-  String get a => 'RUN `dart run grinder sort-translations --quiet` FOR ORDERING';
+  String get a =>
+      'RUN `dart run grinder sort-translations --quiet` FOR ORDERING';
 
   @override
   String get aboutHeadline => 'Про додаток';
@@ -72,10 +73,12 @@ class AppLocalizationsUk extends AppLocalizations {
   String get akahuHeadline => 'Akahu Personal App (Нова Зеландія)';
 
   @override
-  String get akahuInactive => 'Akahu втратив доступ до цього рахунку: підключіть його знову на my.akahu.nz/connections';
+  String get akahuInactive =>
+      'Akahu втратив доступ до цього рахунку: підключіть його знову на my.akahu.nz/connections';
 
   @override
-  String get akahuIncomplete => 'Заповніть токен App ID і токен доступу користувача';
+  String get akahuIncomplete =>
+      'Заповніть токен App ID і токен доступу користувача';
 
   @override
   String get akahuRefresh => 'Оновити дані';
@@ -136,7 +139,8 @@ class AppLocalizationsUk extends AppLocalizations {
   String get balanceDate => 'Дата оновлення балансу';
 
   @override
-  String get balanceDateTooltip => 'Відрахування та прибутки до цієї дати не вплинуть на баланс';
+  String get balanceDateTooltip =>
+      'Відрахування та прибутки до цієї дати не вплинуть на баланс';
 
   @override
   String get balanceTooltip => 'Встановити баланс';
@@ -653,16 +657,19 @@ class AppLocalizationsUk extends AppLocalizations {
   String get enableBankingHeadline => 'Enable Banking (EU)';
 
   @override
-  String get enableBankingIncomplete => 'Заповніть ID застосунку, закритий ключ, URL перенаправлення та країну';
+  String get enableBankingIncomplete =>
+      'Заповніть ID застосунку, закритий ключ, URL перенаправлення та країну';
 
   @override
   String get enableBankingKey => 'Закритий ключ (PEM)';
 
   @override
-  String get enableBankingKeyInvalid => 'Неправильний закритий ключ: очікується PEM-блок \"PRIVATE KEY\"';
+  String get enableBankingKeyInvalid =>
+      'Неправильний закритий ключ: очікується PEM-блок \"PRIVATE KEY\"';
 
   @override
-  String get enableBankingKeyNotRsa => 'Неправильний закритий ключ: очікується ключ RSA';
+  String get enableBankingKeyNotRsa =>
+      'Неправильний закритий ключ: очікується ключ RSA';
 
   @override
   String get enableBankingKeyTooltip =>
@@ -672,7 +679,8 @@ class AppLocalizationsUk extends AppLocalizations {
   String get enableBankingLoadBanks => 'Завантажити банки';
 
   @override
-  String get enableBankingNoAuthPage => 'Enable Banking не повернув сторінку авторизації';
+  String get enableBankingNoAuthPage =>
+      'Enable Banking не повернув сторінку авторизації';
 
   @override
   String get enableBankingNoCode => 'В адресі не знайдено код авторизації';
@@ -681,10 +689,12 @@ class AppLocalizationsUk extends AppLocalizations {
   String get enableBankingRedirect => 'URL перенаправлення';
 
   @override
-  String get enableBankingRedirectTooltip => 'Зареєстрований для застосунку; після авторизації банк повертає на нього';
+  String get enableBankingRedirectTooltip =>
+      'Зареєстрований для застосунку; після авторизації банк повертає на нього';
 
   @override
-  String get enableBankingStateMismatch => 'Адреса належить до іншої авторизації, підключіться знову';
+  String get enableBankingStateMismatch =>
+      'Адреса належить до іншої авторизації, підключіться знову';
 
   @override
   String get encryptionMode => 'Шифрування даних';
@@ -698,7 +708,8 @@ class AppLocalizationsUk extends AppLocalizations {
   String get errorExpired => 'Термін дії картки закінчився';
 
   @override
-  String get errorNegative => 'Не може бути негативним! Будь ласка, виправте помилку';
+  String get errorNegative =>
+      'Не може бути негативним! Будь ласка, виправте помилку';
 
   @override
   String get example => 'Приклад';
@@ -733,7 +744,8 @@ class AppLocalizationsUk extends AppLocalizations {
   String get finTsBankCode => 'Код банку (BLZ)';
 
   @override
-  String get finTsCustomerId => 'ID клієнта (якщо відрізняється від ID користувача)';
+  String get finTsCustomerId =>
+      'ID клієнта (якщо відрізняється від ID користувача)';
 
   @override
   String get finTsDescription =>
@@ -743,7 +755,8 @@ class AppLocalizationsUk extends AppLocalizations {
   String get finTsHeadline => 'Financial Transaction Services (FinTS 4.1)';
 
   @override
-  String get finTsIncomplete => 'Заповніть URL сервера, код банку, ID користувача та реєстраційний номер продукту';
+  String get finTsIncomplete =>
+      'Заповніть URL сервера, код банку, ID користувача та реєстраційний номер продукту';
 
   @override
   String finTsLoginChanged(Object value) {
@@ -759,13 +772,15 @@ class AppLocalizationsUk extends AppLocalizations {
   String get finTsPin => 'PIN';
 
   @override
-  String get finTsPinHint => 'Використовується лише в цьому сеансі й ніколи не зберігається';
+  String get finTsPinHint =>
+      'Використовується лише в цьому сеансі й ніколи не зберігається';
 
   @override
   String get finTsProductId => 'Реєстраційний номер продукту';
 
   @override
-  String get finTsProductIdTooltip => 'Видається Deutsche Kreditwirtschaft розробнику застосунку';
+  String get finTsProductIdTooltip =>
+      'Видається Deutsche Kreditwirtschaft розробнику застосунку';
 
   @override
   String get finTsTan => 'TAN';
@@ -861,7 +876,8 @@ class AppLocalizationsUk extends AppLocalizations {
   String get incomeTooltip => 'Встановіть відомості про дохід';
 
   @override
-  String get integrationAccessDenied => 'Доступ відкликано або облікові дані неправильні';
+  String get integrationAccessDenied =>
+      'Доступ відкликано або облікові дані неправильні';
 
   @override
   String get integrationConnect => 'Підключитися';
@@ -870,7 +886,8 @@ class AppLocalizationsUk extends AppLocalizations {
   String get integrationDateFrom => 'Імпортувати операції з';
 
   @override
-  String get integrationDefaultBudgetCategory => 'Категорія бюджету за замовчуванням';
+  String get integrationDefaultBudgetCategory =>
+      'Категорія бюджету за замовчуванням';
 
   @override
   String get integrationDisconnect => 'Відключитися';
@@ -887,7 +904,8 @@ class AppLocalizationsUk extends AppLocalizations {
   }
 
   @override
-  String get integrationHttpsRequired => 'Дозволені лише захищені адреси (HTTPS)';
+  String get integrationHttpsRequired =>
+      'Дозволені лише захищені адреси (HTTPS)';
 
   @override
   String get integrationImport => 'Імпортувати операції';
@@ -909,7 +927,8 @@ class AppLocalizationsUk extends AppLocalizations {
   String get integrationPaymentRequired => 'Сервіс вимагає оплати доступу';
 
   @override
-  String get integrationSelectTarget => 'Оберіть рахунок і категорію бюджету для імпорту';
+  String get integrationSelectTarget =>
+      'Оберіть рахунок і категорію бюджету для імпорту';
 
   @override
   String integrationServiceError(Object value) {
@@ -1079,7 +1098,8 @@ class AppLocalizationsUk extends AppLocalizations {
       'Видається на api.monobank.ua після сканування QR-коду в застосунку monobank; зберігається в зашифрованому вигляді';
 
   @override
-  String get monzoApprove => 'Підтвердьте доступ у застосунку Monzo, потім знову натисніть «Підключитися»';
+  String get monzoApprove =>
+      'Підтвердьте доступ у застосунку Monzo, потім знову натисніть «Підключитися»';
 
   @override
   String get monzoClientId => 'ID клієнта';
@@ -1103,7 +1123,8 @@ class AppLocalizationsUk extends AppLocalizations {
       'Імпорт залишків і операцій рахунків Monzo з власним OAuth-клієнтом, зареєстрованим на developers.monzo.com (лише для особистого використання). Доступ лише для читання: платежі не виконуються.';
 
   @override
-  String get monzoExpired => 'Термін доступу до Monzo сплив: підключіться знову';
+  String get monzoExpired =>
+      'Термін доступу до Monzo сплив: підключіться знову';
 
   @override
   String monzoFullHistory(Object value) {
@@ -1119,13 +1140,15 @@ class AppLocalizationsUk extends AppLocalizations {
   }
 
   @override
-  String get monzoIncomplete => 'Заповніть ID клієнта, секрет клієнта та URL перенаправлення';
+  String get monzoIncomplete =>
+      'Заповніть ID клієнта, секрет клієнта та URL перенаправлення';
 
   @override
   String get monzoRedirect => 'URL перенаправлення';
 
   @override
-  String get monzoRedirectTooltip => 'Вкажіть саме цю адресу для OAuth-клієнта; після входу Monzo повертає на неї';
+  String get monzoRedirectTooltip =>
+      'Вкажіть саме цю адресу для OAuth-клієнта; після входу Monzo повертає на неї';
 
   @override
   String get monzoSteps =>
@@ -1184,7 +1207,8 @@ class AppLocalizationsUk extends AppLocalizations {
   String get notificationClear => 'Очистити отримані';
 
   @override
-  String get notificationCurrencyTooltip => 'Суми без валюти (наприклад, Списано 20.00) враховуються в цій валюті';
+  String get notificationCurrencyTooltip =>
+      'Суми без валюти (наприклад, Списано 20.00) враховуються в цій валюті';
 
   @override
   String get notificationDefaultAccount => 'Рахунок за замовчуванням';
@@ -1328,7 +1352,8 @@ class AppLocalizationsUk extends AppLocalizations {
   String get privatBankIbanInvalid => 'Введіть український IBAN: UA і 27 цифр';
 
   @override
-  String get privatBankIbanTooltip => 'API не надає списку рахунків: додайте IBAN рахунків по одному';
+  String get privatBankIbanTooltip =>
+      'API не надає списку рахунків: додайте IBAN рахунків по одному';
 
   @override
   String privatBankNotReady(Object value) {
@@ -1396,10 +1421,12 @@ class AppLocalizationsUk extends AppLocalizations {
   String get searchTooltip => 'Пошук';
 
   @override
-  String get secureBioNotMatch => 'Аутентифікація не вдалася! Будь ласка, спробуйте ще раз';
+  String get secureBioNotMatch =>
+      'Аутентифікація не вдалася! Будь ласка, спробуйте ще раз';
 
   @override
-  String get secureBioPromptReason => 'Будь ласка, пройдіть аутентифікацію, щоб продовжити';
+  String get secureBioPromptReason =>
+      'Будь ласка, пройдіть аутентифікацію, щоб продовжити';
 
   @override
   String get secureBioPromptTitle => 'Біометрична аутентифікація';
@@ -1408,7 +1435,8 @@ class AppLocalizationsUk extends AppLocalizations {
   String get secureOtpCode => 'Код одноразового пароля';
 
   @override
-  String get secureOtpCodeInvalid => 'Неправильно! Будь ласка, візьміть новий код і введіть його';
+  String get secureOtpCodeInvalid =>
+      'Неправильно! Будь ласка, візьміть новий код і введіть його';
 
   @override
   String get secureOtpDeactivated => 'Захист паролем вимкнено';
@@ -1445,16 +1473,19 @@ class AppLocalizationsUk extends AppLocalizations {
   String get simpleFinHeadline => 'SimpleFIN Bridge (US)';
 
   @override
-  String get simpleFinNoCredentials => 'SimpleFIN Bridge повернув адресу доступу без облікових даних';
+  String get simpleFinNoCredentials =>
+      'SimpleFIN Bridge повернув адресу доступу без облікових даних';
 
   @override
   String get simpleFinToken => 'Токен налаштування SimpleFIN';
 
   @override
-  String get simpleFinTokenClaimed => 'Токен налаштування не існує або вже був використаний';
+  String get simpleFinTokenClaimed =>
+      'Токен налаштування не існує або вже був використаний';
 
   @override
-  String get simpleFinTokenInvalid => 'Неправильний токен налаштування SimpleFIN';
+  String get simpleFinTokenInvalid =>
+      'Неправильний токен налаштування SimpleFIN';
 
   @override
   String get simpleFinTokenTooltip =>
@@ -1510,7 +1541,8 @@ class AppLocalizationsUk extends AppLocalizations {
       'Імпорт залишків і операцій рахунків Starling Bank за допомогою персонального токена доступу вашого безкоштовного облікового запису розробника. Доступ лише для читання: платежі не виконуються.';
 
   @override
-  String get starlingHeadline => 'Starling Bank Personal Access (Велика Британія)';
+  String get starlingHeadline =>
+      'Starling Bank Personal Access (Велика Британія)';
 
   @override
   String get starlingScopes =>
@@ -1605,13 +1637,15 @@ class AppLocalizationsUk extends AppLocalizations {
   String get tellerAppId => 'ID застосунку';
 
   @override
-  String get tellerAppIdTooltip => 'Показаний у Teller Dashboard, починається з \"app_\"';
+  String get tellerAppIdTooltip =>
+      'Показаний у Teller Dashboard, починається з \"app_\"';
 
   @override
   String get tellerCertificate => 'Сертифікат (PEM)';
 
   @override
-  String get tellerCertificateInvalid => 'Неправильний сертифікат: очікується PEM-блок \"CERTIFICATE\"';
+  String get tellerCertificateInvalid =>
+      'Неправильний сертифікат: очікується PEM-блок \"CERTIFICATE\"';
 
   @override
   String get tellerCertificateTooltip =>
@@ -1624,7 +1658,8 @@ class AppLocalizationsUk extends AppLocalizations {
   String get tellerConnectPage => 'Сторінка підключення';
 
   @override
-  String get tellerConnectPageTooltip => 'Відкриває Teller Connect у браузері та повертає токен доступу до Fingrom';
+  String get tellerConnectPageTooltip =>
+      'Відкриває Teller Connect у браузері та повертає токен доступу до Fingrom';
 
   @override
   String get tellerDescription =>
@@ -1648,7 +1683,8 @@ class AppLocalizationsUk extends AppLocalizations {
   String get tellerKey => 'Закритий ключ (PEM)';
 
   @override
-  String get tellerKeyInvalid => 'Неправильний закритий ключ: очікується PEM-блок \"PRIVATE KEY\"';
+  String get tellerKeyInvalid =>
+      'Неправильний закритий ключ: очікується PEM-блок \"PRIVATE KEY\"';
 
   @override
   String get tellerKeyTooltip =>
@@ -1750,7 +1786,8 @@ class AppLocalizationsUk extends AppLocalizations {
   String get validTillDate => 'Дійсний до';
 
   @override
-  String get webDav => 'Веб-розподілене створення і кирування версіями (WebDav)';
+  String get webDav =>
+      'Веб-розподілене створення і кирування версіями (WebDav)';
 
   @override
   String get wiseDescription =>

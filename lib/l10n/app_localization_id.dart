@@ -9,7 +9,8 @@ class AppLocalizationsId extends AppLocalizations {
   AppLocalizationsId([String locale = 'id']) : super(locale);
 
   @override
-  String get a => 'RUN `dart run grinder sort-translations --quiet` FOR ORDERING';
+  String get a =>
+      'RUN `dart run grinder sort-translations --quiet` FOR ORDERING';
 
   @override
   String get aboutHeadline => 'Tentang';
@@ -72,7 +73,8 @@ class AppLocalizationsId extends AppLocalizations {
   String get akahuHeadline => 'Akahu Personal App (Selandia Baru)';
 
   @override
-  String get akahuInactive => 'Akahu telah kehilangan akses ke akun ini: hubungkan kembali di my.akahu.nz/connections';
+  String get akahuInactive =>
+      'Akahu telah kehilangan akses ke akun ini: hubungkan kembali di my.akahu.nz/connections';
 
   @override
   String get akahuIncomplete => 'Isi Token App ID dan Token Akses Pengguna';
@@ -89,7 +91,8 @@ class AppLocalizationsId extends AppLocalizations {
       'Cara mendapatkan token:\n1. Daftar di my.akahu.nz dan hubungkan bank Anda\n2. Buka halaman \"Developers\", setujui ketentuan pengembang, dan atur autentikasi multifaktor\n3. Salin Token App ID dan Token Akses Pengguna\n4. Tempel di bawah dan tekan \"Hubungkan\"';
 
   @override
-  String get akahuTokenTooltip => 'Ditampilkan di halaman \"Developers\" pada my.akahu.nz; disimpan terenkripsi';
+  String get akahuTokenTooltip =>
+      'Ditampilkan di halaman \"Developers\" pada my.akahu.nz; disimpan terenkripsi';
 
   @override
   String get akahuUserToken => 'Token Akses Pengguna';
@@ -135,7 +138,8 @@ class AppLocalizationsId extends AppLocalizations {
   String get balanceDate => 'Tanggal Pembaruan Saldo';
 
   @override
-  String get balanceDateTooltip => 'Pengeluaran dan Pemasukan sebelum tanggal ini tidak akan memengaruhi saldo';
+  String get balanceDateTooltip =>
+      'Pengeluaran dan Pemasukan sebelum tanggal ini tidak akan memengaruhi saldo';
 
   @override
   String get balanceTooltip => 'Atur Saldo';
@@ -354,7 +358,8 @@ class AppLocalizationsId extends AppLocalizations {
   String get confirmHeader => 'Konfirmasi Tindakan';
 
   @override
-  String get confirmTooltip => 'Apakah Anda yakin? Tindakan ini tidak dapat dibatalkan.';
+  String get confirmTooltip =>
+      'Apakah Anda yakin? Tindakan ini tidak dapat dibatalkan.';
 
   @override
   String get contributors => 'Kontributor';
@@ -635,7 +640,8 @@ class AppLocalizationsId extends AppLocalizations {
   String get enableBankingBank => 'Bank';
 
   @override
-  String get enableBankingCode => 'Alamat halaman yang terbuka setelah otorisasi';
+  String get enableBankingCode =>
+      'Alamat halaman yang terbuka setelah otorisasi';
 
   @override
   String get enableBankingCodeTooltip =>
@@ -652,16 +658,19 @@ class AppLocalizationsId extends AppLocalizations {
   String get enableBankingHeadline => 'Enable Banking (EU)';
 
   @override
-  String get enableBankingIncomplete => 'Isi ID aplikasi, kunci privat, URL pengalihan, dan negara';
+  String get enableBankingIncomplete =>
+      'Isi ID aplikasi, kunci privat, URL pengalihan, dan negara';
 
   @override
   String get enableBankingKey => 'Kunci privat (PEM)';
 
   @override
-  String get enableBankingKeyInvalid => 'Kunci privat tidak valid: blok PEM \"PRIVATE KEY\" diharapkan';
+  String get enableBankingKeyInvalid =>
+      'Kunci privat tidak valid: blok PEM \"PRIVATE KEY\" diharapkan';
 
   @override
-  String get enableBankingKeyNotRsa => 'Kunci privat tidak valid: kunci RSA diharapkan';
+  String get enableBankingKeyNotRsa =>
+      'Kunci privat tidak valid: kunci RSA diharapkan';
 
   @override
   String get enableBankingKeyTooltip =>
@@ -671,7 +680,8 @@ class AppLocalizationsId extends AppLocalizations {
   String get enableBankingLoadBanks => 'Muat bank';
 
   @override
-  String get enableBankingNoAuthPage => 'Enable Banking tidak mengembalikan halaman otorisasi';
+  String get enableBankingNoAuthPage =>
+      'Enable Banking tidak mengembalikan halaman otorisasi';
 
   @override
   String get enableBankingNoCode => 'Kode otorisasi tidak ditemukan di alamat';
@@ -680,10 +690,12 @@ class AppLocalizationsId extends AppLocalizations {
   String get enableBankingRedirect => 'URL pengalihan';
 
   @override
-  String get enableBankingRedirectTooltip => 'Terdaftar untuk aplikasi; bank kembali ke URL ini setelah otorisasi';
+  String get enableBankingRedirectTooltip =>
+      'Terdaftar untuk aplikasi; bank kembali ke URL ini setelah otorisasi';
 
   @override
-  String get enableBankingStateMismatch => 'Alamat milik otorisasi lain, hubungkan kembali';
+  String get enableBankingStateMismatch =>
+      'Alamat milik otorisasi lain, hubungkan kembali';
 
   @override
   String get encryptionMode => 'Enkripsi Data';
@@ -742,7 +754,8 @@ class AppLocalizationsId extends AppLocalizations {
   String get finTsHeadline => 'Financial Transaction Services (FinTS 4.1)';
 
   @override
-  String get finTsIncomplete => 'Isi URL server, kode bank, ID pengguna, dan nomor registrasi produk';
+  String get finTsIncomplete =>
+      'Isi URL server, kode bank, ID pengguna, dan nomor registrasi produk';
 
   @override
   String finTsLoginChanged(Object value) {
@@ -758,13 +771,15 @@ class AppLocalizationsId extends AppLocalizations {
   String get finTsPin => 'PIN';
 
   @override
-  String get finTsPinHint => 'Hanya digunakan untuk sesi ini dan tidak pernah disimpan';
+  String get finTsPinHint =>
+      'Hanya digunakan untuk sesi ini dan tidak pernah disimpan';
 
   @override
   String get finTsProductId => 'Nomor registrasi produk';
 
   @override
-  String get finTsProductIdTooltip => 'Diterbitkan oleh Deutsche Kreditwirtschaft untuk pembuat aplikasi';
+  String get finTsProductIdTooltip =>
+      'Diterbitkan oleh Deutsche Kreditwirtschaft untuk pembuat aplikasi';
 
   @override
   String get finTsTan => 'TAN';
@@ -860,7 +875,8 @@ class AppLocalizationsId extends AppLocalizations {
   String get incomeTooltip => 'Atur Detail Pemasukan';
 
   @override
-  String get integrationAccessDenied => 'Akses telah dicabut atau kredensial salah';
+  String get integrationAccessDenied =>
+      'Akses telah dicabut atau kredensial salah';
 
   @override
   String get integrationConnect => 'Hubungkan';
@@ -886,7 +902,8 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
-  String get integrationHttpsRequired => 'Hanya alamat aman (HTTPS) yang diizinkan';
+  String get integrationHttpsRequired =>
+      'Hanya alamat aman (HTTPS) yang diizinkan';
 
   @override
   String get integrationImport => 'Impor transaksi';
@@ -905,10 +922,12 @@ class AppLocalizationsId extends AppLocalizations {
   String get integrationNoAccounts => 'Bank tidak memberikan rekening apa pun';
 
   @override
-  String get integrationPaymentRequired => 'Layanan memerlukan pembayaran untuk akses';
+  String get integrationPaymentRequired =>
+      'Layanan memerlukan pembayaran untuk akses';
 
   @override
-  String get integrationSelectTarget => 'Pilih rekening dan kategori anggaran tujuan impor';
+  String get integrationSelectTarget =>
+      'Pilih rekening dan kategori anggaran tujuan impor';
 
   @override
   String integrationServiceError(Object value) {
@@ -916,7 +935,8 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
-  String get integrationUnexpectedResponse => 'Respons tak terduga dari layanan';
+  String get integrationUnexpectedResponse =>
+      'Respons tak terduga dari layanan';
 
   @override
   String get investecApiKey => 'Kunci API';
@@ -933,7 +953,8 @@ class AppLocalizationsId extends AppLocalizations {
       'Impor saldo dan transaksi rekening Investec Private Banking (Afrika Selatan) melalui Programmable Banking API dengan kunci API Anda sendiri. Akses hanya-baca: tidak ada pembayaran yang dilakukan.';
 
   @override
-  String get investecHeadline => 'Investec Programmable Banking (Afrika Selatan)';
+  String get investecHeadline =>
+      'Investec Programmable Banking (Afrika Selatan)';
 
   @override
   String get investecIncomplete => 'Isi ID klien, secret, dan kunci API';
@@ -1006,7 +1027,8 @@ class AppLocalizationsId extends AppLocalizations {
   String get mcpPortInvalid => 'Port harus berupa angka dari 1024 hingga 65535';
 
   @override
-  String get mcpPrivacy => 'Apa yang dibaca asisten dikirim ke penyedianya. Matikan server saat tidak digunakan.';
+  String get mcpPrivacy =>
+      'Apa yang dibaca asisten dikirim ke penyedianya. Matikan server saat tidak digunakan.';
 
   @override
   String get mcpResetToken => 'Token Baru';
@@ -1018,7 +1040,8 @@ class AppLocalizationsId extends AppLocalizations {
   String get mcpUrl => 'Alamat Server';
 
   @override
-  String get mcpWrite => 'Izinkan Menambah Pengeluaran, Pemasukan, dan Transfer';
+  String get mcpWrite =>
+      'Izinkan Menambah Pengeluaran, Pemasukan, dan Transfer';
 
   @override
   String get mcpWriteHint =>
@@ -1077,7 +1100,8 @@ class AppLocalizationsId extends AppLocalizations {
       'Diterbitkan di api.monobank.ua setelah memindai kode QR di aplikasi monobank; disimpan terenkripsi';
 
   @override
-  String get monzoApprove => 'Setujui akses di aplikasi Monzo, lalu tekan \"Hubungkan\" lagi';
+  String get monzoApprove =>
+      'Setujui akses di aplikasi Monzo, lalu tekan \"Hubungkan\" lagi';
 
   @override
   String get monzoClientId => 'ID klien';
@@ -1101,7 +1125,8 @@ class AppLocalizationsId extends AppLocalizations {
       'Impor saldo dan transaksi rekening Monzo dengan klien OAuth Anda sendiri yang terdaftar di developers.monzo.com (hanya untuk penggunaan pribadi). Akses hanya-baca: tidak ada pembayaran yang dilakukan.';
 
   @override
-  String get monzoExpired => 'Akses ke Monzo telah kedaluwarsa: hubungkan kembali';
+  String get monzoExpired =>
+      'Akses ke Monzo telah kedaluwarsa: hubungkan kembali';
 
   @override
   String monzoFullHistory(Object value) {
@@ -1117,7 +1142,8 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
-  String get monzoIncomplete => 'Isi ID klien, secret klien, dan URL pengalihan';
+  String get monzoIncomplete =>
+      'Isi ID klien, secret klien, dan URL pengalihan';
 
   @override
   String get monzoRedirect => 'URL pengalihan';
@@ -1139,7 +1165,8 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
-  String get noChartData => 'Data tidak ada (atau tidak cukup) untuk ditampilkan';
+  String get noChartData =>
+      'Data tidak ada (atau tidak cukup) untuk ditampilkan';
 
   @override
   String get notificationAccessSettings => 'Akses Notifikasi';
@@ -1183,7 +1210,8 @@ class AppLocalizationsId extends AppLocalizations {
   String get notificationClear => 'Hapus yang ditangkap';
 
   @override
-  String get notificationCurrencyTooltip => 'Jumlah tanpa mata uang (mis. Debit 20.00) diambil dalam mata uang ini';
+  String get notificationCurrencyTooltip =>
+      'Jumlah tanpa mata uang (mis. Debit 20.00) diambil dalam mata uang ini';
 
   @override
   String get notificationDefaultAccount => 'Akun bawaan';
@@ -1324,10 +1352,12 @@ class AppLocalizationsId extends AppLocalizations {
   String get privatBankIban => 'IBAN Rekening';
 
   @override
-  String get privatBankIbanInvalid => 'Masukkan IBAN Ukraina: UA diikuti 27 digit';
+  String get privatBankIbanInvalid =>
+      'Masukkan IBAN Ukraina: UA diikuti 27 digit';
 
   @override
-  String get privatBankIbanTooltip => 'API tidak menyediakan daftar rekening: tambahkan IBAN rekening satu per satu';
+  String get privatBankIbanTooltip =>
+      'API tidak menyediakan daftar rekening: tambahkan IBAN rekening satu per satu';
 
   @override
   String privatBankNotReady(Object value) {
@@ -1407,7 +1437,8 @@ class AppLocalizationsId extends AppLocalizations {
   String get secureOtpCode => 'Kode Kata Sandi Sekali Pakai';
 
   @override
-  String get secureOtpCodeInvalid => 'Tidak valid! Silakan ambil kode baru dan masukkan';
+  String get secureOtpCodeInvalid =>
+      'Tidak valid! Silakan ambil kode baru dan masukkan';
 
   @override
   String get secureOtpDeactivated => 'Perlindungan Kata Sandi dinonaktifkan';
@@ -1444,13 +1475,15 @@ class AppLocalizationsId extends AppLocalizations {
   String get simpleFinHeadline => 'SimpleFIN Bridge (US)';
 
   @override
-  String get simpleFinNoCredentials => 'SimpleFIN Bridge mengembalikan alamat akses tanpa kredensial';
+  String get simpleFinNoCredentials =>
+      'SimpleFIN Bridge mengembalikan alamat akses tanpa kredensial';
 
   @override
   String get simpleFinToken => 'Token penyiapan SimpleFIN';
 
   @override
-  String get simpleFinTokenClaimed => 'Token penyiapan tidak ada atau sudah digunakan';
+  String get simpleFinTokenClaimed =>
+      'Token penyiapan tidak ada atau sudah digunakan';
 
   @override
   String get simpleFinTokenInvalid => 'Token penyiapan SimpleFIN tidak valid';
@@ -1509,7 +1542,8 @@ class AppLocalizationsId extends AppLocalizations {
       'Impor saldo dan transaksi rekening Starling Bank dengan Token Akses Pribadi dari akun pengembang gratis Anda. Akses hanya-baca: tidak ada pembayaran yang dilakukan.';
 
   @override
-  String get starlingHeadline => 'Starling Bank Personal Access (Britania Raya)';
+  String get starlingHeadline =>
+      'Starling Bank Personal Access (Britania Raya)';
 
   @override
   String get starlingScopes =>
@@ -1523,7 +1557,8 @@ class AppLocalizationsId extends AppLocalizations {
       'Cara mendapatkan Token Akses Pribadi:\n1. Daftar di developer.starlingbank.com (gratis)\n2. Buka Personal Access, tambahkan akun Starling Anda, dan setujui di aplikasi Starling\n3. Buat token dengan cakupan \"account:read\", \"balance:read\", dan \"transaction:read\"\n4. Tempel di bawah dan tekan \"Hubungkan\"';
 
   @override
-  String get starlingTokenTooltip => 'Dibuat di developer.starlingbank.com pada Personal Access; disimpan terenkripsi';
+  String get starlingTokenTooltip =>
+      'Dibuat di developer.starlingbank.com pada Personal Access; disimpan terenkripsi';
 
   @override
   String get subscription =>
@@ -1603,13 +1638,15 @@ class AppLocalizationsId extends AppLocalizations {
   String get tellerAppId => 'ID aplikasi';
 
   @override
-  String get tellerAppIdTooltip => 'Ditampilkan di Teller Dashboard, diawali dengan \"app_\"';
+  String get tellerAppIdTooltip =>
+      'Ditampilkan di Teller Dashboard, diawali dengan \"app_\"';
 
   @override
   String get tellerCertificate => 'Sertifikat (PEM)';
 
   @override
-  String get tellerCertificateInvalid => 'Sertifikat tidak valid: blok PEM \"CERTIFICATE\" diharapkan';
+  String get tellerCertificateInvalid =>
+      'Sertifikat tidak valid: blok PEM \"CERTIFICATE\" diharapkan';
 
   @override
   String get tellerCertificateTooltip =>
@@ -1622,7 +1659,8 @@ class AppLocalizationsId extends AppLocalizations {
   String get tellerConnectPage => 'Halaman koneksi';
 
   @override
-  String get tellerConnectPageTooltip => 'Membuka Teller Connect di browser dan mengembalikan token akses ke Fingrom';
+  String get tellerConnectPageTooltip =>
+      'Membuka Teller Connect di browser dan mengembalikan token akses ke Fingrom';
 
   @override
   String get tellerDescription =>
@@ -1639,13 +1677,15 @@ class AppLocalizationsId extends AppLocalizations {
   String get tellerHeadline => 'Teller (US)';
 
   @override
-  String get tellerIncomplete => 'Isi ID aplikasi; sertifikat dan kunci privat diperlukan untuk data bank nyata';
+  String get tellerIncomplete =>
+      'Isi ID aplikasi; sertifikat dan kunci privat diperlukan untuk data bank nyata';
 
   @override
   String get tellerKey => 'Kunci privat (PEM)';
 
   @override
-  String get tellerKeyInvalid => 'Kunci privat tidak valid: blok PEM \"PRIVATE KEY\" diharapkan';
+  String get tellerKeyInvalid =>
+      'Kunci privat tidak valid: blok PEM \"PRIVATE KEY\" diharapkan';
 
   @override
   String get tellerKeyTooltip =>
@@ -1757,7 +1797,8 @@ class AppLocalizationsId extends AppLocalizations {
   String get wiseHeadline => 'Wise API (Global)';
 
   @override
-  String get wiseNoProfiles => 'Tidak ada profil Wise yang tersedia untuk token ini';
+  String get wiseNoProfiles =>
+      'Tidak ada profil Wise yang tersedia untuk token ini';
 
   @override
   String get wiseProfile => 'Profil';

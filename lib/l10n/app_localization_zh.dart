@@ -9,7 +9,8 @@ class AppLocalizationsZh extends AppLocalizations {
   AppLocalizationsZh([String locale = 'zh']) : super(locale);
 
   @override
-  String get a => 'RUN `dart run grinder sort-translations --quiet` FOR ORDERING';
+  String get a =>
+      'RUN `dart run grinder sort-translations --quiet` FOR ORDERING';
 
   @override
   String get aboutHeadline => '关于';
@@ -72,7 +73,8 @@ class AppLocalizationsZh extends AppLocalizations {
   String get akahuHeadline => 'Akahu Personal App（新西兰）';
 
   @override
-  String get akahuInactive => 'Akahu 已失去对此账户的访问权限：请在 my.akahu.nz/connections 重新连接';
+  String get akahuInactive =>
+      'Akahu 已失去对此账户的访问权限：请在 my.akahu.nz/connections 重新连接';
 
   @override
   String get akahuIncomplete => '请填写 App ID 令牌和用户访问令牌';
@@ -662,7 +664,8 @@ class AppLocalizationsZh extends AppLocalizations {
   String get enableBankingKeyNotRsa => '私钥无效：需要 RSA 密钥';
 
   @override
-  String get enableBankingKeyTooltip => '在 Enable Banking Control Panel 中随应用一起创建；加密存储。留空则保留已存储的私钥';
+  String get enableBankingKeyTooltip =>
+      '在 Enable Banking Control Panel 中随应用一起创建；加密存储。留空则保留已存储的私钥';
 
   @override
   String get enableBankingLoadBanks => '加载银行';
@@ -732,7 +735,8 @@ class AppLocalizationsZh extends AppLocalizations {
   String get finTsCustomerId => '客户 ID（如与用户 ID 不同）';
 
   @override
-  String get finTsDescription => '从支持 FinTS 4.1（PIN/TAN）的银行导入余额和交易。仅限只读访问：不会执行任何付款。';
+  String get finTsDescription =>
+      '从支持 FinTS 4.1（PIN/TAN）的银行导入余额和交易。仅限只读访问：不会执行任何付款。';
 
   @override
   String get finTsHeadline => 'Financial Transaction Services (FinTS 4.1)';
@@ -920,7 +924,8 @@ class AppLocalizationsZh extends AppLocalizations {
   String get investecClientId => '客户端 ID';
 
   @override
-  String get investecCredentialsTooltip => '在 Investec Online 的 Investec Developer → API keys 中创建；加密存储';
+  String get investecCredentialsTooltip =>
+      '在 Investec Online 的 Investec Developer → API keys 中创建；加密存储';
 
   @override
   String get investecDescription =>
@@ -1039,7 +1044,8 @@ class AppLocalizationsZh extends AppLocalizations {
   String get monobankCreateAccount => '创建账户';
 
   @override
-  String get monobankDescription => '使用个人令牌导入 monobank 银行卡和储蓄罐的余额与交易。monobank 每分钟只允许一次请求：导入较长时间段需要几分钟。只读访问：不会进行任何支付。';
+  String get monobankDescription =>
+      '使用个人令牌导入 monobank 银行卡和储蓄罐的余额与交易。monobank 每分钟只允许一次请求：导入较长时间段需要几分钟。只读访问：不会进行任何支付。';
 
   @override
   String get monobankHeadline => 'monobank Personal API（乌克兰）';
@@ -1065,7 +1071,8 @@ class AppLocalizationsZh extends AppLocalizations {
       '如何获取个人令牌：\n1. 在浏览器中打开 api.monobank.ua\n2. 使用 monobank 应用扫描二维码并确认访问\n3. 从页面复制令牌\n4. 粘贴到下方并点击“连接”\n5. 将每张卡或储蓄罐关联到账户（或新建账户）并导入';
 
   @override
-  String get monobankTokenTooltip => '在 monobank 应用中扫描二维码后于 api.monobank.ua 签发；加密存储';
+  String get monobankTokenTooltip =>
+      '在 monobank 应用中扫描二维码后于 api.monobank.ua 签发；加密存储';
 
   @override
   String get monzoApprove => '在 Monzo 应用中批准访问，然后再次点击“连接”';
@@ -1077,7 +1084,8 @@ class AppLocalizationsZh extends AppLocalizations {
   String get monzoClientSecret => '客户端密钥';
 
   @override
-  String get monzoClientSecretTooltip => '在 developers.monzo.com 的 OAuth 客户端中显示；加密存储。留空则保留已存储的密钥';
+  String get monzoClientSecretTooltip =>
+      '在 developers.monzo.com 的 OAuth 客户端中显示；加密存储。留空则保留已存储的密钥';
 
   @override
   String get monzoCode => '登录后打开页面的地址';
@@ -1086,7 +1094,8 @@ class AppLocalizationsZh extends AppLocalizations {
   String get monzoCodeTooltip => '如果 Fingrom 未自动打开，请从浏览器复制地址并粘贴到此处';
 
   @override
-  String get monzoDescription => '使用您在 developers.monzo.com 注册的自有 OAuth 客户端导入 Monzo 账户的余额和交易（仅限个人使用）。访问为只读：不会进行任何付款。';
+  String get monzoDescription =>
+      '使用您在 developers.monzo.com 注册的自有 OAuth 客户端导入 Monzo 账户的余额和交易（仅限个人使用）。访问为只读：不会进行任何付款。';
 
   @override
   String get monzoExpired => 'Monzo 访问已过期：请重新连接';
@@ -1139,7 +1148,8 @@ class AppLocalizationsZh extends AppLocalizations {
   String get notificationAccounts => '账户关键词';
 
   @override
-  String get notificationAccountsTooltip => '用于在通知中识别账户的词语（卡号末几位、钱包名称）：输入词语后按 Enter 添加。否则使用该应用的默认账户';
+  String get notificationAccountsTooltip =>
+      '用于在通知中识别账户的词语（卡号末几位、钱包名称）：输入词语后按 Enter 添加。否则使用该应用的默认账户';
 
   @override
   String get notificationApps => '读取通知的应用';
@@ -1150,13 +1160,15 @@ class AppLocalizationsZh extends AppLocalizations {
   }
 
   @override
-  String get notificationAutoTooltip => '识别出的通知无需确认即被添加：Fingrom 运行时立即添加，否则在下次启动时添加。未识别的通知等待审核';
+  String get notificationAutoTooltip =>
+      '识别出的通知无需确认即被添加：Fingrom 运行时立即添加，否则在下次启动时添加。未识别的通知等待审核';
 
   @override
   String get notificationBalance => '余额关键词';
 
   @override
-  String get notificationBalanceTooltip => '出现在需要忽略的金额（余额、额度）之前的词语：输入词语后按 Enter 添加';
+  String get notificationBalanceTooltip =>
+      '出现在需要忽略的金额（余额、额度）之前的词语：输入词语后按 Enter 添加';
 
   @override
   String notificationCaptured(Object value) {
@@ -1173,7 +1185,8 @@ class AppLocalizationsZh extends AppLocalizations {
   String get notificationDefaultAccount => '默认账户';
 
   @override
-  String get notificationDescription => '根据本设备上银行和支付应用的通知创建交易。仅读取所选应用的通知，且在导入前通知保留在设备上。金额和货币会自动识别。';
+  String get notificationDescription =>
+      '根据本设备上银行和支付应用的通知创建交易。仅读取所选应用的通知，且在导入前通知保留在设备上。金额和货币会自动识别。';
 
   @override
   String get notificationGrant => '授予访问权限';
@@ -1188,7 +1201,8 @@ class AppLocalizationsZh extends AppLocalizations {
   String get notificationMerchant => '商户标签';
 
   @override
-  String get notificationMerchantTooltip => '后接冒号和商户名称的词语（地点：商店）：输入词语后按 Enter 添加';
+  String get notificationMerchantTooltip =>
+      '后接冒号和商户名称的词语（地点：商店）：输入词语后按 Enter 添加';
 
   @override
   String get notificationNoApps => '尚未收到任何通知：应用发送通知后会显示在这里';
@@ -1325,7 +1339,8 @@ class AppLocalizationsZh extends AppLocalizations {
       '如何获取 Autoclient 令牌：\n1. 登录 Privat24 for Business\n2. 打开“集成（Autoclient）”\n3. 启用并复制令牌\n4. 将其粘贴到下方并点击“连接”\n5. 添加要导入的账户 IBAN';
 
   @override
-  String get privatBankTokenTooltip => '在 Privat24 for Business 的“集成（Autoclient）”中签发；加密存储';
+  String get privatBankTokenTooltip =>
+      '在 Privat24 for Business 的“集成（Autoclient）”中签发；加密存储';
 
   @override
   String get processIsFinished => '已完成！';
@@ -1416,7 +1431,8 @@ class AppLocalizationsZh extends AppLocalizations {
   String get settingsSaved => '设置已保存！';
 
   @override
-  String get simpleFinDescription => '通过 SimpleFIN Bridge 导入美国银行和发卡机构的余额与交易。仅限只读访问：不会执行任何付款。';
+  String get simpleFinDescription =>
+      '通过 SimpleFIN Bridge 导入美国银行和发卡机构的余额与交易。仅限只读访问：不会执行任何付款。';
 
   @override
   String get simpleFinHeadline => 'SimpleFIN Bridge (US)';
@@ -1434,7 +1450,8 @@ class AppLocalizationsZh extends AppLocalizations {
   String get simpleFinTokenInvalid => 'SimpleFIN 设置令牌无效';
 
   @override
-  String get simpleFinTokenTooltip => '在您的 SimpleFIN Bridge（如 bridge.simplefin.org）中为本应用创建；只能使用一次';
+  String get simpleFinTokenTooltip =>
+      '在您的 SimpleFIN Bridge（如 bridge.simplefin.org）中为本应用创建；只能使用一次';
 
   @override
   String get skipFromTotals => '不计入总数';
@@ -1482,13 +1499,15 @@ class AppLocalizationsZh extends AppLocalizations {
   String get splitTooltip => '声明每月限额';
 
   @override
-  String get starlingDescription => '使用您免费开发者账户的个人访问令牌导入 Starling Bank 账户的余额和交易。访问为只读：不会进行任何付款。';
+  String get starlingDescription =>
+      '使用您免费开发者账户的个人访问令牌导入 Starling Bank 账户的余额和交易。访问为只读：不会进行任何付款。';
 
   @override
   String get starlingHeadline => 'Starling Bank Personal Access（英国）';
 
   @override
-  String get starlingScopes => '令牌缺少权限：请使用范围 \"account:read\"、\"balance:read\" 和 \"transaction:read\" 创建令牌';
+  String get starlingScopes =>
+      '令牌缺少权限：请使用范围 \"account:read\"、\"balance:read\" 和 \"transaction:read\" 创建令牌';
 
   @override
   String get starlingToken => '个人访问令牌';
@@ -1498,10 +1517,12 @@ class AppLocalizationsZh extends AppLocalizations {
       '如何获取个人访问令牌：\n1. 在 developer.starlingbank.com 注册（免费）\n2. 打开 Personal Access，添加您的 Starling 账户，并在 Starling 应用中批准\n3. 创建带有范围 \"account:read\"、\"balance:read\" 和 \"transaction:read\" 的令牌\n4. 粘贴到下方并点击“连接”';
 
   @override
-  String get starlingTokenTooltip => '在 developer.starlingbank.com 的 Personal Access 中创建；加密存储';
+  String get starlingTokenTooltip =>
+      '在 developer.starlingbank.com 的 Personal Access 中创建；加密存储';
 
   @override
-  String get subscription => '作为一个开源项目，订阅不会解锁任何额外功能。不过，这将是对应用程序持续发展和改进的投资，并能保持其可用性。';
+  String get subscription =>
+      '作为一个开源项目，订阅不会解锁任何额外功能。不过，这将是对应用程序持续发展和改进的投资，并能保持其可用性。';
 
   @override
   String get subscriptionCoffee => '购买咖啡';
@@ -1570,7 +1591,8 @@ class AppLocalizationsZh extends AppLocalizations {
   String get tellerAccessToken => '访问令牌';
 
   @override
-  String get tellerAccessTokenTooltip => '关联银行后在连接页面上显示：如果 Fingrom 未自动打开，请将其粘贴到此处';
+  String get tellerAccessTokenTooltip =>
+      '关联银行后在连接页面上显示：如果 Fingrom 未自动打开，请将其粘贴到此处';
 
   @override
   String get tellerAppId => '应用 ID';
@@ -1585,7 +1607,8 @@ class AppLocalizationsZh extends AppLocalizations {
   String get tellerCertificateInvalid => '证书无效：需要 PEM 块“CERTIFICATE”';
 
   @override
-  String get tellerCertificateTooltip => '在 Teller Dashboard（Certificates）中签发；加密存储。留空则保留已存储的证书';
+  String get tellerCertificateTooltip =>
+      '在 Teller Dashboard（Certificates）中签发；加密存储。留空则保留已存储的证书';
 
   @override
   String get tellerConnectBank => '连接银行';
@@ -1594,7 +1617,8 @@ class AppLocalizationsZh extends AppLocalizations {
   String get tellerConnectPage => '连接页面';
 
   @override
-  String get tellerConnectPageTooltip => '在浏览器中打开 Teller Connect，并将访问令牌返回给 Fingrom';
+  String get tellerConnectPageTooltip =>
+      '在浏览器中打开 Teller Connect，并将访问令牌返回给 Fingrom';
 
   @override
   String get tellerDescription =>
@@ -1622,7 +1646,8 @@ class AppLocalizationsZh extends AppLocalizations {
   String get tellerKeyTooltip => '与证书一起下载；加密存储。留空则保留已存储的私钥';
 
   @override
-  String get tellerMissingCertificate => '由于缺少客户端证书，Teller 拒绝了请求：请上传证书和私钥，或选择 sandbox';
+  String get tellerMissingCertificate =>
+      '由于缺少客户端证书，Teller 拒绝了请求：请上传证书和私钥，或选择 sandbox';
 
   @override
   String get tellerSteps =>
@@ -1674,7 +1699,8 @@ class AppLocalizationsZh extends AppLocalizations {
   String get typeButton => '按钮';
 
   @override
-  String get upDescription => '使用个人访问令牌导入 Up 支出账户和储蓄账户的余额和交易。已关联的 Up 账户之间的转账（包括 Round Ups）将作为转账导入。访问为只读：不会进行任何付款。';
+  String get upDescription =>
+      '使用个人访问令牌导入 Up 支出账户和储蓄账户的余额和交易。已关联的 Up 账户之间的转账（包括 Round Ups）将作为转账导入。访问为只读：不会进行任何付款。';
 
   @override
   String get upHeadline => 'Up Banking API（澳大利亚）';
@@ -1717,7 +1743,8 @@ class AppLocalizationsZh extends AppLocalizations {
   String get webDav => '网络分布式创作和版本管理（WebDav）';
 
   @override
-  String get wiseDescription => '使用个人 API 令牌导入 Wise 多币种账户的余额和交易。已关联余额之间的换汇将作为转账导入。访问为只读：不会进行任何付款。';
+  String get wiseDescription =>
+      '使用个人 API 令牌导入 Wise 多币种账户的余额和交易。已关联余额之间的换汇将作为转账导入。访问为只读：不会进行任何付款。';
 
   @override
   String get wiseHeadline => 'Wise API (Global)';
@@ -1750,7 +1777,8 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
   AppLocalizationsZhTw() : super('zh_TW');
 
   @override
-  String get a => 'RUN `dart run grinder sort-translations --quiet` FOR ORDERING';
+  String get a =>
+      'RUN `dart run grinder sort-translations --quiet` FOR ORDERING';
 
   @override
   String get aboutHeadline => '關於我們';
@@ -1813,7 +1841,8 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
   String get akahuHeadline => 'Akahu Personal App（紐西蘭）';
 
   @override
-  String get akahuInactive => 'Akahu 已失去此帳戶的存取權：請在 my.akahu.nz/connections 重新連線';
+  String get akahuInactive =>
+      'Akahu 已失去此帳戶的存取權：請在 my.akahu.nz/connections 重新連線';
 
   @override
   String get akahuIncomplete => '請填寫 App ID 權杖與使用者存取權杖';
@@ -2403,7 +2432,8 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
   String get enableBankingKeyNotRsa => '私密金鑰無效：需要 RSA 金鑰';
 
   @override
-  String get enableBankingKeyTooltip => '在 Enable Banking Control Panel 中隨應用程式一併建立；加密儲存。留空則保留已儲存的金鑰';
+  String get enableBankingKeyTooltip =>
+      '在 Enable Banking Control Panel 中隨應用程式一併建立；加密儲存。留空則保留已儲存的金鑰';
 
   @override
   String get enableBankingLoadBanks => '載入銀行';
@@ -2473,7 +2503,8 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
   String get finTsCustomerId => '客戶 ID（若與使用者 ID 不同）';
 
   @override
-  String get finTsDescription => '從支援 FinTS 4.1（PIN/TAN）的銀行匯入餘額與交易。僅限唯讀存取：不會執行任何付款。';
+  String get finTsDescription =>
+      '從支援 FinTS 4.1（PIN/TAN）的銀行匯入餘額與交易。僅限唯讀存取：不會執行任何付款。';
 
   @override
   String get finTsHeadline => 'Financial Transaction Services (FinTS 4.1)';
@@ -2661,7 +2692,8 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
   String get investecClientId => '用戶端 ID';
 
   @override
-  String get investecCredentialsTooltip => '在 Investec Online 的 Investec Developer → API keys 中建立；加密儲存';
+  String get investecCredentialsTooltip =>
+      '在 Investec Online 的 Investec Developer → API keys 中建立；加密儲存';
 
   @override
   String get investecDescription =>
@@ -2780,7 +2812,8 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
   String get monobankCreateAccount => '建立帳戶';
 
   @override
-  String get monobankDescription => '使用個人權杖匯入 monobank 金融卡與存錢筒的餘額及交易。monobank 每分鐘只允許一次請求：匯入較長期間需要數分鐘。唯讀存取：不會進行任何付款。';
+  String get monobankDescription =>
+      '使用個人權杖匯入 monobank 金融卡與存錢筒的餘額及交易。monobank 每分鐘只允許一次請求：匯入較長期間需要數分鐘。唯讀存取：不會進行任何付款。';
 
   @override
   String get monobankHeadline => 'monobank Personal API（烏克蘭）';
@@ -2806,7 +2839,8 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
       '如何取得個人權杖：\n1. 在瀏覽器中開啟 api.monobank.ua\n2. 使用 monobank 應用程式掃描 QR 碼並確認存取\n3. 從頁面複製權杖\n4. 貼到下方並點選「連線」\n5. 將每張卡或存錢筒連結到帳戶（或新建帳戶）並匯入';
 
   @override
-  String get monobankTokenTooltip => '在 monobank 應用程式中掃描 QR 碼後於 api.monobank.ua 核發；加密儲存';
+  String get monobankTokenTooltip =>
+      '在 monobank 應用程式中掃描 QR 碼後於 api.monobank.ua 核發；加密儲存';
 
   @override
   String get monzoApprove => '在 Monzo 應用程式中核准存取，然後再次點選「連線」';
@@ -2818,7 +2852,8 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
   String get monzoClientSecret => '用戶端密碼';
 
   @override
-  String get monzoClientSecretTooltip => '顯示於 developers.monzo.com 的 OAuth 用戶端中；加密儲存。留空則保留已儲存的密碼';
+  String get monzoClientSecretTooltip =>
+      '顯示於 developers.monzo.com 的 OAuth 用戶端中；加密儲存。留空則保留已儲存的密碼';
 
   @override
   String get monzoCode => '登入後開啟頁面的網址';
@@ -2827,7 +2862,8 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
   String get monzoCodeTooltip => '若 Fingrom 未自動開啟，請從瀏覽器複製網址並貼上至此處';
 
   @override
-  String get monzoDescription => '使用您在 developers.monzo.com 註冊的自有 OAuth 用戶端匯入 Monzo 帳戶的餘額與交易（僅限個人使用）。存取為唯讀：不會進行任何付款。';
+  String get monzoDescription =>
+      '使用您在 developers.monzo.com 註冊的自有 OAuth 用戶端匯入 Monzo 帳戶的餘額與交易（僅限個人使用）。存取為唯讀：不會進行任何付款。';
 
   @override
   String get monzoExpired => 'Monzo 存取已過期：請重新連線';
@@ -2880,7 +2916,8 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
   String get notificationAccounts => '帳戶關鍵字';
 
   @override
-  String get notificationAccountsTooltip => '用於在通知中識別帳戶的詞語（卡號末幾碼、錢包名稱）：輸入詞語後按 Enter 新增。否則使用該應用程式的預設帳戶';
+  String get notificationAccountsTooltip =>
+      '用於在通知中識別帳戶的詞語（卡號末幾碼、錢包名稱）：輸入詞語後按 Enter 新增。否則使用該應用程式的預設帳戶';
 
   @override
   String get notificationApps => '讀取通知的應用程式';
@@ -2891,13 +2928,15 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
   }
 
   @override
-  String get notificationAutoTooltip => '辨識出的通知無需確認即會新增：Fingrom 執行時立即新增，否則於下次啟動時新增。未辨識的通知等待審核';
+  String get notificationAutoTooltip =>
+      '辨識出的通知無需確認即會新增：Fingrom 執行時立即新增，否則於下次啟動時新增。未辨識的通知等待審核';
 
   @override
   String get notificationBalance => '餘額關鍵字';
 
   @override
-  String get notificationBalanceTooltip => '出現在需要忽略的金額（餘額、額度）之前的詞語：輸入詞語後按 Enter 新增';
+  String get notificationBalanceTooltip =>
+      '出現在需要忽略的金額（餘額、額度）之前的詞語：輸入詞語後按 Enter 新增';
 
   @override
   String notificationCaptured(Object value) {
@@ -2914,7 +2953,8 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
   String get notificationDefaultAccount => '預設帳戶';
 
   @override
-  String get notificationDescription => '根據本裝置上銀行與支付應用程式的通知建立交易。僅讀取所選應用程式的通知，且在匯入前通知會保留在裝置上。金額與貨幣會自動辨識。';
+  String get notificationDescription =>
+      '根據本裝置上銀行與支付應用程式的通知建立交易。僅讀取所選應用程式的通知，且在匯入前通知會保留在裝置上。金額與貨幣會自動辨識。';
 
   @override
   String get notificationGrant => '授予存取權';
@@ -2929,7 +2969,8 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
   String get notificationMerchant => '商家標籤';
 
   @override
-  String get notificationMerchantTooltip => '後接冒號與商家名稱的詞語（地點：商店）：輸入詞語後按 Enter 新增';
+  String get notificationMerchantTooltip =>
+      '後接冒號與商家名稱的詞語（地點：商店）：輸入詞語後按 Enter 新增';
 
   @override
   String get notificationNoApps => '尚未收到任何通知：應用程式傳送通知後會顯示在這裡';
@@ -3066,7 +3107,8 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
       '如何取得 Autoclient 權杖：\n1. 登入 Privat24 for Business\n2. 開啟「整合（Autoclient）」\n3. 啟用並複製權杖\n4. 將其貼到下方並點擊「連線」\n5. 新增要匯入的帳戶 IBAN';
 
   @override
-  String get privatBankTokenTooltip => '在 Privat24 for Business 的「整合（Autoclient）」中核發；加密儲存';
+  String get privatBankTokenTooltip =>
+      '在 Privat24 for Business 的「整合（Autoclient）」中核發；加密儲存';
 
   @override
   String get processIsFinished => '完成！';
@@ -3157,7 +3199,8 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
   String get settingsSaved => '設定已儲存！';
 
   @override
-  String get simpleFinDescription => '透過 SimpleFIN Bridge 匯入美國銀行與發卡機構的餘額及交易。僅限唯讀存取：不會執行任何付款。';
+  String get simpleFinDescription =>
+      '透過 SimpleFIN Bridge 匯入美國銀行與發卡機構的餘額及交易。僅限唯讀存取：不會執行任何付款。';
 
   @override
   String get simpleFinHeadline => 'SimpleFIN Bridge (US)';
@@ -3175,7 +3218,8 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
   String get simpleFinTokenInvalid => 'SimpleFIN 設定權杖無效';
 
   @override
-  String get simpleFinTokenTooltip => '在您的 SimpleFIN Bridge（如 bridge.simplefin.org）中為本應用程式建立；只能使用一次';
+  String get simpleFinTokenTooltip =>
+      '在您的 SimpleFIN Bridge（如 bridge.simplefin.org）中為本應用程式建立；只能使用一次';
 
   @override
   String get skipFromTotals => '總計不包括';
@@ -3223,13 +3267,15 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
   String get splitTooltip => '宣告每月限制';
 
   @override
-  String get starlingDescription => '使用您免費開發者帳戶的個人存取權杖匯入 Starling Bank 帳戶的餘額與交易。存取為唯讀：不會進行任何付款。';
+  String get starlingDescription =>
+      '使用您免費開發者帳戶的個人存取權杖匯入 Starling Bank 帳戶的餘額與交易。存取為唯讀：不會進行任何付款。';
 
   @override
   String get starlingHeadline => 'Starling Bank Personal Access（英國）';
 
   @override
-  String get starlingScopes => '權杖缺少權限：請使用範圍 \"account:read\"、\"balance:read\" 與 \"transaction:read\" 建立權杖';
+  String get starlingScopes =>
+      '權杖缺少權限：請使用範圍 \"account:read\"、\"balance:read\" 與 \"transaction:read\" 建立權杖';
 
   @override
   String get starlingToken => '個人存取權杖';
@@ -3239,10 +3285,12 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
       '如何取得個人存取權杖：\n1. 在 developer.starlingbank.com 註冊（免費）\n2. 開啟 Personal Access，新增您的 Starling 帳戶，並在 Starling 應用程式中核准\n3. 建立具有範圍 \"account:read\"、\"balance:read\" 與 \"transaction:read\" 的權杖\n4. 貼到下方並點選「連線」';
 
   @override
-  String get starlingTokenTooltip => '在 developer.starlingbank.com 的 Personal Access 中建立；加密儲存';
+  String get starlingTokenTooltip =>
+      '在 developer.starlingbank.com 的 Personal Access 中建立；加密儲存';
 
   @override
-  String get subscription => '作為一個開放原始碼專案，訂閱不會解鎖任何額外功能。然而，這將會成為對應用程式持續演進與改進的投資，並維持其可用性。';
+  String get subscription =>
+      '作為一個開放原始碼專案，訂閱不會解鎖任何額外功能。然而，這將會成為對應用程式持續演進與改進的投資，並維持其可用性。';
 
   @override
   String get subscriptionCoffee => '購買咖啡';
@@ -3311,7 +3359,8 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
   String get tellerAccessToken => '存取權杖';
 
   @override
-  String get tellerAccessTokenTooltip => '連結銀行後於連線頁面上顯示：若 Fingrom 未自動開啟，請將其貼至此處';
+  String get tellerAccessTokenTooltip =>
+      '連結銀行後於連線頁面上顯示：若 Fingrom 未自動開啟，請將其貼至此處';
 
   @override
   String get tellerAppId => '應用程式 ID';
@@ -3326,7 +3375,8 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
   String get tellerCertificateInvalid => '憑證無效：需要 PEM 區塊「CERTIFICATE」';
 
   @override
-  String get tellerCertificateTooltip => '於 Teller Dashboard（Certificates）中核發；加密儲存。留空則保留已儲存的憑證';
+  String get tellerCertificateTooltip =>
+      '於 Teller Dashboard（Certificates）中核發；加密儲存。留空則保留已儲存的憑證';
 
   @override
   String get tellerConnectBank => '連結銀行';
@@ -3335,7 +3385,8 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
   String get tellerConnectPage => '連線頁面';
 
   @override
-  String get tellerConnectPageTooltip => '在瀏覽器中開啟 Teller Connect，並將存取權杖傳回 Fingrom';
+  String get tellerConnectPageTooltip =>
+      '在瀏覽器中開啟 Teller Connect，並將存取權杖傳回 Fingrom';
 
   @override
   String get tellerDescription =>
@@ -3363,7 +3414,8 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
   String get tellerKeyTooltip => '與憑證一併下載；加密儲存。留空則保留已儲存的金鑰';
 
   @override
-  String get tellerMissingCertificate => '由於缺少用戶端憑證，Teller 拒絕了請求：請上傳憑證與私密金鑰，或選擇 sandbox';
+  String get tellerMissingCertificate =>
+      '由於缺少用戶端憑證，Teller 拒絕了請求：請上傳憑證與私密金鑰，或選擇 sandbox';
 
   @override
   String get tellerSteps =>
@@ -3415,7 +3467,8 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
   String get typeButton => '按鈕';
 
   @override
-  String get upDescription => '使用個人存取權杖匯入 Up 支出帳戶與儲蓄帳戶的餘額與交易。已連結的 Up 帳戶之間的轉帳（包括 Round Ups）將以轉帳匯入。存取為唯讀：不會進行任何付款。';
+  String get upDescription =>
+      '使用個人存取權杖匯入 Up 支出帳戶與儲蓄帳戶的餘額與交易。已連結的 Up 帳戶之間的轉帳（包括 Round Ups）將以轉帳匯入。存取為唯讀：不會進行任何付款。';
 
   @override
   String get upHeadline => 'Up Banking API（澳洲）';
@@ -3458,7 +3511,8 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
   String get webDav => '網路分散式撰寫與版本控制 (WebDav)';
 
   @override
-  String get wiseDescription => '使用個人 API 權杖匯入 Wise 多幣別帳戶的餘額與交易。已連結餘額之間的換匯將以轉帳匯入。存取為唯讀：不會進行任何付款。';
+  String get wiseDescription =>
+      '使用個人 API 權杖匯入 Wise 多幣別帳戶的餘額與交易。已連結餘額之間的換匯將以轉帳匯入。存取為唯讀：不會進行任何付款。';
 
   @override
   String get wiseHeadline => 'Wise API (Global)';

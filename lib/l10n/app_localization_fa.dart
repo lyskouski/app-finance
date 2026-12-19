@@ -9,7 +9,8 @@ class AppLocalizationsFa extends AppLocalizations {
   AppLocalizationsFa([String locale = 'fa']) : super(locale);
 
   @override
-  String get a => 'RUN `dart run grinder sort-translations --quiet` FOR ORDERING';
+  String get a =>
+      'RUN `dart run grinder sort-translations --quiet` FOR ORDERING';
 
   @override
   String get aboutHeadline => 'در باره';
@@ -137,7 +138,8 @@ class AppLocalizationsFa extends AppLocalizations {
   String get balanceDate => 'به روز رسانی تاریخ موجودی';
 
   @override
-  String get balanceDateTooltip => 'نتایج و درآمدهای قبل از این تاریخ بر روی مانده تأثیری نخواهد داشت';
+  String get balanceDateTooltip =>
+      'نتایج و درآمدهای قبل از این تاریخ بر روی مانده تأثیری نخواهد داشت';
 
   @override
   String get balanceTooltip => 'تعادل را تنظیم کنید';
@@ -654,16 +656,19 @@ class AppLocalizationsFa extends AppLocalizations {
   String get enableBankingHeadline => 'Enable Banking (EU)';
 
   @override
-  String get enableBankingIncomplete => 'شناسه برنامه، کلید خصوصی، نشانی URL بازگشت و کشور را وارد کنید';
+  String get enableBankingIncomplete =>
+      'شناسه برنامه، کلید خصوصی، نشانی URL بازگشت و کشور را وارد کنید';
 
   @override
   String get enableBankingKey => 'کلید خصوصی (PEM)';
 
   @override
-  String get enableBankingKeyInvalid => 'کلید خصوصی نامعتبر: بلوک PEM «PRIVATE KEY» مورد انتظار است';
+  String get enableBankingKeyInvalid =>
+      'کلید خصوصی نامعتبر: بلوک PEM «PRIVATE KEY» مورد انتظار است';
 
   @override
-  String get enableBankingKeyNotRsa => 'کلید خصوصی نامعتبر: کلید RSA مورد انتظار است';
+  String get enableBankingKeyNotRsa =>
+      'کلید خصوصی نامعتبر: کلید RSA مورد انتظار است';
 
   @override
   String get enableBankingKeyTooltip =>
@@ -673,7 +678,8 @@ class AppLocalizationsFa extends AppLocalizations {
   String get enableBankingLoadBanks => 'بارگیری بانک‌ها';
 
   @override
-  String get enableBankingNoAuthPage => 'Enable Banking صفحه مجوزدهی را برنگرداند';
+  String get enableBankingNoAuthPage =>
+      'Enable Banking صفحه مجوزدهی را برنگرداند';
 
   @override
   String get enableBankingNoCode => 'کد مجوزدهی در نشانی یافت نشد';
@@ -682,10 +688,12 @@ class AppLocalizationsFa extends AppLocalizations {
   String get enableBankingRedirect => 'نشانی URL بازگشت';
 
   @override
-  String get enableBankingRedirectTooltip => 'برای برنامه ثبت شده است؛ بانک پس از مجوزدهی به آن بازمی‌گردد';
+  String get enableBankingRedirectTooltip =>
+      'برای برنامه ثبت شده است؛ بانک پس از مجوزدهی به آن بازمی‌گردد';
 
   @override
-  String get enableBankingStateMismatch => 'این نشانی متعلق به مجوزدهی دیگری است، دوباره متصل شوید';
+  String get enableBankingStateMismatch =>
+      'این نشانی متعلق به مجوزدهی دیگری است، دوباره متصل شوید';
 
   @override
   String get encryptionMode => 'رمزگذاری داده ها';
@@ -744,7 +752,8 @@ class AppLocalizationsFa extends AppLocalizations {
   String get finTsHeadline => 'Financial Transaction Services (FinTS 4.1)';
 
   @override
-  String get finTsIncomplete => 'نشانی URL سرور، کد بانک، شناسه کاربر و شماره ثبت محصول را وارد کنید';
+  String get finTsIncomplete =>
+      'نشانی URL سرور، کد بانک، شناسه کاربر و شماره ثبت محصول را وارد کنید';
 
   @override
   String finTsLoginChanged(Object value) {
@@ -760,13 +769,15 @@ class AppLocalizationsFa extends AppLocalizations {
   String get finTsPin => 'PIN';
 
   @override
-  String get finTsPinHint => 'فقط برای این نشست استفاده می‌شود و هرگز ذخیره نمی‌شود';
+  String get finTsPinHint =>
+      'فقط برای این نشست استفاده می‌شود و هرگز ذخیره نمی‌شود';
 
   @override
   String get finTsProductId => 'شماره ثبت محصول';
 
   @override
-  String get finTsProductIdTooltip => 'توسط Deutsche Kreditwirtschaft به سازنده برنامه اعطا می‌شود';
+  String get finTsProductIdTooltip =>
+      'توسط Deutsche Kreditwirtschaft به سازنده برنامه اعطا می‌شود';
 
   @override
   String get finTsTan => 'TAN';
@@ -862,7 +873,8 @@ class AppLocalizationsFa extends AppLocalizations {
   String get incomeTooltip => 'تنظیم جزئیات درآمد';
 
   @override
-  String get integrationAccessDenied => 'دسترسی لغو شده یا اطلاعات ورود نادرست است';
+  String get integrationAccessDenied =>
+      'دسترسی لغو شده یا اطلاعات ورود نادرست است';
 
   @override
   String get integrationConnect => 'اتصال';
@@ -910,7 +922,8 @@ class AppLocalizationsFa extends AppLocalizations {
   String get integrationPaymentRequired => 'سرویس برای دسترسی پرداخت می‌خواهد';
 
   @override
-  String get integrationSelectTarget => 'حساب و دسته بودجه را برای وارد کردن انتخاب کنید';
+  String get integrationSelectTarget =>
+      'حساب و دسته بودجه را برای وارد کردن انتخاب کنید';
 
   @override
   String integrationServiceError(Object value) {
@@ -935,10 +948,12 @@ class AppLocalizationsFa extends AppLocalizations {
       'وارد کردن موجودی‌ها و تراکنش‌های حساب‌های Investec Private Banking (آفریقای جنوبی) از طریق Programmable Banking API با کلیدهای API شخصی شما. دسترسی فقط خواندنی است: هیچ پرداختی انجام نمی‌شود.';
 
   @override
-  String get investecHeadline => 'Investec Programmable Banking (آفریقای جنوبی)';
+  String get investecHeadline =>
+      'Investec Programmable Banking (آفریقای جنوبی)';
 
   @override
-  String get investecIncomplete => 'شناسه کلاینت، رمز محرمانه و کلید API را وارد کنید';
+  String get investecIncomplete =>
+      'شناسه کلاینت، رمز محرمانه و کلید API را وارد کنید';
 
   @override
   String get investecSandbox => 'Sandbox (داده‌های آزمایشی)';
@@ -1080,7 +1095,8 @@ class AppLocalizationsFa extends AppLocalizations {
       'پس از اسکن کد QR در برنامه monobank در api.monobank.ua صادر می‌شود؛ به صورت رمزگذاری‌شده ذخیره می‌شود';
 
   @override
-  String get monzoApprove => 'دسترسی را در برنامه Monzo تأیید کنید، سپس دوباره «اتصال» را بزنید';
+  String get monzoApprove =>
+      'دسترسی را در برنامه Monzo تأیید کنید، سپس دوباره «اتصال» را بزنید';
 
   @override
   String get monzoClientId => 'شناسه کلاینت';
@@ -1120,7 +1136,8 @@ class AppLocalizationsFa extends AppLocalizations {
   }
 
   @override
-  String get monzoIncomplete => 'شناسه کلاینت، رمز محرمانه کلاینت و نشانی URL بازگشت را وارد کنید';
+  String get monzoIncomplete =>
+      'شناسه کلاینت، رمز محرمانه کلاینت و نشانی URL بازگشت را وارد کنید';
 
   @override
   String get monzoRedirect => 'نشانی URL بازگشت';
@@ -1186,7 +1203,8 @@ class AppLocalizationsFa extends AppLocalizations {
   String get notificationClear => 'پاک کردن دریافت‌شده‌ها';
 
   @override
-  String get notificationCurrencyTooltip => 'مبالغ بدون ارز (مثلاً برداشت 20.00) با این ارز ثبت می‌شوند';
+  String get notificationCurrencyTooltip =>
+      'مبالغ بدون ارز (مثلاً برداشت 20.00) با این ارز ثبت می‌شوند';
 
   @override
   String get notificationDefaultAccount => 'حساب پیش‌فرض';
@@ -1327,10 +1345,12 @@ class AppLocalizationsFa extends AppLocalizations {
   String get privatBankIban => 'IBAN حساب';
 
   @override
-  String get privatBankIbanInvalid => 'یک IBAN اوکراینی وارد کنید: UA و سپس ۲۷ رقم';
+  String get privatBankIbanInvalid =>
+      'یک IBAN اوکراینی وارد کنید: UA و سپس ۲۷ رقم';
 
   @override
-  String get privatBankIbanTooltip => 'API فهرستی از حساب‌ها ارائه نمی‌دهد: IBAN حساب‌ها را یکی‌یکی اضافه کنید';
+  String get privatBankIbanTooltip =>
+      'API فهرستی از حساب‌ها ارائه نمی‌دهد: IBAN حساب‌ها را یکی‌یکی اضافه کنید';
 
   @override
   String privatBankNotReady(Object value) {
@@ -1398,7 +1418,8 @@ class AppLocalizationsFa extends AppLocalizations {
   String get searchTooltip => 'جستجو';
 
   @override
-  String get secureBioNotMatch => 'احراز هویت ناموفق بود! لطفاً دوباره تلاش کنید';
+  String get secureBioNotMatch =>
+      'احراز هویت ناموفق بود! لطفاً دوباره تلاش کنید';
 
   @override
   String get secureBioPromptReason => 'لطفاً برای ادامه احراز هویت کنید';
@@ -1410,7 +1431,8 @@ class AppLocalizationsFa extends AppLocalizations {
   String get secureOtpCode => 'کد رمز عبور یکباره';
 
   @override
-  String get secureOtpCodeInvalid => 'کد نامعتبر! لطفاً کد جدیدی بگیرید و وارد کنید';
+  String get secureOtpCodeInvalid =>
+      'کد نامعتبر! لطفاً کد جدیدی بگیرید و وارد کنید';
 
   @override
   String get secureOtpDeactivated => 'حفاظت با رمز عبور غیرفعال است';
@@ -1447,13 +1469,15 @@ class AppLocalizationsFa extends AppLocalizations {
   String get simpleFinHeadline => 'SimpleFIN Bridge (US)';
 
   @override
-  String get simpleFinNoCredentials => 'SimpleFIN Bridge نشانی دسترسی بدون اطلاعات ورود برگرداند';
+  String get simpleFinNoCredentials =>
+      'SimpleFIN Bridge نشانی دسترسی بدون اطلاعات ورود برگرداند';
 
   @override
   String get simpleFinToken => 'توکن راه‌اندازی SimpleFIN';
 
   @override
-  String get simpleFinTokenClaimed => 'توکن راه‌اندازی وجود ندارد یا قبلاً استفاده شده است';
+  String get simpleFinTokenClaimed =>
+      'توکن راه‌اندازی وجود ندارد یا قبلاً استفاده شده است';
 
   @override
   String get simpleFinTokenInvalid => 'توکن راه‌اندازی SimpleFIN نامعتبر است';
@@ -1588,7 +1612,8 @@ class AppLocalizationsFa extends AppLocalizations {
   String get tagsHeadline => 'جستجو بر اساس برچسب';
 
   @override
-  String get tagsTooltip => 'برای افزودن برچسب Enter را فشار دهید یا ویرگول بنویسید';
+  String get tagsTooltip =>
+      'برای افزودن برچسب Enter را فشار دهید یا ویرگول بنویسید';
 
   @override
   String get tapToOpen => 'برای باز کردن ضربه بزنید';
@@ -1607,13 +1632,15 @@ class AppLocalizationsFa extends AppLocalizations {
   String get tellerAppId => 'شناسه برنامه';
 
   @override
-  String get tellerAppIdTooltip => 'در Teller Dashboard نمایش داده می‌شود و با «app_» شروع می‌شود';
+  String get tellerAppIdTooltip =>
+      'در Teller Dashboard نمایش داده می‌شود و با «app_» شروع می‌شود';
 
   @override
   String get tellerCertificate => 'گواهی (PEM)';
 
   @override
-  String get tellerCertificateInvalid => 'گواهی نامعتبر: بلوک PEM «CERTIFICATE» مورد انتظار است';
+  String get tellerCertificateInvalid =>
+      'گواهی نامعتبر: بلوک PEM «CERTIFICATE» مورد انتظار است';
 
   @override
   String get tellerCertificateTooltip =>
@@ -1644,13 +1671,15 @@ class AppLocalizationsFa extends AppLocalizations {
   String get tellerHeadline => 'Teller (US)';
 
   @override
-  String get tellerIncomplete => 'شناسه برنامه را وارد کنید؛ گواهی و کلید خصوصی برای داده‌های واقعی بانکی لازم است';
+  String get tellerIncomplete =>
+      'شناسه برنامه را وارد کنید؛ گواهی و کلید خصوصی برای داده‌های واقعی بانکی لازم است';
 
   @override
   String get tellerKey => 'کلید خصوصی (PEM)';
 
   @override
-  String get tellerKeyInvalid => 'کلید خصوصی نامعتبر: بلوک PEM «PRIVATE KEY» مورد انتظار است';
+  String get tellerKeyInvalid =>
+      'کلید خصوصی نامعتبر: بلوک PEM «PRIVATE KEY» مورد انتظار است';
 
   @override
   String get tellerKeyTooltip =>
