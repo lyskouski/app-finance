@@ -983,6 +983,46 @@ class AppLocalizationsZh extends AppLocalizations {
   String get managerHeadline => '管理器';
 
   @override
+  String get mcpCopyCommand => '复制 Claude Code 命令';
+
+  @override
+  String get mcpCopyConfig => '复制 JSON 配置';
+
+  @override
+  String get mcpDescription =>
+      '允许 Claude 等 AI 助手通过 Model Context Protocol 读取您的账户、预算、目标和交易。服务器在本应用内运行，仅接受来自本机并携带下方访问令牌的连接。除非您允许添加交易，否则为只读。';
+
+  @override
+  String get mcpEnable => '运行 MCP 服务器';
+
+  @override
+  String get mcpHeadline => 'AI 助手 (MCP)';
+
+  @override
+  String get mcpPort => '端口';
+
+  @override
+  String get mcpPortInvalid => '端口必须是 1024 到 65535 之间的数字';
+
+  @override
+  String get mcpPrivacy => '助手读取的内容会发送给其提供商。不使用时请关闭服务器。';
+
+  @override
+  String get mcpResetToken => '新令牌';
+
+  @override
+  String get mcpToken => '访问令牌';
+
+  @override
+  String get mcpUrl => '服务器地址';
+
+  @override
+  String get mcpWrite => '允许添加支出、收入和转账';
+
+  @override
+  String get mcpWriteHint => '助手可以记录新交易；现有交易绝不会被更改。重新连接助手后生效';
+
+  @override
   String get meaning => '意义';
 
   @override
@@ -2709,6 +2749,46 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
 
   @override
   String get managerHeadline => '管理器';
+
+  @override
+  String get mcpCopyCommand => '複製 Claude Code 指令';
+
+  @override
+  String get mcpCopyConfig => '複製 JSON 設定';
+
+  @override
+  String get mcpDescription =>
+      '允許 Claude 等 AI 助理透過 Model Context Protocol 讀取您的帳戶、預算、目標和交易。伺服器在本應用程式內執行，僅接受來自本機並附帶下方存取權杖的連線。除非您允許新增交易，否則為唯讀。';
+
+  @override
+  String get mcpEnable => '執行 MCP 伺服器';
+
+  @override
+  String get mcpHeadline => 'AI 助理 (MCP)';
+
+  @override
+  String get mcpPort => '連接埠';
+
+  @override
+  String get mcpPortInvalid => '連接埠必須是 1024 到 65535 之間的數字';
+
+  @override
+  String get mcpPrivacy => '助理讀取的內容會傳送給其提供者。不使用時請關閉伺服器。';
+
+  @override
+  String get mcpResetToken => '新權杖';
+
+  @override
+  String get mcpToken => '存取權杖';
+
+  @override
+  String get mcpUrl => '伺服器位址';
+
+  @override
+  String get mcpWrite => '允許新增支出、收入和轉帳';
+
+  @override
+  String get mcpWriteHint => '助理可以記錄新交易；現有交易絕不會被變更。重新連線助理後生效';
 
   @override
   String get meaning => '意義';

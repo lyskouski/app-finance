@@ -6,6 +6,10 @@ Se l’app ti è stata utile, non dimenticare di valutarla:
 _L'elenco completo degli aggiornamenti può essere consultato tramite la voce di navigazione “Informazioni” del
 pulsante “Suggerimenti”._
 
+### 8.7.0
+- Aggiunti gli Assistenti IA (MCP) su desktop: un server locale protetto da token consente a Claude e ad altri assistenti IA di leggere conti, budget, obiettivi e movimenti
+- Permesso facoltativo per un assistente di aggiungere spese, entrate e trasferimenti
+
 ### 8.6.0
 - Aggiunti i Tag: etichette libere per spese, entrate e trasferimenti, aggiunte con Invio o una virgola
 - Aggiunta la pagina "Cerca per tag": spese ed entrate contrassegnate dai tag selezionati

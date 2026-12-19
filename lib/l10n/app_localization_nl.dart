@@ -1006,6 +1006,50 @@ class AppLocalizationsNl extends AppLocalizations {
   String get managerHeadline => 'Beheerder';
 
   @override
+  String get mcpCopyCommand => 'Opdracht voor Claude Code kopiëren';
+
+  @override
+  String get mcpCopyConfig => 'JSON-configuratie kopiëren';
+
+  @override
+  String get mcpDescription =>
+      'Laat AI-assistenten zoals Claude je rekeningen, budgetten, doelen en transacties lezen via het Model Context Protocol. De server draait in deze applicatie en accepteert alleen verbindingen vanaf deze computer met het toegangstoken hieronder. Hij is alleen-lezen, tenzij je het toevoegen van transacties toestaat.';
+
+  @override
+  String get mcpEnable => 'MCP-server uitvoeren';
+
+  @override
+  String get mcpHeadline => 'AI-assistenten (MCP)';
+
+  @override
+  String get mcpPort => 'Poort';
+
+  @override
+  String get mcpPortInvalid =>
+      'De poort moet een getal van 1024 tot 65535 zijn';
+
+  @override
+  String get mcpPrivacy =>
+      'Wat een assistent leest, wordt naar de aanbieder ervan gestuurd. Zet de server uit als je hem niet gebruikt.';
+
+  @override
+  String get mcpResetToken => 'Nieuw token';
+
+  @override
+  String get mcpToken => 'Toegangstoken';
+
+  @override
+  String get mcpUrl => 'Serveradres';
+
+  @override
+  String get mcpWrite =>
+      'Toevoegen van uitgaven, inkomsten en overboekingen toestaan';
+
+  @override
+  String get mcpWriteHint =>
+      'Een assistent kan nieuwe transacties vastleggen; bestaande worden nooit gewijzigd. Verbind de assistent opnieuw om dit toe te passen';
+
+  @override
   String get meaning => 'Betekenis';
 
   @override

@@ -5,6 +5,10 @@ Ilova foydali bo‘lgan bo‘lsa, uni baholashni unutmang:
 
 _Yangilanishlarning toʻliq roʻyxatini “Maslahat” tugmasidagi “Haqida” navigatsiya bandi orqali koʻrish mumkin._
 
+### 8.7.0
+- Kompyuterda SI yordamchilari (MCP) qo'shildi: token bilan himoyalangan lokal server Claude va boshqa SI yordamchilariga hisoblar, byudjetlar, maqsadlar va tranzaksiyalarni o'qish imkonini beradi
+- Yordamchiga xarajatlar, daromadlar va o'tkazmalarni qo'shish uchun ixtiyoriy ruxsat
+
 ### 8.6.0
 - Teglar qo'shildi: xarajatlar, daromadlar va o'tkazmalar uchun erkin belgilar, Enter yoki vergul bilan qo'shiladi
 - "Teglar bo'yicha qidirish" sahifasi qo'shildi: tanlangan teglar bilan belgilangan xarajatlar va daromadlar

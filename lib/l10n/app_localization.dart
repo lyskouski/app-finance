@@ -1993,6 +1993,84 @@ abstract class AppLocalizations {
   /// **'Manager'**
   String get managerHeadline;
 
+  /// No description provided for @mcpCopyCommand.
+  ///
+  /// In en, this message translates to:
+  /// **'Copy Command for Claude Code'**
+  String get mcpCopyCommand;
+
+  /// No description provided for @mcpCopyConfig.
+  ///
+  /// In en, this message translates to:
+  /// **'Copy JSON Configuration'**
+  String get mcpCopyConfig;
+
+  /// No description provided for @mcpDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Let AI assistants such as Claude read your accounts, budgets, goals and transactions through the Model Context Protocol. The server runs inside this application and accepts connections from this computer only with the access token below. It is read-only unless you allow adding transactions.'**
+  String get mcpDescription;
+
+  /// No description provided for @mcpEnable.
+  ///
+  /// In en, this message translates to:
+  /// **'Run MCP Server'**
+  String get mcpEnable;
+
+  /// No description provided for @mcpHeadline.
+  ///
+  /// In en, this message translates to:
+  /// **'AI Assistants (MCP)'**
+  String get mcpHeadline;
+
+  /// No description provided for @mcpPort.
+  ///
+  /// In en, this message translates to:
+  /// **'Port'**
+  String get mcpPort;
+
+  /// No description provided for @mcpPortInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'Port must be a number from 1024 to 65535'**
+  String get mcpPortInvalid;
+
+  /// No description provided for @mcpPrivacy.
+  ///
+  /// In en, this message translates to:
+  /// **'What an assistant reads is sent to its provider. Turn the server off when you do not use it.'**
+  String get mcpPrivacy;
+
+  /// No description provided for @mcpResetToken.
+  ///
+  /// In en, this message translates to:
+  /// **'New Token'**
+  String get mcpResetToken;
+
+  /// No description provided for @mcpToken.
+  ///
+  /// In en, this message translates to:
+  /// **'Access Token'**
+  String get mcpToken;
+
+  /// No description provided for @mcpUrl.
+  ///
+  /// In en, this message translates to:
+  /// **'Server Address'**
+  String get mcpUrl;
+
+  /// No description provided for @mcpWrite.
+  ///
+  /// In en, this message translates to:
+  /// **'Allow Adding Expenses, Income and Transfers'**
+  String get mcpWrite;
+
+  /// No description provided for @mcpWriteHint.
+  ///
+  /// In en, this message translates to:
+  /// **'An assistant can record new transactions; existing ones are never changed. Reconnect the assistant to apply'**
+  String get mcpWriteHint;
+
   /// No description provided for @meaning.
   ///
   /// In en, this message translates to:

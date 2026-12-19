@@ -1001,6 +1001,48 @@ class AppLocalizationsFa extends AppLocalizations {
   String get managerHeadline => 'مدیر';
 
   @override
+  String get mcpCopyCommand => 'کپی فرمان برای Claude Code';
+
+  @override
+  String get mcpCopyConfig => 'کپی پیکربندی JSON';
+
+  @override
+  String get mcpDescription =>
+      'اجازه دهید دستیارهای هوش مصنوعی مانند Claude حساب‌ها، بودجه‌ها، اهداف و تراکنش‌های شما را از طریق Model Context Protocol بخوانند. سرور درون همین برنامه اجرا می‌شود و فقط اتصال‌های این رایانه را با توکن دسترسی زیر می‌پذیرد. تا وقتی افزودن تراکنش را مجاز نکنید، فقط‌خواندنی است.';
+
+  @override
+  String get mcpEnable => 'اجرای سرور MCP';
+
+  @override
+  String get mcpHeadline => 'دستیارهای هوش مصنوعی (MCP)';
+
+  @override
+  String get mcpPort => 'درگاه';
+
+  @override
+  String get mcpPortInvalid => 'درگاه باید عددی از ۱۰۲۴ تا ۶۵۵۳۵ باشد';
+
+  @override
+  String get mcpPrivacy =>
+      'آنچه دستیار می‌خواند برای ارائه‌دهنده‌اش فرستاده می‌شود. هنگامی که از سرور استفاده نمی‌کنید آن را خاموش کنید.';
+
+  @override
+  String get mcpResetToken => 'توکن جدید';
+
+  @override
+  String get mcpToken => 'توکن دسترسی';
+
+  @override
+  String get mcpUrl => 'نشانی سرور';
+
+  @override
+  String get mcpWrite => 'اجازهٔ افزودن هزینه، درآمد و انتقال';
+
+  @override
+  String get mcpWriteHint =>
+      'دستیار می‌تواند تراکنش‌های جدید ثبت کند؛ تراکنش‌های موجود هرگز تغییر نمی‌کنند. برای اعمال، دستیار را دوباره وصل کنید';
+
+  @override
   String get meaning => 'معنی';
 
   @override

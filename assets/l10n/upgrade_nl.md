@@ -5,6 +5,10 @@ Vind je de app nuttig? Vergeet hem dan niet te beoordelen:
 
 _De volledige lijst met updates kan worden bekeken via het navigatie-item “Over” op de knop “Hints”._
 
+### 8.7.0
+- AI-assistenten (MCP) op desktop toegevoegd: een lokale, met een token beveiligde server laat Claude en andere AI-assistenten rekeningen, budgetten, doelen en transacties lezen
+- Optionele toestemming voor een assistent om uitgaven, inkomsten en overboekingen toe te voegen
+
 ### 8.6.0
 - Tags toegevoegd: vrije labels voor uitgaven, inkomsten en overboekingen, toegevoegd met Enter of een komma
 - Pagina "Zoeken op tags" toegevoegd: uitgaven en inkomsten met de geselecteerde tags

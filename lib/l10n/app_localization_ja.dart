@@ -988,6 +988,48 @@ class AppLocalizationsJa extends AppLocalizations {
   String get managerHeadline => 'マネージャー';
 
   @override
+  String get mcpCopyCommand => 'Claude Code 用コマンドをコピー';
+
+  @override
+  String get mcpCopyConfig => 'JSON 設定をコピー';
+
+  @override
+  String get mcpDescription =>
+      'Claude などの AI アシスタントが Model Context Protocol を通じて口座、予算、目標、取引を読み取れるようにします。サーバーはこのアプリ内で動作し、このコンピューターから下のアクセストークンを使った接続のみを受け付けます。取引の追加を許可しない限り、読み取り専用です。';
+
+  @override
+  String get mcpEnable => 'MCP サーバーを実行';
+
+  @override
+  String get mcpHeadline => 'AIアシスタント (MCP)';
+
+  @override
+  String get mcpPort => 'ポート';
+
+  @override
+  String get mcpPortInvalid => 'ポートは 1024 から 65535 までの数値にしてください';
+
+  @override
+  String get mcpPrivacy =>
+      'アシスタントが読み取った内容はその提供元に送信されます。使用しないときはサーバーをオフにしてください。';
+
+  @override
+  String get mcpResetToken => '新しいトークン';
+
+  @override
+  String get mcpToken => 'アクセストークン';
+
+  @override
+  String get mcpUrl => 'サーバーアドレス';
+
+  @override
+  String get mcpWrite => '支出・収入・振替の追加を許可';
+
+  @override
+  String get mcpWriteHint =>
+      'アシスタントは新しい取引を記録できます。既存の取引は変更されません。反映するにはアシスタントを再接続してください';
+
+  @override
   String get meaning => '意味';
 
   @override

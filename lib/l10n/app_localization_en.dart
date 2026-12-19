@@ -1005,6 +1005,48 @@ class AppLocalizationsEn extends AppLocalizations {
   String get managerHeadline => 'Manager';
 
   @override
+  String get mcpCopyCommand => 'Copy Command for Claude Code';
+
+  @override
+  String get mcpCopyConfig => 'Copy JSON Configuration';
+
+  @override
+  String get mcpDescription =>
+      'Let AI assistants such as Claude read your accounts, budgets, goals and transactions through the Model Context Protocol. The server runs inside this application and accepts connections from this computer only with the access token below. It is read-only unless you allow adding transactions.';
+
+  @override
+  String get mcpEnable => 'Run MCP Server';
+
+  @override
+  String get mcpHeadline => 'AI Assistants (MCP)';
+
+  @override
+  String get mcpPort => 'Port';
+
+  @override
+  String get mcpPortInvalid => 'Port must be a number from 1024 to 65535';
+
+  @override
+  String get mcpPrivacy =>
+      'What an assistant reads is sent to its provider. Turn the server off when you do not use it.';
+
+  @override
+  String get mcpResetToken => 'New Token';
+
+  @override
+  String get mcpToken => 'Access Token';
+
+  @override
+  String get mcpUrl => 'Server Address';
+
+  @override
+  String get mcpWrite => 'Allow Adding Expenses, Income and Transfers';
+
+  @override
+  String get mcpWriteHint =>
+      'An assistant can record new transactions; existing ones are never changed. Reconnect the assistant to apply';
+
+  @override
   String get meaning => 'Meaning';
 
   @override

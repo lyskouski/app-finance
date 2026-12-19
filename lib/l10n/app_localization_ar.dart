@@ -997,6 +997,48 @@ class AppLocalizationsAr extends AppLocalizations {
   String get managerHeadline => 'المدير';
 
   @override
+  String get mcpCopyCommand => 'نسخ الأمر لـ Claude Code';
+
+  @override
+  String get mcpCopyConfig => 'نسخ إعدادات JSON';
+
+  @override
+  String get mcpDescription =>
+      'اسمح لمساعدي الذكاء الاصطناعي مثل Claude بقراءة حساباتك وميزانياتك وأهدافك ومعاملاتك عبر Model Context Protocol. يعمل الخادم داخل هذا التطبيق ويقبل الاتصالات من هذا الحاسوب فقط باستخدام رمز الوصول أدناه. وهو للقراءة فقط ما لم تسمح بإضافة المعاملات.';
+
+  @override
+  String get mcpEnable => 'تشغيل خادم MCP';
+
+  @override
+  String get mcpHeadline => 'مساعدو الذكاء الاصطناعي (MCP)';
+
+  @override
+  String get mcpPort => 'المنفذ';
+
+  @override
+  String get mcpPortInvalid => 'يجب أن يكون المنفذ رقمًا من 1024 إلى 65535';
+
+  @override
+  String get mcpPrivacy =>
+      'ما يقرؤه المساعد يُرسل إلى مزوّده. أوقف الخادم عندما لا تستخدمه.';
+
+  @override
+  String get mcpResetToken => 'رمز جديد';
+
+  @override
+  String get mcpToken => 'رمز الوصول';
+
+  @override
+  String get mcpUrl => 'عنوان الخادم';
+
+  @override
+  String get mcpWrite => 'السماح بإضافة المصروفات والدخل والتحويلات';
+
+  @override
+  String get mcpWriteHint =>
+      'يمكن للمساعد تسجيل معاملات جديدة؛ ولا تُغيَّر المعاملات الموجودة أبدًا. أعد توصيل المساعد للتطبيق';
+
+  @override
   String get meaning => 'المعنى';
 
   @override

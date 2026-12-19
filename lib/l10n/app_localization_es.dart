@@ -1010,6 +1010,48 @@ class AppLocalizationsEs extends AppLocalizations {
   String get managerHeadline => 'Gestor';
 
   @override
+  String get mcpCopyCommand => 'Copiar comando para Claude Code';
+
+  @override
+  String get mcpCopyConfig => 'Copiar configuración JSON';
+
+  @override
+  String get mcpDescription =>
+      'Permite que asistentes de IA como Claude lean tus cuentas, presupuestos, metas y transacciones mediante el Model Context Protocol. El servidor se ejecuta dentro de esta aplicación y solo acepta conexiones de este ordenador con el token de acceso de abajo. Es de solo lectura, salvo que permitas añadir transacciones.';
+
+  @override
+  String get mcpEnable => 'Ejecutar servidor MCP';
+
+  @override
+  String get mcpHeadline => 'Asistentes de IA (MCP)';
+
+  @override
+  String get mcpPort => 'Puerto';
+
+  @override
+  String get mcpPortInvalid => 'El puerto debe ser un número de 1024 a 65535';
+
+  @override
+  String get mcpPrivacy =>
+      'Lo que lee un asistente se envía a su proveedor. Apaga el servidor cuando no lo uses.';
+
+  @override
+  String get mcpResetToken => 'Nuevo token';
+
+  @override
+  String get mcpToken => 'Token de acceso';
+
+  @override
+  String get mcpUrl => 'Dirección del servidor';
+
+  @override
+  String get mcpWrite => 'Permitir añadir gastos, ingresos y transferencias';
+
+  @override
+  String get mcpWriteHint =>
+      'Un asistente puede registrar transacciones nuevas; las existentes nunca se modifican. Vuelve a conectar el asistente para aplicarlo';
+
+  @override
   String get meaning => 'Meaning';
 
   @override

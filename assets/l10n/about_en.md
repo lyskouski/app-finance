@@ -88,6 +88,7 @@ That empowers users to effortlessly manage their finances while ensuring that no
   - PrivatBank Autoclient (Ukraine)
   - Monobank Personal API (Ukraine)
 - Notifications Parser (Android): transactions from notifications of banking and payment apps
+- AI Assistants (MCP, desktop): local server for Claude and other assistants to read accounts, budgets, goals and transactions, and optionally to add Bills, Invoices and Transfers
 - Export to Excel `XLSX` file
 - Data encryption
 - Localization

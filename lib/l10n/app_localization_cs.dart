@@ -1002,6 +1002,48 @@ class AppLocalizationsCs extends AppLocalizations {
   String get managerHeadline => 'Správce';
 
   @override
+  String get mcpCopyCommand => 'Kopírovat příkaz pro Claude Code';
+
+  @override
+  String get mcpCopyConfig => 'Kopírovat konfiguraci JSON';
+
+  @override
+  String get mcpDescription =>
+      'Umožněte AI asistentům, jako je Claude, číst vaše účty, rozpočty, cíle a transakce přes Model Context Protocol. Server běží uvnitř této aplikace a přijímá připojení pouze z tohoto počítače s přístupovým tokenem níže. Je jen pro čtení, pokud nepovolíte přidávání transakcí.';
+
+  @override
+  String get mcpEnable => 'Spustit MCP server';
+
+  @override
+  String get mcpHeadline => 'AI asistenti (MCP)';
+
+  @override
+  String get mcpPort => 'Port';
+
+  @override
+  String get mcpPortInvalid => 'Port musí být číslo od 1024 do 65535';
+
+  @override
+  String get mcpPrivacy =>
+      'Co asistent přečte, je odesláno jeho poskytovateli. Když server nepoužíváte, vypněte jej.';
+
+  @override
+  String get mcpResetToken => 'Nový token';
+
+  @override
+  String get mcpToken => 'Přístupový token';
+
+  @override
+  String get mcpUrl => 'Adresa serveru';
+
+  @override
+  String get mcpWrite => 'Povolit přidávání výdajů, příjmů a převodů';
+
+  @override
+  String get mcpWriteHint =>
+      'Asistent může zaznamenávat nové transakce; existující se nikdy nemění. Pro použití asistenta znovu připojte';
+
+  @override
   String get meaning => 'Význam';
 
   @override

@@ -1008,6 +1008,49 @@ class AppLocalizationsKa extends AppLocalizations {
   String get managerHeadline => 'მენეჯერი';
 
   @override
+  String get mcpCopyCommand => 'Claude Code-ის ბრძანების კოპირება';
+
+  @override
+  String get mcpCopyConfig => 'JSON კონფიგურაციის კოპირება';
+
+  @override
+  String get mcpDescription =>
+      'მიეცით AI ასისტენტებს, მაგალითად Claude-ს, საშუალება წაიკითხონ თქვენი ანგარიშები, ბიუჯეტები, მიზნები და ტრანზაქციები Model Context Protocol-ით. სერვერი მუშაობს ამ აპლიკაციაში და იღებს კავშირებს მხოლოდ ამ კომპიუტერიდან ქვემოთ მოცემული წვდომის ტოკენით. ის მხოლოდ კითხვისთვისაა, თუ ტრანზაქციების დამატებას არ დაუშვებთ.';
+
+  @override
+  String get mcpEnable => 'MCP სერვერის გაშვება';
+
+  @override
+  String get mcpHeadline => 'AI ასისტენტები (MCP)';
+
+  @override
+  String get mcpPort => 'პორტი';
+
+  @override
+  String get mcpPortInvalid => 'პორტი უნდა იყოს რიცხვი 1024-დან 65535-მდე';
+
+  @override
+  String get mcpPrivacy =>
+      'რასაც ასისტენტი კითხულობს, ეგზავნება მის პროვაიდერს. გამორთეთ სერვერი, როცა არ იყენებთ.';
+
+  @override
+  String get mcpResetToken => 'ახალი ტოკენი';
+
+  @override
+  String get mcpToken => 'წვდომის ტოკენი';
+
+  @override
+  String get mcpUrl => 'სერვერის მისამართი';
+
+  @override
+  String get mcpWrite =>
+      'ხარჯების, შემოსავლებისა და გადარიცხვების დამატების დაშვება';
+
+  @override
+  String get mcpWriteHint =>
+      'ასისტენტს შეუძლია ახალი ტრანზაქციების ჩაწერა; არსებული არასოდეს იცვლება. გამოსაყენებლად ხელახლა დააკავშირეთ ასისტენტი';
+
+  @override
   String get meaning => 'მნიშვნელობა';
 
   @override

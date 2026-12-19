@@ -1009,6 +1009,50 @@ class AppLocalizationsRo extends AppLocalizations {
   String get managerHeadline => 'Manager';
 
   @override
+  String get mcpCopyCommand => 'Copiază comanda pentru Claude Code';
+
+  @override
+  String get mcpCopyConfig => 'Copiază configurația JSON';
+
+  @override
+  String get mcpDescription =>
+      'Permiteți asistenților AI precum Claude să citească conturile, bugetele, obiectivele și tranzacțiile prin Model Context Protocol. Serverul rulează în această aplicație și acceptă conexiuni doar de pe acest computer cu tokenul de acces de mai jos. Este doar pentru citire, cu excepția cazului în care permiteți adăugarea de tranzacții.';
+
+  @override
+  String get mcpEnable => 'Rulează serverul MCP';
+
+  @override
+  String get mcpHeadline => 'Asistenți AI (MCP)';
+
+  @override
+  String get mcpPort => 'Port';
+
+  @override
+  String get mcpPortInvalid =>
+      'Portul trebuie să fie un număr între 1024 și 65535';
+
+  @override
+  String get mcpPrivacy =>
+      'Ce citește un asistent este trimis furnizorului său. Opriți serverul când nu îl folosiți.';
+
+  @override
+  String get mcpResetToken => 'Token nou';
+
+  @override
+  String get mcpToken => 'Token de acces';
+
+  @override
+  String get mcpUrl => 'Adresa serverului';
+
+  @override
+  String get mcpWrite =>
+      'Permite adăugarea de cheltuieli, venituri și transferuri';
+
+  @override
+  String get mcpWriteHint =>
+      'Un asistent poate înregistra tranzacții noi; cele existente nu sunt modificate niciodată. Reconectați asistentul pentru a aplica';
+
+  @override
   String get meaning => 'Înțeles';
 
   @override

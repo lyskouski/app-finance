@@ -1001,6 +1001,48 @@ class AppLocalizationsHi extends AppLocalizations {
   String get managerHeadline => 'प्रबंधक';
 
   @override
+  String get mcpCopyCommand => 'Claude Code के लिए कमांड कॉपी करें';
+
+  @override
+  String get mcpCopyConfig => 'JSON कॉन्फ़िगरेशन कॉपी करें';
+
+  @override
+  String get mcpDescription =>
+      'Claude जैसे AI सहायकों को Model Context Protocol के माध्यम से आपके खाते, बजट, लक्ष्य और लेनदेन पढ़ने दें। सर्वर इसी एप्लिकेशन के भीतर चलता है और केवल इसी कंप्यूटर से नीचे दिए गए एक्सेस टोकन के साथ कनेक्शन स्वीकार करता है। जब तक आप लेनदेन जोड़ने की अनुमति नहीं देते, यह केवल-पढ़ने के लिए है।';
+
+  @override
+  String get mcpEnable => 'MCP सर्वर चलाएँ';
+
+  @override
+  String get mcpHeadline => 'AI सहायक (MCP)';
+
+  @override
+  String get mcpPort => 'पोर्ट';
+
+  @override
+  String get mcpPortInvalid => 'पोर्ट 1024 से 65535 तक की संख्या होनी चाहिए';
+
+  @override
+  String get mcpPrivacy =>
+      'सहायक जो पढ़ता है वह उसके प्रदाता को भेजा जाता है। उपयोग न करने पर सर्वर बंद कर दें।';
+
+  @override
+  String get mcpResetToken => 'नया टोकन';
+
+  @override
+  String get mcpToken => 'एक्सेस टोकन';
+
+  @override
+  String get mcpUrl => 'सर्वर पता';
+
+  @override
+  String get mcpWrite => 'खर्च, आय और ट्रांसफ़र जोड़ने की अनुमति दें';
+
+  @override
+  String get mcpWriteHint =>
+      'सहायक नए लेनदेन दर्ज कर सकता है; मौजूदा लेनदेन कभी नहीं बदले जाते। लागू करने के लिए सहायक को फिर से कनेक्ट करें';
+
+  @override
   String get meaning => 'अर्थ';
 
   @override

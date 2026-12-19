@@ -88,6 +88,7 @@ Elle permet aux utilisateurs de gérer leurs finances sans effort, tout en veill
   - PrivatBank Autoclient (Ukraine)
   - monobank Personal API (Ukraine)
 - Analyseur de notifications (Android) : opérations à partir des notifications des applications bancaires et de paiement
+- Assistants IA (MCP, bureau) : serveur local permettant à Claude et à d'autres assistants de lire comptes, budgets, objectifs et opérations, et en option d'ajouter dépenses, revenus et virements
 - Export vers un fichier Excel `XLSX`
 - Cryptage des données
 - Localisation des données

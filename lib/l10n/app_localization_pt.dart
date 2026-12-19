@@ -1008,6 +1008,49 @@ class AppLocalizationsPt extends AppLocalizations {
   String get managerHeadline => 'Gestor';
 
   @override
+  String get mcpCopyCommand => 'Copiar comando para Claude Code';
+
+  @override
+  String get mcpCopyConfig => 'Copiar configuração JSON';
+
+  @override
+  String get mcpDescription =>
+      'Permita que assistentes de IA como o Claude leiam as suas contas, orçamentos, metas e transações através do Model Context Protocol. O servidor é executado nesta aplicação e aceita ligações apenas deste computador com o token de acesso abaixo. É só de leitura, a menos que permita adicionar transações.';
+
+  @override
+  String get mcpEnable => 'Executar servidor MCP';
+
+  @override
+  String get mcpHeadline => 'Assistentes de IA (MCP)';
+
+  @override
+  String get mcpPort => 'Porta';
+
+  @override
+  String get mcpPortInvalid => 'A porta deve ser um número de 1024 a 65535';
+
+  @override
+  String get mcpPrivacy =>
+      'O que um assistente lê é enviado ao seu fornecedor. Desligue o servidor quando não o utilizar.';
+
+  @override
+  String get mcpResetToken => 'Novo token';
+
+  @override
+  String get mcpToken => 'Token de acesso';
+
+  @override
+  String get mcpUrl => 'Endereço do servidor';
+
+  @override
+  String get mcpWrite =>
+      'Permitir adicionar despesas, receitas e transferências';
+
+  @override
+  String get mcpWriteHint =>
+      'Um assistente pode registar novas transações; as existentes nunca são alteradas. Volte a ligar o assistente para aplicar';
+
+  @override
   String get meaning => 'Significado';
 
   @override
@@ -2789,6 +2832,49 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
 
   @override
   String get managerHeadline => 'Gerenciador';
+
+  @override
+  String get mcpCopyCommand => 'Copiar comando para Claude Code';
+
+  @override
+  String get mcpCopyConfig => 'Copiar configuração JSON';
+
+  @override
+  String get mcpDescription =>
+      'Permita que assistentes de IA como o Claude leiam suas contas, orçamentos, metas e transações pelo Model Context Protocol. O servidor roda dentro deste aplicativo e aceita conexões apenas deste computador com o token de acesso abaixo. É somente leitura, a menos que você permita adicionar transações.';
+
+  @override
+  String get mcpEnable => 'Executar servidor MCP';
+
+  @override
+  String get mcpHeadline => 'Assistentes de IA (MCP)';
+
+  @override
+  String get mcpPort => 'Porta';
+
+  @override
+  String get mcpPortInvalid => 'A porta deve ser um número de 1024 a 65535';
+
+  @override
+  String get mcpPrivacy =>
+      'O que um assistente lê é enviado ao provedor dele. Desligue o servidor quando não estiver usando.';
+
+  @override
+  String get mcpResetToken => 'Novo token';
+
+  @override
+  String get mcpToken => 'Token de acesso';
+
+  @override
+  String get mcpUrl => 'Endereço do servidor';
+
+  @override
+  String get mcpWrite =>
+      'Permitir adicionar despesas, receitas e transferências';
+
+  @override
+  String get mcpWriteHint =>
+      'Um assistente pode registrar novas transações; as existentes nunca são alteradas. Reconecte o assistente para aplicar';
 
   @override
   String get meaning => 'Significado';

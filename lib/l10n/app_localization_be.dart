@@ -1005,6 +1005,48 @@ class AppLocalizationsBe extends AppLocalizations {
   String get managerHeadline => 'Мэнэджар';
 
   @override
+  String get mcpCopyCommand => 'Скапіяваць каманду для Claude Code';
+
+  @override
+  String get mcpCopyConfig => 'Скапіяваць канфігурацыю JSON';
+
+  @override
+  String get mcpDescription =>
+      'Дазвольце ШІ-памочнікам, такім як Claude, чытаць вашыя рахункі, бюджэты, мэты і транзакцыі праз Model Context Protocol. Сервер працуе ўнутры гэтай праграмы і прымае злучэнні толькі з гэтага камп\'ютара з токенам доступу ніжэй. Ён працуе толькі на чытанне, калі вы не дазволіце дадаваць транзакцыі.';
+
+  @override
+  String get mcpEnable => 'Запусціць MCP-сервер';
+
+  @override
+  String get mcpHeadline => 'ШІ-памочнікі (MCP)';
+
+  @override
+  String get mcpPort => 'Порт';
+
+  @override
+  String get mcpPortInvalid => 'Порт павінен быць лікам ад 1024 да 65535';
+
+  @override
+  String get mcpPrivacy =>
+      'Тое, што чытае памочнік, перадаецца яго пастаўшчыку. Выключайце сервер, калі не карыстаецеся ім.';
+
+  @override
+  String get mcpResetToken => 'Новы токен';
+
+  @override
+  String get mcpToken => 'Токен доступу';
+
+  @override
+  String get mcpUrl => 'Адрас сервера';
+
+  @override
+  String get mcpWrite => 'Дазволіць дадаваць выдаткі, даходы і пераводы';
+
+  @override
+  String get mcpWriteHint =>
+      'Памочнік можа запісваць новыя транзакцыі; існуючыя ніколі не змяняюцца. Перападключыце памочніка, каб ужыць';
+
+  @override
   String get meaning => 'Сэнс';
 
   @override
@@ -2780,6 +2822,48 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
 
   @override
   String get managerHeadline => 'Menedžar';
+
+  @override
+  String get mcpCopyCommand => 'Skapijavać kamandu dlia Claude Code';
+
+  @override
+  String get mcpCopyConfig => 'Skapijavać kanfihuracyju JSON';
+
+  @override
+  String get mcpDescription =>
+      'Dazvoĺcie ŠI-pamočnikam, takim jak Claude, čytać vašyja rachunki, biudžety, mety i tranzakcyi praz Model Context Protocol. Server pracuje ŭnutry hetaj prahramy i prymaje zlučenni tolki z hetaha kampjutara z tokienam dostupu nižej. Jon pracuje tolki na čytannie, kali vy nie dazvolicie dadavać tranzakcyi.';
+
+  @override
+  String get mcpEnable => 'Zapuscić MCP-server';
+
+  @override
+  String get mcpHeadline => 'ŠI-pamočniki (MCP)';
+
+  @override
+  String get mcpPort => 'Port';
+
+  @override
+  String get mcpPortInvalid => 'Port pavinien być likam ad 1024 da 65535';
+
+  @override
+  String get mcpPrivacy =>
+      'Toje, što čytaje pamočnik, pieradajecca jaho pastaŭščyku. Vykliučajcie server, kali nie karystajeciesia im.';
+
+  @override
+  String get mcpResetToken => 'Novy tokien';
+
+  @override
+  String get mcpToken => 'Tokien dostupu';
+
+  @override
+  String get mcpUrl => 'Adras servera';
+
+  @override
+  String get mcpWrite => 'Dazvolić dadavać vydatki, dachody i pieravody';
+
+  @override
+  String get mcpWriteHint =>
+      'Pamočnik moža zapisvać novyja tranzakcyi; isnujučyja nikoli nie zmianiajucca. Pierapadkliučycie pamočnika, kab užyć';
 
   @override
   String get meaning => 'Sens';

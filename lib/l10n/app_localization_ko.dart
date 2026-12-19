@@ -989,6 +989,47 @@ class AppLocalizationsKo extends AppLocalizations {
   String get managerHeadline => '관리자';
 
   @override
+  String get mcpCopyCommand => 'Claude Code 명령 복사';
+
+  @override
+  String get mcpCopyConfig => 'JSON 구성 복사';
+
+  @override
+  String get mcpDescription =>
+      'Claude와 같은 AI 어시스턴트가 Model Context Protocol을 통해 계좌, 예산, 목표, 거래를 읽을 수 있도록 합니다. 서버는 이 앱 안에서 실행되며, 아래 액세스 토큰을 사용하는 이 컴퓨터의 연결만 허용합니다. 거래 추가를 허용하지 않는 한 읽기 전용입니다.';
+
+  @override
+  String get mcpEnable => 'MCP 서버 실행';
+
+  @override
+  String get mcpHeadline => 'AI 어시스턴트 (MCP)';
+
+  @override
+  String get mcpPort => '포트';
+
+  @override
+  String get mcpPortInvalid => '포트는 1024에서 65535 사이의 숫자여야 합니다';
+
+  @override
+  String get mcpPrivacy => '어시스턴트가 읽은 내용은 해당 제공업체로 전송됩니다. 사용하지 않을 때는 서버를 끄세요.';
+
+  @override
+  String get mcpResetToken => '새 토큰';
+
+  @override
+  String get mcpToken => '액세스 토큰';
+
+  @override
+  String get mcpUrl => '서버 주소';
+
+  @override
+  String get mcpWrite => '지출, 수입, 이체 추가 허용';
+
+  @override
+  String get mcpWriteHint =>
+      '어시스턴트가 새 거래를 기록할 수 있으며, 기존 거래는 절대 변경되지 않습니다. 적용하려면 어시스턴트를 다시 연결하세요';
+
+  @override
   String get meaning => '의미';
 
   @override

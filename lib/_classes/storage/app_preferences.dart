@@ -57,6 +57,8 @@ class AppPreferences {
   static const String prefMonzoSecret = 'monzoSecret';
   static const String prefMonzoTokens = 'monzoTokens';
   static const String prefNotification = 'notificationParser';
+  static const String prefMcp = 'mcpServer';
+  static const String prefMcpToken = 'mcpServerToken';
 
   static const String isActive = 'true';
   static const String isInactive = 'false';

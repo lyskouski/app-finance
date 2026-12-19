@@ -5,6 +5,10 @@ Wenn Ihnen die App gefällt, vergessen Sie nicht, sie zu bewerten:
 
 _Die vollständige Liste der Updates kann über den Navigationspunkt "Über" auf der Schaltfläche "Hinweise" eingesehen werden._
 
+### 8.7.0
+- KI-Assistenten (MCP) auf dem Desktop hinzugefügt: Ein lokaler, per Token geschützter Server lässt Claude und andere KI-Assistenten Konten, Budgets, Ziele und Buchungen lesen
+- Optionale Erlaubnis für einen Assistenten, Ausgaben, Einnahmen und Überweisungen hinzuzufügen
+
 ### 8.6.0
 - Tags hinzugefügt: freie Markierungen für Ausgaben, Einnahmen und Überweisungen, hinzugefügt per Enter oder Komma
 - Seite "Suche nach Tags" hinzugefügt: Ausgaben und Einnahmen mit den ausgewählten Tags

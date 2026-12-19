@@ -5,6 +5,10 @@ If you've found the app useful, don't forget to rate it:
 
 _The full list of updates can be viewed via the "About" navigation item on the "Hints" button._
 
+### 8.7.0
+- Adding AI Assistants (MCP) on desktop: a local, token-protected server lets Claude and other AI assistants read accounts, budgets, goals and transactions
+- Optional permission for an assistant to add Bills, Invoices and Transfers
+
 ### 8.6.0
 - Adding Tags: free-form labels for Bills, Invoices and Transfers, added by Enter or a comma
 - Adding "Search by Tags" page: Bills and Invoices marked by the selected tags

@@ -1010,6 +1010,50 @@ class AppLocalizationsDe extends AppLocalizations {
   String get managerHeadline => 'Manager';
 
   @override
+  String get mcpCopyCommand => 'Befehl für Claude Code kopieren';
+
+  @override
+  String get mcpCopyConfig => 'JSON-Konfiguration kopieren';
+
+  @override
+  String get mcpDescription =>
+      'KI-Assistenten wie Claude können Ihre Konten, Budgets, Ziele und Buchungen über das Model Context Protocol lesen. Der Server läuft in dieser Anwendung und nimmt nur Verbindungen von diesem Computer mit dem unten stehenden Zugriffstoken an. Er ist nur lesend, solange Sie das Hinzufügen von Buchungen nicht erlauben.';
+
+  @override
+  String get mcpEnable => 'MCP-Server ausführen';
+
+  @override
+  String get mcpHeadline => 'KI-Assistenten (MCP)';
+
+  @override
+  String get mcpPort => 'Port';
+
+  @override
+  String get mcpPortInvalid =>
+      'Der Port muss eine Zahl von 1024 bis 65535 sein';
+
+  @override
+  String get mcpPrivacy =>
+      'Was ein Assistent liest, wird an dessen Anbieter gesendet. Schalten Sie den Server aus, wenn Sie ihn nicht nutzen.';
+
+  @override
+  String get mcpResetToken => 'Neues Token';
+
+  @override
+  String get mcpToken => 'Zugriffstoken';
+
+  @override
+  String get mcpUrl => 'Serveradresse';
+
+  @override
+  String get mcpWrite =>
+      'Hinzufügen von Ausgaben, Einnahmen und Überweisungen erlauben';
+
+  @override
+  String get mcpWriteHint =>
+      'Ein Assistent kann neue Buchungen erfassen; bestehende werden nie geändert. Verbinden Sie den Assistenten neu, um es zu übernehmen';
+
+  @override
   String get meaning => 'Bedeutung';
 
   @override

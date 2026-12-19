@@ -1011,6 +1011,49 @@ class AppLocalizationsUz extends AppLocalizations {
   String get managerHeadline => 'Menejer';
 
   @override
+  String get mcpCopyCommand => 'Claude Code uchun buyruqni nusxalash';
+
+  @override
+  String get mcpCopyConfig => 'JSON sozlamasini nusxalash';
+
+  @override
+  String get mcpDescription =>
+      'Claude kabi SI yordamchilariga hisoblaringiz, byudjetlaringiz, maqsadlaringiz va tranzaksiyalaringizni Model Context Protocol orqali o\'qishga ruxsat bering. Server ushbu ilova ichida ishlaydi va faqat shu kompyuterdan quyidagi kirish tokeni bilan ulanishlarni qabul qiladi. Tranzaksiya qo\'shishga ruxsat bermasangiz, faqat o\'qish uchun.';
+
+  @override
+  String get mcpEnable => 'MCP serverini ishga tushirish';
+
+  @override
+  String get mcpHeadline => 'SI yordamchilari (MCP)';
+
+  @override
+  String get mcpPort => 'Port';
+
+  @override
+  String get mcpPortInvalid => 'Port 1024 dan 65535 gacha son bo\'lishi kerak';
+
+  @override
+  String get mcpPrivacy =>
+      'Yordamchi o\'qigan ma\'lumot uning provayderiga yuboriladi. Foydalanmaganingizda serverni o\'chiring.';
+
+  @override
+  String get mcpResetToken => 'Yangi token';
+
+  @override
+  String get mcpToken => 'Kirish tokeni';
+
+  @override
+  String get mcpUrl => 'Server manzili';
+
+  @override
+  String get mcpWrite =>
+      'Xarajat, daromad va o\'tkazmalarni qo\'shishga ruxsat berish';
+
+  @override
+  String get mcpWriteHint =>
+      'Yordamchi yangi tranzaksiyalarni yozishi mumkin; mavjudlari hech qachon o\'zgartirilmaydi. Qo\'llash uchun yordamchini qayta ulang';
+
+  @override
   String get meaning => 'Ma\'nosi';
 
   @override

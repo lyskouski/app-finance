@@ -5,6 +5,10 @@ Jika aplikasi ini bermanfaat, jangan lupa memberikan penilaian:
 
 _Daftar lengkap pembaruan dapat dilihat melalui item navigasi "Tentang" pada tombol "Petunjuk"._
 
+### 8.7.0
+- Menambahkan Asisten AI (MCP) di desktop: server lokal yang dilindungi token memungkinkan Claude dan asisten AI lain membaca akun, anggaran, tujuan, dan transaksi
+- Izin opsional bagi asisten untuk menambahkan pengeluaran, pemasukan, dan transfer
+
 ### 8.6.0
 - Menambahkan Tag: label bebas untuk pengeluaran, pemasukan, dan transfer, ditambahkan dengan Enter atau koma
 - Menambahkan halaman "Cari berdasarkan Tag": pengeluaran dan pemasukan yang ditandai dengan tag terpilih

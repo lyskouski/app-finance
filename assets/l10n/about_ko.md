@@ -88,6 +88,7 @@
   - PrivatBank Autoclient (우크라이나)
   - monobank Personal API (우크라이나)
 - 알림 파서 (Android): 은행 및 결제 앱 알림에서 거래 생성
+- AI 어시스턴트 (MCP, 데스크톱): Claude 등 어시스턴트가 계좌, 예산, 목표, 거래를 읽고 허용 시 지출, 수입, 이체를 추가할 수 있는 로컬 서버
 - Excel `XLSX` 파일로 내보내기
 - 데이터 암호화
 - 로컬라이제이션

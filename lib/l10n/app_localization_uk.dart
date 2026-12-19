@@ -1004,6 +1004,48 @@ class AppLocalizationsUk extends AppLocalizations {
   String get managerHeadline => 'Менеджер';
 
   @override
+  String get mcpCopyCommand => 'Копіювати команду для Claude Code';
+
+  @override
+  String get mcpCopyConfig => 'Копіювати конфігурацію JSON';
+
+  @override
+  String get mcpDescription =>
+      'Дозвольте ШІ-асистентам, як-от Claude, читати ваші рахунки, бюджети, цілі та транзакції через Model Context Protocol. Сервер працює всередині цього застосунку і приймає з\'єднання лише з цього комп\'ютера з токеном доступу нижче. Він працює лише на читання, якщо ви не дозволите додавати транзакції.';
+
+  @override
+  String get mcpEnable => 'Запустити MCP-сервер';
+
+  @override
+  String get mcpHeadline => 'ШІ-асистенти (MCP)';
+
+  @override
+  String get mcpPort => 'Порт';
+
+  @override
+  String get mcpPortInvalid => 'Порт має бути числом від 1024 до 65535';
+
+  @override
+  String get mcpPrivacy =>
+      'Те, що читає асистент, надсилається його постачальнику. Вимикайте сервер, коли не користуєтеся ним.';
+
+  @override
+  String get mcpResetToken => 'Новий токен';
+
+  @override
+  String get mcpToken => 'Токен доступу';
+
+  @override
+  String get mcpUrl => 'Адреса сервера';
+
+  @override
+  String get mcpWrite => 'Дозволити додавати витрати, доходи й перекази';
+
+  @override
+  String get mcpWriteHint =>
+      'Асистент може записувати нові транзакції; наявні ніколи не змінюються. Перепідключіть асистента, щоб застосувати';
+
+  @override
   String get meaning => 'Сенс';
 
   @override

@@ -88,6 +88,7 @@ Dat stelt gebruikers in staat om moeiteloos hun financiën te beheren en zorgt e
   - PrivatBank Autoclient (Oekraïne)
   - monobank Personal API (Oekraïne)
 - Meldingen Parser (Android): transacties uit meldingen van bank- en betaalapps
+- AI-assistenten (MCP, desktop): lokale server waarmee Claude en andere assistenten rekeningen, budgetten, doelen en transacties lezen en optioneel uitgaven, inkomsten en overboekingen toevoegen
 - Exporteren naar Excel `XLSX`-bestand
 - Gegevensencryptie
 - Lokalisatie

@@ -88,6 +88,7 @@ Bu, istifadəçilərə heç kimin geridə qalmamasını təmin etməklə öz mal
   - PrivatBank Autoclient (Ukrayna)
   - monobank Personal API (Ukrayna)
 - Bildirişlər Parser (Android): bank və ödəniş tətbiqlərinin bildirişlərindən əməliyyatlar
+- Süni intellekt köməkçiləri (MCP, masaüstü): Claude və digər köməkçilərin hesabları, büdcələri, məqsədləri və əməliyyatları oxuması, istəyə görə xərclər, gəlirlər və köçürmələr əlavə etməsi üçün lokal server
 - Excel `XLSX` faylına ixrac edin
 - Məlumatların şifrələnməsi
 - Lokallaşdırma

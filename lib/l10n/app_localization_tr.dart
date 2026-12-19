@@ -1005,6 +1005,49 @@ class AppLocalizationsTr extends AppLocalizations {
   String get managerHeadline => 'Yönetici';
 
   @override
+  String get mcpCopyCommand => 'Claude Code komutunu kopyala';
+
+  @override
+  String get mcpCopyConfig => 'JSON yapılandırmasını kopyala';
+
+  @override
+  String get mcpDescription =>
+      'Claude gibi yapay zekâ asistanlarının hesaplarınızı, bütçelerinizi, hedeflerinizi ve işlemlerinizi Model Context Protocol üzerinden okumasına izin verin. Sunucu bu uygulamanın içinde çalışır ve yalnızca bu bilgisayardan aşağıdaki erişim belirteciyle gelen bağlantıları kabul eder. İşlem eklemeye izin vermediğiniz sürece salt okunurdur.';
+
+  @override
+  String get mcpEnable => 'MCP Sunucusunu Çalıştır';
+
+  @override
+  String get mcpHeadline => 'Yapay Zekâ Asistanları (MCP)';
+
+  @override
+  String get mcpPort => 'Bağlantı noktası';
+
+  @override
+  String get mcpPortInvalid =>
+      'Bağlantı noktası 1024 ile 65535 arasında bir sayı olmalıdır';
+
+  @override
+  String get mcpPrivacy =>
+      'Bir asistanın okuduğu, sağlayıcısına gönderilir. Kullanmadığınızda sunucuyu kapatın.';
+
+  @override
+  String get mcpResetToken => 'Yeni belirteç';
+
+  @override
+  String get mcpToken => 'Erişim belirteci';
+
+  @override
+  String get mcpUrl => 'Sunucu adresi';
+
+  @override
+  String get mcpWrite => 'Gider, gelir ve transfer eklemeye izin ver';
+
+  @override
+  String get mcpWriteHint =>
+      'Bir asistan yeni işlemler kaydedebilir; mevcut işlemler asla değiştirilmez. Uygulamak için asistanı yeniden bağlayın';
+
+  @override
   String get meaning => 'Anlamı';
 
   @override

@@ -1005,6 +1005,49 @@ class AppLocalizationsId extends AppLocalizations {
   String get managerHeadline => 'Pengelola';
 
   @override
+  String get mcpCopyCommand => 'Salin Perintah untuk Claude Code';
+
+  @override
+  String get mcpCopyConfig => 'Salin Konfigurasi JSON';
+
+  @override
+  String get mcpDescription =>
+      'Izinkan asisten AI seperti Claude membaca akun, anggaran, tujuan, dan transaksi Anda melalui Model Context Protocol. Server berjalan di dalam aplikasi ini dan hanya menerima koneksi dari komputer ini dengan token akses di bawah. Server hanya-baca, kecuali Anda mengizinkan penambahan transaksi.';
+
+  @override
+  String get mcpEnable => 'Jalankan Server MCP';
+
+  @override
+  String get mcpHeadline => 'Asisten AI (MCP)';
+
+  @override
+  String get mcpPort => 'Port';
+
+  @override
+  String get mcpPortInvalid => 'Port harus berupa angka dari 1024 hingga 65535';
+
+  @override
+  String get mcpPrivacy =>
+      'Apa yang dibaca asisten dikirim ke penyedianya. Matikan server saat tidak digunakan.';
+
+  @override
+  String get mcpResetToken => 'Token Baru';
+
+  @override
+  String get mcpToken => 'Token Akses';
+
+  @override
+  String get mcpUrl => 'Alamat Server';
+
+  @override
+  String get mcpWrite =>
+      'Izinkan Menambah Pengeluaran, Pemasukan, dan Transfer';
+
+  @override
+  String get mcpWriteHint =>
+      'Asisten dapat mencatat transaksi baru; transaksi yang ada tidak pernah diubah. Sambungkan ulang asisten untuk menerapkan';
+
+  @override
   String get meaning => 'Arti';
 
   @override
