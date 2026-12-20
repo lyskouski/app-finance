@@ -217,24 +217,13 @@ class AccountAddPageState<T extends AccountAddPage> extends AbstractAddPageState
               constraints: constraints,
             ),
             ThemeHelper.hIndent2x,
-            RowWidget(
-              indent: indent,
-              maxWidth: width + indent,
-              chunk: const [null, 20],
-              children: [
-                [
-                  TextWrapper(
-                    AppLocale.labels.balanceDate,
-                    style: textTheme.bodyLarge,
-                  ),
-                ],
-                [
-                  Tooltip(
-                    message: AppLocale.labels.balanceDateTooltip,
-                    child: const Icon(Icons.info_outline),
-                  ),
-                ]
-              ],
+            TextWrapper(
+              AppLocale.labels.balanceDate,
+              style: textTheme.bodyLarge,
+            ),
+            Text(
+              AppLocale.labels.balanceDateTooltip,
+              style: textTheme.bodyMedium,
             ),
             DateTimeInput(
               width: width,
