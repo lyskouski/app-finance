@@ -1,6 +1,6 @@
 ## Politica de confidențialitate
 
-Data intrării în vigoare: 2024-12-20
+Data intrării în vigoare: 2026-12-20
 
 Vă mulțumim pentru utilizarea aplicației noastre („Fingrom”). Această politică de confidențialitate prezintă modul în 
 care gestionăm datele dvs. și vă asigurăm confidențialitatea în timpul utilizării aplicației. Ne angajăm să vă protejăm 
@@ -9,23 +9,21 @@ sunt utilizate.
 
 ### Colectarea și utilizarea datelor
 
-Aplicația nu colectează date de utilizator, informații personale sau date sensibile. Nu vă solicităm să vă înregistrați 
-sau să furnizați date personale pentru a utiliza funcțiile Aplicației.
+Aplicația nu colectează informații personale sau date sensibile. Nu vă solicităm să vă înregistrați sau să furnizați
+date personale pentru a utiliza funcțiile Aplicației. Singurele informații care părăsesc automat dispozitivul dvs.
+sunt rapoartele anonime de blocare descrise mai jos.
 
-### Google Analytics
+### Firebase Crashlytics
 
-Utilizăm Google Analytics, un serviciu de analiză web furnizat de Google, pentru a analiza traficul Aplicației, modelele 
-de utilizare, erorile și limbile. Google Analytics colectează informații anonime despre interacțiunile dvs. cu Aplicația, 
-cum ar fi tipul de dispozitiv, sistemul de operare, setările de limbă și paginile pe care le vizitați în cadrul 
-Aplicației (fără detalii despre pagina în sine). Aceste date sunt utilizate exclusiv în scopuri statistice pentru a 
-îmbunătăți utilitatea și performanța Aplicației.
+Pe iOS și Android, Aplicația folosește Firebase Crashlytics, un serviciu de raportare a blocărilor furnizat de Google,
+pentru a detecta și remedia erorile. Când Aplicația se blochează sau întâmpină o eroare neașteptată, Crashlytics
+trimite un raport care conține detaliile erorii și urma stivei, modelul dispozitivului, versiunile sistemului de
+operare și ale Aplicației, precum și un identificator de instalare generat aleatoriu. Rapoartele nu includ
+înregistrările dvs. financiare, conturile sau orice alt conținut pe care îl introduceți în Aplicație.
 
-Google Analytics poate utiliza module cookie pentru a urmări interacțiunile dvs. cu aplicația. Cookie-urile sunt fișiere 
-text de mici dimensiuni care sunt stocate pe dispozitivul dumneavoastră. Puteți gestiona și șterge modulele cookie prin 
-setările dispozitivului sau prin preferințele browserului dvs. web.
-
-Vă rugăm să rețineți că datele colectate de Google Analytics sunt agregate și nu vă identifică personal pe dvs. sau 
-dispozitivul dvs.
+Aceste rapoarte sunt utilizate exclusiv pentru diagnosticarea și remedierea problemelor din Aplicație. Aplicația nu
+utilizează servicii de analiză, publicitate sau urmărire, nu înregistrează ecranele pe care le vizitați și nu solicită
+acces la locația dvs. Celelalte versiuni ale Aplicației (web, macOS, Windows, Linux) nu trimit rapoarte de blocare.
 
 ### Stocarea și securitatea datelor
 
@@ -54,9 +52,9 @@ privind datele ale aplicației, vă rugăm să ne contactați la
 
 ### Concluzie
 
-Confidențialitatea dvs. este importantă pentru noi și ne angajăm să menținem confidențialitatea și securitatea datelor 
-dvs. în timpul utilizării Aplicației. Fiți siguri că nu colectăm și nu stocăm nicio informație personală, iar orice 
-date pe care le folosim pentru analize statistice sunt anonime și agregate. Prin utilizarea aplicației, sunteți de 
-acord cu termenii prezentei politici de confidențialitate.
+Confidențialitatea dvs. este importantă pentru noi și ne angajăm să menținem confidențialitatea și securitatea datelor
+dvs. în timpul utilizării Aplicației. Nu colectăm și nu stocăm informații personale, iar rapoartele de blocare sunt
+folosite doar pentru a menține Aplicația stabilă. Prin utilizarea Aplicației, sunteți de acord cu termenii acestei
+Politici de confidențialitate.
 
-Vă mulțumim că ne încredințați confidențialitatea dvs. în timp ce utilizați aplicația noastră.
+Vă mulțumim că ne încredințați confidențialitatea dvs. în timp ce utilizați Aplicația noastră.

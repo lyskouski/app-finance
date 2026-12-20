@@ -1,6 +1,6 @@
 ## Política de Privacidade
 
-Data de entrada em vigor: 2023-08-17
+Data de entrada em vigor: 2026-12-20
 
 Obrigado por utilizar a nossa aplicação ("Fingrom"). Esta Política de Privacidade descreve a forma como tratamos os 
 seus dados e garantimos a sua privacidade durante a utilização da aplicação. Estamos empenhados em proteger as suas 
@@ -9,25 +9,21 @@ informações pessoais e em fornecer transparência sobre os dados que recolhemo
 
 ### Recolha e utilização de dados
 
-A aplicação não recolhe quaisquer dados de utilizador, informações pessoais ou dados sensíveis. Não exigimos que o 
-utilizador se registe ou forneça quaisquer dados pessoais para utilizar as funcionalidades da aplicação.
+A aplicação não recolhe quaisquer informações pessoais ou dados sensíveis. Não exigimos que se registe ou forneça
+quaisquer dados pessoais para utilizar as funcionalidades da aplicação. A única informação que sai automaticamente do
+seu dispositivo são os relatórios de falhas anónimos descritos abaixo.
 
+### Firebase Crashlytics
 
-### Google Analytics
+Em iOS e Android, a aplicação utiliza o Firebase Crashlytics, um serviço de relatórios de falhas fornecido pela
+Google, para detetar e corrigir erros. Quando a aplicação falha ou encontra um erro inesperado, o Crashlytics envia um
+relatório que contém os detalhes do erro e o rastreio da pilha, o modelo do dispositivo, as versões do sistema
+operativo e da aplicação e um identificador de instalação gerado aleatoriamente. Os relatórios não incluem os seus
+registos financeiros, contas ou qualquer outro conteúdo que introduza na aplicação.
 
-Utilizamos o Google Analytics, um serviço de análise da Web fornecido pela Google, para analisar o tráfego da aplicação, 
-os padrões de utilização, os erros e os idiomas. O Google Analytics recolhe informações anónimas sobre as suas 
-interacções com a aplicação, tais como o tipo de dispositivo, o sistema operativo, as definições de idioma e as 
-páginas que visita na aplicação (sem quaisquer detalhes da própria página). Estes dados são utilizados apenas para 
-fins estatísticos, para melhorar a usabilidade e o desempenho da aplicação.
-
-O Google Analytics pode utilizar cookies para acompanhar as suas interacções com a aplicação. Os cookies são pequenos 
-ficheiros de texto que são armazenados no seu dispositivo. Pode gerir e eliminar os cookies através das definições do 
-seu dispositivo ou das preferências do seu navegador Web.
-
-Tenha em atenção que os dados recolhidos pelo Google Analytics são agregados e não identificam pessoalmente o utilizador 
-ou o seu dispositivo.
-
+Estes relatórios são utilizados exclusivamente para diagnosticar e corrigir problemas da aplicação. A aplicação não
+utiliza serviços de análise, publicidade ou rastreio, não regista os ecrãs que visita e não solicita acesso à sua
+localização. As outras versões da aplicação (web, macOS, Windows, Linux) não enviam relatórios de falhas.
 
 ### Armazenamento e segurança de dados
 
@@ -59,9 +55,9 @@ de dados da aplicação, contacte-nos através de https://github.com/lyskouski/a
 
 ### Conclusão
 
-A sua privacidade é importante para nós e estamos empenhados em manter a confidencialidade e a segurança dos seus dados 
-durante a utilização da aplicação. Pode ter a certeza de que não recolhemos nem armazenamos quaisquer informações 
-pessoais e que quaisquer dados que utilizemos para análise estatística são anónimos e agregados. Ao utilizar a 
-aplicação, o utilizador concorda com os termos da presente Política de Privacidade.
+A sua privacidade é importante para nós e estamos empenhados em manter a confidencialidade e a segurança dos seus
+dados durante a utilização da aplicação. Não recolhemos nem armazenamos quaisquer informações pessoais, e os
+relatórios de falhas são utilizados apenas para manter a aplicação estável. Ao utilizar a aplicação, concorda com os
+termos desta Política de Privacidade.
 
-Obrigado por nos confiar a sua privacidade enquanto utiliza a nossa aplicação.
+Obrigado por nos confiar a sua privacidade durante a utilização da nossa aplicação.

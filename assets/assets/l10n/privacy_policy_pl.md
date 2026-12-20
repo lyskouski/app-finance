@@ -1,6 +1,6 @@
 ## Polityka Prywatności
 
-Data wejścia w życie: 2023-08-17
+Data wejścia w życie: 2026-12-20
 
 Dziękujemy za korzystanie z naszej aplikacji ("Fingrom"). Niniejsza Polityka prywatności określa, w jaki sposób 
 przetwarzamy dane użytkownika i zapewniamy jego prywatność podczas korzystania z aplikacji. Zobowiązujemy się do 
@@ -10,25 +10,21 @@ ich wykorzystywania.
 
 ### Gromadzenie i wykorzystywanie danych
 
-Aplikacja nie gromadzi żadnych danych użytkownika, danych osobowych ani danych wrażliwych. Nie wymagamy rejestracji 
-ani podawania żadnych danych osobowych w celu korzystania z funkcji aplikacji.
+Aplikacja nie gromadzi żadnych danych osobowych ani danych wrażliwych. Nie wymagamy rejestracji ani podawania
+jakichkolwiek danych osobowych, aby korzystać z funkcji Aplikacji. Jedynymi informacjami, które automatycznie
+opuszczają Twoje urządzenie, są opisane poniżej anonimowe raporty o awariach.
 
+### Firebase Crashlytics
 
-### Google Analytics
+W systemach iOS i Android Aplikacja korzysta z Firebase Crashlytics – usługi raportowania awarii dostarczanej przez
+Google – w celu wykrywania i naprawiania błędów. Gdy Aplikacja ulegnie awarii lub napotka nieoczekiwany błąd,
+Crashlytics wysyła raport zawierający szczegóły błędu i ślad stosu, model urządzenia, wersje systemu operacyjnego i
+Aplikacji oraz losowo wygenerowany identyfikator instalacji. Raporty nie zawierają Twoich zapisów finansowych, kont
+ani żadnych innych treści wprowadzanych w Aplikacji.
 
-Korzystamy z Google Analytics, usługi analityki internetowej świadczonej przez Google, w celu analizowania ruchu w 
-Aplikacji, wzorców użytkowania, błędów i języków. Google Analytics gromadzi anonimowe informacje o interakcjach 
-użytkownika z Aplikacją, takie jak typ urządzenia, system operacyjny, ustawienia językowe i strony odwiedzane w 
-Aplikacji (bez żadnych szczegółów dotyczących samej strony). Dane te są wykorzystywane wyłącznie do celów 
-statystycznych, aby poprawić użyteczność i wydajność Aplikacji.
-
-Google Analytics może wykorzystywać pliki cookie do śledzenia interakcji użytkownika z Aplikacją. Pliki cookie to małe 
-pliki tekstowe przechowywane na urządzeniu użytkownika. Użytkownik może zarządzać plikami cookie i usuwać je za pomocą 
-ustawień urządzenia lub preferencji przeglądarki internetowej.
-
-Należy pamiętać, że dane gromadzone przez Google Analytics są zagregowane i nie identyfikują osobiście użytkownika ani 
-jego urządzenia.
-
+Raporty te są wykorzystywane wyłącznie do diagnozowania i naprawiania problemów w Aplikacji. Aplikacja nie korzysta z
+usług analitycznych, reklamowych ani śledzących, nie rejestruje odwiedzanych przez Ciebie ekranów i nie prosi o dostęp
+do Twojej lokalizacji. Pozostałe wersje Aplikacji (web, macOS, Windows, Linux) nie wysyłają raportów o awariach.
 
 ### Przechowywanie i bezpieczeństwo danych
 
@@ -61,9 +57,9 @@ w zakresie danych, prosimy o kontakt pod adresem https://github.com/lyskouski/ap
 
 ### Podsumowanie
 
-Prywatność użytkownika jest dla nas ważna i dokładamy wszelkich starań, aby zachować poufność i bezpieczeństwo jego 
-danych podczas korzystania z aplikacji. Zapewniamy, że nie gromadzimy ani nie przechowujemy żadnych danych osobowych, 
-a wszelkie dane, których używamy do analizy statystycznej, są anonimowe i zagregowane. Korzystając z aplikacji, 
-użytkownik wyraża zgodę na warunki niniejszej Polityki prywatności.
+Twoja prywatność jest dla nas ważna i dokładamy wszelkich starań, aby zachować poufność i bezpieczeństwo Twoich danych
+podczas korzystania z Aplikacji. Nie gromadzimy ani nie przechowujemy żadnych danych osobowych, a raporty o awariach
+służą wyłącznie do utrzymania stabilności Aplikacji. Korzystając z Aplikacji, akceptujesz warunki niniejszej Polityki
+Prywatności.
 
-Dziękujemy za powierzenie nam swojej prywatności podczas korzystania z naszej aplikacji.
+Dziękujemy za powierzenie nam swojej prywatności podczas korzystania z naszej Aplikacji.

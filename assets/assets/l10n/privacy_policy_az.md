@@ -1,6 +1,6 @@
 ## Gizlilik Siyasəti
 
-Qüvvəyə minmə tarixi: 2024-02-28
+Qüvvəyə minmə tarixi: 2026-12-20
 
 Tətbiqimizdən ("Fingrom") istifadə etdiyiniz üçün təşəkkür edirik. Bu Məxfilik Siyasəti Tətbiqdən istifadə edərkən 
 məlumatlarınızı necə idarə etdiyimizi və məxfiliyinizi necə təmin etdiyimizi təsvir edir. Biz şəxsi məlumatlarınızı 
@@ -8,22 +8,21 @@ qorumağa və topladığımız məlumatlara və onlardan necə istifadə olundu�
 
 ### Məlumatların toplanması və istifadəsi
 
-Tətbiq heç bir istifadəçi məlumatını, şəxsi məlumatı və ya həssas məlumatları toplamır. Tətbiqin xüsusiyyətlərindən 
-istifadə etmək üçün sizdən qeydiyyatdan keçməyinizi və ya hər hansı şəxsi məlumat verməyinizi tələb etmirik.
+Tətbiq heç bir şəxsi məlumat və ya həssas məlumat toplamır. Tətbiqin xüsusiyyətlərindən istifadə etmək üçün
+qeydiyyatdan keçməyinizi və ya hər hansı şəxsi məlumat təqdim etməyinizi tələb etmirik. Cihazınızdan avtomatik olaraq
+göndərilən yeganə məlumat aşağıda təsvir edilən anonim nasazlıq hesabatlarıdır.
 
-### Google Analytics
+### Firebase Crashlytics
 
-Tətbiq trafikini, istifadə nümunələrini, səhvləri və dilləri təhlil etmək üçün Google tərəfindən təqdim edilən veb analitika 
-xidməti olan Google Analytics-dən istifadə edirik. Google Analytics cihaz növü, əməliyyat sistemi, dil parametrləri və 
-Tətbiq daxilində ziyarət etdiyiniz səhifələr kimi Tətbiqlə qarşılıqlı əlaqəniz haqqında anonim məlumat toplayır (səhifənin 
-özü haqqında heç bir təfərrüat olmadan). Bu məlumat yalnız Tətbiqin yararlılığını və performansını yaxşılaşdırmaq üçün 
-statistik məqsədlər üçün istifadə olunur.
+iOS və Android-də Tətbiq xətaları aşkar etmək və düzəltmək üçün Google tərəfindən təqdim edilən nasazlıq hesabatı
+xidməti olan Firebase Crashlytics-dən istifadə edir. Tətbiq qəzaya uğradıqda və ya gözlənilməz xəta ilə qarşılaşdıqda,
+Crashlytics xətanın təfərrüatları və stek izi, cihaz modeli, əməliyyat sistemi və Tətbiq versiyaları, həmçinin
+təsadüfi yaradılmış quraşdırma identifikatorundan ibarət hesabat göndərir. Hesabatlara maliyyə qeydləriniz,
+hesablarınız və ya Tətbiqə daxil etdiyiniz hər hansı digər məzmun daxil deyil.
 
-Google Analytics Tətbiqlə qarşılıqlı əlaqənizi izləmək üçün kukilərdən istifadə edə bilər. Kukilər cihazınızda saxlanılan 
-kiçik mətn fayllarıdır. Siz cihaz parametrləriniz və ya veb brauzer seçimləriniz vasitəsilə kukiləri idarə edə və silə bilərsiniz.
-
-Nəzərə alın ki, Google Analytics tərəfindən toplanan məlumatlar ümumiləşdirilmişdir və sizi və ya cihazınızı şəxsən 
-müəyyən etmir.
+Bu hesabatlar yalnız Tətbiqdəki problemləri diaqnoz etmək və düzəltmək üçün istifadə olunur. Tətbiq analitika, reklam
+və ya izləmə xidmətlərindən istifadə etmir, ziyarət etdiyiniz ekranları qeydə almır və məkanınıza giriş tələb etmir.
+Tətbiqin digər versiyaları (veb, macOS, Windows, Linux) nasazlıq hesabatları göndərmir.
 
 ### Məlumatların saxlanması və təhlükəsizliyi
 
@@ -51,9 +50,8 @@ lütfən, https://github.com/lyskouski/app-finance/issues ünvanında bizimlə �
 
 ### Nəticə
 
-Məxfiliyiniz bizim üçün vacibdir və biz Tətbiqdən istifadə edərkən məlumatlarınızın məxfiliyini və təhlükəsizliyini 
-qorumağa sadiqik. Əmin olun ki, biz heç bir şəxsi məlumatı toplamırıq və ya saxlamırıq və statistik təhlil üçün 
-istifadə etdiyimiz hər hansı məlumat anonim və ümumiləşdirilmişdir. Tətbiqdən istifadə etməklə siz bu Məxfilik Siyasətinin 
-şərtləri ilə razılaşırsınız.
+Məxfiliyiniz bizim üçün vacibdir və biz Tətbiqdən istifadə zamanı məlumatlarınızın məxfiliyini və təhlükəsizliyini
+qorumağa sadiqik. Biz heç bir şəxsi məlumat toplamır və saxlamırıq, nasazlıq hesabatları isə yalnız Tətbiqin sabit
+işləməsi üçün istifadə olunur. Tətbiqdən istifadə etməklə siz bu Gizlilik Siyasətinin şərtləri ilə razılaşırsınız.
 
-Tətbiqimizdən istifadə edərkən məxfiliyinizi bizə etibar etdiyiniz üçün təşəkkür edirik.
+Tətbiqimizdən istifadə edərkən məxfiliyinizlə bağlı bizə etibar etdiyiniz üçün təşəkkür edirik.

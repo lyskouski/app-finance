@@ -1,6 +1,6 @@
 ## Zásady ochrany osobních údajů
 
-Datum účinnosti: 2024-12-20
+Datum účinnosti: 2026-12-20
 
 Děkujeme, že používáte naši aplikaci („Fingrom“). Tyto Zásady ochrany osobních údajů popisují, jakým způsobem nakládáme 
 s vašimi údaji a zajišťujeme vaše soukromí při používání aplikace. Zavazujeme se chránit vaše osobní údaje a poskytovat 
@@ -8,22 +8,21 @@ transparentnost ohledně údajů, které shromažďujeme, a způsobu jejich pou�
 
 ### Shromažďování a používání údajů
 
-Aplikace neshromažďuje žádné uživatelské údaje, osobní údaje ani citlivé údaje. Nevyžadujeme, abyste se zaregistrovali 
-nebo poskytli jakékoli osobní údaje, abyste mohli používat funkce aplikace.
+Aplikace neshromažďuje žádné osobní ani citlivé údaje. Nevyžadujeme, abyste se registrovali nebo poskytovali jakékoli
+osobní údaje, abyste mohli používat funkce Aplikace. Jedinými informacemi, které automaticky opouštějí vaše zařízení,
+jsou anonymní hlášení o pádech popsaná níže.
 
-### Google Analytics
+### Firebase Crashlytics
 
-K analýze návštěvnosti aplikace, vzorců používání, chyb a jazyků používáme službu Google Analytics, kterou poskytuje 
-společnost Google. Služba Google Analytics shromažďuje anonymní informace o vašich interakcích s aplikací, jako je typ 
-zařízení, operační systém, nastavení jazyka a stránky, které v rámci aplikace navštívíte (bez jakýchkoli podrobností o 
-samotné stránce). Tyto údaje se používají výhradně pro statistické účely za účelem zlepšení použitelnosti a výkonu Aplikace.
+V systémech iOS a Android používá Aplikace k odhalování a opravě chyb Firebase Crashlytics, službu pro hlášení pádů
+poskytovanou společností Google. Když Aplikace spadne nebo narazí na neočekávanou chybu, Crashlytics odešle hlášení
+obsahující podrobnosti o chybě a výpis zásobníku, model zařízení, verzi operačního systému a Aplikace a náhodně
+vygenerovaný identifikátor instalace. Hlášení neobsahují vaše finanční záznamy, účty ani žádný jiný obsah, který do
+Aplikace zadáte.
 
-Služba Google Analytics může používat soubory cookie ke sledování vašich interakcí s aplikací. Soubory cookie jsou malé 
-textové soubory, které se ukládají ve vašem zařízení. Soubory cookie můžete spravovat a mazat prostřednictvím nastavení 
-zařízení nebo předvoleb webového prohlížeče.
-
-Vezměte prosím na vědomí, že údaje shromážděné službou Google Analytics jsou souhrnné a neidentifikují vás ani vaše 
-zařízení.
+Tato hlášení slouží výhradně k diagnostice a opravě problémů v Aplikaci. Aplikace nepoužívá analytické, reklamní ani
+sledovací služby, nezaznamenává obrazovky, které navštívíte, a nežádá o přístup k vaší poloze. Ostatní verze Aplikace
+(web, macOS, Windows, Linux) hlášení o pádech neodesílají.
 
 ### Ukládání a zabezpečení dat
 
@@ -51,8 +50,8 @@ při zpracování dat, kontaktujte nás na adrese
 
 ### Závěr
 
-Vaše soukromí je pro nás důležité a zavazujeme se zachovávat důvěrnost a bezpečnost vašich údajů při používání aplikace. 
-Ujišťujeme vás, že neshromažďujeme ani neukládáme žádné osobní údaje a veškeré údaje, které používáme pro statistickou 
-analýzu, jsou anonymní a souhrnné. Používáním aplikace souhlasíte s podmínkami těchto zásad ochrany osobních údajů.
+Vaše soukromí je pro nás důležité a zavazujeme se zachovávat důvěrnost a bezpečnost vašich údajů při používání
+Aplikace. Neshromažďujeme ani neukládáme žádné osobní údaje a hlášení o pádech slouží pouze k udržení stability
+Aplikace. Používáním Aplikace souhlasíte s podmínkami těchto Zásad ochrany osobních údajů.
 
-Děkujeme, že nám při používání naší aplikace svěřujete své soukromí.
+Děkujeme, že nám při používání naší Aplikace svěřujete své soukromí.

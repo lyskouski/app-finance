@@ -1,6 +1,6 @@
 ## Privacy Policy
 
-Effective date: 2023-08-17
+Effective date: 2026-12-20
 
 Thank you for using our application ("Fingrom"). This Privacy Policy outlines how we handle your data and ensure your 
 privacy while using the App. We are committed to protecting your personal information and providing transparency 
@@ -8,20 +8,21 @@ about the data we collect and how it is used.
 
 ### Data Collection and Usage
 
-The App does not collect any user data, personal information, or sensitive data. We do not require you to sign up or 
-provide any personal details to use the App's features.
+The App does not collect any personal information or sensitive data. We do not require you to sign up or provide any
+personal details to use the App's features. The only information that leaves your device automatically is an anonymous
+crash report, described below.
 
-### Google Analytics
+### Firebase Crashlytics
 
-We use Google Analytics, a web analytics service provided by Google, to analyze App traffic, usage patterns, errors and 
-languages. Google Analytics collects anonymous information about your interactions with the App, such as your device 
-type, operating system, language settings, and the pages you visit within the App (without any details of the page 
-itself). This data is used solely for statistical purposes to improve the App's usability and performance.
+On iOS and Android, the App uses Firebase Crashlytics, a crash reporting service provided by Google, to detect and fix
+errors. When the App crashes or encounters an unexpected error, Crashlytics sends a report containing the error
+details and stack trace, the device model, the operating system and App versions, and a randomly generated
+installation identifier. Reports do not include your financial records, accounts or any other content you enter in the
+App.
 
-Google Analytics may use cookies to track your interactions with the App. Cookies are small text files that are stored 
-on your device. You can manage and delete cookies through your device settings or web browser preferences.
-
-Please note that the data collected by Google Analytics is aggregated and does not personally identify you or your device.
+These reports are used solely to diagnose and fix problems in the App. The App does not use analytics, advertising or
+tracking services, does not record the screens you visit, and does not request access to your location. Other versions
+of the App (web, macOS, Windows, Linux) do not send crash reports.
 
 ### Data Storage and Security
 
@@ -47,8 +48,8 @@ please contact us at https://github.com/lyskouski/app-finance/issues
 
 ### Conclusion
 
-Your privacy is important to us, and we are committed to maintaining the confidentiality and security of your data 
-while using the App. Rest assured that we do not collect or store any personal information, and any data we use for 
-statistical analysis is anonymous and aggregated. By using the App, you agree to the terms of this Privacy Policy.
+Your privacy is important to us, and we are committed to maintaining the confidentiality and security of your data
+while using the App. We do not collect or store any personal information, and crash reports are used only to keep the
+App stable. By using the App, you agree to the terms of this Privacy Policy.
 
 Thank you for trusting us with your privacy while using our App.
