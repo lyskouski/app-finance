@@ -17,15 +17,8 @@ class CanSeeDefinedComponent extends Then1WithWorld<String, World> {
   Future<void> executeStep(String name) async {
     ScreenCapture.seize(runtimeType.toString());
     final btn = find.text(name);
-    // Try to scroll to the element if it's not visible
-    try {
-      await FileRunner.tester.scrollUntilVisible(
-        btn,
-        500.0,
-        scrollable: find.byType(Scrollable).first,
-      );
-    } catch (e) {
-      // ... ignore
+    for (var attempt = 0; attempt < 50 && btn.evaluate().isEmpty; attempt++) {
+      await FileRunner.tester.pump(const Duration(milliseconds: 100));
     }
     expectSync(btn, findsWidgets);
   }
