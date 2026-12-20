@@ -37,9 +37,6 @@ class AppLocalizationsHi extends AppLocalizations {
   String get accountTypeTooltip => 'खाता प्रकार चुनें';
 
   @override
-  String get acknowledgeTooltip => 'स्वीकार करना';
-
-  @override
   String get activate => 'सक्रिय';
 
   @override

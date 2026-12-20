@@ -37,9 +37,6 @@ class AppLocalizationsAz extends AppLocalizations {
   String get accountTypeTooltip => 'Hesab növü seçin';
 
   @override
-  String get acknowledgeTooltip => 'etiraf et';
-
-  @override
   String get activate => 'Aktivləşdirin';
 
   @override

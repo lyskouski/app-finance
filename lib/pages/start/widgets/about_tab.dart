@@ -4,11 +4,13 @@
 import 'package:app_finance/_classes/herald/app_design.dart';
 import 'package:app_finance/_classes/herald/app_locale.dart';
 import 'package:app_finance/_classes/storage/app_data.dart';
+import 'package:app_finance/_classes/structure/navigation/app_route.dart';
 import 'package:app_finance/_mixins/launcher_mixin.dart';
 import 'package:app_finance/design/form/list_selector_item.dart';
 import 'package:app_finance/_configs/theme_helper.dart';
 import 'package:app_finance/design/wrapper/input_wrapper.dart';
 import 'package:app_finance/design/wrapper/markdown_builder_wrapper.dart';
+import 'package:app_finance/design/wrapper/text_wrapper.dart';
 import 'package:app_finance/l10n/index.dart';
 import 'package:app_finance/pages/start/widgets/abstract_tab.dart';
 import 'package:material_ui/material_ui.dart';
@@ -67,7 +69,31 @@ class AboutTabState<T extends AboutTab> extends AbstractTabState<T> with Launche
                 : saveLocale(link?.replaceFirst('./about_', '').replaceFirst('.md', '') ?? AppLocale.code),
           ),
         ),
+        const Divider(),
+        Row(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: [
+            Flexible(
+              child: ElevatedButton.icon(
+                onPressed: () => _openTerm('1'),
+                icon: const Icon(Icons.privacy_tip),
+                label: TextWrapper(AppLocale.labels.termPrivacy),
+              ),
+            ),
+            ThemeHelper.wIndent,
+            Flexible(
+              child: ElevatedButton.icon(
+                onPressed: () => _openTerm('2'),
+                icon: const Icon(Icons.data_usage),
+                label: TextWrapper(AppLocale.labels.termUse),
+              ),
+            ),
+          ],
+        ),
       ],
     );
   }
+
+  // Tab index on the About page: 1 - Privacy Policy, 2 - Terms of Use
+  void _openTerm(String tab) => Navigator.of(context).pushNamed(AppRoute.aboutRoute, arguments: {'search': tab});
 }

@@ -199,12 +199,6 @@ abstract class AppLocalizations {
   /// **'Choose Account Type'**
   String get accountTypeTooltip;
 
-  /// No description provided for @acknowledgeTooltip.
-  ///
-  /// In en, this message translates to:
-  /// **'Acknowledge'**
-  String get acknowledgeTooltip;
-
   /// No description provided for @activate.
   ///
   /// In en, this message translates to:

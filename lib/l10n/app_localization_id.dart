@@ -37,9 +37,6 @@ class AppLocalizationsId extends AppLocalizations {
   String get accountTypeTooltip => 'Pilih Jenis Akun';
 
   @override
-  String get acknowledgeTooltip => 'Mengerti';
-
-  @override
   String get activate => 'Aktifkan';
 
   @override

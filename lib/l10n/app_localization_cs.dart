@@ -37,9 +37,6 @@ class AppLocalizationsCs extends AppLocalizations {
   String get accountTypeTooltip => 'Vyberte typ účtu';
 
   @override
-  String get acknowledgeTooltip => 'Potvrdit';
-
-  @override
   String get activate => 'Aktivovat';
 
   @override

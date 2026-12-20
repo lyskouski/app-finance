@@ -37,9 +37,6 @@ class AppLocalizationsNl extends AppLocalizations {
   String get accountTypeTooltip => 'Kies type rekening';
 
   @override
-  String get acknowledgeTooltip => 'bevestigen';
-
-  @override
   String get activate => 'Activeer';
 
   @override

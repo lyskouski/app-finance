@@ -37,9 +37,6 @@ class AppLocalizationsRo extends AppLocalizations {
   String get accountTypeTooltip => 'Alegeți tipul de cont';
 
   @override
-  String get acknowledgeTooltip => 'Recunoaște';
-
-  @override
   String get activate => 'Activați';
 
   @override

@@ -4,11 +4,11 @@ Feature: Verify Initial Flow
   Scenario: Applying basic configuration through the start pages
     Given I clear my preferences at the start
      Then I can see "Initial Setup" component
+      And I can see "Privacy Policy" component
+      And I can see "Terms of Use" component
      When I tap "Go Next" button
-     Then I can see "Acknowledge (Go Next)" button
-     When I tap "Acknowledge (Go Next)" button
-      And I tap "Acknowledge (Go Next)" button
-      And I tap "Save (Go Next)" button
+     Then I can see "Save (Go Next)" button
+     When I tap "Save (Go Next)" button
      When I tap "Go Next" button
      Then I can see "Create new Account" button
      When I tap on 0 index of "ListSelector" fields

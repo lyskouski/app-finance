@@ -37,9 +37,6 @@ class AppLocalizationsBe extends AppLocalizations {
   String get accountTypeTooltip => 'Выбярыце тып рахунку';
 
   @override
-  String get acknowledgeTooltip => 'Прыняць';
-
-  @override
   String get activate => 'Актываваць';
 
   @override
@@ -1845,9 +1842,6 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
 
   @override
   String get accountTypeTooltip => 'Vybiarycie Typ Rachunku';
-
-  @override
-  String get acknowledgeTooltip => 'Pryniać';
 
   @override
   String get activate => 'Aktyvavać';

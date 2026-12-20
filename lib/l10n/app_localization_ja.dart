@@ -37,9 +37,6 @@ class AppLocalizationsJa extends AppLocalizations {
   String get accountTypeTooltip => '口座タイプを選択';
 
   @override
-  String get acknowledgeTooltip => '承認';
-
-  @override
   String get activate => '口座開設';
 
   @override

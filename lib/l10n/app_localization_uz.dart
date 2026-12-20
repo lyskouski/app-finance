@@ -37,9 +37,6 @@ class AppLocalizationsUz extends AppLocalizations {
   String get accountTypeTooltip => 'Hisob turini tanlang';
 
   @override
-  String get acknowledgeTooltip => 'Tan olish';
-
-  @override
   String get activate => 'Faollashtirish';
 
   @override

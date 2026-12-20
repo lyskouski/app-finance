@@ -37,9 +37,6 @@ class AppLocalizationsKo extends AppLocalizations {
   String get accountTypeTooltip => '계좌 유형 선택';
 
   @override
-  String get acknowledgeTooltip => '승인';
-
-  @override
   String get activate => '활성화';
 
   @override

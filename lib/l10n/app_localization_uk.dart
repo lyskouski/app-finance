@@ -37,9 +37,6 @@ class AppLocalizationsUk extends AppLocalizations {
   String get accountTypeTooltip => 'Оберіть тип рахунку';
 
   @override
-  String get acknowledgeTooltip => 'Прийняти';
-
-  @override
   String get activate => 'Активувати';
 
   @override

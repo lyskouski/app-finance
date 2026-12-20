@@ -37,9 +37,6 @@ class AppLocalizationsIt extends AppLocalizations {
   String get accountTypeTooltip => 'Scegliere il tipo di conto';
 
   @override
-  String get acknowledgeTooltip => 'Riconoscere';
-
-  @override
   String get activate => 'Attivare';
 
   @override

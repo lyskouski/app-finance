@@ -37,9 +37,6 @@ class AppLocalizationsDe extends AppLocalizations {
   String get accountTypeTooltip => 'Kontotyp wählen';
 
   @override
-  String get acknowledgeTooltip => 'Bestätigen Sie';
-
-  @override
   String get activate => 'Aktivieren Sie';
 
   @override

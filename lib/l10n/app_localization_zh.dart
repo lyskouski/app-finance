@@ -37,9 +37,6 @@ class AppLocalizationsZh extends AppLocalizations {
   String get accountTypeTooltip => '选择账户类型';
 
   @override
-  String get acknowledgeTooltip => '确认';
-
-  @override
   String get activate => '激活';
 
   @override
@@ -1794,9 +1791,6 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
 
   @override
   String get accountTypeTooltip => '選擇帳戶類型';
-
-  @override
-  String get acknowledgeTooltip => '確認';
 
   @override
   String get activate => '啟動';

@@ -37,9 +37,6 @@ class AppLocalizationsTr extends AppLocalizations {
   String get accountTypeTooltip => 'Hesap Türünü Seçin';
 
   @override
-  String get acknowledgeTooltip => 'Onaylamak';
-
-  @override
   String get activate => 'Etkinleştir';
 
   @override

@@ -37,9 +37,6 @@ class AppLocalizationsFa extends AppLocalizations {
   String get accountTypeTooltip => 'نوع حساب را انتخاب کنید';
 
   @override
-  String get acknowledgeTooltip => 'اذعان';
-
-  @override
   String get activate => 'فعال کنید';
 
   @override

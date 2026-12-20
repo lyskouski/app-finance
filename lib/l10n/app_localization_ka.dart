@@ -37,9 +37,6 @@ class AppLocalizationsKa extends AppLocalizations {
   String get accountTypeTooltip => 'აირჩიეთ ანგარიშის ტიპი';
 
   @override
-  String get acknowledgeTooltip => 'დადასტურება';
-
-  @override
   String get activate => 'გააქტიურება';
 
   @override

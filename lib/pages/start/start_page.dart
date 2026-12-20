@@ -9,12 +9,10 @@ import 'package:app_finance/pages/_interfaces/abstract_page_state.dart';
 import 'package:app_finance/pages/start/widgets/about_tab.dart';
 import 'package:app_finance/pages/start/widgets/account_about_tab.dart';
 import 'package:app_finance/pages/start/widgets/budget_about_tab.dart';
-import 'package:app_finance/pages/start/widgets/usage_tab.dart';
 import 'package:app_finance/design/button/full_sized_button_widget.dart';
 import 'package:app_finance/design/wrapper/tab_widget.dart';
 import 'package:app_finance/pages/start/widgets/account_tab.dart';
 import 'package:app_finance/pages/start/widgets/budget_tab.dart';
-import 'package:app_finance/pages/start/widgets/privacy_tab.dart';
 import 'package:app_finance/pages/start/widgets/setting_tab.dart';
 import 'package:app_finance/design/button/toolbar_button_widget.dart';
 import 'package:material_ui/material_ui.dart';
@@ -28,8 +26,7 @@ class StartPage extends StatefulWidget {
 
 class StartPageState extends AbstractPageState<StartPage> {
   int currentStep = 0;
-  static const acknowledgeTaken = 3;
-  static const finalStep = 4;
+  static const acknowledgeTaken = 1;
   Widget button = ThemeHelper.emptyBox;
   List<Widget> barActions = [];
   String buttonName = AppLocale.labels.goNextTooltip;
@@ -98,34 +95,24 @@ class StartPageState extends AbstractPageState<StartPage> {
             setState: () => _goNext(0),
             isFirstBoot: currentStep == i++ && isEmpty,
           ),
-          PrivacyTab(
+          SettingTab(
             setButton: fn,
             setState: () => _goNext(1),
             isFirstBoot: currentStep == i++ && isEmpty,
           ),
-          UsageTab(
+          AccountAboutTab(
             setButton: fn,
             setState: () => _goNext(2),
             isFirstBoot: currentStep == i++ && isEmpty,
           ),
-          SettingTab(
+          AccountTab(
             setButton: fn,
             setState: () => _goNext(3),
             isFirstBoot: currentStep == i++ && isEmpty,
           ),
-          AccountAboutTab(
-            setButton: fn,
-            setState: () => _goNext(4),
-            isFirstBoot: currentStep == i++ && isEmpty,
-          ),
-          AccountTab(
-            setButton: fn,
-            setState: () => _goNext(5),
-            isFirstBoot: currentStep == i++ && isEmpty,
-          ),
           BudgetAboutTab(
             setButton: fn,
-            setState: () => _goNext(6),
+            setState: () => _goNext(4),
             isFirstBoot: currentStep == i++ && isEmpty,
           ),
           BudgetTab(
