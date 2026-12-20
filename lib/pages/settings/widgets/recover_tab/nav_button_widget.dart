@@ -39,7 +39,7 @@ class NavButtonWidget<T> extends StatelessWidget {
             tooltip: name,
             color: context.colorScheme.inversePrimary,
           ),
-          ThemeHelper.hIndent2x,
+          ThemeHelper.wIndent2x,
           Expanded(
             child: Text(name, style: textTheme.bodyLarge),
           ),
