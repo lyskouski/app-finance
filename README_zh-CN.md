@@ -74,6 +74,7 @@
 - [[演示]](https://youtu.be/RccQ8JpfJs4) 设备间同步（P2P）
 - 通过 WebDav 或直接文件恢复
 - 从 "CSV"、"QIF"、"OFX"、"MT940" 和 "camt.053" 文件导入账单和发票
+- 从其他应用导入：Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
 - 通用集成
   - Financial Transaction Services (FinTS 4.1)
   - SimpleFIN Bridge (US)

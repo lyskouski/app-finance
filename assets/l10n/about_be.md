@@ -74,6 +74,7 @@
 - Сінхранізацыя паміж прыладамі (P2P)
 - Аднаўленьне праз WebDav або файл
 - Імпарт з файлаў `CSV`, `QIF`, `OFX`, `MT940`, `camt.053` для рахункаў і рахункаў-фактур
+- Імпарт з `CSV`-экспарту іншых праграм: Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
 - Агульныя інтэграцыі
   - Financial Transaction Services (FinTS 4.1)
   - SimpleFIN Bridge (US)

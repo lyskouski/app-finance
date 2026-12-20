@@ -73,6 +73,7 @@
 - उपकरणों (P2P) के बीच सिंक्रनाइज़ेशन
 - WebDav या प्रत्यक्ष फ़ाइल के माध्यम से पुनर्प्राप्ति
 - बिल और चालान के लिए `CSV`, `QIF`, `OFX`, `MT940`, `camt.053` फ़ाइलों से आयात
+- दूसरे ऐप्स के `CSV` निर्यात से आयात: Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
 - सामान्य एकीकरण
   - Financial Transaction Services (FinTS 4.1)
   - SimpleFIN Bridge (US)

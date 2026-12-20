@@ -73,6 +73,7 @@
 - デバイス間の同期（P2P）
 - WebDavまたは直接ファイルを介したリカバリ
 - CSVファイル、QIFファイル、OFXファイル、MT940ファイル、camt.053ファイルから請求書や請求書をインポート
+- 他のアプリの `CSV` エクスポートからのインポート: Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
 - 汎用連携
   - Financial Transaction Services (FinTS 4.1)
   - SimpleFIN Bridge (US)

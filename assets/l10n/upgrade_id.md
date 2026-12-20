@@ -5,6 +5,9 @@ Jika aplikasi ini bermanfaat, jangan lupa memberikan penilaian:
 
 _Daftar lengkap pembaruan dapat dilihat melalui item navigasi "Tentang" pada tombol "Petunjuk"._
 
+### 8.8.0
+- Menambahkan impor dari aplikasi lain: Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
+
 ### 8.7.0
 - Menambahkan Asisten AI (MCP) di desktop: server lokal yang dilindungi token memungkinkan Claude dan asisten AI lain membaca akun, anggaran, tujuan, dan transaksi
 - Izin opsional bagi asisten untuk menambahkan pengeluaran, pemasukan, dan transfer

@@ -5,6 +5,9 @@
 
 _更新的完整列表可通过 "提示 "按钮上的 "关于 "导航项查看。_
 
+### 8.8.0
+- 新增从其他应用导入：Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
+
 ### 8.7.0
 - 新增 AI 助手（MCP，桌面版）：受令牌保护的本地服务器，让 Claude 等 AI 助手读取账户、预算、目标和交易
 - 可选允许助手添加支出、收入和转账

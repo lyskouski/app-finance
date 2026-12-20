@@ -73,6 +73,7 @@
 - მოწყობილობებს შორის სინქრონიზაცია (P2P)
 - აღდგენა WebDav-ით ან პირდაპირი ფაილით
 - `CSV`, `QIF`, `OFX`, `MT940`, `camt.053` ფაილებიდან იმპორტი გადახდებისა და ინვოისებისთვის
+- იმპორტი სხვა აპლიკაციების `CSV` ექსპორტიდან: Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
 - ზოგადი ინტეგრაციები
   - Financial Transaction Services (FinTS 4.1)
   - SimpleFIN Bridge (US)

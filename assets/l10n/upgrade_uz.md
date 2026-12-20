@@ -5,6 +5,9 @@ Ilova foydali bo‘lgan bo‘lsa, uni baholashni unutmang:
 
 _Yangilanishlarning toʻliq roʻyxatini “Maslahat” tugmasidagi “Haqida” navigatsiya bandi orqali koʻrish mumkin._
 
+### 8.8.0
+- Boshqa ilovalardan import qo'shildi: Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
+
 ### 8.7.0
 - Kompyuterda SI yordamchilari (MCP) qo'shildi: token bilan himoyalangan lokal server Claude va boshqa SI yordamchilariga hisoblar, byudjetlar, maqsadlar va tranzaksiyalarni o'qish imkonini beradi
 - Yordamchiga xarajatlar, daromadlar va o'tkazmalarni qo'shish uchun ixtiyoriy ruxsat

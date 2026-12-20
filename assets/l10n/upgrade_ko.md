@@ -5,6 +5,9 @@
 
 _전체 업데이트 목록은 '힌트' 버튼의 '정보' 탐색 항목을 통해 확인할 수 있습니다._
 
+### 8.8.0
+- 다른 앱에서 가져오기 추가: Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
+
 ### 8.7.0
 - 데스크톱에 AI 어시스턴트 (MCP) 추가: 토큰으로 보호되는 로컬 서버로 Claude 등 AI 어시스턴트가 계좌, 예산, 목표, 거래를 읽을 수 있음
 - 어시스턴트의 지출, 수입, 이체 추가를 선택적으로 허용

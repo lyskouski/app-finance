@@ -73,6 +73,7 @@ Bu foydalanuvchilarga o'z mablag'larini osonlikcha boshqarish imkoniyatini berad
 - Qurilmalar o'rtasida sinxronizatsiya (P2P)
 - WebDav yoki to'g'ridan-to'g'ri fayl orqali tiklash
 - Hisob va hisob-fakturalar uchun `CSV`, `QIF`, `OFX`, `MT940`, `camt.053` fayllaridan import qilish
+- Boshqa ilovalarning `CSV` eksportidan import: Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
 - Umumiy integratsiyalar
   - Financial Transaction Services (FinTS 4.1)
   - SimpleFIN Bridge (US)

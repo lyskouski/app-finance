@@ -73,6 +73,7 @@ Bu, kullanıcıların mali durumlarını zahmetsizce yönetmelerini sağlarken k
 - Cihazlar arasında senkronizasyon (P2P)
 - WebDav veya doğrudan bir Dosya aracılığıyla kurtarma
 - Faturalar için `CSV`, `QIF`, `OFX`, `MT940`, `camt.053` dosyalarından içe aktarma
+- Diğer uygulamaların `CSV` dışa aktarımlarından içe aktarma: Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
 - Genel Entegrasyonlar
   - Financial Transaction Services (FinTS 4.1)
   - SimpleFIN Bridge (US)

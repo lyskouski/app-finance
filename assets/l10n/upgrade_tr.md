@@ -5,6 +5,9 @@ Uygulamayı faydalı bulduysanız, puan vermeyi unutmayın:
 
 _Güncellemelerin tam listesi “İpuçları” düğmesindeki “Hakkında” gezinti öğesi aracılığıyla görüntülenebilir._
 
+### 8.8.0
+- Diğer uygulamalardan içe aktarma eklendi: Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
+
 ### 8.7.0
 - Masaüstünde yapay zekâ asistanları (MCP) eklendi: belirteçle korunan yerel sunucu, Claude ve diğer yapay zekâ asistanlarının hesapları, bütçeleri, hedefleri ve işlemleri okumasını sağlar
 - Asistanın giderler, gelirler ve transferler eklemesi için isteğe bağlı izin

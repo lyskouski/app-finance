@@ -73,6 +73,7 @@
 - 장치 간 동기화(P2P)
 - WebDav 또는 직접 파일을 통한 복구
 - 청구서 및 송장에 대해 `CSV`, `QIF`, `OFX`, `MT940`, `camt.053` 파일에서 가져 오기
+- 다른 앱의 `CSV` 내보내기에서 가져오기: Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
 - 일반 통합
   - Financial Transaction Services (FinTS 4.1)
   - SimpleFIN Bridge (US)

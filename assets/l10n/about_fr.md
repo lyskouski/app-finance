@@ -73,6 +73,7 @@ Elle permet aux utilisateurs de gérer leurs finances sans effort, tout en veill
 - Synchronisation entre appareils (P2P)
 - Récupération via WebDav ou un fichier direct
 - Importation à partir de fichiers CSV, QIF, OFX, MT940, camt.053 pour les factures
+- Importation depuis les exports `CSV` d'autres applications : Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
 - Intégrations génériques
   - Financial Transaction Services (FinTS 4.1)
   - SimpleFIN Bridge (US)

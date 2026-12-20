@@ -5,6 +5,9 @@ Jeśli aplikacja okazała się przydatna, nie zapomnij jej ocenić:
 
 _Pełną listę aktualizacji można wyświetlić za pomocą elementu nawigacyjnego "O aplikacji" na przycisku "Wskazówki"._
 
+### 8.8.0
+- Dodano import z innych aplikacji: Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
+
 ### 8.7.0
 - Dodano Asystentów AI (MCP) na komputerze: lokalny serwer chroniony tokenem pozwala Claude i innym asystentom AI odczytywać konta, budżety, cele i transakcje
 - Opcjonalne pozwolenie dla asystenta na dodawanie wydatków, przychodów i przelewów

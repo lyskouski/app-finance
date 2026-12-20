@@ -5,6 +5,9 @@ Tətbiqi faydalı hesab etdinizsə, onu qiymətləndirməyi unutmayın:
 
 _Yeniləmələrin tam siyahısına "İpucu" düyməsindəki "Haqqında" naviqasiya elementi vasitəsilə baxmaq olar._
 
+### 8.8.0
+- Digər tətbiqlərdən idxal əlavə edildi: Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
+
 ### 8.7.0
 - Masaüstündə süni intellekt köməkçiləri (MCP) əlavə edildi: tokenlə qorunan lokal server Claude və digər köməkçilərə hesabları, büdcələri, məqsədləri və əməliyyatları oxumağa imkan verir
 - Köməkçiyə xərclər, gəlirlər və köçürmələr əlavə etmək üçün istəyə bağlı icazə
