@@ -5,6 +5,10 @@
 
 _完整的更新清單可透過「關於」導覽項目中的「提示」按鈕查看。_
 
+### 8.8.0
+- 新增從其他應用程式匯入：Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
+- 新增 Plaid（美國、加拿大、英國、歐盟）：使用您自己的 Plaid 金鑰取得餘額並匯入交易（免費 Trial 方案允許 10 個銀行連線）
+
 ### 8.7.0
 - 新增 AI 助理（MCP，桌面版）：受權杖保護的本機伺服器，讓 Claude 等 AI 助理讀取帳戶、預算、目標和交易
 - 可選擇允許助理新增支出、收入與轉帳

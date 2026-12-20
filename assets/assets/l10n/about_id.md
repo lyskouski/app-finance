@@ -73,10 +73,12 @@ Yang memberdayakan pengguna untuk mengelola keuangan mereka dengan mudah sambil 
 - Sinkronisasi antarperangkat (P2P)
 - Pemulihan melalui WebDav atau File langsung
 - Impor dari file `CSV`, `QIF`, `OFX`, `MT940`, `camt.053` untuk Tagihan dan Faktur
+- Impor dari ekspor `CSV` aplikasi lain: Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
 - Integrasi Umum
   - Financial Transaction Services (FinTS 4.1)
   - SimpleFIN Bridge (US)
   - Enable Banking (EU)
+  - Plaid (US, CA, UK, EU)
 - Integrasi Langsung
   - Teller (US)
   - Wise API (Global)

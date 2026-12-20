@@ -37,7 +37,7 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-12-20 10:50:37</td>
+            <td class="headerValue">2026-12-20 12:36:17</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">-</td>
@@ -94,7 +94,7 @@
 <span id="L32"><span class="lineNum">      32</span> <span class="tlaGNC">           2 :         AppLocale.labels.account,</span></span>
 <span id="L33"><span class="lineNum">      33</span>              :       ];</span>
 <span id="L34"><span class="lineNum">      34</span>              : </span>
-<span id="L35"><span class="lineNum">      35</span> <span class="tlaGNC">           2 :   static bool isStatement(String format) =&gt; formats.contains(format);</span></span>
+<span id="L35"><span class="lineNum">      35</span> <span class="tlaGNC">           4 :   static bool isStatement(String format) =&gt; formats.contains(format);</span></span>
 <span id="L36"><span class="lineNum">      36</span>              : </span>
 <span id="L37"><span class="lineNum">      37</span> <span class="tlaGNC">           1 :   static ({List&lt;List&lt;dynamic&gt;&gt; rows, int pending}) parse(String format, Uint8List bytes) {</span></span>
 <span id="L38"><span class="lineNum">      38</span> <span class="tlaGNC">           1 :     final text = decode(bytes);</span></span>
@@ -156,11 +156,11 @@
 <span id="L94"><span class="lineNum">      94</span>              : </span>
 <span id="L95"><span class="lineNum">      95</span>              :   static const _polishLetters = 'ąćęłńóśźżĄĆĘŁŃÓŚŹŻ';</span>
 <span id="L96"><span class="lineNum">      96</span>              : </span>
-<span id="L97"><span class="lineNum">      97</span> <span class="tlaGNC">           1 :   static String decode(Uint8List bytes) {</span></span>
-<span id="L98"><span class="lineNum">      98</span> <span class="tlaGNC">           4 :     final start = bytes.length &gt;= 3 &amp;&amp; bytes[0] == 0xEF &amp;&amp; bytes[1] == 0xBB &amp;&amp; bytes[2] == 0xBF ? 3 : 0;</span></span>
-<span id="L99"><span class="lineNum">      99</span> <span class="tlaGNC">           1 :     final content = Uint8List.sublistView(bytes, start);</span></span>
+<span id="L97"><span class="lineNum">      97</span> <span class="tlaGNC">           2 :   static String decode(Uint8List bytes) {</span></span>
+<span id="L98"><span class="lineNum">      98</span> <span class="tlaGNC">           8 :     final start = bytes.length &gt;= 3 &amp;&amp; bytes[0] == 0xEF &amp;&amp; bytes[1] == 0xBB &amp;&amp; bytes[2] == 0xBF ? 3 : 0;</span></span>
+<span id="L99"><span class="lineNum">      99</span> <span class="tlaGNC">           2 :     final content = Uint8List.sublistView(bytes, start);</span></span>
 <span id="L100"><span class="lineNum">     100</span>              :     try {</span>
-<span id="L101"><span class="lineNum">     101</span> <span class="tlaGNC">           1 :       return utf8.decode(content);</span></span>
+<span id="L101"><span class="lineNum">     101</span> <span class="tlaGNC">           2 :       return utf8.decode(content);</span></span>
 <span id="L102"><span class="lineNum">     102</span> <span class="tlaUNC">           0 :     } on FormatException {</span></span>
 <span id="L103"><span class="lineNum">     103</span>              :       // Single-byte encoding</span>
 <span id="L104"><span class="lineNum">     104</span>              :     }</span>

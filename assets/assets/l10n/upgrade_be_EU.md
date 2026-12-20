@@ -5,6 +5,10 @@ Kali prahrama akazałasia karysnaj, nie zabudźciesia jaje acanić:
 
 _Poŭny spis abnaŭlieńniaŭ možna prahliadzieć u navihacyjnym punkcie «Ab Dadatku» na knopcy «Padkazki»._
 
+### 8.8.0
+- Dadadzieny impart z inšych prahram: Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
+- Dadadzieny Plaid (ZŠA, Kanada, Vialikabrytanija, JeS): reštki i impart aperacyj z ułasnymi klučami Plaid (biaspłatny taryf Trial dazvalaje 10 padłučeńniaŭ da bankaŭ)
+
 ### 8.7.0
 - Dadadzieny ŠI-pamočniki (MCP) na kampjutary: lakaĺny server, abaronieny tokienam, dazvaliaje Claude i inšym ŠI-pamočnikam čytać rachunki, biudžety, mety i aperacyi
 - Dazvol (pa vybary) dlia pamočnika dadavać vydatki, dachody i pieravody

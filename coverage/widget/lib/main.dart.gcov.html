@@ -37,7 +37,7 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-12-20 10:50:37</td>
+            <td class="headerValue">2026-12-20 12:36:17</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">-</td>
@@ -236,15 +236,15 @@
 <span id="L174"><span class="lineNum">     174</span>              :   final FirebaseOptions? platform;</span>
 <span id="L175"><span class="lineNum">     175</span> <span class="tlaGNC">           1 :   const MyApp({super.key, this.platform});</span></span>
 <span id="L176"><span class="lineNum">     176</span>              : </span>
-<span id="L177"><span class="lineNum">     177</span> <span class="tlaGNC">           6 :   @override</span></span>
-<span id="L178"><span class="lineNum">     178</span> <span class="tlaGNC">           6 :   MyAppState createState() =&gt; MyAppState();</span></span>
+<span id="L177"><span class="lineNum">     177</span> <span class="tlaGNC">           7 :   @override</span></span>
+<span id="L178"><span class="lineNum">     178</span> <span class="tlaGNC">           7 :   MyAppState createState() =&gt; MyAppState();</span></span>
 <span id="L179"><span class="lineNum">     179</span>              : }</span>
 <span id="L180"><span class="lineNum">     180</span>              : </span>
 <span id="L181"><span class="lineNum">     181</span>              : class MyAppState extends State&lt;MyApp&gt; {</span>
-<span id="L182"><span class="lineNum">     182</span> <span class="tlaGNC">           6 :   @override</span></span>
+<span id="L182"><span class="lineNum">     182</span> <span class="tlaGNC">           7 :   @override</span></span>
 <span id="L183"><span class="lineNum">     183</span>              :   void initState() {</span>
-<span id="L184"><span class="lineNum">     184</span> <span class="tlaGNC">           6 :     super.initState();</span></span>
-<span id="L185"><span class="lineNum">     185</span> <span class="tlaGNC">           6 :     McpController.restore(() =&gt; AppDataSource(context.read&lt;AppData&gt;()));</span></span>
+<span id="L184"><span class="lineNum">     184</span> <span class="tlaGNC">           7 :     super.initState();</span></span>
+<span id="L185"><span class="lineNum">     185</span> <span class="tlaGNC">           7 :     McpController.restore(() =&gt; AppDataSource(context.read&lt;AppData&gt;()));</span></span>
 <span id="L186"><span class="lineNum">     186</span>              :   }</span>
 <span id="L187"><span class="lineNum">     187</span>              : </span>
 <span id="L188"><span class="lineNum">     188</span> <span class="tlaGNC">           4 :   WidgetBuilder? getPage(String route, Object? arguments) {</span></span>
@@ -308,45 +308,45 @@
 <span id="L246"><span class="lineNum">     246</span>              :         );</span>
 <span id="L247"><span class="lineNum">     247</span>              :   }</span>
 <span id="L248"><span class="lineNum">     248</span>              : </span>
-<span id="L249"><span class="lineNum">     249</span> <span class="tlaGNC">           6 :   @override</span></span>
+<span id="L249"><span class="lineNum">     249</span> <span class="tlaGNC">           7 :   @override</span></span>
 <span id="L250"><span class="lineNum">     250</span>              :   Widget build(BuildContext context) {</span>
-<span id="L251"><span class="lineNum">     251</span> <span class="tlaGNC">          12 :     final palette = context.watch&lt;AppPalette&gt;().value;</span></span>
-<span id="L252"><span class="lineNum">     252</span> <span class="tlaGNC">          18 :     final text = Theme.of(context).textTheme.withCustom(palette, Brightness.light);</span></span>
-<span id="L253"><span class="lineNum">     253</span> <span class="tlaGNC">          18 :     final textDark = Theme.of(context).textTheme.withCustom(palette, Brightness.dark);</span></span>
-<span id="L254"><span class="lineNum">     254</span> <span class="tlaGNC">          18 :     final sheet = Theme.of(context).bottomSheetTheme.copyWith(</span></span>
+<span id="L251"><span class="lineNum">     251</span> <span class="tlaGNC">          14 :     final palette = context.watch&lt;AppPalette&gt;().value;</span></span>
+<span id="L252"><span class="lineNum">     252</span> <span class="tlaGNC">          21 :     final text = Theme.of(context).textTheme.withCustom(palette, Brightness.light);</span></span>
+<span id="L253"><span class="lineNum">     253</span> <span class="tlaGNC">          21 :     final textDark = Theme.of(context).textTheme.withCustom(palette, Brightness.dark);</span></span>
+<span id="L254"><span class="lineNum">     254</span> <span class="tlaGNC">          21 :     final sheet = Theme.of(context).bottomSheetTheme.copyWith(</span></span>
 <span id="L255"><span class="lineNum">     255</span>              :           constraints: const BoxConstraints(maxWidth: double.infinity),</span>
 <span id="L256"><span class="lineNum">     256</span>              :         );</span>
-<span id="L257"><span class="lineNum">     257</span> <span class="tlaGNC">           6 :     return MaterialApp(</span></span>
+<span id="L257"><span class="lineNum">     257</span> <span class="tlaGNC">           7 :     return MaterialApp(</span></span>
 <span id="L258"><span class="lineNum">     258</span>              :       debugShowCheckedModeBanner: false,</span>
-<span id="L259"><span class="lineNum">     259</span> <span class="tlaGNC">           6 :       localizationsDelegates: [</span></span>
+<span id="L259"><span class="lineNum">     259</span> <span class="tlaGNC">           7 :       localizationsDelegates: [</span></span>
 <span id="L260"><span class="lineNum">     260</span>              :         ...appLocalizationsDelegates,</span>
-<span id="L261"><span class="lineNum">     261</span> <span class="tlaGNC">           6 :         FallbackLocalizationDelegate(),</span></span>
+<span id="L261"><span class="lineNum">     261</span> <span class="tlaGNC">           7 :         FallbackLocalizationDelegate(),</span></span>
 <span id="L262"><span class="lineNum">     262</span>              :       ],</span>
 <span id="L263"><span class="lineNum">     263</span>              :       supportedLocales: AppLocalizations.supportedLocales,</span>
-<span id="L264"><span class="lineNum">     264</span> <span class="tlaGNC">          12 :       locale: context.watch&lt;AppLocale&gt;().value,</span></span>
-<span id="L265"><span class="lineNum">     265</span> <span class="tlaGNC">           6 :       theme: ThemeData(</span></span>
-<span id="L266"><span class="lineNum">     266</span> <span class="tlaGNC">           6 :         colorScheme: const ColorScheme.light().withCustom(palette),</span></span>
-<span id="L267"><span class="lineNum">     267</span> <span class="tlaGNC">           6 :         floatingActionButtonTheme: const FloatingActionButtonThemeData().withCustom(palette, Brightness.light),</span></span>
+<span id="L264"><span class="lineNum">     264</span> <span class="tlaGNC">          14 :       locale: context.watch&lt;AppLocale&gt;().value,</span></span>
+<span id="L265"><span class="lineNum">     265</span> <span class="tlaGNC">           7 :       theme: ThemeData(</span></span>
+<span id="L266"><span class="lineNum">     266</span> <span class="tlaGNC">           7 :         colorScheme: const ColorScheme.light().withCustom(palette),</span></span>
+<span id="L267"><span class="lineNum">     267</span> <span class="tlaGNC">           7 :         floatingActionButtonTheme: const FloatingActionButtonThemeData().withCustom(palette, Brightness.light),</span></span>
 <span id="L268"><span class="lineNum">     268</span>              :         brightness: Brightness.light,</span>
 <span id="L269"><span class="lineNum">     269</span>              :         textTheme: text,</span>
-<span id="L270"><span class="lineNum">     270</span> <span class="tlaGNC">          12 :         datePickerTheme: DatePickerTheme.of(context).withCustom(palette, text, Brightness.light),</span></span>
-<span id="L271"><span class="lineNum">     271</span> <span class="tlaGNC">          12 :         timePickerTheme: TimePickerTheme.of(context).withCustom(palette, text, Brightness.light),</span></span>
-<span id="L272"><span class="lineNum">     272</span> <span class="tlaGNC">           6 :         dividerTheme: CustomDividerTheme(palette, Brightness.light),</span></span>
+<span id="L270"><span class="lineNum">     270</span> <span class="tlaGNC">          14 :         datePickerTheme: DatePickerTheme.of(context).withCustom(palette, text, Brightness.light),</span></span>
+<span id="L271"><span class="lineNum">     271</span> <span class="tlaGNC">          14 :         timePickerTheme: TimePickerTheme.of(context).withCustom(palette, text, Brightness.light),</span></span>
+<span id="L272"><span class="lineNum">     272</span> <span class="tlaGNC">           7 :         dividerTheme: CustomDividerTheme(palette, Brightness.light),</span></span>
 <span id="L273"><span class="lineNum">     273</span>              :         bottomSheetTheme: sheet,</span>
 <span id="L274"><span class="lineNum">     274</span>              :         useMaterial3: true,</span>
 <span id="L275"><span class="lineNum">     275</span>              :       ),</span>
-<span id="L276"><span class="lineNum">     276</span> <span class="tlaGNC">           6 :       darkTheme: ThemeData(</span></span>
-<span id="L277"><span class="lineNum">     277</span> <span class="tlaGNC">           6 :         colorScheme: const ColorScheme.dark().withCustom(palette),</span></span>
-<span id="L278"><span class="lineNum">     278</span> <span class="tlaGNC">           6 :         floatingActionButtonTheme: const FloatingActionButtonThemeData().withCustom(palette, Brightness.dark),</span></span>
+<span id="L276"><span class="lineNum">     276</span> <span class="tlaGNC">           7 :       darkTheme: ThemeData(</span></span>
+<span id="L277"><span class="lineNum">     277</span> <span class="tlaGNC">           7 :         colorScheme: const ColorScheme.dark().withCustom(palette),</span></span>
+<span id="L278"><span class="lineNum">     278</span> <span class="tlaGNC">           7 :         floatingActionButtonTheme: const FloatingActionButtonThemeData().withCustom(palette, Brightness.dark),</span></span>
 <span id="L279"><span class="lineNum">     279</span>              :         brightness: Brightness.dark,</span>
 <span id="L280"><span class="lineNum">     280</span>              :         textTheme: textDark,</span>
-<span id="L281"><span class="lineNum">     281</span> <span class="tlaGNC">          12 :         datePickerTheme: DatePickerTheme.of(context).withCustom(palette, textDark, Brightness.dark),</span></span>
-<span id="L282"><span class="lineNum">     282</span> <span class="tlaGNC">          12 :         timePickerTheme: TimePickerTheme.of(context).withCustom(palette, textDark, Brightness.dark),</span></span>
-<span id="L283"><span class="lineNum">     283</span> <span class="tlaGNC">           6 :         dividerTheme: CustomDividerTheme(palette, Brightness.dark),</span></span>
+<span id="L281"><span class="lineNum">     281</span> <span class="tlaGNC">          14 :         datePickerTheme: DatePickerTheme.of(context).withCustom(palette, textDark, Brightness.dark),</span></span>
+<span id="L282"><span class="lineNum">     282</span> <span class="tlaGNC">          14 :         timePickerTheme: TimePickerTheme.of(context).withCustom(palette, textDark, Brightness.dark),</span></span>
+<span id="L283"><span class="lineNum">     283</span> <span class="tlaGNC">           7 :         dividerTheme: CustomDividerTheme(palette, Brightness.dark),</span></span>
 <span id="L284"><span class="lineNum">     284</span>              :         bottomSheetTheme: sheet,</span>
 <span id="L285"><span class="lineNum">     285</span>              :         useMaterial3: true,</span>
 <span id="L286"><span class="lineNum">     286</span>              :       ),</span>
-<span id="L287"><span class="lineNum">     287</span> <span class="tlaGNC">          12 :       themeMode: context.watch&lt;AppTheme&gt;().value,</span></span>
+<span id="L287"><span class="lineNum">     287</span> <span class="tlaGNC">          14 :       themeMode: context.watch&lt;AppTheme&gt;().value,</span></span>
 <span id="L288"><span class="lineNum">     288</span>              :       home: const Directionality(</span>
 <span id="L289"><span class="lineNum">     289</span>              :         textDirection: TextDirection.ltr,</span>
 <span id="L290"><span class="lineNum">     290</span>              :         child: HomePage(),</span>

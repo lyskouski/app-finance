@@ -37,7 +37,7 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-12-20 10:50:37</td>
+            <td class="headerValue">2026-12-20 12:36:17</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">-</td>
@@ -87,8 +87,8 @@
 <span id="L25"><span class="lineNum">      25</span>              :   final Map&lt;Type, Function&gt; _cbBin = {};</span>
 <span id="L26"><span class="lineNum">      26</span>              : </span>
 <span id="L27"><span class="lineNum">      27</span>              :   // Offline instance (for the background import) is not connected to peers</span>
-<span id="L28"><span class="lineNum">      28</span> <span class="tlaGNC">          12 :   AppSync({bool isOnline = true}) : super() {</span></span>
-<span id="L29"><span class="lineNum">      29</span> <span class="tlaGNC">           6 :     final id = getUuid();</span></span>
+<span id="L28"><span class="lineNum">      28</span> <span class="tlaGNC">          14 :   AppSync({bool isOnline = true}) : super() {</span></span>
+<span id="L29"><span class="lineNum">      29</span> <span class="tlaGNC">           7 :     final id = getUuid();</span></span>
 <span id="L30"><span class="lineNum">      30</span> <span class="tlaUNC">           0 :     if (isOnline &amp;&amp; id != null &amp;&amp; id.isNotEmpty) {</span></span>
 <span id="L31"><span class="lineNum">      31</span> <span class="tlaUNC">           0 :       enable(id);</span></span>
 <span id="L32"><span class="lineNum">      32</span> <span class="tlaUNC">           0 :       connect();</span></span>
@@ -156,9 +156,9 @@
 <span id="L94"><span class="lineNum">      94</span>              : </span>
 <span id="L95"><span class="lineNum">      95</span> <span class="tlaUNC">           0 :   void followBinary(Type type, Function callback) =&gt; _cbBin[type] = callback;</span></span>
 <span id="L96"><span class="lineNum">      96</span>              : </span>
-<span id="L97"><span class="lineNum">      97</span> <span class="tlaGNC">           6 :   void unfollow(Type type) {</span></span>
-<span id="L98"><span class="lineNum">      98</span> <span class="tlaGNC">          12 :     _cb.remove(type);</span></span>
-<span id="L99"><span class="lineNum">      99</span> <span class="tlaGNC">          12 :     _cbBin.remove(type);</span></span>
+<span id="L97"><span class="lineNum">      97</span> <span class="tlaGNC">           7 :   void unfollow(Type type) {</span></span>
+<span id="L98"><span class="lineNum">      98</span> <span class="tlaGNC">          14 :     _cb.remove(type);</span></span>
+<span id="L99"><span class="lineNum">      99</span> <span class="tlaGNC">          14 :     _cbBin.remove(type);</span></span>
 <span id="L100"><span class="lineNum">     100</span>              :   }</span>
 <span id="L101"><span class="lineNum">     101</span>              : </span>
 <span id="L102"><span class="lineNum">     102</span> <span class="tlaUNC">           0 :   bool isActive() {</span></span>
@@ -227,8 +227,8 @@
 <span id="L165"><span class="lineNum">     165</span> <span class="tlaUNC">           0 :     return const Uuid().v4();</span></span>
 <span id="L166"><span class="lineNum">     166</span>              :   }</span>
 <span id="L167"><span class="lineNum">     167</span>              : </span>
-<span id="L168"><span class="lineNum">     168</span> <span class="tlaGNC">           6 :   String? getUuid([bool force = false]) {</span></span>
-<span id="L169"><span class="lineNum">     169</span> <span class="tlaGNC">           6 :     String? id = AppPreferences.get(AppPreferences.prefPeer);</span></span>
+<span id="L168"><span class="lineNum">     168</span> <span class="tlaGNC">           7 :   String? getUuid([bool force = false]) {</span></span>
+<span id="L169"><span class="lineNum">     169</span> <span class="tlaGNC">           7 :     String? id = AppPreferences.get(AppPreferences.prefPeer);</span></span>
 <span id="L170"><span class="lineNum">     170</span>              :     if (force) {</span>
 <span id="L171"><span class="lineNum">     171</span> <span class="tlaUNC">           0 :       AppPreferences.set(AppPreferences.prefPeer, id = getNewUuid());</span></span>
 <span id="L172"><span class="lineNum">     172</span>              :     }</span>

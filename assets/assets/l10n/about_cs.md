@@ -73,10 +73,12 @@ Která uživatelům umožní bez námahy spravovat své finance a zároveň zaji
 - Synchronizace mezi zařízeními (P2P)
 - Obnovení prostřednictvím WebDav nebo přímo souboru
 - Import ze souborů `CSV`, `QIF`, `OFX`, `MT940`, `camt.053` pro účty a faktury
+- Import z exportů `CSV` jiných aplikací: Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
 - Obecné integrace
   - Financial Transaction Services (FinTS 4.1)
   - SimpleFIN Bridge (US)
   - Enable Banking (EU)
+  - Plaid (US, CA, UK, EU)
 - Přímé integrace
   - Teller (US)
   - Wise API (Global)

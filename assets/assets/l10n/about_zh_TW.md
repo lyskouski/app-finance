@@ -73,10 +73,12 @@
 - 裝置間同步 (P2P)
 - 透過 WebDav 或直接檔案復原
 - 從「CSV」、「QIF」、「OFX」、「MT940」、「camt.053」檔案匯入帳單和發票
+- 從其他應用程式的 `CSV` 匯出檔案匯入：Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
 - 通用整合
   - Financial Transaction Services (FinTS 4.1)
   - SimpleFIN Bridge (US)
   - Enable Banking (EU)
+  - Plaid (US, CA, UK, EU)
 - 直接整合
   - Teller (US)
   - Wise API (Global)

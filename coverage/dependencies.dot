@@ -90,6 +90,10 @@ digraph G {
   }
   {
     rank = same; "_classes";
+    integration_plaid [label="<0>INTEGRATION_PLAID|<plaid_settings>plaid_settings|<plaid_importer>plaid_importer|<plaid_client>plaid_client",fillcolor="silver:white", gradientangle=240, style="filled"];
+  }
+  {
+    rank = same; "_classes";
     integration_up [label="<0>INTEGRATION_UP|<up_settings>up_settings|<up_client>up_client|<up_importer>up_importer",fillcolor="silver:white", gradientangle=240, style="filled"];
   }
   {
@@ -110,7 +114,7 @@ digraph G {
   }
   {
     rank = same; "_classes";
-    storage [label="<0>STORAGE|<app_data>app_data|<file_picker>file_picker|<file_parser>file_parser|<history_data>history_data|<statement_parser>statement_parser|<transaction_log>transaction_log|<app_preferences>app_preferences",fillcolor="silver:white", gradientangle=240, style="filled"];
+    storage [label="<0>STORAGE|<app_data>app_data|<file_picker>file_picker|<file_parser>file_parser|<app_import_parser>app_import_parser|<history_data>history_data|<statement_parser>statement_parser|<transaction_log>transaction_log|<app_preferences>app_preferences",fillcolor="silver:white", gradientangle=240, style="filled"];
   }
   {
     rank = same; "_classes";
@@ -234,7 +238,7 @@ digraph G {
   }
   {
     rank = same; "pages";
-    integration_widgets [label="<0>INTEGRATION_WIDGETS|<investec_widget>investec_widget|<akahu_widget>akahu_widget|<fints_dialogs>fints_dialogs|<teller_widget>teller_widget|<monzo_widget>monzo_widget|<monobank_widget>monobank_widget|<integration_account_card>integration_account_card|<notification_widget>notification_widget|<enablebanking_widget>enablebanking_widget|<privatbank_widget>privatbank_widget|<wise_widget>wise_widget|<fints_widget>fints_widget|<simplefin_widget>simplefin_widget|<starling_widget>starling_widget|<mcp_widget>mcp_widget|<up_widget>up_widget",fillcolor="silver:white", gradientangle=240, style="filled"];
+    integration_widgets [label="<0>INTEGRATION_WIDGETS|<investec_widget>investec_widget|<akahu_widget>akahu_widget|<fints_dialogs>fints_dialogs|<teller_widget>teller_widget|<monzo_widget>monzo_widget|<monobank_widget>monobank_widget|<integration_account_card>integration_account_card|<notification_widget>notification_widget|<enablebanking_widget>enablebanking_widget|<privatbank_widget>privatbank_widget|<wise_widget>wise_widget|<fints_widget>fints_widget|<simplefin_widget>simplefin_widget|<starling_widget>starling_widget|<mcp_widget>mcp_widget|<plaid_widget>plaid_widget|<up_widget>up_widget",fillcolor="silver:white", gradientangle=240, style="filled"];
   }
   {
     rank = same; "pages";
@@ -255,6 +259,10 @@ digraph G {
   {
     rank = same; "pages";
     settings [label="<0>SETTINGS|<settings_page>settings_page",fillcolor="silver:white", gradientangle=240, style="filled"];
+  }
+  {
+    rank = same; "pages";
+    settings_widgets_import_tab [label="<0>SETTINGS_WIDGETS_IMPORT_TAB|<import_action_button>import_action_button|<import_mapping_form>import_mapping_form|<import_section_widget>import_section_widget|<column_mapping_widget>column_mapping_widget|<import_defaults_form>import_defaults_form|<import_source_menu>import_source_menu",fillcolor="silver:white", gradientangle=240, style="filled"];
   }
   {
     rank = same; "pages";
@@ -619,6 +627,15 @@ digraph G {
   integration_mcp -> structure [color="green"];
   integration_mcp -> controller [color="green"];
   integration_mcp -> storage [color="green"];
+  integration_plaid -> controller_deep_link [color="green"];
+  integration_plaid -> controller [color="green"];
+  integration_plaid -> integration_plaid [color="green"];
+  integration_plaid -> storage [color="green"];
+  integration_plaid -> integration [color="green"];
+  integration_plaid -> integration_plaid [color="green"];
+  integration_plaid -> math [color="green"];
+  integration_plaid -> structure [color="green"];
+  integration_plaid -> herald [color="green"];
   integration_up -> controller [color="green"];
   integration_up -> storage [color="green"];
   integration_up -> herald [color="green"];
@@ -667,6 +684,9 @@ digraph G {
   storage -> structure [color="green"];
   storage -> form [color="green"];
   storage -> _configs_ [color="green"];
+  storage -> controller [color="green"];
+  storage -> herald [color="green"];
+  storage -> storage [color="green"];
   storage -> controller [color="green"];
   storage -> structure [color="green"];
   storage -> _ext_ [color="green"];
@@ -1342,6 +1362,17 @@ digraph G {
   integration_widgets -> _configs_ [color="#F0F0F050"];
   integration_widgets -> _ext_ [color="#F0F0F050"];
   integration_widgets -> wrapper [color="#F0F0F050"];
+  integration_widgets -> controller_deep_link [color="#F0F0F050"];
+  integration_widgets -> herald [color="#F0F0F050"];
+  integration_widgets -> integration_plaid [color="#F0F0F050"];
+  integration_widgets -> storage [color="#F0F0F050"];
+  integration_widgets -> _configs_ [color="#F0F0F050"];
+  integration_widgets -> _ext_ [color="#F0F0F050"];
+  integration_widgets -> button [color="#F0F0F050"];
+  integration_widgets -> form [color="#F0F0F050"];
+  integration_widgets -> generic [color="#F0F0F050"];
+  integration_widgets -> wrapper [color="#F0F0F050"];
+  integration_widgets -> integration_widgets [color="#F0F0F050"];
   integration_widgets -> herald [color="#F0F0F050"];
   integration_widgets -> integration_up [color="#F0F0F050"];
   integration_widgets -> storage [color="#F0F0F050"];
@@ -1468,17 +1499,43 @@ digraph G {
   settings -> _interfaces [color="#F0F0F050"];
   settings -> wrapper [color="#F0F0F050"];
   settings -> settings_widgets [color="#F0F0F050"];
+
+  settings_widgets_import_tab -> herald [color="#F0F0F050"];
+  settings_widgets_import_tab -> storage [color="#F0F0F050"];
+  settings_widgets_import_tab -> _configs_ [color="#F0F0F050"];
+  settings_widgets_import_tab -> _ext_ [color="#F0F0F050"];
+  settings_widgets_import_tab -> form [color="#F0F0F050"];
+  settings_widgets_import_tab -> settings_widgets_import_tab [color="#F0F0F050"];
+  settings_widgets_import_tab -> settings_widgets_recover_tab [color="#F0F0F050"];
+  settings_widgets_import_tab -> herald [color="#F0F0F050"];
+  settings_widgets_import_tab -> _configs_ [color="#F0F0F050"];
+  settings_widgets_import_tab -> _ext_ [color="#F0F0F050"];
+  settings_widgets_import_tab -> settings_widgets_recover_tab [color="#F0F0F050"];
+  settings_widgets_import_tab -> herald [color="#F0F0F050"];
+  settings_widgets_import_tab -> storage [color="#F0F0F050"];
+  settings_widgets_import_tab -> _configs_ [color="#F0F0F050"];
+  settings_widgets_import_tab -> _ext_ [color="#F0F0F050"];
+  settings_widgets_import_tab -> form [color="#F0F0F050"];
+  settings_widgets_import_tab -> herald [color="#F0F0F050"];
+  settings_widgets_import_tab -> storage [color="#F0F0F050"];
+  settings_widgets_import_tab -> _configs_ [color="#F0F0F050"];
+  settings_widgets_import_tab -> _ext_ [color="#F0F0F050"];
+  settings_widgets_import_tab -> form [color="#F0F0F050"];
+  settings_widgets_import_tab -> wrapper [color="#F0F0F050"];
+  settings_widgets_import_tab -> herald [color="#F0F0F050"];
+  settings_widgets_import_tab -> storage [color="#F0F0F050"];
+  settings_widgets_import_tab -> _configs_ [color="#F0F0F050"];
+  settings_widgets_import_tab -> settings_widgets_import_tab [color="#F0F0F050"];
   settings_widgets -> herald [color="#F0F0F050"];
   settings_widgets -> storage [color="#F0F0F050"];
   settings_widgets -> controller [color="#F0F0F050"];
   settings_widgets -> storage_transaction_log [color="#F0F0F050"];
-  settings_widgets -> form [color="#F0F0F050"];
   settings_widgets -> structure [color="#F0F0F050"];
   settings_widgets -> _configs_ [color="#F0F0F050"];
   settings_widgets -> _ext_ [color="#F0F0F050"];
   settings_widgets -> generic [color="#F0F0F050"];
   settings_widgets -> wrapper [color="#F0F0F050"];
-  settings_widgets -> settings_widgets_recover_tab [color="#F0F0F050"];
+  settings_widgets -> settings_widgets_import_tab [color="#F0F0F050"];
   settings_widgets_recover_tab -> herald [color="#F0F0F050"];
   settings_widgets_recover_tab -> storage_transaction_log [color="#F0F0F050"];
   settings_widgets_recover_tab -> _configs_ [color="#F0F0F050"];
@@ -1502,7 +1559,6 @@ digraph G {
   settings_widgets_recover_tab -> _ext_ [color="#F0F0F050"];
   settings_widgets_recover_tab -> wrapper [color="#F0F0F050"];
   settings_widgets_recover_tab -> button [color="#F0F0F050"];
-  settings_widgets_recover_tab -> settings_widgets_recover_tab [color="#F0F0F050"];
   settings_widgets -> _configs_ [color="#F0F0F050"];
   settings_widgets -> herald [color="#F0F0F050"];
   settings_widgets -> controller [color="#F0F0F050"];

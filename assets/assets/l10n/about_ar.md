@@ -73,10 +73,12 @@
 - المزامنة بين الأجهزة (P2P)
 - الاسترداد عبر WebDav أو ملف مباشر
 - الاستيراد من ملفات ”CSV“ و”QIF“ و”OFX“ و”MT940“ و”camt.053“ للفواتير والفواتير
+- الاستيراد من ملفات `CSV` المصدّرة من تطبيقات أخرى: Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
 - التكاملات العامة
   - Financial Transaction Services (FinTS 4.1)
   - SimpleFIN Bridge (US)
   - Enable Banking (EU)
+  - Plaid (US, CA, UK, EU)
 - التكاملات المباشرة
   - Teller (US)
   - Wise API (Global)

@@ -37,7 +37,7 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-12-20 10:50:37</td>
+            <td class="headerValue">2026-12-20 12:36:17</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">-</td>
@@ -71,12 +71,12 @@
 <span id="L9"><span class="lineNum">       9</span>              : class _Feature {</span>
 <span id="L10"><span class="lineNum">      10</span>              :   final _counts = &lt;String, Map&lt;String, int&gt;&gt;{};</span>
 <span id="L11"><span class="lineNum">      11</span>              : </span>
-<span id="L12"><span class="lineNum">      12</span> <span class="tlaGNC">           2 :   void add(String? key, String category, int delta) {</span></span>
+<span id="L12"><span class="lineNum">      12</span> <span class="tlaGNC">           3 :   void add(String? key, String category, int delta) {</span></span>
 <span id="L13"><span class="lineNum">      13</span>              :     if (key == null) return;</span>
-<span id="L14"><span class="lineNum">      14</span> <span class="tlaGNC">           8 :     final scope = _counts.putIfAbsent(key, () =&gt; {});</span></span>
-<span id="L15"><span class="lineNum">      15</span> <span class="tlaGNC">           4 :     final value = (scope[category] ?? 0) + delta;</span></span>
-<span id="L16"><span class="lineNum">      16</span> <span class="tlaGNC">           2 :     if (value &gt; 0) {</span></span>
-<span id="L17"><span class="lineNum">      17</span> <span class="tlaGNC">           2 :       scope[category] = value;</span></span>
+<span id="L14"><span class="lineNum">      14</span> <span class="tlaGNC">          12 :     final scope = _counts.putIfAbsent(key, () =&gt; {});</span></span>
+<span id="L15"><span class="lineNum">      15</span> <span class="tlaGNC">           6 :     final value = (scope[category] ?? 0) + delta;</span></span>
+<span id="L16"><span class="lineNum">      16</span> <span class="tlaGNC">           3 :     if (value &gt; 0) {</span></span>
+<span id="L17"><span class="lineNum">      17</span> <span class="tlaGNC">           3 :       scope[category] = value;</span></span>
 <span id="L18"><span class="lineNum">      18</span>              :     } else {</span>
 <span id="L19"><span class="lineNum">      19</span> <span class="tlaGNC">           1 :       scope.remove(category);</span></span>
 <span id="L20"><span class="lineNum">      20</span> <span class="tlaGNC">           3 :       if (scope.isEmpty) _counts.remove(key);</span></span>
@@ -99,7 +99,7 @@
 <span id="L37"><span class="lineNum">      37</span>              :   static const threshold = 0.25;</span>
 <span id="L38"><span class="lineNum">      38</span>              :   static const limit = 3;</span>
 <span id="L39"><span class="lineNum">      39</span>              : </span>
-<span id="L40"><span class="lineNum">      40</span> <span class="tlaGNC">          12 :   static final _separator = RegExp(r'[^\p{L}\p{N}]+', unicode: true);</span></span>
+<span id="L40"><span class="lineNum">      40</span> <span class="tlaGNC">          15 :   static final _separator = RegExp(r'[^\p{L}\p{N}]+', unicode: true);</span></span>
 <span id="L41"><span class="lineNum">      41</span>              : </span>
 <span id="L42"><span class="lineNum">      42</span>              :   final bool Function(String category)? isValid;</span>
 <span id="L43"><span class="lineNum">      43</span>              : </span>
@@ -108,43 +108,43 @@
 <span id="L46"><span class="lineNum">      46</span>              :   final _ranges = _Feature();</span>
 <span id="L47"><span class="lineNum">      47</span>              :   final _samples = &lt;String, _Sample&gt;{};</span>
 <span id="L48"><span class="lineNum">      48</span>              : </span>
-<span id="L49"><span class="lineNum">      49</span> <span class="tlaGNC">           4 :   BudgetPrediction({this.isValid});</span></span>
+<span id="L49"><span class="lineNum">      49</span> <span class="tlaGNC">           5 :   BudgetPrediction({this.isValid});</span></span>
 <span id="L50"><span class="lineNum">      50</span>              : </span>
-<span id="L51"><span class="lineNum">      51</span> <span class="tlaGNC">           4 :   static Set&lt;String&gt; _tokenize(String? value) =&gt;</span></span>
-<span id="L52"><span class="lineNum">      52</span> <span class="tlaGNC">          32 :       (value ?? '').toLowerCase().split(_separator).where((e) =&gt; e.length &gt; 2).toSet();</span></span>
+<span id="L51"><span class="lineNum">      51</span> <span class="tlaGNC">           5 :   static Set&lt;String&gt; _tokenize(String? value) =&gt;</span></span>
+<span id="L52"><span class="lineNum">      52</span> <span class="tlaGNC">          40 :       (value ?? '').toLowerCase().split(_separator).where((e) =&gt; e.length &gt; 2).toSet();</span></span>
 <span id="L53"><span class="lineNum">      53</span>              : </span>
-<span id="L54"><span class="lineNum">      54</span> <span class="tlaGNC">           4 :   static String? _range(double? amount, Currency? currency) {</span></span>
-<span id="L55"><span class="lineNum">      55</span> <span class="tlaGNC">           4 :     if (amount == null || amount == 0) return null;</span></span>
-<span id="L56"><span class="lineNum">      56</span> <span class="tlaGNC">          10 :     return '${amount.abs().round().toString().length}${currency?.code ?? ''}';</span></span>
+<span id="L54"><span class="lineNum">      54</span> <span class="tlaGNC">           5 :   static String? _range(double? amount, Currency? currency) {</span></span>
+<span id="L55"><span class="lineNum">      55</span> <span class="tlaGNC">           5 :     if (amount == null || amount == 0) return null;</span></span>
+<span id="L56"><span class="lineNum">      56</span> <span class="tlaGNC">          15 :     return '${amount.abs().round().toString().length}${currency?.code ?? ''}';</span></span>
 <span id="L57"><span class="lineNum">      57</span>              :   }</span>
 <span id="L58"><span class="lineNum">      58</span>              : </span>
-<span id="L59"><span class="lineNum">      59</span> <span class="tlaGNC">           2 :   void _apply(_Sample sample, int delta) {</span></span>
-<span id="L60"><span class="lineNum">      60</span> <span class="tlaGNC">           4 :     for (final word in sample.words) {</span></span>
-<span id="L61"><span class="lineNum">      61</span> <span class="tlaGNC">           4 :       _words.add(word, sample.category, delta);</span></span>
+<span id="L59"><span class="lineNum">      59</span> <span class="tlaGNC">           3 :   void _apply(_Sample sample, int delta) {</span></span>
+<span id="L60"><span class="lineNum">      60</span> <span class="tlaGNC">           6 :     for (final word in sample.words) {</span></span>
+<span id="L61"><span class="lineNum">      61</span> <span class="tlaGNC">           6 :       _words.add(word, sample.category, delta);</span></span>
 <span id="L62"><span class="lineNum">      62</span>              :     }</span>
-<span id="L63"><span class="lineNum">      63</span> <span class="tlaGNC">           4 :     _accounts.add(sample.account, sample.category, delta);</span></span>
-<span id="L64"><span class="lineNum">      64</span> <span class="tlaGNC">           4 :     _ranges.add(sample.range, sample.category, delta);</span></span>
+<span id="L63"><span class="lineNum">      63</span> <span class="tlaGNC">           6 :     _accounts.add(sample.account, sample.category, delta);</span></span>
+<span id="L64"><span class="lineNum">      64</span> <span class="tlaGNC">           6 :     _ranges.add(sample.range, sample.category, delta);</span></span>
 <span id="L65"><span class="lineNum">      65</span>              :   }</span>
 <span id="L66"><span class="lineNum">      66</span>              : </span>
-<span id="L67"><span class="lineNum">      67</span> <span class="tlaGNC">           2 :   void remove(BillAppData item) {</span></span>
-<span id="L68"><span class="lineNum">      68</span> <span class="tlaGNC">           8 :     final previous = item.uuid != null ? _samples.remove(item.uuid) : null;</span></span>
+<span id="L67"><span class="lineNum">      67</span> <span class="tlaGNC">           3 :   void remove(BillAppData item) {</span></span>
+<span id="L68"><span class="lineNum">      68</span> <span class="tlaGNC">          12 :     final previous = item.uuid != null ? _samples.remove(item.uuid) : null;</span></span>
 <span id="L69"><span class="lineNum">      69</span>              :     if (previous != null) {</span>
 <span id="L70"><span class="lineNum">      70</span> <span class="tlaGNC">           2 :       _apply(previous, -1);</span></span>
 <span id="L71"><span class="lineNum">      71</span>              :     }</span>
 <span id="L72"><span class="lineNum">      72</span>              :   }</span>
 <span id="L73"><span class="lineNum">      73</span>              : </span>
-<span id="L74"><span class="lineNum">      74</span> <span class="tlaGNC">           2 :   void add(BillAppData item) {</span></span>
-<span id="L75"><span class="lineNum">      75</span> <span class="tlaGNC">           2 :     remove(item);</span></span>
-<span id="L76"><span class="lineNum">      76</span> <span class="tlaGNC">           6 :     if (item.hidden || item.category.isEmpty) return;</span></span>
+<span id="L74"><span class="lineNum">      74</span> <span class="tlaGNC">           3 :   void add(BillAppData item) {</span></span>
+<span id="L75"><span class="lineNum">      75</span> <span class="tlaGNC">           3 :     remove(item);</span></span>
+<span id="L76"><span class="lineNum">      76</span> <span class="tlaGNC">           9 :     if (item.hidden || item.category.isEmpty) return;</span></span>
 <span id="L77"><span class="lineNum">      77</span>              :     final sample = (</span>
-<span id="L78"><span class="lineNum">      78</span> <span class="tlaGNC">           2 :       category: item.category,</span></span>
-<span id="L79"><span class="lineNum">      79</span> <span class="tlaGNC">           4 :       words: _tokenize(item.title),</span></span>
-<span id="L80"><span class="lineNum">      80</span> <span class="tlaGNC">           6 :       account: item.account.isNotEmpty ? item.account : null,</span></span>
-<span id="L81"><span class="lineNum">      81</span> <span class="tlaGNC">           6 :       range: _range(item.details, item.currency),</span></span>
+<span id="L78"><span class="lineNum">      78</span> <span class="tlaGNC">           3 :       category: item.category,</span></span>
+<span id="L79"><span class="lineNum">      79</span> <span class="tlaGNC">           6 :       words: _tokenize(item.title),</span></span>
+<span id="L80"><span class="lineNum">      80</span> <span class="tlaGNC">           9 :       account: item.account.isNotEmpty ? item.account : null,</span></span>
+<span id="L81"><span class="lineNum">      81</span> <span class="tlaGNC">           9 :       range: _range(item.details, item.currency),</span></span>
 <span id="L82"><span class="lineNum">      82</span>              :     );</span>
-<span id="L83"><span class="lineNum">      83</span> <span class="tlaGNC">           2 :     _apply(sample, 1);</span></span>
-<span id="L84"><span class="lineNum">      84</span> <span class="tlaGNC">           2 :     if (item.uuid != null) {</span></span>
-<span id="L85"><span class="lineNum">      85</span> <span class="tlaGNC">           6 :       _samples[item.uuid!] = sample;</span></span>
+<span id="L83"><span class="lineNum">      83</span> <span class="tlaGNC">           3 :     _apply(sample, 1);</span></span>
+<span id="L84"><span class="lineNum">      84</span> <span class="tlaGNC">           3 :     if (item.uuid != null) {</span></span>
+<span id="L85"><span class="lineNum">      85</span> <span class="tlaGNC">           9 :       _samples[item.uuid!] = sample;</span></span>
 <span id="L86"><span class="lineNum">      86</span>              :     }</span>
 <span id="L87"><span class="lineNum">      87</span>              :   }</span>
 <span id="L88"><span class="lineNum">      88</span>              : </span>

@@ -73,10 +73,12 @@ Care permite utilizatorilor să își gestioneze finanțele fără efort, asigur
 - Sincronizare între dispozitive (P2P)
 - Recuperare prin WebDav sau un fișier direct
 - Import din fișiere `CSV`, `QIF`, `OFX`, `MT940`, `camt.053` pentru facturi și facturi
+- Import din exporturile `CSV` ale altor aplicații: Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
 - Integrări generice
   - Financial Transaction Services (FinTS 4.1)
   - SimpleFIN Bridge (US)
   - Enable Banking (EU)
+  - Plaid (US, CA, UK, EU)
 - Integrări directe
   - Teller (US)
   - Wise API (Global)

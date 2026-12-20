@@ -37,7 +37,7 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-12-20 10:50:37</td>
+            <td class="headerValue">2026-12-20 12:36:17</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">-</td>
@@ -94,7 +94,7 @@
 <span id="L32"><span class="lineNum">      32</span>              : class NotificationChannel {</span>
 <span id="L33"><span class="lineNum">      33</span>              :   static const channel = MethodChannel('com.tercad.fingrom/notifications');</span>
 <span id="L34"><span class="lineNum">      34</span>              : </span>
-<span id="L35"><span class="lineNum">      35</span> <span class="tlaGNC">          18 :   static bool get isSupported =&gt; !kIsWeb &amp;&amp; defaultTargetPlatform == TargetPlatform.android;</span></span>
+<span id="L35"><span class="lineNum">      35</span> <span class="tlaGNC">          21 :   static bool get isSupported =&gt; !kIsWeb &amp;&amp; defaultTargetPlatform == TargetPlatform.android;</span></span>
 <span id="L36"><span class="lineNum">      36</span>              : </span>
 <span id="L37"><span class="lineNum">      37</span> <span class="tlaGNC">           1 :   const NotificationChannel();</span></span>
 <span id="L38"><span class="lineNum">      38</span>              : </span>
@@ -113,8 +113,8 @@
 <span id="L51"><span class="lineNum">      51</span> <span class="tlaGNC">           1 :   Future&lt;void&gt; setPackages(Iterable&lt;String&gt; packages) =&gt;</span></span>
 <span id="L52"><span class="lineNum">      52</span> <span class="tlaGNC">           3 :       channel.invokeMethod&lt;void&gt;('setPackages', {'packages': packages.toList()});</span></span>
 <span id="L53"><span class="lineNum">      53</span>              : </span>
-<span id="L54"><span class="lineNum">      54</span> <span class="tlaGNC">           6 :   Future&lt;void&gt; setAutoPackages(Iterable&lt;String&gt; packages) =&gt;</span></span>
-<span id="L55"><span class="lineNum">      55</span> <span class="tlaGNC">          18 :       channel.invokeMethod&lt;void&gt;('setAutoPackages', {'packages': packages.toList()});</span></span>
+<span id="L54"><span class="lineNum">      54</span> <span class="tlaGNC">           7 :   Future&lt;void&gt; setAutoPackages(Iterable&lt;String&gt; packages) =&gt;</span></span>
+<span id="L55"><span class="lineNum">      55</span> <span class="tlaGNC">          21 :       channel.invokeMethod&lt;void&gt;('setAutoPackages', {'packages': packages.toList()});</span></span>
 <span id="L56"><span class="lineNum">      56</span>              : </span>
 <span id="L57"><span class="lineNum">      57</span> <span class="tlaGNC">           2 :   Future&lt;bool&gt; isBusy() async =&gt; await channel.invokeMethod&lt;bool&gt;('isBusy') ?? false;</span></span>
 <span id="L58"><span class="lineNum">      58</span>              : </span>

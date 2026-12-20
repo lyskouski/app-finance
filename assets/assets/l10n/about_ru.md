@@ -73,10 +73,12 @@
 - Синхронизация между устройствами (P2P)
 - Восстановление через WebDav или файл
 - Импорт из файлов `CSV`, `QIF`, `OFX`, `MT940`, `camt.053` для счетов и счетов-фактур
+- Импорт из `CSV`-экспорта других приложений: Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
 - Общие интеграции
   - Financial Transaction Services (FinTS 4.1)
   - SimpleFIN Bridge (US)
   - Enable Banking (EU)
+  - Plaid (US, CA, UK, EU)
 - Прямые интеграции
   - Teller (US)
   - Wise API (Global)

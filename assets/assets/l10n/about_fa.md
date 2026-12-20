@@ -74,10 +74,12 @@
 - همگام سازی بین دستگاه ها (P2P)
 - بازیابی از طریق WebDav یا یک فایل مستقیم
 - وارد کردن از فایل‌های «CSV»، «QIF»، «OFX»، «MT940»، «camt.053» برای صورت‌حساب‌ها و فاکتورها
+- وارد کردن از خروجی‌های `CSV` برنامه‌های دیگر: Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
 - یکپارچه‌سازی‌های عمومی
   - Financial Transaction Services (FinTS 4.1)
   - SimpleFIN Bridge (US)
   - Enable Banking (EU)
+  - Plaid (US, CA, UK, EU)
 - یکپارچه‌سازی‌های مستقیم
   - Teller (US)
   - Wise API (Global)

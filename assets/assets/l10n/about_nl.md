@@ -73,10 +73,12 @@ Dat stelt gebruikers in staat om moeiteloos hun financiën te beheren en zorgt e
 - Synchronisatie tussen apparaten (P2P)
 - Herstel via WebDav of een direct bestand
 - Importeren uit `CSV`, `QIF`, `OFX`, `MT940`, `camt.053` bestanden voor rekeningen en facturen
+- Importeren uit `CSV`-exports van andere apps: Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
 - Generieke integraties
   - Financial Transaction Services (FinTS 4.1)
   - SimpleFIN Bridge (US)
   - Enable Banking (EU)
+  - Plaid (US, CA, UK, EU)
 - Directe integraties
   - Teller (US)
   - Wise API (Global)

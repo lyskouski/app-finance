@@ -73,10 +73,12 @@ zastaniecca ŭ baku.
 - Sinchranizacyja pamiž pryladami (P2P)
 - Adnaŭlieńnie praz WebDav abo fajl
 - Impart z fajlaŭ `CSV`, `QIF`, `OFX`, `MT940`, `camt.053` dlia rachunkaŭ i rachunkaŭ-faktur
+- Impart z `CSV`-ekspartu inšych prahram: Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
 - Ahuĺnyja intehracyi
   - Financial Transaction Services (FinTS 4.1)
   - SimpleFIN Bridge (US)
   - Enable Banking (EU)
+  - Plaid (US, CA, UK, EU)
 - Pramyja intehracyi
   - Teller (US)
   - Wise API (Global)

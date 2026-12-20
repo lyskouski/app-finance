@@ -5,6 +5,10 @@ Vind je de app nuttig? Vergeet hem dan niet te beoordelen:
 
 _De volledige lijst met updates kan worden bekeken via het navigatie-item “Over” op de knop “Hints”._
 
+### 8.8.0
+- Importeren uit andere apps toegevoegd: Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
+- Plaid toegevoegd (VS, Canada, VK, EU): saldi en import van transacties met uw eigen Plaid-sleutels (het gratis Trial-abonnement staat 10 bankverbindingen toe)
+
 ### 8.7.0
 - AI-assistenten (MCP) op desktop toegevoegd: een lokale, met een token beveiligde server laat Claude en andere AI-assistenten rekeningen, budgetten, doelen en transacties lezen
 - Optionele toestemming voor een assistent om uitgaven, inkomsten en overboekingen toe te voegen

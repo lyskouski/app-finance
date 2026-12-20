@@ -31,13 +31,13 @@
             <td class="headerValue">lcov.info</td>
             <td></td>
             <td class="headerItem">Lines:</td>
-            <td class="headerCovTableEntryHi">97.8&nbsp;%</td>
-            <td class="headerCovTableEntry">91</td>
-            <td class="headerCovTableEntry">89</td>
+            <td class="headerCovTableEntryHi">97.9&nbsp;%</td>
+            <td class="headerCovTableEntry">97</td>
+            <td class="headerCovTableEntry">95</td>
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-12-20 10:54:32</td>
+            <td class="headerValue">2026-12-20 12:39:08</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">-</td>
@@ -226,26 +226,37 @@
 <span id="L164"><span class="lineNum">     164</span> <span class="tlaGNC">           1 :     stream = null;</span></span>
 <span id="L165"><span class="lineNum">     165</span>              :   }</span>
 <span id="L166"><span class="lineNum">     166</span>              : </span>
-<span id="L167"><span class="lineNum">     167</span> <span class="tlaGNC">           1 :   @override</span></span>
-<span id="L168"><span class="lineNum">     168</span>              :   Widget buildContent(BuildContext context, BoxConstraints constraints) {</span>
-<span id="L169"><span class="lineNum">     169</span> <span class="tlaGNC">           3 :     state.addListener(clearState);</span></span>
-<span id="L170"><span class="lineNum">     170</span> <span class="tlaGNC">           1 :     if (stream == null) {</span></span>
-<span id="L171"><span class="lineNum">     171</span> <span class="tlaGNC">           2 :       WidgetsBinding.instance.addPostFrameCallback(</span></span>
-<span id="L172"><span class="lineNum">     172</span> <span class="tlaGNC">           3 :         (_) =&gt; setState(() {</span></span>
-<span id="L173"><span class="lineNum">     173</span> <span class="tlaGNC">           2 :           stream = getContentStream();</span></span>
-<span id="L174"><span class="lineNum">     174</span> <span class="tlaGNC">           1 :           _addItems();</span></span>
-<span id="L175"><span class="lineNum">     175</span>              :         }),</span>
-<span id="L176"><span class="lineNum">     176</span>              :       );</span>
-<span id="L177"><span class="lineNum">     177</span>              :     }</span>
-<span id="L178"><span class="lineNum">     178</span> <span class="tlaGNC">           1 :     return Padding(</span></span>
-<span id="L179"><span class="lineNum">     179</span> <span class="tlaGNC">           2 :       padding: EdgeInsets.all(ThemeHelper.getIndent()),</span></span>
-<span id="L180"><span class="lineNum">     180</span> <span class="tlaGNC">           1 :       child: CustomScrollView(</span></span>
-<span id="L181"><span class="lineNum">     181</span> <span class="tlaGNC">           1 :         controller: _scrollController,</span></span>
-<span id="L182"><span class="lineNum">     182</span> <span class="tlaGNC">           1 :         slivers: itemsShown,</span></span>
-<span id="L183"><span class="lineNum">     183</span>              :       ),</span>
-<span id="L184"><span class="lineNum">     184</span>              :     );</span>
-<span id="L185"><span class="lineNum">     185</span>              :   }</span>
-<span id="L186"><span class="lineNum">     186</span>              : }</span>
+<span id="L167"><span class="lineNum">     167</span> <span class="tlaGNC">           1 :   void showResults() {</span></span>
+<span id="L168"><span class="lineNum">     168</span> <span class="tlaGNC">           2 :     setState(clearState);</span></span>
+<span id="L169"><span class="lineNum">     169</span> <span class="tlaGNC">           3 :     WidgetsBinding.instance.addPostFrameCallback((_) {</span></span>
+<span id="L170"><span class="lineNum">     170</span> <span class="tlaGNC">           3 :       WidgetsBinding.instance.addPostFrameCallback((_) {</span></span>
+<span id="L171"><span class="lineNum">     171</span> <span class="tlaGNC">           3 :         if (mounted &amp;&amp; _scrollController.hasClients) {</span></span>
+<span id="L172"><span class="lineNum">     172</span> <span class="tlaGNC">           5 :           _scrollController.jumpTo(_scrollController.position.maxScrollExtent);</span></span>
+<span id="L173"><span class="lineNum">     173</span>              :         }</span>
+<span id="L174"><span class="lineNum">     174</span>              :       });</span>
+<span id="L175"><span class="lineNum">     175</span>              :     });</span>
+<span id="L176"><span class="lineNum">     176</span>              :   }</span>
+<span id="L177"><span class="lineNum">     177</span>              : </span>
+<span id="L178"><span class="lineNum">     178</span> <span class="tlaGNC">           1 :   @override</span></span>
+<span id="L179"><span class="lineNum">     179</span>              :   Widget buildContent(BuildContext context, BoxConstraints constraints) {</span>
+<span id="L180"><span class="lineNum">     180</span> <span class="tlaGNC">           3 :     state.addListener(clearState);</span></span>
+<span id="L181"><span class="lineNum">     181</span> <span class="tlaGNC">           1 :     if (stream == null) {</span></span>
+<span id="L182"><span class="lineNum">     182</span> <span class="tlaGNC">           2 :       WidgetsBinding.instance.addPostFrameCallback(</span></span>
+<span id="L183"><span class="lineNum">     183</span> <span class="tlaGNC">           3 :         (_) =&gt; setState(() {</span></span>
+<span id="L184"><span class="lineNum">     184</span> <span class="tlaGNC">           2 :           stream = getContentStream();</span></span>
+<span id="L185"><span class="lineNum">     185</span> <span class="tlaGNC">           1 :           _addItems();</span></span>
+<span id="L186"><span class="lineNum">     186</span>              :         }),</span>
+<span id="L187"><span class="lineNum">     187</span>              :       );</span>
+<span id="L188"><span class="lineNum">     188</span>              :     }</span>
+<span id="L189"><span class="lineNum">     189</span> <span class="tlaGNC">           1 :     return Padding(</span></span>
+<span id="L190"><span class="lineNum">     190</span> <span class="tlaGNC">           2 :       padding: EdgeInsets.all(ThemeHelper.getIndent()),</span></span>
+<span id="L191"><span class="lineNum">     191</span> <span class="tlaGNC">           1 :       child: CustomScrollView(</span></span>
+<span id="L192"><span class="lineNum">     192</span> <span class="tlaGNC">           1 :         controller: _scrollController,</span></span>
+<span id="L193"><span class="lineNum">     193</span> <span class="tlaGNC">           1 :         slivers: itemsShown,</span></span>
+<span id="L194"><span class="lineNum">     194</span>              :       ),</span>
+<span id="L195"><span class="lineNum">     195</span>              :     );</span>
+<span id="L196"><span class="lineNum">     196</span>              :   }</span>
+<span id="L197"><span class="lineNum">     197</span>              : }</span>
         </pre>
               </td>
             </tr>

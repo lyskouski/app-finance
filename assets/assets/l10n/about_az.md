@@ -73,10 +73,12 @@ Bu, istifadəçilərə heç kimin geridə qalmamasını təmin etməklə öz mal
 - Cihazlar arasında sinxronizasiya (P2P)
 - WebDav və ya birbaşa Fayl vasitəsilə bərpa
 - Hesablar və Fakturalar üçün `CSV`, `QIF`, `OFX`, `MT940`, `camt.053` fayllarından idxal edin
+- Digər tətbiqlərin `CSV` ixracından idxal: Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
 - Ümumi inteqrasiyalar
   - Financial Transaction Services (FinTS 4.1)
   - SimpleFIN Bridge (US)
   - Enable Banking (EU)
+  - Plaid (US, CA, UK, EU)
 - Birbaşa inteqrasiyalar
   - Teller (US)
   - Wise API (Global)
