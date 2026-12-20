@@ -79,7 +79,7 @@ class BillViewPageState extends BillPageState<BillSearchPage> {
   Widget buildButton(BuildContext context, BoxConstraints constraints) {
     return FloatingActionButton(
       heroTag: 'bill_search_page',
-      onPressed: () => setState(clearState),
+      onPressed: showResults,
       tooltip: getButtonName(),
       child: const Icon(Icons.search),
     );

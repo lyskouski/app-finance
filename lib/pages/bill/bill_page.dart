@@ -164,6 +164,17 @@ class BillPageState<T extends StatefulWidget> extends AbstractPageState<T> {
     stream = null;
   }
 
+  void showResults() {
+    setState(clearState);
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted && _scrollController.hasClients) {
+          _scrollController.jumpTo(_scrollController.position.maxScrollExtent);
+        }
+      });
+    });
+  }
+
   @override
   Widget buildContent(BuildContext context, BoxConstraints constraints) {
     state.addListener(clearState);
