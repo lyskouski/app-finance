@@ -231,6 +231,21 @@ class AppLocalizationsZh extends AppLocalizations {
   String get chartBarRace => '类别条形竞赛';
 
   @override
+  String get chartFlow => '流向图：按类别的收入与支出';
+
+  @override
+  String get chartFlowCarried => '结转';
+
+  @override
+  String get chartFlowDeficit => '超支';
+
+  @override
+  String get chartFlowOther => '其他';
+
+  @override
+  String get chartFlowUnspent => '未花费';
+
+  @override
   String get chartForecast => '预测图表';
 
   @override
@@ -2067,6 +2082,21 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
 
   @override
   String get chartBarRace => '分類條賽';
+
+  @override
+  String get chartFlow => '流向圖：依類別的收入與支出';
+
+  @override
+  String get chartFlowCarried => '結轉';
+
+  @override
+  String get chartFlowDeficit => '超支';
+
+  @override
+  String get chartFlowOther => '其他';
+
+  @override
+  String get chartFlowUnspent => '未花費';
 
   @override
   String get chartForecast => '預測圖表';

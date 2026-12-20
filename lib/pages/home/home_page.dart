@@ -17,7 +17,7 @@ import 'package:app_finance/components/_core/component_data.dart';
 import 'package:app_finance/components/_core/components_builder.dart';
 import 'package:app_finance/components/_core/list_component_registry.dart';
 import 'package:app_finance/components/component_chart.dart';
-import 'package:app_finance/components/widgets/account_flow_chart.dart';
+import 'package:app_finance/components/widgets/candlestick_chart.dart';
 import 'package:app_finance/components/widgets/budget_forecast_chart.dart';
 import 'package:app_finance/components/component_recent.dart';
 import 'package:app_finance/components/widgets/bill_ytd_chart.dart';
@@ -384,7 +384,7 @@ class HomePageState extends AbstractPageState<HomePage> {
               child: Column(
                 children: [
                   Expanded(child: ThemeHelper.emptyBox),
-                  AccountFlowChart(),
+                  CandlestickChart(),
                   ThemeHelper.hIndent6x,
                 ],
               ),

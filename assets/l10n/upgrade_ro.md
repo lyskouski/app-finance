@@ -8,6 +8,7 @@ _Lista completă a actualizărilor poate fi vizualizată prin intermediul elemen
 ### 8.8.0
 - A fost adăugat importul din alte aplicații: Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
 - A fost adăugat Plaid (SUA, Canada, Regatul Unit, UE): solduri și importul tranzacțiilor cu propriile chei Plaid (planul gratuit Trial permite 10 conexiuni bancare)
+- A fost adăugată o diagramă de flux în metricile conturilor: veniturile lunii precedente și ale lunii curente și cheltuielile lor pe categorii
 
 ### 8.7.0
 - Adăugat Asistenți AI (MCP) pe desktop: un server local protejat cu token permite lui Claude și altor asistenți AI să citească conturi, bugete, obiective și tranzacții

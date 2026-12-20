@@ -63,6 +63,7 @@ Bu, istifadəçilərə heç kimin geridə qalmamasını təmin etməklə öz mal
     - Aylıq büdcə limiti və xərclər
   - Hesab:
     - Şamdan (OHLC) Diaqramı
+    - Axın diaqramı: kateqoriyalar üzrə gəlir və xərclər
     - Gəlir Sağlamlığı Radarı
     - Valyuta bölgüsü
   - Hesablar:

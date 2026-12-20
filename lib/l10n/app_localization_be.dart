@@ -235,6 +235,21 @@ class AppLocalizationsBe extends AppLocalizations {
   String get chartBarRace => 'Гістаграма па катэгорыях';
 
   @override
+  String get chartFlow => 'Дыяграма патокаў: даходы і выдаткі па катэгорыях';
+
+  @override
+  String get chartFlowCarried => 'Перанесена';
+
+  @override
+  String get chartFlowDeficit => 'Перавыдатак';
+
+  @override
+  String get chartFlowOther => 'Іншае';
+
+  @override
+  String get chartFlowUnspent => 'Не выдаткавана';
+
+  @override
   String get chartForecast => 'Дыяграма прагнозу';
 
   @override
@@ -2132,6 +2147,22 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
 
   @override
   String get chartBarRace => 'Histahrama pa Katehoryjach';
+
+  @override
+  String get chartFlow =>
+      'Dyjahrama patokaŭ: dachody i vydatki pa katehoryjach';
+
+  @override
+  String get chartFlowCarried => 'Pieraniesiena';
+
+  @override
+  String get chartFlowDeficit => 'Pieravydatak';
+
+  @override
+  String get chartFlowOther => 'Inšaje';
+
+  @override
+  String get chartFlowUnspent => 'Nie vydatkavana';
 
   @override
   String get chartForecast => 'Dyjahrama Prahnozu';

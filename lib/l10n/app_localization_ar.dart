@@ -234,6 +234,21 @@ class AppLocalizationsAr extends AppLocalizations {
   String get chartBarRace => 'سباق الأعمدة للفئات';
 
   @override
+  String get chartFlow => 'مخطط التدفق: الدخل والمصروفات حسب الفئات';
+
+  @override
+  String get chartFlowCarried => 'مُرحَّل';
+
+  @override
+  String get chartFlowDeficit => 'تجاوز الإنفاق';
+
+  @override
+  String get chartFlowOther => 'أخرى';
+
+  @override
+  String get chartFlowUnspent => 'غير مُنفَق';
+
+  @override
   String get chartForecast => 'مخطط التنبؤ';
 
   @override

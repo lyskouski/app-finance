@@ -63,6 +63,7 @@ Isto permite aos utilizadores gerir as suas finanças sem esforço, garantindo q
     - Limite orçamental e despesas por mês
   - Conta:
     - Gráfico de velas (OHLC)
+    - Diagrama de fluxo: receitas e despesas por categoria
     - Radar de saúde dos rendimentos
     - Distribuição da moeda
   - Contas:

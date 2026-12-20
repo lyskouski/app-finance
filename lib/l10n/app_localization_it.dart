@@ -235,6 +235,21 @@ class AppLocalizationsIt extends AppLocalizations {
   String get chartBarRace => 'Gara a barre per categorie';
 
   @override
+  String get chartFlow => 'Diagramma di flusso: entrate e spese per categoria';
+
+  @override
+  String get chartFlowCarried => 'Riportato';
+
+  @override
+  String get chartFlowDeficit => 'Spesa eccedente';
+
+  @override
+  String get chartFlowOther => 'Altro';
+
+  @override
+  String get chartFlowUnspent => 'Non speso';
+
+  @override
   String get chartForecast => 'Grafico di previsione';
 
   @override

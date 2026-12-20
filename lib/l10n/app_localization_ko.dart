@@ -233,6 +233,21 @@ class AppLocalizationsKo extends AppLocalizations {
   String get chartBarRace => '카테고리별 바 경쟁';
 
   @override
+  String get chartFlow => '흐름 차트: 카테고리별 수입과 지출';
+
+  @override
+  String get chartFlowCarried => '이월';
+
+  @override
+  String get chartFlowDeficit => '초과 지출';
+
+  @override
+  String get chartFlowOther => '기타';
+
+  @override
+  String get chartFlowUnspent => '미사용';
+
+  @override
   String get chartForecast => '예측 차트';
 
   @override

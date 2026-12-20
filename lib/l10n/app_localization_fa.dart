@@ -234,6 +234,21 @@ class AppLocalizationsFa extends AppLocalizations {
   String get chartBarRace => 'مسابقه نوار برای دسته بندی ها';
 
   @override
+  String get chartFlow => 'نمودار جریان: درآمد و هزینه‌ها بر اساس دسته‌ها';
+
+  @override
+  String get chartFlowCarried => 'منتقل‌شده';
+
+  @override
+  String get chartFlowDeficit => 'هزینهٔ اضافی';
+
+  @override
+  String get chartFlowOther => 'سایر';
+
+  @override
+  String get chartFlowUnspent => 'خرج‌نشده';
+
+  @override
   String get chartForecast => 'نمودار پیش بینی';
 
   @override

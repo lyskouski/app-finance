@@ -235,6 +235,21 @@ class AppLocalizationsRu extends AppLocalizations {
   String get chartBarRace => 'Расходы по категориям';
 
   @override
+  String get chartFlow => 'Диаграмма потоков: доходы и расходы по категориям';
+
+  @override
+  String get chartFlowCarried => 'Перенесено';
+
+  @override
+  String get chartFlowDeficit => 'Перерасход';
+
+  @override
+  String get chartFlowOther => 'Прочее';
+
+  @override
+  String get chartFlowUnspent => 'Не потрачено';
+
+  @override
   String get chartForecast => 'Диаграмма прогноза';
 
   @override

@@ -235,6 +235,22 @@ class AppLocalizationsPt extends AppLocalizations {
   String get chartBarRace => 'Corrida de barras para categorias';
 
   @override
+  String get chartFlow =>
+      'Diagrama de fluxo: receitas e despesas por categoria';
+
+  @override
+  String get chartFlowCarried => 'Transitado';
+
+  @override
+  String get chartFlowDeficit => 'Excesso de despesa';
+
+  @override
+  String get chartFlowOther => 'Outros';
+
+  @override
+  String get chartFlowUnspent => 'Não gasto';
+
+  @override
   String get chartForecast => 'Gráfico de previsão';
 
   @override
@@ -2140,6 +2156,22 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
 
   @override
   String get chartBarRace => 'Corrida de barras para categorias';
+
+  @override
+  String get chartFlow =>
+      'Diagrama de fluxo: receitas e despesas por categoria';
+
+  @override
+  String get chartFlowCarried => 'Transportado';
+
+  @override
+  String get chartFlowDeficit => 'Gasto excedente';
+
+  @override
+  String get chartFlowOther => 'Outros';
+
+  @override
+  String get chartFlowUnspent => 'Não gasto';
 
   @override
   String get chartForecast => 'Gráfico de previsão';

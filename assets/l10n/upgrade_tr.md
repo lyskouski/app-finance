@@ -8,6 +8,7 @@ _Güncellemelerin tam listesi “İpuçları” düğmesindeki “Hakkında” g
 ### 8.8.0
 - Diğer uygulamalardan içe aktarma eklendi: Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
 - Plaid eklendi (ABD, Kanada, Birleşik Krallık, AB): kendi Plaid anahtarlarınızla bakiyeler ve işlemlerin içe aktarımı (ücretsiz Trial planı 10 banka bağlantısına izin verir)
+- Hesap metriklerine akış grafiği eklendi: önceki ve mevcut ayın geliri ve kategorilere göre harcanması
 
 ### 8.7.0
 - Masaüstünde yapay zekâ asistanları (MCP) eklendi: belirteçle korunan yerel sunucu, Claude ve diğer yapay zekâ asistanlarının hesapları, bütçeleri, hedefleri ve işlemleri okumasını sağlar

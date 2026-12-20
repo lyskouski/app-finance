@@ -67,6 +67,7 @@ That empowers users to effortlessly manage their finances while ensuring that no
     - Budget limit and expenses per month
   - Account:
     - Candlestick (OHLC) Chart
+    - Flow Chart: Income and Expenses by Categories
     - Income Health Radar
     - Currency Distribution
   - Bills:

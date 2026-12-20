@@ -9,12 +9,12 @@ import 'package:app_finance/_configs/theme_helper.dart';
 import 'package:app_finance/_ext/build_context_ext.dart';
 import 'package:app_finance/charts/gauge_linear_chart.dart';
 import 'package:app_finance/charts/interface/ohlc_data.dart';
-import 'package:app_finance/components/widgets/account_flow_chart.dart';
+import 'package:app_finance/components/widgets/candlestick_chart.dart';
 import 'package:app_finance/design/wrapper/text_wrapper.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
-class AccountHealthChart extends AccountFlowChart {
+class AccountHealthChart extends CandlestickChart {
   const AccountHealthChart({super.key});
 
   double getHealthData(List<OhlcData> data) {

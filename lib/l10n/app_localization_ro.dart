@@ -235,6 +235,22 @@ class AppLocalizationsRo extends AppLocalizations {
   String get chartBarRace => 'Bar Race pentru categorii';
 
   @override
+  String get chartFlow =>
+      'Diagramă de flux: venituri și cheltuieli pe categorii';
+
+  @override
+  String get chartFlowCarried => 'Reportat';
+
+  @override
+  String get chartFlowDeficit => 'Depășire';
+
+  @override
+  String get chartFlowOther => 'Altele';
+
+  @override
+  String get chartFlowUnspent => 'Necheltuit';
+
+  @override
   String get chartForecast => 'Diagrama de prognoză';
 
   @override

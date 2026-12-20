@@ -565,6 +565,36 @@ abstract class AppLocalizations {
   /// **'Bar Race for Categories'**
   String get chartBarRace;
 
+  /// No description provided for @chartFlow.
+  ///
+  /// In en, this message translates to:
+  /// **'Flow Chart: Income and Expenses by Categories'**
+  String get chartFlow;
+
+  /// No description provided for @chartFlowCarried.
+  ///
+  /// In en, this message translates to:
+  /// **'Carried over'**
+  String get chartFlowCarried;
+
+  /// No description provided for @chartFlowDeficit.
+  ///
+  /// In en, this message translates to:
+  /// **'Overspent'**
+  String get chartFlowDeficit;
+
+  /// No description provided for @chartFlowOther.
+  ///
+  /// In en, this message translates to:
+  /// **'Other'**
+  String get chartFlowOther;
+
+  /// No description provided for @chartFlowUnspent.
+  ///
+  /// In en, this message translates to:
+  /// **'Unspent'**
+  String get chartFlowUnspent;
+
   /// No description provided for @chartForecast.
   ///
   /// In en, this message translates to:

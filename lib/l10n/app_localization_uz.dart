@@ -236,6 +236,22 @@ class AppLocalizationsUz extends AppLocalizations {
   String get chartBarRace => 'Kategoriyalar uchun bar poygasi';
 
   @override
+  String get chartFlow =>
+      'Oqim diagrammasi: toifalar bo\'yicha daromad va xarajatlar';
+
+  @override
+  String get chartFlowCarried => 'O\'tkazilgan';
+
+  @override
+  String get chartFlowDeficit => 'Ortiqcha xarajat';
+
+  @override
+  String get chartFlowOther => 'Boshqa';
+
+  @override
+  String get chartFlowUnspent => 'Sarflanmagan';
+
+  @override
   String get chartForecast => 'Prognozlar jadvali';
 
   @override

@@ -11,6 +11,7 @@ import 'package:app_finance/_ext/build_context_ext.dart';
 import 'package:app_finance/charts/bar_vertical_single.dart';
 import 'package:app_finance/charts/interface/chart_value.dart';
 import 'package:app_finance/charts/pie_radius_chart.dart';
+import 'package:app_finance/components/widgets/candlestick_chart.dart';
 import 'package:app_finance/components/widgets/account_flow_chart.dart';
 import 'package:app_finance/components/widgets/account_health_chart.dart';
 import 'package:app_finance/design/generic/text_widget.dart';
@@ -85,6 +86,8 @@ class AccountTab extends StatelessWidget {
             children: [
               const AccountHealthChart(),
               ThemeHelper.hIndent2x,
+              const CandlestickChart(),
+              ThemeHelper.hIndent3x,
               const AccountFlowChart(),
               ThemeHelper.hIndent3x,
               RowWidget(

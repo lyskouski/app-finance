@@ -235,6 +235,22 @@ class AppLocalizationsPl extends AppLocalizations {
   String get chartBarRace => 'Wyścig słupkowy dla kategorii';
 
   @override
+  String get chartFlow =>
+      'Wykres przepływów: przychody i wydatki według kategorii';
+
+  @override
+  String get chartFlowCarried => 'Przeniesione';
+
+  @override
+  String get chartFlowDeficit => 'Przekroczenie';
+
+  @override
+  String get chartFlowOther => 'Inne';
+
+  @override
+  String get chartFlowUnspent => 'Niewydane';
+
+  @override
   String get chartForecast => 'Wykres prognozy';
 
   @override

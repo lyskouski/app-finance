@@ -233,6 +233,21 @@ class AppLocalizationsJa extends AppLocalizations {
   String get chartBarRace => 'カテゴリー別バーレース';
 
   @override
+  String get chartFlow => 'フローチャート: カテゴリー別の収入と支出';
+
+  @override
+  String get chartFlowCarried => '繰越';
+
+  @override
+  String get chartFlowDeficit => '使いすぎ';
+
+  @override
+  String get chartFlowOther => 'その他';
+
+  @override
+  String get chartFlowUnspent => '未使用';
+
+  @override
   String get chartForecast => '予想チャート';
 
   @override

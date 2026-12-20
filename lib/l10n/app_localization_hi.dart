@@ -234,6 +234,21 @@ class AppLocalizationsHi extends AppLocalizations {
   String get chartBarRace => 'श्रेणियों के लिए बार रेस';
 
   @override
+  String get chartFlow => 'प्रवाह चार्ट: श्रेणियों के अनुसार आय और व्यय';
+
+  @override
+  String get chartFlowCarried => 'आगे लाया गया';
+
+  @override
+  String get chartFlowDeficit => 'अधिक खर्च';
+
+  @override
+  String get chartFlowOther => 'अन्य';
+
+  @override
+  String get chartFlowUnspent => 'खर्च नहीं हुआ';
+
+  @override
   String get chartForecast => 'पूर्वानुमान चार्ट';
 
   @override

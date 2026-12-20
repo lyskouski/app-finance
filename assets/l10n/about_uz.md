@@ -63,6 +63,7 @@ Bu foydalanuvchilarga o'z mablag'larini osonlikcha boshqarish imkoniyatini berad
     - Byudjet limiti va oylik xarajatlar
   - Hisob:
     - Shamdon (OHLC) diagrammasi
+    - Oqim diagrammasi: toifalar bo'yicha daromad va xarajatlar
     - Sog'lik daromadlari radari
     - Valyuta taqsimoti
   - Hisob-kitoblar:

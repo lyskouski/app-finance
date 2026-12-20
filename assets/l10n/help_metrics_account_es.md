@@ -18,3 +18,13 @@ período de una semana con los siguientes estados:
 
 La vela positiva (en azul) muestra un aumento, mientras que la negativa (en rojo) muestra una disminución del flujo 
 monetario del periodo.
+
+### Diagrama de flujo: ingresos y gastos por categorías
+
+Un diagrama de flujo muestra adónde han ido los ingresos del mes anterior y del actual:
+- **Primera barra azul**: ingresos del mes anterior, con bandas hacia las categorías en las que se gastaron.
+- **Segunda barra azul**: ingresos del mes actual, con sus gastos por categorías.
+- **Sin gastar** (azul claro): dinero que sobra en un mes; se arrastra al mes siguiente.
+- **Exceso de gasto** (rojo): gastos por encima del dinero disponible en un mes.
+
+Las categorías más pequeñas se suman como «Otros».

@@ -236,6 +236,22 @@ class AppLocalizationsDe extends AppLocalizations {
   String get chartBarRace => 'Balkenrennen für Kategorien';
 
   @override
+  String get chartFlow =>
+      'Flussdiagramm: Einnahmen und Ausgaben nach Kategorien';
+
+  @override
+  String get chartFlowCarried => 'Übertrag';
+
+  @override
+  String get chartFlowDeficit => 'Mehrausgaben';
+
+  @override
+  String get chartFlowOther => 'Sonstiges';
+
+  @override
+  String get chartFlowUnspent => 'Nicht ausgegeben';
+
+  @override
   String get chartForecast => 'Vorhersage-Chart';
 
   @override

@@ -63,6 +63,7 @@ Che permetta agli utenti di gestire le proprie finanze senza sforzo, garantendo 
     - Limite di budget e spese per mese
   - Conto:
     - Grafico a candele (OHLC)
+    - Diagramma di flusso: entrate e spese per categoria
     - Radar della salute del reddito
     - Distribuzione della valuta
   - Fatture:

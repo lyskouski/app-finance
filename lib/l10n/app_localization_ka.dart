@@ -235,6 +235,22 @@ class AppLocalizationsKa extends AppLocalizations {
   String get chartBarRace => 'კატეგორიების ბარ-რბოლა';
 
   @override
+  String get chartFlow =>
+      'ნაკადების დიაგრამა: შემოსავლები და ხარჯები კატეგორიების მიხედვით';
+
+  @override
+  String get chartFlowCarried => 'გადმოტანილი';
+
+  @override
+  String get chartFlowDeficit => 'ზედმეტი ხარჯი';
+
+  @override
+  String get chartFlowOther => 'სხვა';
+
+  @override
+  String get chartFlowUnspent => 'დაუხარჯავი';
+
+  @override
   String get chartForecast => 'პროგნოზის დიაგრამა';
 
   @override

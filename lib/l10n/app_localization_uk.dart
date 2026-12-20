@@ -235,6 +235,21 @@ class AppLocalizationsUk extends AppLocalizations {
   String get chartBarRace => 'Гістограма по категоріям';
 
   @override
+  String get chartFlow => 'Діаграма потоків: доходи та витрати за категоріями';
+
+  @override
+  String get chartFlowCarried => 'Перенесено';
+
+  @override
+  String get chartFlowDeficit => 'Перевитрата';
+
+  @override
+  String get chartFlowOther => 'Інше';
+
+  @override
+  String get chartFlowUnspent => 'Не витрачено';
+
+  @override
   String get chartForecast => 'Діаграма прогнозу';
 
   @override

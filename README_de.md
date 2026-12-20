@@ -68,6 +68,7 @@ zurückgelassen wird.
     - Budgetgrenze und Ausgaben pro Monat
   - Konto:
     - Candlestick (OHLC) Diagramm
+    - Flussdiagramm: Einnahmen und Ausgaben nach Kategorien
     - Einkommensgesundheits-Radar
     - Währungsverteilung
   - Rechnungen:

@@ -235,6 +235,21 @@ class AppLocalizationsTr extends AppLocalizations {
   String get chartBarRace => 'Kategoriler için Bar Yarışı';
 
   @override
+  String get chartFlow => 'Akış grafiği: kategorilere göre gelir ve giderler';
+
+  @override
+  String get chartFlowCarried => 'Devreden';
+
+  @override
+  String get chartFlowDeficit => 'Aşım';
+
+  @override
+  String get chartFlowOther => 'Diğer';
+
+  @override
+  String get chartFlowUnspent => 'Harcanmayan';
+
+  @override
   String get chartForecast => 'Tahmin Tablosu';
 
   @override

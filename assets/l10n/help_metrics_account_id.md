@@ -18,3 +18,13 @@ periode satu minggu dengan status berikut:
 
 Candlestick positif (berwarna biru) menunjukkan kenaikan, sedangkan candlestick negatif (berwarna merah) menunjukkan 
 penurunan dalam arus uang selama periode tersebut.
+
+### Diagram alir: pemasukan dan pengeluaran per kategori
+
+Diagram alir menunjukkan ke mana pemasukan bulan sebelumnya dan bulan ini pergi:
+- **Batang biru pertama**: pemasukan bulan sebelumnya, dengan pita menuju kategori tempat uang itu dibelanjakan.
+- **Batang biru kedua**: pemasukan bulan ini beserta pengeluarannya per kategori.
+- **Tidak terpakai** (biru muda): uang yang tersisa dalam sebulan; dibawa ke bulan berikutnya.
+- **Kelebihan belanja** (merah): pengeluaran di atas uang yang tersedia dalam sebulan.
+
+Kategori terkecil dijumlahkan sebagai "Lainnya".

@@ -63,6 +63,7 @@ Která uživatelům umožní bez námahy spravovat své finance a zároveň zaji
     - Rozpočtový limit a výdaje za měsíc
   - Účet:
     - Svíčkový (OHLC) graf
+    - Tokový graf: příjmy a výdaje podle kategorií
     - Radar stavu příjmů
     - Rozdělení měn
   - Účty:

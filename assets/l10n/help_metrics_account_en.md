@@ -18,3 +18,13 @@ a period of one week with the next states:
 
 Positive Candlestick (in blue) candlestick shows an increase, while Negative (in red) shows a 
 decrease in the period's money flow.
+
+### Flow Chart: Income and Expenses by Categories
+
+A Flow Chart shows where the income of the previous and the current month has gone:
+- **First blue bar**: income of the previous month, with bands leading to the categories it was spent on.
+- **Second blue bar**: income of the current month, with its spending by categories.
+- **Unspent** (light blue): money left in a month; it is carried over to the next month.
+- **Overspent** (red): spending above the money available in a month.
+
+The smallest categories are summed up as "Other".

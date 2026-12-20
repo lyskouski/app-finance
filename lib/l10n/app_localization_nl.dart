@@ -235,6 +235,21 @@ class AppLocalizationsNl extends AppLocalizations {
   String get chartBarRace => 'Staafdiagram voor categorieën';
 
   @override
+  String get chartFlow => 'Stroomdiagram: inkomsten en uitgaven per categorie';
+
+  @override
+  String get chartFlowCarried => 'Overgedragen';
+
+  @override
+  String get chartFlowDeficit => 'Overschreden';
+
+  @override
+  String get chartFlowOther => 'Overig';
+
+  @override
+  String get chartFlowUnspent => 'Niet uitgegeven';
+
+  @override
   String get chartForecast => 'Voorspellingsgrafiek';
 
   @override

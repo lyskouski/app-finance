@@ -235,6 +235,21 @@ class AppLocalizationsCs extends AppLocalizations {
   String get chartBarRace => 'Sloupcový závod pro kategorie';
 
   @override
+  String get chartFlow => 'Tokový graf: příjmy a výdaje podle kategorií';
+
+  @override
+  String get chartFlowCarried => 'Převedeno';
+
+  @override
+  String get chartFlowDeficit => 'Překročení';
+
+  @override
+  String get chartFlowOther => 'Ostatní';
+
+  @override
+  String get chartFlowUnspent => 'Neutraceno';
+
+  @override
   String get chartForecast => 'Předpovědní graf';
 
   @override

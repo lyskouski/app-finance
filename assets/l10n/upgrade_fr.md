@@ -8,6 +8,7 @@ _La liste complète des mises à jour peut être consultée via l'élément de n
 ### 8.8.0
 - Ajout de l'importation depuis d'autres applications : Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
 - Ajout de Plaid (États-Unis, Canada, Royaume-Uni, UE) : soldes et importation des opérations avec vos propres clés Plaid (l'offre gratuite Trial autorise 10 connexions bancaires)
+- Ajout d'un diagramme de flux aux métriques des comptes : les revenus du mois précédent et du mois en cours et leurs dépenses par catégorie
 
 ### 8.7.0
 - Ajout des Assistants IA (MCP) sur ordinateur : un serveur local protégé par jeton permet à Claude et à d'autres assistants IA de lire comptes, budgets, objectifs et opérations

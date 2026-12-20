@@ -2,7 +2,7 @@
 // Use of this source code is governed by a CC BY-NC-ND 4.0 license that can be found in the LICENSE file.
 
 import 'package:app_finance/_classes/herald/app_locale.dart';
-import 'package:app_finance/components/widgets/account_flow_chart.dart';
+import 'package:app_finance/components/widgets/candlestick_chart.dart';
 import 'package:app_finance/components/widgets/account_health_chart.dart';
 import 'package:app_finance/components/widgets/bill_ytd_chart.dart';
 import 'package:app_finance/components/widgets/budget_forecast_chart.dart';
@@ -34,7 +34,7 @@ class ComponentChart extends StatelessWidget {
     return Container(
       padding: EdgeInsets.all(ThemeHelper.getIndent()),
       child: switch (widgetType) {
-        ComponentChartType.accountFlow => const AccountFlowChart(),
+        ComponentChartType.accountFlow => const CandlestickChart(),
         ComponentChartType.accountHealth => const AccountHealthChart(),
         ComponentChartType.billYtd => const BillYtdChart(),
         ComponentChartType.budgetForecast => const BudgetForecastChart(),

@@ -234,6 +234,22 @@ class AppLocalizationsId extends AppLocalizations {
   String get chartBarRace => 'Balapan Batang untuk Kategori';
 
   @override
+  String get chartFlow =>
+      'Diagram alir: pemasukan dan pengeluaran per kategori';
+
+  @override
+  String get chartFlowCarried => 'Dibawa';
+
+  @override
+  String get chartFlowDeficit => 'Kelebihan belanja';
+
+  @override
+  String get chartFlowOther => 'Lainnya';
+
+  @override
+  String get chartFlowUnspent => 'Tidak terpakai';
+
+  @override
   String get chartForecast => 'Grafik Prakiraan';
 
   @override

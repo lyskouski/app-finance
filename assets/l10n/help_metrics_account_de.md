@@ -19,3 +19,13 @@ Zeitraum von einer Woche mit den nächsten Zuständen:
 
 Ein positiver Candlestick (in blau) zeigt einen Anstieg, während ein negativer (in rot) einen Rückgang des Geldflusses 
 in der Periode anzeigt.
+
+### Flussdiagramm: Einnahmen und Ausgaben nach Kategorien
+
+Ein Flussdiagramm zeigt, wohin die Einnahmen des vorherigen und des aktuellen Monats geflossen sind:
+- **Erster blauer Balken**: Einnahmen des vorherigen Monats, mit Bändern zu den Kategorien, für die sie ausgegeben wurden.
+- **Zweiter blauer Balken**: Einnahmen des aktuellen Monats mit ihren Ausgaben nach Kategorien.
+- **Nicht ausgegeben** (hellblau): im Monat übrig gebliebenes Geld; es wird in den nächsten Monat übertragen.
+- **Mehrausgaben** (rot): Ausgaben über dem im Monat verfügbaren Geld.
+
+Die kleinsten Kategorien werden als „Sonstiges“ zusammengefasst.

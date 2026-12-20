@@ -63,6 +63,7 @@ zastaniecca ŭ baku.
     - Limit biudžetu i vydatki ŭ miesiac
   - Rachunak:
     - Dyjahrama padsviečnikaŭ (OHLC).
+    - Dyjahrama patokaŭ: dachody i vydatki pa katehoryjach
     - Radar zdaroŭja dachodaŭ
     - Razmierkavańnie valiuty
   - Rachunki:
