@@ -23,12 +23,13 @@ class PieRadiusChart extends StatelessWidget {
     return SizedBox(
       width: width,
       height: width,
-      child: CustomPaint(
+      child: RepaintBoundary(
+          child: CustomPaint(
         painter: PieRadiusPainter(
           indent: 0.015,
           data: data,
         ),
-      ),
+      )),
     );
   }
 }

@@ -61,7 +61,8 @@ class OhlcChart extends StatelessWidget {
     return SizedBox(
       height: size.height,
       width: size.width,
-      child: CustomPaint(
+      child: RepaintBoundary(
+          child: CustomPaint(
         size: size,
         painter: OhlcChartPainter(
           indent: bg.shift,
@@ -78,7 +79,7 @@ class OhlcChart extends StatelessWidget {
           padding: EdgeInsets.only(top: indent / 4),
           child: Text(tooltip),
         ),
-      ),
+      )),
     );
   }
 }

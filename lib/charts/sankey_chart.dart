@@ -33,7 +33,8 @@ class SankeyChart extends StatelessWidget {
     return SizedBox(
       width: width,
       height: height,
-      child: CustomPaint(
+      child: RepaintBoundary(
+          child: CustomPaint(
         size: size,
         willChange: false,
         painter: SankeyChartPainter(
@@ -44,7 +45,7 @@ class SankeyChart extends StatelessWidget {
           textStyle: context.textTheme.bodySmall,
           format: formatter.format,
         ),
-      ),
+      )),
     );
   }
 }

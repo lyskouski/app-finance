@@ -56,7 +56,8 @@ class ForecastChart extends StatelessWidget {
     return SizedBox(
       height: size.height,
       width: size.width,
-      child: CustomPaint(
+      child: RepaintBoundary(
+          child: CustomPaint(
         size: size,
         painter: ForecastChartPainter(
           indent: bg.shift,
@@ -72,7 +73,7 @@ class ForecastChart extends StatelessWidget {
           padding: EdgeInsets.only(top: indent / 4),
           child: Text(tooltip),
         ),
-      ),
+      )),
     );
   }
 }

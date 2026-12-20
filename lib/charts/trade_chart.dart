@@ -90,7 +90,8 @@ class TradeChart extends StatelessWidget {
     return SizedBox(
       height: size.height,
       width: size.width,
-      child: CustomPaint(
+      child: RepaintBoundary(
+          child: CustomPaint(
         size: size,
         painter: LineChartPainter(
           indent: bg.shift,
@@ -107,7 +108,7 @@ class TradeChart extends StatelessWidget {
           padding: EdgeInsets.only(top: indent / 4),
           child: Text(tooltip),
         ),
-      ),
+      )),
     );
   }
 }
