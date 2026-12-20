@@ -289,6 +289,8 @@
             "type": "String"
         }
     },
+    "exportFileHint": "Ausgaben und Einnahmen werden in einer Tabelle gespeichert, ein Blatt pro Monat",
+    "exportToFile": "Export in Datei",
     "failData": "Abgezogener Betrag",
     "finTsApproved": "In der Banking-App freigegeben",
     "finTsBankCode": "Bankleitzahl (BLZ)",
@@ -342,7 +344,23 @@
     "icon": "Icon",
     "iconTooltip": "Icon auswählen",
     "ignoreTooltip": "Ignorieren",
+    "importAppHint": "Exportieren Sie die Transaktionen in der anderen App als CSV-Datei und wählen Sie die Datei hier aus",
+    "importFileHint": "Wählen Sie eine Datei mit Transaktionen oder einen Kontoauszug und ordnen Sie dann die Spalten zu",
+    "importFormatMismatch": "Die Datei sieht nicht wie ein Export aus {value} aus",
+    "@importFormatMismatch": {
+        "value": {
+            "type": "String"
+        }
+    },
+    "importFromApp": "Import aus einer anderen App",
+    "importFromFile": "Import aus Datei",
     "importHeadline": "Einfuhr/Ausfuhr",
+    "importNotImported": "Nicht importiert (Umbuchungen, geplante oder leere): {value}",
+    "@importNotImported": {
+        "value": {
+            "type": "int"
+        }
+    },
     "income": "Betrag des Einkommens",
     "incomeHeadline": "Einkommen",
     "incomeHealth": "Einkommens-Gesundheitsradar",

@@ -723,6 +723,12 @@ class AppLocalizationsJa extends AppLocalizations {
   }
 
   @override
+  String get exportFileHint => '支出と収入はスプレッドシートに保存されます（月ごとに1シート）';
+
+  @override
+  String get exportToFile => 'ファイルにエクスポート';
+
+  @override
   String get failData => '控除額';
 
   @override
@@ -846,7 +852,29 @@ class AppLocalizationsJa extends AppLocalizations {
   String get ignoreTooltip => '無視する';
 
   @override
+  String get importAppHint => '他のアプリで取引をCSVファイルにエクスポートし、ここでファイルを選択してください';
+
+  @override
+  String get importFileHint => '取引ファイルまたは銀行明細を選択し、列を対応付けてください';
+
+  @override
+  String importFormatMismatch(Object value) {
+    return 'このファイルは$valueのエクスポートではないようです';
+  }
+
+  @override
+  String get importFromApp => '他のアプリからインポート';
+
+  @override
+  String get importFromFile => 'ファイルからインポート';
+
+  @override
   String get importHeadline => '輸出入';
+
+  @override
+  String importNotImported(Object value) {
+    return 'インポートされなかった項目（振替、予定、空）: $value';
+  }
 
   @override
   String get income => '収入金額';

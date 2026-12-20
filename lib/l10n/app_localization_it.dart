@@ -734,6 +734,13 @@ class AppLocalizationsIt extends AppLocalizations {
   }
 
   @override
+  String get exportFileHint =>
+      'Spese ed entrate vengono salvate in un foglio di calcolo, un foglio per mese';
+
+  @override
+  String get exportToFile => 'Esporta su file';
+
+  @override
   String get failData => 'Importo Detrazione';
 
   @override
@@ -860,7 +867,31 @@ class AppLocalizationsIt extends AppLocalizations {
   String get ignoreTooltip => 'Ignora';
 
   @override
+  String get importAppHint =>
+      'Esporta le transazioni in un file CSV nell\'altra app, poi scegli il file qui';
+
+  @override
+  String get importFileHint =>
+      'Scegli un file con le transazioni o un estratto conto, poi associa le sue colonne';
+
+  @override
+  String importFormatMismatch(Object value) {
+    return 'Il file non sembra un\'esportazione di $value';
+  }
+
+  @override
+  String get importFromApp => 'Importa da un\'altra app';
+
+  @override
+  String get importFromFile => 'Importa da file';
+
+  @override
   String get importHeadline => 'Importazione / Esportazione';
+
+  @override
+  String importNotImported(Object value) {
+    return 'Non importate (trasferimenti, pianificate o vuote): $value';
+  }
 
   @override
   String get income => 'Importo del reddito';

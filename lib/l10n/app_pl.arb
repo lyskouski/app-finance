@@ -289,6 +289,8 @@
             "type": "String"
         }
     },
+    "exportFileHint": "Wydatki i przychody są zapisywane w arkuszu kalkulacyjnym, po jednym arkuszu na miesiąc",
+    "exportToFile": "Eksport do pliku",
     "failData": "Kwota odliczenia",
     "finTsApproved": "Zatwierdzono w aplikacji bankowej",
     "finTsBankCode": "Kod banku (BLZ)",
@@ -342,7 +344,23 @@
     "icon": "Ikona",
     "iconTooltip": "Wybierz ikonę",
     "ignoreTooltip": "Ignoruj",
+    "importAppHint": "Wyeksportuj transakcje do pliku CSV w innej aplikacji, a następnie wybierz plik tutaj",
+    "importFileHint": "Wybierz plik z transakcjami lub wyciąg bankowy, a następnie przypisz jego kolumny",
+    "importFormatMismatch": "Plik nie wygląda na eksport z {value}",
+    "@importFormatMismatch": {
+        "value": {
+            "type": "String"
+        }
+    },
+    "importFromApp": "Import z innej aplikacji",
+    "importFromFile": "Import z pliku",
     "importHeadline": "Import / Eksport",
+    "importNotImported": "Nie zaimportowano (przelewy, zaplanowane lub puste): {value}",
+    "@importNotImported": {
+        "value": {
+            "type": "int"
+        }
+    },
     "income": "Kwota dochodu",
     "incomeHeadline": "Dochód",
     "incomeHealth": "Radar stanu dochodów",

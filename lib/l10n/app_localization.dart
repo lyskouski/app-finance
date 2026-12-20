@@ -1507,6 +1507,18 @@ abstract class AppLocalizations {
   /// **'Export as .{value}-file'**
   String exportFile(Object value);
 
+  /// No description provided for @exportFileHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Bills and income are saved into a spreadsheet, one sheet per month'**
+  String get exportFileHint;
+
+  /// No description provided for @exportToFile.
+  ///
+  /// In en, this message translates to:
+  /// **'Export to File'**
+  String get exportToFile;
+
   /// No description provided for @failData.
   ///
   /// In en, this message translates to:
@@ -1735,11 +1747,47 @@ abstract class AppLocalizations {
   /// **'Ignore'**
   String get ignoreTooltip;
 
+  /// No description provided for @importAppHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Export the transactions into a CSV file in the other app, then pick the file here'**
+  String get importAppHint;
+
+  /// No description provided for @importFileHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick a file with transactions or a bank statement, then map its columns'**
+  String get importFileHint;
+
+  /// No description provided for @importFormatMismatch.
+  ///
+  /// In en, this message translates to:
+  /// **'The file does not look like an export of {value}'**
+  String importFormatMismatch(Object value);
+
+  /// No description provided for @importFromApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Import from Another App'**
+  String get importFromApp;
+
+  /// No description provided for @importFromFile.
+  ///
+  /// In en, this message translates to:
+  /// **'Import from File'**
+  String get importFromFile;
+
   /// No description provided for @importHeadline.
   ///
   /// In en, this message translates to:
   /// **'Import / Export'**
   String get importHeadline;
+
+  /// No description provided for @importNotImported.
+  ///
+  /// In en, this message translates to:
+  /// **'Not imported (transfers, planned or empty): {value}'**
+  String importNotImported(Object value);
 
   /// No description provided for @income.
   ///

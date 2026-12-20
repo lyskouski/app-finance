@@ -289,6 +289,8 @@
             "type": "String"
         }
     },
+    "exportFileHint": "Výdaje a příjmy se uloží do tabulky, jeden list na měsíc",
+    "exportToFile": "Export do souboru",
     "failData": "Odečtená částka",
     "finTsApproved": "Schváleno v bankovní aplikaci",
     "finTsBankCode": "Kód banky (BLZ)",
@@ -342,7 +344,23 @@
     "icon": "Ikonka",
     "iconTooltip": "Vybrat ikonu",
     "ignoreTooltip": "Ignorovat",
+    "importAppHint": "Exportujte transakce do souboru CSV v jiné aplikaci a poté zde soubor vyberte",
+    "importFileHint": "Vyberte soubor s transakcemi nebo bankovní výpis a poté přiřaďte jeho sloupce",
+    "importFormatMismatch": "Soubor nevypadá jako export z {value}",
+    "@importFormatMismatch": {
+        "value": {
+            "type": "String"
+        }
+    },
+    "importFromApp": "Import z jiné aplikace",
+    "importFromFile": "Import ze souboru",
     "importHeadline": "Import / export",
+    "importNotImported": "Neimportováno (převody, plánované nebo prázdné): {value}",
+    "@importNotImported": {
+        "value": {
+            "type": "int"
+        }
+    },
     "income": "Výše příjmu",
     "incomeHeadline": "Příjem",
     "incomeHealth": "Radar stavu příjmů",

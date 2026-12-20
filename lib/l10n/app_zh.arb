@@ -289,6 +289,8 @@
             "type": "String"
         }
     },
+    "exportFileHint": "支出和收入将保存到电子表格中，每月一个工作表",
+    "exportToFile": "导出到文件",
     "failData": "扣除金额",
     "finTsApproved": "已在银行应用中批准",
     "finTsBankCode": "银行代码 (BLZ)",
@@ -342,7 +344,23 @@
     "icon": "图标",
     "iconTooltip": "选择图标",
     "ignoreTooltip": "忽略",
+    "importAppHint": "在其他应用中将交易导出为 CSV 文件，然后在此处选择该文件",
+    "importFileHint": "选择包含交易的文件或银行对账单，然后映射其列",
+    "importFormatMismatch": "该文件看起来不是 {value} 的导出文件",
+    "@importFormatMismatch": {
+        "value": {
+            "type": "String"
+        }
+    },
+    "importFromApp": "从其他应用导入",
+    "importFromFile": "从文件导入",
     "importHeadline": "进口/出口",
+    "importNotImported": "未导入（转账、计划或空白）：{value}",
+    "@importNotImported": {
+        "value": {
+            "type": "int"
+        }
+    },
     "income": "收入金额",
     "incomeHeadline": "收入",
     "incomeHealth": "收入健康雷达",

@@ -731,6 +731,13 @@ class AppLocalizationsPl extends AppLocalizations {
   }
 
   @override
+  String get exportFileHint =>
+      'Wydatki i przychody są zapisywane w arkuszu kalkulacyjnym, po jednym arkuszu na miesiąc';
+
+  @override
+  String get exportToFile => 'Eksport do pliku';
+
+  @override
   String get failData => 'Kwota odliczenia';
 
   @override
@@ -855,7 +862,31 @@ class AppLocalizationsPl extends AppLocalizations {
   String get ignoreTooltip => 'Ignoruj';
 
   @override
+  String get importAppHint =>
+      'Wyeksportuj transakcje do pliku CSV w innej aplikacji, a następnie wybierz plik tutaj';
+
+  @override
+  String get importFileHint =>
+      'Wybierz plik z transakcjami lub wyciąg bankowy, a następnie przypisz jego kolumny';
+
+  @override
+  String importFormatMismatch(Object value) {
+    return 'Plik nie wygląda na eksport z $value';
+  }
+
+  @override
+  String get importFromApp => 'Import z innej aplikacji';
+
+  @override
+  String get importFromFile => 'Import z pliku';
+
+  @override
   String get importHeadline => 'Import / Eksport';
+
+  @override
+  String importNotImported(Object value) {
+    return 'Nie zaimportowano (przelewy, zaplanowane lub puste): $value';
+  }
 
   @override
   String get income => 'Kwota dochodu';

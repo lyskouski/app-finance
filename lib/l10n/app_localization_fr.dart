@@ -735,6 +735,13 @@ class AppLocalizationsFr extends AppLocalizations {
   }
 
   @override
+  String get exportFileHint =>
+      'Les dépenses et les revenus sont enregistrés dans un tableur, une feuille par mois';
+
+  @override
+  String get exportToFile => 'Exporter vers un fichier';
+
+  @override
   String get failData => 'Montant de la déduction';
 
   @override
@@ -862,7 +869,31 @@ class AppLocalizationsFr extends AppLocalizations {
   String get ignoreTooltip => 'Ignorer';
 
   @override
+  String get importAppHint =>
+      'Exportez les transactions dans un fichier CSV depuis l\'autre application, puis choisissez le fichier ici';
+
+  @override
+  String get importFileHint =>
+      'Choisissez un fichier de transactions ou un relevé bancaire, puis associez ses colonnes';
+
+  @override
+  String importFormatMismatch(Object value) {
+    return 'Le fichier ne ressemble pas à un export de $value';
+  }
+
+  @override
+  String get importFromApp => 'Importer depuis une autre application';
+
+  @override
+  String get importFromFile => 'Importer depuis un fichier';
+
+  @override
   String get importHeadline => 'Importation / Exportation';
+
+  @override
+  String importNotImported(Object value) {
+    return 'Non importées (virements, planifiées ou vides) : $value';
+  }
 
   @override
   String get income => 'Montant du revenu';

@@ -16,7 +16,7 @@ import 'package:material_ui/material_ui.dart';
 class RecoverFileForm extends StatefulWidget {
   final Function cbMessage;
   final Function cbProgress;
-  final Function cbType;
+  final void Function(RecoveryType value) cbType;
   final Function cbFinal;
   final String message;
 

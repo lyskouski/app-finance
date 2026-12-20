@@ -732,6 +732,13 @@ class AppLocalizationsRu extends AppLocalizations {
   }
 
   @override
+  String get exportFileHint =>
+      'Расходы и доходы сохраняются в таблицу, по листу на каждый месяц';
+
+  @override
+  String get exportToFile => 'Экспорт в файл';
+
+  @override
   String get failData => 'Размер вычета';
 
   @override
@@ -858,7 +865,31 @@ class AppLocalizationsRu extends AppLocalizations {
   String get ignoreTooltip => 'Игнорировать';
 
   @override
+  String get importAppHint =>
+      'Экспортируйте транзакции в CSV-файл в другом приложении, затем выберите файл здесь';
+
+  @override
+  String get importFileHint =>
+      'Выберите файл с транзакциями или банковскую выписку, затем сопоставьте его столбцы';
+
+  @override
+  String importFormatMismatch(Object value) {
+    return 'Файл не похож на экспорт из $value';
+  }
+
+  @override
+  String get importFromApp => 'Импорт из другого приложения';
+
+  @override
+  String get importFromFile => 'Импорт из файла';
+
+  @override
   String get importHeadline => 'Импорт / Экспорт';
+
+  @override
+  String importNotImported(Object value) {
+    return 'Не импортировано (переводы, запланированные или пустые): $value';
+  }
 
   @override
   String get income => 'Сумма дохода';

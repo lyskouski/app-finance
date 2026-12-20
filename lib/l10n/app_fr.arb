@@ -289,6 +289,8 @@
             "type": "String"
         }
     },
+    "exportFileHint": "Les dépenses et les revenus sont enregistrés dans un tableur, une feuille par mois",
+    "exportToFile": "Exporter vers un fichier",
     "failData": "Montant de la déduction",
     "finTsApproved": "Approuvé dans l'application bancaire",
     "finTsBankCode": "Code bancaire (BLZ)",
@@ -342,7 +344,23 @@
     "icon": "Icône",
     "iconTooltip": "Sélectionner l'icône",
     "ignoreTooltip": "Ignorer",
+    "importAppHint": "Exportez les transactions dans un fichier CSV depuis l'autre application, puis choisissez le fichier ici",
+    "importFileHint": "Choisissez un fichier de transactions ou un relevé bancaire, puis associez ses colonnes",
+    "importFormatMismatch": "Le fichier ne ressemble pas à un export de {value}",
+    "@importFormatMismatch": {
+        "value": {
+            "type": "String"
+        }
+    },
+    "importFromApp": "Importer depuis une autre application",
+    "importFromFile": "Importer depuis un fichier",
     "importHeadline": "Importation / Exportation",
+    "importNotImported": "Non importées (virements, planifiées ou vides) : {value}",
+    "@importNotImported": {
+        "value": {
+            "type": "int"
+        }
+    },
     "income": "Montant du revenu",
     "incomeHeadline": "Revenu",
     "incomeHealth": "Radar de santé du revenu",

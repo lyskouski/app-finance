@@ -289,6 +289,8 @@
             "type": "String"
         }
     },
+    "exportFileHint": "Giderler ve gelirler her ay için bir sayfa olacak şekilde bir elektronik tabloya kaydedilir",
+    "exportToFile": "Dosyaya Dışa Aktar",
     "failData": "Tutar Kesintisi",
     "finTsApproved": "Banka uygulamasında onaylandı",
     "finTsBankCode": "Banka kodu (BLZ)",
@@ -342,7 +344,23 @@
     "icon": "Simge",
     "iconTooltip": "Simge Seçin",
     "ignoreTooltip": "Görmezden gel",
+    "importAppHint": "İşlemleri diğer uygulamada bir CSV dosyasına aktarın, ardından dosyayı burada seçin",
+    "importFileHint": "İşlemler içeren bir dosya veya banka ekstresi seçin, ardından sütunlarını eşleyin",
+    "importFormatMismatch": "Dosya {value} dışa aktarımına benzemiyor",
+    "@importFormatMismatch": {
+        "value": {
+            "type": "String"
+        }
+    },
+    "importFromApp": "Başka Uygulamadan İçe Aktar",
+    "importFromFile": "Dosyadan İçe Aktar",
     "importHeadline": "İthalat / İhracat",
+    "importNotImported": "İçe aktarılmadı (transferler, planlanmış veya boş): {value}",
+    "@importNotImported": {
+        "value": {
+            "type": "int"
+        }
+    },
     "income": "Gelir Miktarı",
     "incomeHeadline": "Gelir",
     "incomeHealth": "Gelir Sağlığı Radarı",

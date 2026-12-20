@@ -732,6 +732,13 @@ class AppLocalizationsUk extends AppLocalizations {
   }
 
   @override
+  String get exportFileHint =>
+      'Витрати й доходи зберігаються в таблицю, по аркушу на кожен місяць';
+
+  @override
+  String get exportToFile => 'Експорт у файл';
+
+  @override
   String get failData => 'Сума відрахування';
 
   @override
@@ -858,7 +865,31 @@ class AppLocalizationsUk extends AppLocalizations {
   String get ignoreTooltip => 'Ігнорувати';
 
   @override
+  String get importAppHint =>
+      'Експортуйте транзакції у CSV-файл в іншій програмі, потім виберіть файл тут';
+
+  @override
+  String get importFileHint =>
+      'Виберіть файл із транзакціями або банківську виписку, потім зіставте його стовпці';
+
+  @override
+  String importFormatMismatch(Object value) {
+    return 'Файл не схожий на експорт із $value';
+  }
+
+  @override
+  String get importFromApp => 'Імпорт з іншої програми';
+
+  @override
+  String get importFromFile => 'Імпорт з файлу';
+
+  @override
   String get importHeadline => 'Імпорт / Експорт';
+
+  @override
+  String importNotImported(Object value) {
+    return 'Не імпортовано (перекази, заплановані або порожні): $value';
+  }
 
   @override
   String get income => 'Сума прибутку';

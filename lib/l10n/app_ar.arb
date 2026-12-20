@@ -289,6 +289,8 @@
             "type": "String"
         }
     },
+    "exportFileHint": "تُحفظ المصروفات والإيرادات في جدول بيانات، ورقة لكل شهر",
+    "exportToFile": "التصدير إلى ملف",
     "failData": "المبلغ المستقطع",
     "finTsApproved": "تمت الموافقة في تطبيق البنك",
     "finTsBankCode": "رمز البنك (BLZ)",
@@ -342,7 +344,23 @@
     "icon": "أيقونة",
     "iconTooltip": "تحديد الأيقونة",
     "ignoreTooltip": "تجاهل",
+    "importAppHint": "صدّر المعاملات إلى ملف CSV في التطبيق الآخر، ثم اختر الملف هنا",
+    "importFileHint": "اختر ملفًا يحتوي على معاملات أو كشف حساب بنكي، ثم طابق أعمدته",
+    "importFormatMismatch": "لا يبدو الملف تصديرًا من {value}",
+    "@importFormatMismatch": {
+        "value": {
+            "type": "String"
+        }
+    },
+    "importFromApp": "الاستيراد من تطبيق آخر",
+    "importFromFile": "الاستيراد من ملف",
     "importHeadline": "الاستيراد/التصدير",
+    "importNotImported": "لم يتم استيرادها (تحويلات أو مجدولة أو فارغة): {value}",
+    "@importNotImported": {
+        "value": {
+            "type": "int"
+        }
+    },
     "income": "مبلغ الدخل",
     "incomeHeadline": "الدخل",
     "incomeHealth": "رادار صحة الدخل",

@@ -731,6 +731,13 @@ class AppLocalizationsCs extends AppLocalizations {
   }
 
   @override
+  String get exportFileHint =>
+      'Výdaje a příjmy se uloží do tabulky, jeden list na měsíc';
+
+  @override
+  String get exportToFile => 'Export do souboru';
+
+  @override
   String get failData => 'Odečtená částka';
 
   @override
@@ -856,7 +863,31 @@ class AppLocalizationsCs extends AppLocalizations {
   String get ignoreTooltip => 'Ignorovat';
 
   @override
+  String get importAppHint =>
+      'Exportujte transakce do souboru CSV v jiné aplikaci a poté zde soubor vyberte';
+
+  @override
+  String get importFileHint =>
+      'Vyberte soubor s transakcemi nebo bankovní výpis a poté přiřaďte jeho sloupce';
+
+  @override
+  String importFormatMismatch(Object value) {
+    return 'Soubor nevypadá jako export z $value';
+  }
+
+  @override
+  String get importFromApp => 'Import z jiné aplikace';
+
+  @override
+  String get importFromFile => 'Import ze souboru';
+
+  @override
   String get importHeadline => 'Import / export';
+
+  @override
+  String importNotImported(Object value) {
+    return 'Neimportováno (převody, plánované nebo prázdné): $value';
+  }
 
   @override
   String get income => 'Výše příjmu';

@@ -289,6 +289,8 @@
             "type": "String"
         }
     },
+    "exportFileHint": "支出と収入はスプレッドシートに保存されます（月ごとに1シート）",
+    "exportToFile": "ファイルにエクスポート",
     "failData": "控除額",
     "finTsApproved": "銀行アプリで承認済み",
     "finTsBankCode": "銀行コード (BLZ)",
@@ -342,7 +344,23 @@
     "icon": "アイコン",
     "iconTooltip": "アイコンを選択",
     "ignoreTooltip": "無視する",
+    "importAppHint": "他のアプリで取引をCSVファイルにエクスポートし、ここでファイルを選択してください",
+    "importFileHint": "取引ファイルまたは銀行明細を選択し、列を対応付けてください",
+    "importFormatMismatch": "このファイルは{value}のエクスポートではないようです",
+    "@importFormatMismatch": {
+        "value": {
+            "type": "String"
+        }
+    },
+    "importFromApp": "他のアプリからインポート",
+    "importFromFile": "ファイルからインポート",
     "importHeadline": "輸出入",
+    "importNotImported": "インポートされなかった項目（振替、予定、空）: {value}",
+    "@importNotImported": {
+        "value": {
+            "type": "int"
+        }
+    },
     "income": "収入金額",
     "incomeHeadline": "収入",
     "incomeHealth": "所得健康レーダー",

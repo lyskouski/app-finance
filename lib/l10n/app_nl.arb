@@ -289,6 +289,8 @@
             "type": "String"
         }
     },
+    "exportFileHint": "Uitgaven en inkomsten worden opgeslagen in een spreadsheet, één blad per maand",
+    "exportToFile": "Exporteren naar bestand",
     "failData": "Bedrag Aftrek",
     "finTsApproved": "Goedgekeurd in de bankapp",
     "finTsBankCode": "Bankcode (BLZ)",
@@ -342,7 +344,23 @@
     "icon": "Icoon",
     "iconTooltip": "Selecteer Pictogram",
     "ignoreTooltip": "Negeren",
+    "importAppHint": "Exporteer de transacties naar een CSV-bestand in de andere app en kies het bestand hier",
+    "importFileHint": "Kies een bestand met transacties of een bankafschrift en wijs daarna de kolommen toe",
+    "importFormatMismatch": "Het bestand lijkt geen export van {value}",
+    "@importFormatMismatch": {
+        "value": {
+            "type": "String"
+        }
+    },
+    "importFromApp": "Importeren uit een andere app",
+    "importFromFile": "Importeren uit bestand",
     "importHeadline": "Importeren / Exporteren",
+    "importNotImported": "Niet geïmporteerd (overboekingen, gepland of leeg): {value}",
+    "@importNotImported": {
+        "value": {
+            "type": "int"
+        }
+    },
     "income": "Bedrag inkomen",
     "incomeHeadline": "Inkomen",
     "incomeHealth": "Inkomen gezondheidsradar",

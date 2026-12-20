@@ -289,6 +289,8 @@
             "type": "String"
         }
     },
+    "exportFileHint": "Vydatki i dachody zachoŭvajucca ŭ tablicu, pa arkušy na kožny miesiac",
+    "exportToFile": "Ekspart u fajl",
     "failData": "Suma vyliku",
     "finTsApproved": "Pacvierdžana ŭ bankaŭskaj prahramie",
     "finTsBankCode": "Kod banka (BLZ)",
@@ -342,7 +344,23 @@
     "icon": "Značok",
     "iconTooltip": "Abiarycie Značok",
     "ignoreTooltip": "Ihnaravać",
+    "importAppHint": "Ekspartujcie tranzakcyi ŭ CSV-fajl u inšaj prahramie, zatym abiarycie fajl tut",
+    "importFileHint": "Abiarycie fajl z tranzakcyjami ci bankaŭskuju vypisku, zatym supastaŭcie jaho slupki",
+    "importFormatMismatch": "Fajl nie padobny na ekspart z {value}",
+    "@importFormatMismatch": {
+        "value": {
+            "type": "String"
+        }
+    },
+    "importFromApp": "Impart z inšaj prahramy",
+    "importFromFile": "Impart z fajla",
     "importHeadline": "Impart / Ekspart",
+    "importNotImported": "Nie impartavana (pierakidy, zaplanavanyja ci pustyja): {value}",
+    "@importNotImported": {
+        "value": {
+            "type": "int"
+        }
+    },
     "income": "Suma Prybytku",
     "incomeHeadline": "Dachod",
     "incomeHealth": "Radar Zdaroŭja Dachodaŭ",

@@ -734,6 +734,13 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
+  String get exportFileHint =>
+      'As despesas e as receitas são guardadas numa folha de cálculo, uma folha por mês';
+
+  @override
+  String get exportToFile => 'Exportar para ficheiro';
+
+  @override
   String get failData => 'Dedução do montante';
 
   @override
@@ -859,7 +866,31 @@ class AppLocalizationsPt extends AppLocalizations {
   String get ignoreTooltip => 'Ignorar';
 
   @override
+  String get importAppHint =>
+      'Exporte as transações para um ficheiro CSV na outra aplicação e depois escolha o ficheiro aqui';
+
+  @override
+  String get importFileHint =>
+      'Escolha um ficheiro com transações ou um extrato bancário e depois associe as suas colunas';
+
+  @override
+  String importFormatMismatch(Object value) {
+    return 'O ficheiro não parece uma exportação de $value';
+  }
+
+  @override
+  String get importFromApp => 'Importar de outra aplicação';
+
+  @override
+  String get importFromFile => 'Importar de ficheiro';
+
+  @override
   String get importHeadline => 'Importação / Exportação';
+
+  @override
+  String importNotImported(Object value) {
+    return 'Não importadas (transferências, agendadas ou vazias): $value';
+  }
 
   @override
   String get income => 'Montante do rendimento';
@@ -2549,6 +2580,13 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
   }
 
   @override
+  String get exportFileHint =>
+      'As despesas e as receitas são salvas em uma planilha, uma aba por mês';
+
+  @override
+  String get exportToFile => 'Exportar para arquivo';
+
+  @override
   String get failData => 'Dedução do valor';
 
   @override
@@ -2673,7 +2711,31 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
   String get ignoreTooltip => 'Ignorar';
 
   @override
+  String get importAppHint =>
+      'Exporte as transações para um arquivo CSV no outro aplicativo e depois escolha o arquivo aqui';
+
+  @override
+  String get importFileHint =>
+      'Escolha um arquivo com transações ou um extrato bancário e depois associe suas colunas';
+
+  @override
+  String importFormatMismatch(Object value) {
+    return 'O arquivo não parece uma exportação do $value';
+  }
+
+  @override
+  String get importFromApp => 'Importar de outro aplicativo';
+
+  @override
+  String get importFromFile => 'Importar de arquivo';
+
+  @override
   String get importHeadline => 'Importação / Exportação';
+
+  @override
+  String importNotImported(Object value) {
+    return 'Não importadas (transferências, agendadas ou vazias): $value';
+  }
 
   @override
   String get income => 'Valor do rendimento';

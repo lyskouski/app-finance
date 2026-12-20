@@ -720,6 +720,12 @@ class AppLocalizationsZh extends AppLocalizations {
   }
 
   @override
+  String get exportFileHint => '支出和收入将保存到电子表格中，每月一个工作表';
+
+  @override
+  String get exportToFile => '导出到文件';
+
+  @override
   String get failData => '扣除金额';
 
   @override
@@ -841,7 +847,29 @@ class AppLocalizationsZh extends AppLocalizations {
   String get ignoreTooltip => '忽略';
 
   @override
+  String get importAppHint => '在其他应用中将交易导出为 CSV 文件，然后在此处选择该文件';
+
+  @override
+  String get importFileHint => '选择包含交易的文件或银行对账单，然后映射其列';
+
+  @override
+  String importFormatMismatch(Object value) {
+    return '该文件看起来不是 $value 的导出文件';
+  }
+
+  @override
+  String get importFromApp => '从其他应用导入';
+
+  @override
+  String get importFromFile => '从文件导入';
+
+  @override
   String get importHeadline => '进口/出口';
+
+  @override
+  String importNotImported(Object value) {
+    return '未导入（转账、计划或空白）：$value';
+  }
 
   @override
   String get income => '收入金额';
@@ -2476,6 +2504,12 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
   }
 
   @override
+  String get exportFileHint => '支出和收入會儲存到試算表中，每月一個工作表';
+
+  @override
+  String get exportToFile => '匯出到檔案';
+
+  @override
   String get failData => '扣除金額';
 
   @override
@@ -2597,7 +2631,29 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
   String get ignoreTooltip => '忽略';
 
   @override
+  String get importAppHint => '在其他應用程式中將交易匯出為 CSV 檔案，然後在此處選擇該檔案';
+
+  @override
+  String get importFileHint => '選擇包含交易的檔案或銀行對帳單，然後對應其欄位';
+
+  @override
+  String importFormatMismatch(Object value) {
+    return '該檔案看起來不是 $value 的匯出檔案';
+  }
+
+  @override
+  String get importFromApp => '從其他應用程式匯入';
+
+  @override
+  String get importFromFile => '從檔案匯入';
+
+  @override
   String get importHeadline => '進口/出口';
+
+  @override
+  String importNotImported(Object value) {
+    return '未匯入（轉帳、排程或空白）：$value';
+  }
 
   @override
   String get income => '收入金額';

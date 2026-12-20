@@ -733,6 +733,13 @@ class AppLocalizationsKa extends AppLocalizations {
   }
 
   @override
+  String get exportFileHint =>
+      'ხარჯები და შემოსავლები ინახება ცხრილში, თითო ფურცელი თითო თვეზე';
+
+  @override
+  String get exportToFile => 'ექსპორტი ფაილში';
+
+  @override
   String get failData => 'თანხის შემცირება';
 
   @override
@@ -859,7 +866,31 @@ class AppLocalizationsKa extends AppLocalizations {
   String get ignoreTooltip => 'იგნორირება';
 
   @override
+  String get importAppHint =>
+      'გაიტანეთ ტრანზაქციები CSV ფაილში სხვა აპლიკაციაში, შემდეგ აირჩიეთ ფაილი აქ';
+
+  @override
+  String get importFileHint =>
+      'აირჩიეთ ფაილი ტრანზაქციებით ან საბანკო ამონაწერი, შემდეგ შეუსაბამეთ მისი სვეტები';
+
+  @override
+  String importFormatMismatch(Object value) {
+    return 'ფაილი არ ჰგავს $value-ის ექსპორტს';
+  }
+
+  @override
+  String get importFromApp => 'იმპორტი სხვა აპლიკაციიდან';
+
+  @override
+  String get importFromFile => 'იმპორტი ფაილიდან';
+
+  @override
   String get importHeadline => 'იმპორტი / ექსპორტი';
+
+  @override
+  String importNotImported(Object value) {
+    return 'არ არის იმპორტირებული (გადარიცხვები, დაგეგმილი ან ცარიელი): $value';
+  }
 
   @override
   String get income => 'შემოსავლის რაოდენობა';

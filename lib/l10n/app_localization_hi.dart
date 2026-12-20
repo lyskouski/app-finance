@@ -731,6 +731,13 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
+  String get exportFileHint =>
+      'खर्च और आय एक स्प्रेडशीट में सहेजे जाते हैं, हर महीने के लिए एक शीट';
+
+  @override
+  String get exportToFile => 'फ़ाइल में निर्यात करें';
+
+  @override
   String get failData => 'राशि कटौती';
 
   @override
@@ -856,7 +863,31 @@ class AppLocalizationsHi extends AppLocalizations {
   String get ignoreTooltip => 'अनदेखा करना';
 
   @override
+  String get importAppHint =>
+      'दूसरे ऐप में लेनदेन को CSV फ़ाइल में निर्यात करें, फिर फ़ाइल यहाँ चुनें';
+
+  @override
+  String get importFileHint =>
+      'लेनदेन या बैंक स्टेटमेंट वाली फ़ाइल चुनें, फिर उसके कॉलम मिलाएँ';
+
+  @override
+  String importFormatMismatch(Object value) {
+    return 'फ़ाइल $value के निर्यात जैसी नहीं दिखती';
+  }
+
+  @override
+  String get importFromApp => 'दूसरे ऐप से आयात करें';
+
+  @override
+  String get importFromFile => 'फ़ाइल से आयात करें';
+
+  @override
   String get importHeadline => 'आयात / निर्यात';
+
+  @override
+  String importNotImported(Object value) {
+    return 'आयात नहीं हुए (स्थानांतरण, नियोजित या खाली): $value';
+  }
 
   @override
   String get income => 'आय की राशि';

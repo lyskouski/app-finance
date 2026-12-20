@@ -289,6 +289,8 @@
             "type": "String"
         }
     },
+    "exportFileHint": "支出和收入會儲存到試算表中，每月一個工作表",
+    "exportToFile": "匯出到檔案",
     "failData": "扣除金額",
     "finTsApproved": "已在銀行應用程式中核准",
     "finTsBankCode": "銀行代碼 (BLZ)",
@@ -342,7 +344,23 @@
     "icon": "圖示",
     "iconTooltip": "選擇圖示",
     "ignoreTooltip": "忽略",
+    "importAppHint": "在其他應用程式中將交易匯出為 CSV 檔案，然後在此處選擇該檔案",
+    "importFileHint": "選擇包含交易的檔案或銀行對帳單，然後對應其欄位",
+    "importFormatMismatch": "該檔案看起來不是 {value} 的匯出檔案",
+    "@importFormatMismatch": {
+        "value": {
+            "type": "String"
+        }
+    },
+    "importFromApp": "從其他應用程式匯入",
+    "importFromFile": "從檔案匯入",
     "importHeadline": "進口/出口",
+    "importNotImported": "未匯入（轉帳、排程或空白）：{value}",
+    "@importNotImported": {
+        "value": {
+            "type": "int"
+        }
+    },
     "income": "收入金額",
     "incomeHeadline": "收入",
     "incomeHealth": "收入健康雷達",

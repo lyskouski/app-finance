@@ -289,6 +289,8 @@
             "type": "String"
         }
     },
+    "exportFileHint": "Pengeluaran dan pemasukan disimpan ke spreadsheet, satu lembar per bulan",
+    "exportToFile": "Ekspor ke File",
     "failData": "Pengurangan Jumlah",
     "finTsApproved": "Disetujui di aplikasi bank",
     "finTsBankCode": "Kode bank (BLZ)",
@@ -342,7 +344,23 @@
     "icon": "Ikon",
     "iconTooltip": "Pilih Ikon",
     "ignoreTooltip": "Abaikan",
+    "importAppHint": "Ekspor transaksi ke file CSV di aplikasi lain, lalu pilih file tersebut di sini",
+    "importFileHint": "Pilih file berisi transaksi atau rekening koran, lalu petakan kolomnya",
+    "importFormatMismatch": "File tidak terlihat seperti ekspor dari {value}",
+    "@importFormatMismatch": {
+        "value": {
+            "type": "String"
+        }
+    },
+    "importFromApp": "Impor dari Aplikasi Lain",
+    "importFromFile": "Impor dari File",
     "importHeadline": "Impor / Ekspor",
+    "importNotImported": "Tidak diimpor (transfer, terjadwal, atau kosong): {value}",
+    "@importNotImported": {
+        "value": {
+            "type": "int"
+        }
+    },
     "income": "Jumlah Pemasukan",
     "incomeHeadline": "Pemasukan",
     "incomeHealth": "Radar Kesehatan Pemasukan",

@@ -40,8 +40,8 @@ void main() {
     await tester.pumpAndSettle();
 
     final tab = tester.state<ImportTabState>(find.byType(ImportTab));
-    expect(find.text('Pick .mt940-file'), findsOneWidget);
-    expect(find.text('Pick .camt.053-file'), findsOneWidget);
+    expect(find.text('SWIFT MT940 (.mt940)'), findsOneWidget);
+    expect(find.text('ISO 20022 camt.053 (.xml)'), findsOneWidget);
 
     Future<void> import() async {
       final picker = FilePicker([StatementParser.camtFormat]);

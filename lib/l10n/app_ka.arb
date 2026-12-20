@@ -289,6 +289,8 @@
             "type": "String"
         }
     },
+    "exportFileHint": "ხარჯები და შემოსავლები ინახება ცხრილში, თითო ფურცელი თითო თვეზე",
+    "exportToFile": "ექსპორტი ფაილში",
     "failData": "თანხის შემცირება",
     "finTsApproved": "დადასტურებულია ბანკის აპლიკაციაში",
     "finTsBankCode": "ბანკის კოდი (BLZ)",
@@ -342,7 +344,23 @@
     "icon": "აიკონა",
     "iconTooltip": "აიკონის არჩევა",
     "ignoreTooltip": "იგნორირება",
+    "importAppHint": "გაიტანეთ ტრანზაქციები CSV ფაილში სხვა აპლიკაციაში, შემდეგ აირჩიეთ ფაილი აქ",
+    "importFileHint": "აირჩიეთ ფაილი ტრანზაქციებით ან საბანკო ამონაწერი, შემდეგ შეუსაბამეთ მისი სვეტები",
+    "importFormatMismatch": "ფაილი არ ჰგავს {value}-ის ექსპორტს",
+    "@importFormatMismatch": {
+        "value": {
+            "type": "String"
+        }
+    },
+    "importFromApp": "იმპორტი სხვა აპლიკაციიდან",
+    "importFromFile": "იმპორტი ფაილიდან",
     "importHeadline": "იმპორტი / ექსპორტი",
+    "importNotImported": "არ არის იმპორტირებული (გადარიცხვები, დაგეგმილი ან ცარიელი): {value}",
+    "@importNotImported": {
+        "value": {
+            "type": "int"
+        }
+    },
     "income": "შემოსავლის რაოდენობა",
     "incomeHeadline": "შემოსავალი",
     "incomeHealth": "შემოსავლის ჯანმრთელობის რადარი",

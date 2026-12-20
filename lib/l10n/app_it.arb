@@ -289,6 +289,8 @@
             "type": "String"
         }
     },
+    "exportFileHint": "Spese ed entrate vengono salvate in un foglio di calcolo, un foglio per mese",
+    "exportToFile": "Esporta su file",
     "failData": "Importo Detrazione",
     "finTsApproved": "Approvato nell'app della banca",
     "finTsBankCode": "Codice bancario (BLZ)",
@@ -342,7 +344,23 @@
     "icon": "Icona",
     "iconTooltip": "Selezionare l'icona",
     "ignoreTooltip": "Ignora",
+    "importAppHint": "Esporta le transazioni in un file CSV nell'altra app, poi scegli il file qui",
+    "importFileHint": "Scegli un file con le transazioni o un estratto conto, poi associa le sue colonne",
+    "importFormatMismatch": "Il file non sembra un'esportazione di {value}",
+    "@importFormatMismatch": {
+        "value": {
+            "type": "String"
+        }
+    },
+    "importFromApp": "Importa da un'altra app",
+    "importFromFile": "Importa da file",
     "importHeadline": "Importazione / Esportazione",
+    "importNotImported": "Non importate (trasferimenti, pianificate o vuote): {value}",
+    "@importNotImported": {
+        "value": {
+            "type": "int"
+        }
+    },
     "income": "Importo del reddito",
     "incomeHeadline": "Reddito",
     "incomeHealth": "Radar salute reddito",

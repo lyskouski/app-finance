@@ -732,6 +732,13 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
+  String get exportFileHint =>
+      'Pengeluaran dan pemasukan disimpan ke spreadsheet, satu lembar per bulan';
+
+  @override
+  String get exportToFile => 'Ekspor ke File';
+
+  @override
   String get failData => 'Pengurangan Jumlah';
 
   @override
@@ -857,7 +864,31 @@ class AppLocalizationsId extends AppLocalizations {
   String get ignoreTooltip => 'Abaikan';
 
   @override
+  String get importAppHint =>
+      'Ekspor transaksi ke file CSV di aplikasi lain, lalu pilih file tersebut di sini';
+
+  @override
+  String get importFileHint =>
+      'Pilih file berisi transaksi atau rekening koran, lalu petakan kolomnya';
+
+  @override
+  String importFormatMismatch(Object value) {
+    return 'File tidak terlihat seperti ekspor dari $value';
+  }
+
+  @override
+  String get importFromApp => 'Impor dari Aplikasi Lain';
+
+  @override
+  String get importFromFile => 'Impor dari File';
+
+  @override
   String get importHeadline => 'Impor / Ekspor';
+
+  @override
+  String importNotImported(Object value) {
+    return 'Tidak diimpor (transfer, terjadwal, atau kosong): $value';
+  }
 
   @override
   String get income => 'Jumlah Pemasukan';

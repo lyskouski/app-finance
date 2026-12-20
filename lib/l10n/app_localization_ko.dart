@@ -725,6 +725,12 @@ class AppLocalizationsKo extends AppLocalizations {
   }
 
   @override
+  String get exportFileHint => '지출과 수입은 월별로 한 시트씩 스프레드시트에 저장됩니다';
+
+  @override
+  String get exportToFile => '파일로 내보내기';
+
+  @override
   String get failData => '금액 공제';
 
   @override
@@ -847,7 +853,29 @@ class AppLocalizationsKo extends AppLocalizations {
   String get ignoreTooltip => '무시';
 
   @override
+  String get importAppHint => '다른 앱에서 거래를 CSV 파일로 내보낸 다음 여기에서 파일을 선택하세요';
+
+  @override
+  String get importFileHint => '거래 내역 파일이나 은행 명세서를 선택한 다음 열을 매핑하세요';
+
+  @override
+  String importFormatMismatch(Object value) {
+    return '파일이 $value에서 내보낸 것으로 보이지 않습니다';
+  }
+
+  @override
+  String get importFromApp => '다른 앱에서 가져오기';
+
+  @override
+  String get importFromFile => '파일에서 가져오기';
+
+  @override
   String get importHeadline => '가져오기/내보내기';
+
+  @override
+  String importNotImported(Object value) {
+    return '가져오지 않음 (이체, 예정 또는 빈 항목): $value';
+  }
 
   @override
   String get income => '수입 금액';

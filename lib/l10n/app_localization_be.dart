@@ -732,6 +732,13 @@ class AppLocalizationsBe extends AppLocalizations {
   }
 
   @override
+  String get exportFileHint =>
+      'Выдаткі і даходы захоўваюцца ў табліцу, па аркушы на кожны месяц';
+
+  @override
+  String get exportToFile => 'Экспарт у файл';
+
+  @override
   String get failData => 'Сума выліку';
 
   @override
@@ -858,7 +865,31 @@ class AppLocalizationsBe extends AppLocalizations {
   String get ignoreTooltip => 'Ігнараваць';
 
   @override
+  String get importAppHint =>
+      'Экспартуйце транзакцыі ў CSV-файл у іншай праграме, затым абярыце файл тут';
+
+  @override
+  String get importFileHint =>
+      'Абярыце файл з транзакцыямі ці банкаўскую выпіску, затым супастаўце яго слупкі';
+
+  @override
+  String importFormatMismatch(Object value) {
+    return 'Файл не падобны на экспарт з $value';
+  }
+
+  @override
+  String get importFromApp => 'Імпарт з іншай праграмы';
+
+  @override
+  String get importFromFile => 'Імпарт з файла';
+
+  @override
   String get importHeadline => 'Імпарт / Экспарт';
+
+  @override
+  String importNotImported(Object value) {
+    return 'Не імпартавана (перакіды, запланаваныя ці пустыя): $value';
+  }
 
   @override
   String get income => 'Сума прыбытку';
@@ -2539,6 +2570,13 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
   }
 
   @override
+  String get exportFileHint =>
+      'Vydatki i dachody zachoŭvajucca ŭ tablicu, pa arkušy na kožny miesiac';
+
+  @override
+  String get exportToFile => 'Ekspart u fajl';
+
+  @override
   String get failData => 'Suma vyliku';
 
   @override
@@ -2665,7 +2703,31 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
   String get ignoreTooltip => 'Ihnaravać';
 
   @override
+  String get importAppHint =>
+      'Ekspartujcie tranzakcyi ŭ CSV-fajl u inšaj prahramie, zatym abiarycie fajl tut';
+
+  @override
+  String get importFileHint =>
+      'Abiarycie fajl z tranzakcyjami ci bankaŭskuju vypisku, zatym supastaŭcie jaho slupki';
+
+  @override
+  String importFormatMismatch(Object value) {
+    return 'Fajl nie padobny na ekspart z $value';
+  }
+
+  @override
+  String get importFromApp => 'Impart z inšaj prahramy';
+
+  @override
+  String get importFromFile => 'Impart z fajla';
+
+  @override
   String get importHeadline => 'Impart / Ekspart';
+
+  @override
+  String importNotImported(Object value) {
+    return 'Nie impartavana (pierakidy, zaplanavanyja ci pustyja): $value';
+  }
 
   @override
   String get income => 'Suma Prybytku';

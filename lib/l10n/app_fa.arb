@@ -289,6 +289,8 @@
             "type": "String"
         }
     },
+    "exportFileHint": "هزینه‌ها و درآمدها در یک صفحه‌گسترده ذخیره می‌شوند، یک برگه برای هر ماه",
+    "exportToFile": "صدور به فایل",
     "failData": "کسر مبلغ",
     "finTsApproved": "در برنامه بانک تأیید شد",
     "finTsBankCode": "کد بانک (BLZ)",
@@ -342,7 +344,23 @@
     "icon": "آیکون",
     "iconTooltip": "نماد را انتخاب کنید",
     "ignoreTooltip": "چشم پوشی",
+    "importAppHint": "تراکنش‌ها را در برنامه دیگر به فایل CSV صادر کنید، سپس فایل را اینجا انتخاب کنید",
+    "importFileHint": "فایلی با تراکنش‌ها یا صورت‌حساب بانکی انتخاب کنید، سپس ستون‌های آن را تطبیق دهید",
+    "importFormatMismatch": "فایل شبیه خروجی {value} نیست",
+    "@importFormatMismatch": {
+        "value": {
+            "type": "String"
+        }
+    },
+    "importFromApp": "وارد کردن از برنامه دیگر",
+    "importFromFile": "وارد کردن از فایل",
     "importHeadline": "واردات / صادرات",
+    "importNotImported": "وارد نشد (انتقال‌ها، برنامه‌ریزی‌شده یا خالی): {value}",
+    "@importNotImported": {
+        "value": {
+            "type": "int"
+        }
+    },
     "income": "مقدار درآمد",
     "incomeHeadline": "درآمد",
     "incomeHealth": "رادار سلامت درآمد",

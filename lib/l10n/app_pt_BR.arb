@@ -289,6 +289,8 @@
             "type": "String"
         }
     },
+    "exportFileHint": "As despesas e as receitas são salvas em uma planilha, uma aba por mês",
+    "exportToFile": "Exportar para arquivo",
     "failData": "Dedução do valor",
     "finTsApproved": "Aprovado no aplicativo do banco",
     "finTsBankCode": "Código do banco (BLZ)",
@@ -342,7 +344,23 @@
     "icon": "Ícone",
     "iconTooltip": "Selecionar ícone",
     "ignoreTooltip": "Ignorar",
+    "importAppHint": "Exporte as transações para um arquivo CSV no outro aplicativo e depois escolha o arquivo aqui",
+    "importFileHint": "Escolha um arquivo com transações ou um extrato bancário e depois associe suas colunas",
+    "importFormatMismatch": "O arquivo não parece uma exportação do {value}",
+    "@importFormatMismatch": {
+        "value": {
+            "type": "String"
+        }
+    },
+    "importFromApp": "Importar de outro aplicativo",
+    "importFromFile": "Importar de arquivo",
     "importHeadline": "Importação / Exportação",
+    "importNotImported": "Não importadas (transferências, agendadas ou vazias): {value}",
+    "@importNotImported": {
+        "value": {
+            "type": "int"
+        }
+    },
     "income": "Valor do rendimento",
     "incomeHeadline": "Renda",
     "incomeHealth": "Radar de saúde do rendimento",

@@ -289,6 +289,8 @@
             "type": "String"
         }
     },
+    "exportFileHint": "Cheltuielile și veniturile sunt salvate într-o foaie de calcul, câte o foaie pe lună",
+    "exportToFile": "Export în fișier",
     "failData": "Suma dedusă",
     "finTsApproved": "Aprobat în aplicația băncii",
     "finTsBankCode": "Cod bancar (BLZ)",
@@ -342,7 +344,23 @@
     "icon": "Pictogramă",
     "iconTooltip": "Selectați pictograma",
     "ignoreTooltip": "Ignorați",
+    "importAppHint": "Exportați tranzacțiile într-un fișier CSV în cealaltă aplicație, apoi alegeți fișierul aici",
+    "importFileHint": "Alegeți un fișier cu tranzacții sau un extras bancar, apoi asociați-i coloanele",
+    "importFormatMismatch": "Fișierul nu pare un export din {value}",
+    "@importFormatMismatch": {
+        "value": {
+            "type": "String"
+        }
+    },
+    "importFromApp": "Import din altă aplicație",
+    "importFromFile": "Import din fișier",
     "importHeadline": "Import / Export",
+    "importNotImported": "Neimportate (transferuri, planificate sau goale): {value}",
+    "@importNotImported": {
+        "value": {
+            "type": "int"
+        }
+    },
     "income": "Valoarea venitului",
     "incomeHeadline": "Venit",
     "incomeHealth": "Radar sănătate venit",

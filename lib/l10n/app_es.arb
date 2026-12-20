@@ -289,6 +289,8 @@
             "type": "String"
         }
     },
+    "exportFileHint": "Los gastos y los ingresos se guardan en una hoja de cálculo, una hoja por mes",
+    "exportToFile": "Exportar a archivo",
     "failData": "Importe Deducción",
     "finTsApproved": "Aprobado en la aplicación bancaria",
     "finTsBankCode": "Código bancario (BLZ)",
@@ -342,7 +344,23 @@
     "icon": "Icono",
     "iconTooltip": "Seleccionar icono",
     "ignoreTooltip": "Ignore",
+    "importAppHint": "Exporte las transacciones a un archivo CSV en la otra aplicación y luego elija el archivo aquí",
+    "importFileHint": "Elija un archivo con transacciones o un extracto bancario y luego asigne sus columnas",
+    "importFormatMismatch": "El archivo no parece una exportación de {value}",
+    "@importFormatMismatch": {
+        "value": {
+            "type": "String"
+        }
+    },
+    "importFromApp": "Importar desde otra aplicación",
+    "importFromFile": "Importar desde archivo",
     "importHeadline": "Importar / Exportar",
+    "importNotImported": "No importadas (transferencias, programadas o vacías): {value}",
+    "@importNotImported": {
+        "value": {
+            "type": "int"
+        }
+    },
     "income": "Importe de los ingresos",
     "incomeHeadline": "Ingresos",
     "incomeHealth": "Radar de salud de ingresos",

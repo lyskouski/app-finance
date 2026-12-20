@@ -289,6 +289,8 @@
             "type": "String"
         }
     },
+    "exportFileHint": "Xərclər və gəlirlər hər ay üçün bir vərəq olmaqla cədvələ saxlanılır",
+    "exportToFile": "Fayla ixrac",
     "failData": "Məbləğin tutulması",
     "finTsApproved": "Bank tətbiqində təsdiqləndi",
     "finTsBankCode": "Bank kodu (BLZ)",
@@ -342,7 +344,23 @@
     "icon": "İkon",
     "iconTooltip": "İkonu seçin",
     "ignoreTooltip": "Məhəl qoyma",
+    "importAppHint": "Əməliyyatları digər tətbiqdə CSV faylına ixrac edin, sonra faylı burada seçin",
+    "importFileHint": "Əməliyyatlar olan fayl və ya bank çıxarışı seçin, sonra onun sütunlarını uyğunlaşdırın",
+    "importFormatMismatch": "Fayl {value} ixracına bənzəmir",
+    "@importFormatMismatch": {
+        "value": {
+            "type": "String"
+        }
+    },
+    "importFromApp": "Başqa tətbiqdən idxal",
+    "importFromFile": "Fayldan idxal",
     "importHeadline": "İdxal / İxrac",
+    "importNotImported": "İdxal edilmədi (köçürmələr, planlaşdırılmış və ya boş): {value}",
+    "@importNotImported": {
+        "value": {
+            "type": "int"
+        }
+    },
     "income": "Gəlir məbləği",
     "incomeHeadline": "Gəlir",
     "incomeHealth": "Gəlir Sağlamlığı Radarı",

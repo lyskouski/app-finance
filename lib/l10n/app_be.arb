@@ -289,6 +289,8 @@
             "type": "String"
         }
     },
+    "exportFileHint": "Выдаткі і даходы захоўваюцца ў табліцу, па аркушы на кожны месяц",
+    "exportToFile": "Экспарт у файл",
     "failData": "Сума выліку",
     "finTsApproved": "Пацверджана ў банкаўскай праграме",
     "finTsBankCode": "Код банка (BLZ)",
@@ -342,7 +344,23 @@
     "icon": "Значок",
     "iconTooltip": "Абярыце значок",
     "ignoreTooltip": "Ігнараваць",
+    "importAppHint": "Экспартуйце транзакцыі ў CSV-файл у іншай праграме, затым абярыце файл тут",
+    "importFileHint": "Абярыце файл з транзакцыямі ці банкаўскую выпіску, затым супастаўце яго слупкі",
+    "importFormatMismatch": "Файл не падобны на экспарт з {value}",
+    "@importFormatMismatch": {
+        "value": {
+            "type": "String"
+        }
+    },
+    "importFromApp": "Імпарт з іншай праграмы",
+    "importFromFile": "Імпарт з файла",
     "importHeadline": "Імпарт / Экспарт",
+    "importNotImported": "Не імпартавана (перакіды, запланаваныя ці пустыя): {value}",
+    "@importNotImported": {
+        "value": {
+            "type": "int"
+        }
+    },
     "income": "Сума прыбытку",
     "incomeHeadline": "Даход",
     "incomeHealth": "Радар здароўя даходаў",

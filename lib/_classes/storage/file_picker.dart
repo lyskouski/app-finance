@@ -4,6 +4,7 @@
 import 'dart:typed_data';
 
 import 'package:app_finance/_classes/herald/app_locale.dart';
+import 'package:app_finance/_classes/storage/app_import_parser.dart';
 import 'package:app_finance/_classes/storage/file_parser.dart';
 import 'package:app_finance/_classes/storage/statement_parser.dart';
 import 'package:app_finance/_mixins/file/file_import_mixin.dart';
@@ -16,6 +17,22 @@ class FilePicker with FileImportMixin {
   static const qifFormat = 'qif';
   static const ofxFormat = 'ofx';
   static const fileFormats = [csvFormat, qifFormat, ofxFormat, ...StatementParser.formats];
+
+  static const formatNames = {
+    csvFormat: 'Comma-Separated Values',
+    qifFormat: 'Quicken Interchange Format',
+    ofxFormat: 'Open Financial Exchange',
+    StatementParser.mt940Format: 'SWIFT MT940',
+    StatementParser.camtFormat: 'ISO 20022 camt.053',
+  };
+
+  // Name of the source with the extension of its file, as `Ivy Wallet (.csv)`
+  static String getTitle(String format) {
+    final name = AppImportParser.find(format)?.name ?? formatNames[format] ?? format;
+    final ext = AppImportParser.isApp(format) ? csvFormat : StatementParser.extensions[format]?.first ?? format;
+    return '$name (.$ext)';
+  }
+
   final List<String> ext;
   List<String> columnMap = [
     FileParser.attrBillUuid,
@@ -34,7 +51,7 @@ class FilePicker with FileImportMixin {
     AppLocale.labels.flowTypeTooltip,
   ];
 
-  // Pending transactions a statement file holds, left out of the import
+  // Pending transactions a statement file holds (or transfers of another app), left out of the import
   int pending = 0;
 
   FilePicker(this.ext);
@@ -51,6 +68,13 @@ class FilePicker with FileImportMixin {
       FileParser.attrBillCurrency,
       '',
     ];
+    return rows;
+  }
+
+  FileScope parseApp(String format, Uint8List bytes) {
+    final (:rows, :skipped) = AppImportParser.parse(format, StatementParser.decode(bytes));
+    pending = skipped;
+    columnMap = [...AppImportParser.header];
     return rows;
   }
 
@@ -147,6 +171,13 @@ class FilePicker with FileImportMixin {
         throw Exception(AppLocale.labels.missingContent);
       }
       return parseStatement(format, bytes);
+    }
+    if (AppImportParser.isApp(format)) {
+      final bytes = await importFileBytes([csvFormat]);
+      if (bytes == null) {
+        throw Exception(AppLocale.labels.missingContent);
+      }
+      return parseApp(format, bytes);
     }
     String? content = await importFile(ext);
     if (content != null) {

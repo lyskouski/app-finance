@@ -289,6 +289,8 @@
             "type": "String"
         }
     },
+    "exportFileHint": "Xarajatlar va daromadlar jadvalga saqlanadi, har oy uchun bitta varaq",
+    "exportToFile": "Faylga eksport",
     "failData": "Chegirma miqdori",
     "finTsApproved": "Bank ilovasida tasdiqlandi",
     "finTsBankCode": "Bank kodi (BLZ)",
@@ -342,7 +344,23 @@
     "icon": "Belgi",
     "iconTooltip": "Belgini tanlang",
     "ignoreTooltip": "E'tibor bermaslik",
+    "importAppHint": "Tranzaksiyalarni boshqa ilovada CSV faylga eksport qiling, so'ng faylni shu yerda tanlang",
+    "importFileHint": "Tranzaksiyalar yoki bank ko'chirmasi bo'lgan faylni tanlang, so'ng ustunlarini moslang",
+    "importFormatMismatch": "Fayl {value} eksportiga o'xshamaydi",
+    "@importFormatMismatch": {
+        "value": {
+            "type": "String"
+        }
+    },
+    "importFromApp": "Boshqa ilovadan import",
+    "importFromFile": "Fayldan import",
     "importHeadline": "Import / eksport",
+    "importNotImported": "Import qilinmadi (o'tkazmalar, rejalashtirilgan yoki bo'sh): {value}",
+    "@importNotImported": {
+        "value": {
+            "type": "int"
+        }
+    },
     "income": "Daromad miqdori",
     "incomeHeadline": "Daromad",
     "incomeHealth": "Sog'lik daromadlari radari",

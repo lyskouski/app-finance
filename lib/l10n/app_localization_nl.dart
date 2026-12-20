@@ -733,6 +733,13 @@ class AppLocalizationsNl extends AppLocalizations {
   }
 
   @override
+  String get exportFileHint =>
+      'Uitgaven en inkomsten worden opgeslagen in een spreadsheet, één blad per maand';
+
+  @override
+  String get exportToFile => 'Exporteren naar bestand';
+
+  @override
   String get failData => 'Bedrag Aftrek';
 
   @override
@@ -858,7 +865,31 @@ class AppLocalizationsNl extends AppLocalizations {
   String get ignoreTooltip => 'Negeren';
 
   @override
+  String get importAppHint =>
+      'Exporteer de transacties naar een CSV-bestand in de andere app en kies het bestand hier';
+
+  @override
+  String get importFileHint =>
+      'Kies een bestand met transacties of een bankafschrift en wijs daarna de kolommen toe';
+
+  @override
+  String importFormatMismatch(Object value) {
+    return 'Het bestand lijkt geen export van $value';
+  }
+
+  @override
+  String get importFromApp => 'Importeren uit een andere app';
+
+  @override
+  String get importFromFile => 'Importeren uit bestand';
+
+  @override
   String get importHeadline => 'Importeren / Exporteren';
+
+  @override
+  String importNotImported(Object value) {
+    return 'Niet geïmporteerd (overboekingen, gepland of leeg): $value';
+  }
 
   @override
   String get income => 'Bedrag inkomen';

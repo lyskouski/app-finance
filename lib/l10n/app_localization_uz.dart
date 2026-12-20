@@ -735,6 +735,13 @@ class AppLocalizationsUz extends AppLocalizations {
   }
 
   @override
+  String get exportFileHint =>
+      'Xarajatlar va daromadlar jadvalga saqlanadi, har oy uchun bitta varaq';
+
+  @override
+  String get exportToFile => 'Faylga eksport';
+
+  @override
   String get failData => 'Chegirma miqdori';
 
   @override
@@ -861,7 +868,31 @@ class AppLocalizationsUz extends AppLocalizations {
   String get ignoreTooltip => 'E\'tibor bermaslik';
 
   @override
+  String get importAppHint =>
+      'Tranzaksiyalarni boshqa ilovada CSV faylga eksport qiling, so\'ng faylni shu yerda tanlang';
+
+  @override
+  String get importFileHint =>
+      'Tranzaksiyalar yoki bank ko\'chirmasi bo\'lgan faylni tanlang, so\'ng ustunlarini moslang';
+
+  @override
+  String importFormatMismatch(Object value) {
+    return 'Fayl $value eksportiga o\'xshamaydi';
+  }
+
+  @override
+  String get importFromApp => 'Boshqa ilovadan import';
+
+  @override
+  String get importFromFile => 'Fayldan import';
+
+  @override
   String get importHeadline => 'Import / eksport';
+
+  @override
+  String importNotImported(Object value) {
+    return 'Import qilinmadi (o\'tkazmalar, rejalashtirilgan yoki bo\'sh): $value';
+  }
 
   @override
   String get income => 'Daromad miqdori';

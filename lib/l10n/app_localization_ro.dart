@@ -734,6 +734,13 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
+  String get exportFileHint =>
+      'Cheltuielile și veniturile sunt salvate într-o foaie de calcul, câte o foaie pe lună';
+
+  @override
+  String get exportToFile => 'Export în fișier';
+
+  @override
   String get failData => 'Suma dedusă';
 
   @override
@@ -860,7 +867,31 @@ class AppLocalizationsRo extends AppLocalizations {
   String get ignoreTooltip => 'Ignorați';
 
   @override
+  String get importAppHint =>
+      'Exportați tranzacțiile într-un fișier CSV în cealaltă aplicație, apoi alegeți fișierul aici';
+
+  @override
+  String get importFileHint =>
+      'Alegeți un fișier cu tranzacții sau un extras bancar, apoi asociați-i coloanele';
+
+  @override
+  String importFormatMismatch(Object value) {
+    return 'Fișierul nu pare un export din $value';
+  }
+
+  @override
+  String get importFromApp => 'Import din altă aplicație';
+
+  @override
+  String get importFromFile => 'Import din fișier';
+
+  @override
   String get importHeadline => 'Import / Export';
+
+  @override
+  String importNotImported(Object value) {
+    return 'Neimportate (transferuri, planificate sau goale): $value';
+  }
 
   @override
   String get income => 'Valoarea venitului';

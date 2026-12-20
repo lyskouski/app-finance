@@ -5,14 +5,13 @@ import 'package:app_finance/_configs/theme_helper.dart';
 import 'package:app_finance/_ext/build_context_ext.dart';
 import 'package:app_finance/design/wrapper/tap_widget.dart';
 import 'package:app_finance/design/button/toolbar_button_widget.dart';
-import 'package:app_finance/pages/settings/widgets/recover_tab/recovery_type.dart';
 import 'package:material_ui/material_ui.dart';
 
-class NavButtonWidget extends StatelessWidget {
+class NavButtonWidget<T> extends StatelessWidget {
   final String name;
-  final RecoveryType nav;
+  final T nav;
   final IconData icon;
-  final Function callback;
+  final void Function(T value) callback;
   final Offset offset;
 
   const NavButtonWidget({

@@ -289,6 +289,8 @@
             "type": "String"
         }
     },
+    "exportFileHint": "खर्च और आय एक स्प्रेडशीट में सहेजे जाते हैं, हर महीने के लिए एक शीट",
+    "exportToFile": "फ़ाइल में निर्यात करें",
     "failData": "राशि कटौती",
     "finTsApproved": "बैंक ऐप में स्वीकृत",
     "finTsBankCode": "बैंक कोड (BLZ)",
@@ -342,7 +344,23 @@
     "icon": "आइकन",
     "iconTooltip": "आइकन चुनें",
     "ignoreTooltip": "अनदेखा करना",
+    "importAppHint": "दूसरे ऐप में लेनदेन को CSV फ़ाइल में निर्यात करें, फिर फ़ाइल यहाँ चुनें",
+    "importFileHint": "लेनदेन या बैंक स्टेटमेंट वाली फ़ाइल चुनें, फिर उसके कॉलम मिलाएँ",
+    "importFormatMismatch": "फ़ाइल {value} के निर्यात जैसी नहीं दिखती",
+    "@importFormatMismatch": {
+        "value": {
+            "type": "String"
+        }
+    },
+    "importFromApp": "दूसरे ऐप से आयात करें",
+    "importFromFile": "फ़ाइल से आयात करें",
     "importHeadline": "आयात / निर्यात",
+    "importNotImported": "आयात नहीं हुए (स्थानांतरण, नियोजित या खाली): {value}",
+    "@importNotImported": {
+        "value": {
+            "type": "int"
+        }
+    },
     "income": "आय की राशि",
     "incomeHeadline": "आय",
     "incomeHealth": "आय स्वास्थ्य रडार",

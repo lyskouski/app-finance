@@ -733,6 +733,13 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String get exportFileHint =>
+      'Bills and income are saved into a spreadsheet, one sheet per month';
+
+  @override
+  String get exportToFile => 'Export to File';
+
+  @override
   String get failData => 'Amount Deduction';
 
   @override
@@ -857,7 +864,31 @@ class AppLocalizationsEn extends AppLocalizations {
   String get ignoreTooltip => 'Ignore';
 
   @override
+  String get importAppHint =>
+      'Export the transactions into a CSV file in the other app, then pick the file here';
+
+  @override
+  String get importFileHint =>
+      'Pick a file with transactions or a bank statement, then map its columns';
+
+  @override
+  String importFormatMismatch(Object value) {
+    return 'The file does not look like an export of $value';
+  }
+
+  @override
+  String get importFromApp => 'Import from Another App';
+
+  @override
+  String get importFromFile => 'Import from File';
+
+  @override
   String get importHeadline => 'Import / Export';
+
+  @override
+  String importNotImported(Object value) {
+    return 'Not imported (transfers, planned or empty): $value';
+  }
 
   @override
   String get income => 'Amount of Income';

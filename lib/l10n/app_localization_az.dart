@@ -734,6 +734,13 @@ class AppLocalizationsAz extends AppLocalizations {
   }
 
   @override
+  String get exportFileHint =>
+      'Xərclər və gəlirlər hər ay üçün bir vərəq olmaqla cədvələ saxlanılır';
+
+  @override
+  String get exportToFile => 'Fayla ixrac';
+
+  @override
   String get failData => 'Məbləğin tutulması';
 
   @override
@@ -860,7 +867,31 @@ class AppLocalizationsAz extends AppLocalizations {
   String get ignoreTooltip => 'Məhəl qoyma';
 
   @override
+  String get importAppHint =>
+      'Əməliyyatları digər tətbiqdə CSV faylına ixrac edin, sonra faylı burada seçin';
+
+  @override
+  String get importFileHint =>
+      'Əməliyyatlar olan fayl və ya bank çıxarışı seçin, sonra onun sütunlarını uyğunlaşdırın';
+
+  @override
+  String importFormatMismatch(Object value) {
+    return 'Fayl $value ixracına bənzəmir';
+  }
+
+  @override
+  String get importFromApp => 'Başqa tətbiqdən idxal';
+
+  @override
+  String get importFromFile => 'Fayldan idxal';
+
+  @override
   String get importHeadline => 'İdxal / İxrac';
+
+  @override
+  String importNotImported(Object value) {
+    return 'İdxal edilmədi (köçürmələr, planlaşdırılmış və ya boş): $value';
+  }
 
   @override
   String get income => 'Gəlir məbləği';

@@ -728,6 +728,13 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
+  String get exportFileHint =>
+      'تُحفظ المصروفات والإيرادات في جدول بيانات، ورقة لكل شهر';
+
+  @override
+  String get exportToFile => 'التصدير إلى ملف';
+
+  @override
   String get failData => 'المبلغ المستقطع';
 
   @override
@@ -853,7 +860,31 @@ class AppLocalizationsAr extends AppLocalizations {
   String get ignoreTooltip => 'تجاهل';
 
   @override
+  String get importAppHint =>
+      'صدّر المعاملات إلى ملف CSV في التطبيق الآخر، ثم اختر الملف هنا';
+
+  @override
+  String get importFileHint =>
+      'اختر ملفًا يحتوي على معاملات أو كشف حساب بنكي، ثم طابق أعمدته';
+
+  @override
+  String importFormatMismatch(Object value) {
+    return 'لا يبدو الملف تصديرًا من $value';
+  }
+
+  @override
+  String get importFromApp => 'الاستيراد من تطبيق آخر';
+
+  @override
+  String get importFromFile => 'الاستيراد من ملف';
+
+  @override
   String get importHeadline => 'الاستيراد/التصدير';
+
+  @override
+  String importNotImported(Object value) {
+    return 'لم يتم استيرادها (تحويلات أو مجدولة أو فارغة): $value';
+  }
 
   @override
   String get income => 'مبلغ الدخل';

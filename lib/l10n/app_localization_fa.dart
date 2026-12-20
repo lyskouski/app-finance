@@ -730,6 +730,13 @@ class AppLocalizationsFa extends AppLocalizations {
   }
 
   @override
+  String get exportFileHint =>
+      'هزینه‌ها و درآمدها در یک صفحه‌گسترده ذخیره می‌شوند، یک برگه برای هر ماه';
+
+  @override
+  String get exportToFile => 'صدور به فایل';
+
+  @override
   String get failData => 'کسر مبلغ';
 
   @override
@@ -855,7 +862,31 @@ class AppLocalizationsFa extends AppLocalizations {
   String get ignoreTooltip => 'چشم پوشی';
 
   @override
+  String get importAppHint =>
+      'تراکنش‌ها را در برنامه دیگر به فایل CSV صادر کنید، سپس فایل را اینجا انتخاب کنید';
+
+  @override
+  String get importFileHint =>
+      'فایلی با تراکنش‌ها یا صورت‌حساب بانکی انتخاب کنید، سپس ستون‌های آن را تطبیق دهید';
+
+  @override
+  String importFormatMismatch(Object value) {
+    return 'فایل شبیه خروجی $value نیست';
+  }
+
+  @override
+  String get importFromApp => 'وارد کردن از برنامه دیگر';
+
+  @override
+  String get importFromFile => 'وارد کردن از فایل';
+
+  @override
   String get importHeadline => 'واردات / صادرات';
+
+  @override
+  String importNotImported(Object value) {
+    return 'وارد نشد (انتقال‌ها، برنامه‌ریزی‌شده یا خالی): $value';
+  }
 
   @override
   String get income => 'مقدار درآمد';

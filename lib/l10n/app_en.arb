@@ -289,6 +289,8 @@
             "type": "String"
         }
     },
+    "exportFileHint": "Bills and income are saved into a spreadsheet, one sheet per month",
+    "exportToFile": "Export to File",
     "failData": "Amount Deduction",
     "finTsApproved": "Approved in the Banking App",
     "finTsBankCode": "Bank Code (BLZ)",
@@ -342,7 +344,23 @@
     "icon": "Icon",
     "iconTooltip": "Select Icon",
     "ignoreTooltip": "Ignore",
+    "importAppHint": "Export the transactions into a CSV file in the other app, then pick the file here",
+    "importFileHint": "Pick a file with transactions or a bank statement, then map its columns",
+    "importFormatMismatch": "The file does not look like an export of {value}",
+    "@importFormatMismatch": {
+        "value": {
+            "type": "String"
+        }
+    },
+    "importFromApp": "Import from Another App",
+    "importFromFile": "Import from File",
     "importHeadline": "Import / Export",
+    "importNotImported": "Not imported (transfers, planned or empty): {value}",
+    "@importNotImported": {
+        "value": {
+            "type": "int"
+        }
+    },
     "income": "Amount of Income",
     "incomeHeadline": "Income",
     "incomeHealth": "Income Health Radar",

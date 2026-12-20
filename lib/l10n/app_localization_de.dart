@@ -735,6 +735,13 @@ class AppLocalizationsDe extends AppLocalizations {
   }
 
   @override
+  String get exportFileHint =>
+      'Ausgaben und Einnahmen werden in einer Tabelle gespeichert, ein Blatt pro Monat';
+
+  @override
+  String get exportToFile => 'Export in Datei';
+
+  @override
   String get failData => 'Abgezogener Betrag';
 
   @override
@@ -861,7 +868,31 @@ class AppLocalizationsDe extends AppLocalizations {
   String get ignoreTooltip => 'Ignorieren';
 
   @override
+  String get importAppHint =>
+      'Exportieren Sie die Transaktionen in der anderen App als CSV-Datei und wählen Sie die Datei hier aus';
+
+  @override
+  String get importFileHint =>
+      'Wählen Sie eine Datei mit Transaktionen oder einen Kontoauszug und ordnen Sie dann die Spalten zu';
+
+  @override
+  String importFormatMismatch(Object value) {
+    return 'Die Datei sieht nicht wie ein Export aus $value aus';
+  }
+
+  @override
+  String get importFromApp => 'Import aus einer anderen App';
+
+  @override
+  String get importFromFile => 'Import aus Datei';
+
+  @override
   String get importHeadline => 'Einfuhr/Ausfuhr';
+
+  @override
+  String importNotImported(Object value) {
+    return 'Nicht importiert (Umbuchungen, geplante oder leere): $value';
+  }
 
   @override
   String get income => 'Betrag des Einkommens';

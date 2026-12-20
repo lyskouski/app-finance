@@ -732,6 +732,13 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
+  String get exportFileHint =>
+      'Giderler ve gelirler her ay için bir sayfa olacak şekilde bir elektronik tabloya kaydedilir';
+
+  @override
+  String get exportToFile => 'Dosyaya Dışa Aktar';
+
+  @override
   String get failData => 'Tutar Kesintisi';
 
   @override
@@ -858,7 +865,31 @@ class AppLocalizationsTr extends AppLocalizations {
   String get ignoreTooltip => 'Görmezden gel';
 
   @override
+  String get importAppHint =>
+      'İşlemleri diğer uygulamada bir CSV dosyasına aktarın, ardından dosyayı burada seçin';
+
+  @override
+  String get importFileHint =>
+      'İşlemler içeren bir dosya veya banka ekstresi seçin, ardından sütunlarını eşleyin';
+
+  @override
+  String importFormatMismatch(Object value) {
+    return 'Dosya $value dışa aktarımına benzemiyor';
+  }
+
+  @override
+  String get importFromApp => 'Başka Uygulamadan İçe Aktar';
+
+  @override
+  String get importFromFile => 'Dosyadan İçe Aktar';
+
+  @override
   String get importHeadline => 'İthalat / İhracat';
+
+  @override
+  String importNotImported(Object value) {
+    return 'İçe aktarılmadı (transferler, planlanmış veya boş): $value';
+  }
 
   @override
   String get income => 'Gelir Miktarı';

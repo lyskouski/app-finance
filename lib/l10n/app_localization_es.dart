@@ -735,6 +735,13 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
+  String get exportFileHint =>
+      'Los gastos y los ingresos se guardan en una hoja de cálculo, una hoja por mes';
+
+  @override
+  String get exportToFile => 'Exportar a archivo';
+
+  @override
   String get failData => 'Importe Deducción';
 
   @override
@@ -860,7 +867,31 @@ class AppLocalizationsEs extends AppLocalizations {
   String get ignoreTooltip => 'Ignore';
 
   @override
+  String get importAppHint =>
+      'Exporte las transacciones a un archivo CSV en la otra aplicación y luego elija el archivo aquí';
+
+  @override
+  String get importFileHint =>
+      'Elija un archivo con transacciones o un extracto bancario y luego asigne sus columnas';
+
+  @override
+  String importFormatMismatch(Object value) {
+    return 'El archivo no parece una exportación de $value';
+  }
+
+  @override
+  String get importFromApp => 'Importar desde otra aplicación';
+
+  @override
+  String get importFromFile => 'Importar desde archivo';
+
+  @override
   String get importHeadline => 'Importar / Exportar';
+
+  @override
+  String importNotImported(Object value) {
+    return 'No importadas (transferencias, programadas o vacías): $value';
+  }
 
   @override
   String get income => 'Importe de los ingresos';
