@@ -1,6 +1,6 @@
 ## Datenschutzrichtlinie
 
-Gültigkeitsdatum: 2023-08-17
+Gültigkeitsdatum: 2026-12-20
 
 Vielen Dank, dass Sie unsere Anwendung ("Fingrom") nutzen. Diese Datenschutzrichtlinie beschreibt, wie wir mit Ihren 
 Daten umgehen und Ihre Privatsphäre bei der Nutzung der App sicherstellen. Wir verpflichten uns, Ihre persönlichen 
@@ -9,26 +9,22 @@ Daten zu schützen und Transparenz über die von uns erhobenen Daten und deren V
 
 ### Datenerhebung und Verwendung
 
-Die App sammelt keine Benutzerdaten, persönliche Informationen oder sensible Daten. Sie müssen sich nicht anmelden und 
-keine persönlichen Daten angeben, um die Funktionen der App zu nutzen.
+Die App sammelt keine persönlichen Informationen oder sensiblen Daten. Sie müssen sich nicht registrieren oder
+persönliche Angaben machen, um die Funktionen der App zu nutzen. Die einzigen Informationen, die Ihr Gerät automatisch
+verlassen, sind die unten beschriebenen anonymen Absturzberichte.
 
+### Firebase Crashlytics
 
-### Google Analytics
+Unter iOS und Android verwendet die App Firebase Crashlytics, einen von Google bereitgestellten Dienst für
+Absturzberichte, um Fehler zu erkennen und zu beheben. Wenn die App abstürzt oder auf einen unerwarteten Fehler stößt,
+sendet Crashlytics einen Bericht mit den Fehlerdetails und dem Stacktrace, dem Gerätemodell, den Versionen des
+Betriebssystems und der App sowie einer zufällig generierten Installationskennung. Die Berichte enthalten weder Ihre
+Finanzdaten noch Ihre Konten oder andere Inhalte, die Sie in der App eingeben.
 
-Wir verwenden Google Analytics, einen von Google bereitgestellten Webanalysedienst, um den App-Verkehr, die 
-Nutzungsmuster, Fehler und Sprachen zu analysieren. Google Analytics sammelt anonyme Informationen über Ihre 
-Interaktionen mit der App, wie z. B. Ihren Gerätetyp, Ihr Betriebssystem, Ihre Spracheinstellungen und die Seiten, 
-die Sie innerhalb der App besuchen (ohne Angaben zur Seite selbst). Diese Daten werden ausschließlich zu statistischen 
-Zwecken verwendet, um die Benutzerfreundlichkeit und Leistung der App zu verbessern.
-
-
-Google Analytics kann Cookies verwenden, um Ihre Interaktionen mit der App zu verfolgen. Cookies sind kleine 
-Textdateien, die auf Ihrem Gerät gespeichert werden. Sie können Cookies über Ihre Geräteeinstellungen oder die 
-Einstellungen Ihres Webbrowsers verwalten und löschen.
-
-Bitte beachten Sie, dass die von Google Analytics erfassten Daten aggregiert werden und Sie oder Ihr Gerät nicht 
-persönlich identifizieren.
-
+Diese Berichte werden ausschließlich zur Diagnose und Behebung von Problemen in der App verwendet. Die App verwendet
+keine Analyse-, Werbe- oder Tracking-Dienste, zeichnet die von Ihnen besuchten Bildschirme nicht auf und fordert
+keinen Zugriff auf Ihren Standort an. Andere Versionen der App (Web, macOS, Windows, Linux) senden keine
+Absturzberichte.
 
 ### Datenspeicherung und Sicherheit
 
@@ -59,9 +55,9 @@ kontaktieren Sie uns bitte unter https://github.com/lyskouski/app-finance/issues
 
 ### Fazit
 
-Ihre Privatsphäre ist uns wichtig, und wir verpflichten uns, die Vertraulichkeit und Sicherheit Ihrer Daten bei der 
-Nutzung der App zu wahren. Seien Sie versichert, dass wir keine persönlichen Daten sammeln oder speichern und dass 
-alle Daten, die wir für statistische Analysen verwenden, anonym und aggregiert sind. Durch die Nutzung der App 
-erklären Sie sich mit den Bedingungen dieser Datenschutzrichtlinie einverstanden.
+Ihre Privatsphäre ist uns wichtig, und wir verpflichten uns, die Vertraulichkeit und Sicherheit Ihrer Daten bei der
+Nutzung der App zu wahren. Wir sammeln oder speichern keine persönlichen Informationen, und Absturzberichte werden nur
+verwendet, um die App stabil zu halten. Durch die Nutzung der App erklären Sie sich mit den Bedingungen dieser
+Datenschutzrichtlinie einverstanden.
 
 Vielen Dank, dass Sie uns bei der Nutzung unserer App Ihre Privatsphäre anvertrauen.

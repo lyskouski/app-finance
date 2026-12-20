@@ -1,6 +1,6 @@
 ## Kebijakan Privasi
 
-Tanggal berlaku: 2026-10-07
+Tanggal berlaku: 2026-12-20
 
 Terima kasih telah menggunakan aplikasi kami ("Fingrom"). Kebijakan Privasi ini menjelaskan bagaimana kami menangani data Anda dan menjaga
 privasi Anda saat menggunakan App. Kami berkomitmen untuk melindungi informasi pribadi Anda dan memberikan transparansi
@@ -8,20 +8,21 @@ tentang data yang kami kumpulkan serta bagaimana data tersebut digunakan.
 
 ### Pengumpulan dan Penggunaan Data
 
-App tidak mengumpulkan data pengguna, informasi pribadi, atau data sensitif apa pun. Kami tidak mengharuskan Anda untuk mendaftar atau
-memberikan detail pribadi apa pun untuk menggunakan fitur-fitur App.
+App tidak mengumpulkan informasi pribadi atau data sensitif apa pun. Kami tidak mengharuskan Anda untuk mendaftar atau
+memberikan data pribadi apa pun untuk menggunakan fitur App. Satu-satunya informasi yang secara otomatis keluar dari
+perangkat Anda adalah laporan kerusakan anonim yang dijelaskan di bawah ini.
 
-### Google Analytics
+### Firebase Crashlytics
 
-Kami menggunakan Google Analytics, layanan analitik web yang disediakan oleh Google, untuk menganalisis lalu lintas App, pola penggunaan, kesalahan, dan
-bahasa. Google Analytics mengumpulkan informasi anonim tentang interaksi Anda dengan App, seperti perangkat
-yang Anda gunakan, sistem operasi, pengaturan bahasa, dan halaman yang Anda kunjungi di dalam App (tanpa detail apa pun tentang halaman
-itu sendiri). Data ini digunakan semata-mata untuk tujuan statistik guna meningkatkan kegunaan dan kinerja App.
+Di iOS dan Android, App menggunakan Firebase Crashlytics, layanan pelaporan kerusakan yang disediakan oleh Google,
+untuk mendeteksi dan memperbaiki kesalahan. Ketika App mengalami crash atau kesalahan yang tidak terduga, Crashlytics
+mengirimkan laporan yang berisi detail kesalahan dan stack trace, model perangkat, versi sistem operasi dan App, serta
+pengenal instalasi yang dibuat secara acak. Laporan tidak mencakup catatan keuangan, akun, atau konten lain apa pun
+yang Anda masukkan ke dalam App.
 
-Google Analytics dapat menggunakan cookie untuk melacak interaksi Anda dengan App. Cookie adalah file teks kecil yang disimpan
-di perangkat Anda. Anda dapat mengelola dan menghapus cookie melalui pengaturan perangkat atau preferensi browser web Anda.
-
-Harap diperhatikan bahwa data yang dikumpulkan oleh Google Analytics bersifat agregat dan tidak mengidentifikasi Anda atau perangkat Anda secara pribadi.
+Laporan ini digunakan semata-mata untuk mendiagnosis dan memperbaiki masalah di App. App tidak menggunakan layanan
+analitik, iklan, atau pelacakan, tidak merekam layar yang Anda kunjungi, dan tidak meminta akses ke lokasi Anda. Versi
+App lainnya (web, macOS, Windows, Linux) tidak mengirimkan laporan kerusakan.
 
 ### Penyimpanan dan Keamanan Data
 
@@ -47,8 +48,8 @@ silakan hubungi kami di https://github.com/lyskouski/app-finance/issues
 
 ### Kesimpulan
 
-Privasi Anda penting bagi kami, dan kami berkomitmen untuk menjaga kerahasiaan dan keamanan data Anda
-selama menggunakan App. Yakinlah bahwa kami tidak mengumpulkan atau menyimpan informasi pribadi apa pun, dan setiap data yang kami gunakan untuk
-analisis statistik bersifat anonim dan teragregasi. Dengan menggunakan App, Anda menyetujui ketentuan Kebijakan Privasi ini.
+Privasi Anda penting bagi kami, dan kami berkomitmen untuk menjaga kerahasiaan dan keamanan data Anda saat menggunakan
+App. Kami tidak mengumpulkan atau menyimpan informasi pribadi apa pun, dan laporan kerusakan hanya digunakan untuk
+menjaga stabilitas App. Dengan menggunakan App, Anda menyetujui ketentuan Kebijakan Privasi ini.
 
-Terima kasih telah mempercayakan privasi Anda kepada kami saat menggunakan App kami.
+Terima kasih telah memercayakan privasi Anda kepada kami saat menggunakan App kami.

@@ -1,6 +1,6 @@
 ## Maxfiylik siyosati
 
-Kuchga kirish sanasi: 2023-12-22
+Kuchga kirish sanasi: 2026-12-20
 
 Ilovamizdan ("Fingrom") foydalanganingiz uchun tashakkur. Ushbu Maxfiylik siyosati ilovadan foydalanishda 
 maʼlumotlaringizdan qanday foydalanilishimiz va maxfiyligingizni taʼminlaymiz. Biz sizning shaxsiy ma'lumotlaringizni 
@@ -8,24 +8,21 @@ himoya qilishga va biz to'plagan ma'lumotlar va ulardan qanday foydalanilishi ha
 
 ### Ma'lumotlarni yig'ish va foydalanish
 
-Ilova hech qanday foydalanuvchi ma'lumotlarini, shaxsiy ma'lumotlarni yoki maxfiy ma'lumotlarni to'plamaydi. 
-Ilovaning xususiyatlaridan foydalanish uchun roʻyxatdan oʻtishingizni yoki shaxsiy maʼlumotlarni taqdim etishingizni 
-talab qilmaymiz.
+Ilova hech qanday shaxsiy ma'lumotlarni yoki maxfiy ma'lumotlarni to'plamaydi. Ilova funksiyalaridan foydalanish uchun
+ro'yxatdan o'tishingizni yoki biror shaxsiy ma'lumot taqdim etishingizni talab qilmaymiz. Qurilmangizdan avtomatik
+ravishda chiqadigan yagona ma'lumot quyida tavsiflangan anonim nosozlik hisobotlaridir.
 
-### Google Analytics
+### Firebase Crashlytics
 
-Ilovalar trafigini, foydalanish namunalarini, xatolar va tillarni tahlil qilish uchun Google tomonidan taqdim etilgan 
-veb-tahlil xizmati Google Analytics’dan foydalanamiz. Google Analytics qurilmangiz turi, operatsion tizimingiz, til 
-sozlamalari va ilova ichida tashrif buyurgan sahifalaringiz kabi Ilova bilan oʻzaro aloqalaringiz haqida anonim 
-maʼlumotlarni toʻplaydi (sahifaning oʻzi haqida hech qanday maʼlumotsiz). Bu maʼlumotlardan faqat statistik maqsadlarda 
-Ilovaning qulayligi va unumdorligini yaxshilash uchun foydalaniladi.
+iOS va Android'da Ilova xatolarni aniqlash va tuzatish uchun Google tomonidan taqdim etiladigan nosozliklar haqida
+hisobot berish xizmati — Firebase Crashlytics'dan foydalanadi. Ilova ishdan chiqqanda yoki kutilmagan xatoga duch
+kelganda, Crashlytics xato tafsilotlari va stek izi, qurilma modeli, operatsion tizim va Ilova versiyalari hamda
+tasodifiy yaratilgan o'rnatish identifikatorini o'z ichiga olgan hisobot yuboradi. Hisobotlarda moliyaviy
+yozuvlaringiz, hisoblaringiz yoki Ilovaga kiritgan boshqa har qanday ma'lumotlaringiz bo'lmaydi.
 
-Google Analytics ilova bilan aloqalaringizni kuzatish uchun cookie-fayllardan foydalanishi mumkin. Cookie fayllari 
-qurilmangizda saqlanadigan kichik matnli fayllardir. Siz qurilma sozlamalari yoki veb-brauzer sozlamalari orqali 
-cookie-fayllarni boshqarishingiz va oʻchirishingiz mumkin.
-
-Google Analytics tomonidan to'plangan ma'lumotlar jamlanganligini va sizni yoki qurilmangizni shaxsan identifikatsiya 
-qilmasligini unutmang.
+Ushbu hisobotlar faqat Ilovadagi muammolarni aniqlash va tuzatish uchun ishlatiladi. Ilova tahlil, reklama yoki
+kuzatuv xizmatlaridan foydalanmaydi, siz tashrif buyurgan ekranlarni qayd etmaydi va joylashuvingizga kirishni
+so'ramaydi. Ilovaning boshqa versiyalari (veb, macOS, Windows, Linux) nosozlik hisobotlarini yubormaydi.
 
 ### Ma'lumotlarni saqlash va xavfsizlik
 
@@ -54,9 +51,9 @@ soʻrovlaringiz boʻlsa, iltimos biz bilan https://github.com/lyskouski/app-fina
 
 ### Xulosa
 
-Sizning maxfiyligingiz biz uchun muhim va biz Ilovadan foydalanishda maʼlumotlaringizning maxfiyligi va xavfsizligini 
-taʼminlashga intilamiz. Ishonchim komilki, biz hech qanday shaxsiy ma'lumotni to'plamaymiz yoki saqlamaymiz va statistik 
-tahlil uchun foydalanadigan har qanday ma'lumotlar anonim va umumlashtirilgan. Ilovadan foydalanish orqali siz ushbu 
-Maxfiylik siyosati shartlariga rozilik bildirasiz.
+Maxfiyligingiz biz uchun muhim va biz Ilovadan foydalanish davomida ma'lumotlaringizning maxfiyligi va xavfsizligini
+ta'minlashga intilamiz. Biz hech qanday shaxsiy ma'lumotlarni to'plamaymiz yoki saqlamaymiz, nosozlik hisobotlari esa
+faqat Ilovaning barqaror ishlashi uchun ishlatiladi. Ilovadan foydalanish orqali siz ushbu Maxfiylik siyosati
+shartlariga rozilik bildirasiz.
 
-Ilovamizdan foydalanishda maxfiyligingiz haqida bizga ishonganingiz uchun tashakkur.
+Ilovamizdan foydalanishda maxfiyligingiz borasida bizga ishonch bildirganingiz uchun rahmat.

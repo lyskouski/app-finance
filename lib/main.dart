@@ -68,7 +68,6 @@ import 'package:app_finance/pages/sorting_page.dart';
 import 'package:app_finance/pages/start/start_page.dart';
 import 'package:app_finance/pages/subscription/subscription_page.dart';
 import 'package:app_finance/pages/tags/tags_page.dart';
-import 'package:firebase_analytics/firebase_analytics.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_crashlytics/firebase_crashlytics.dart';
 import 'package:flutter/foundation.dart';
@@ -141,12 +140,8 @@ void main() async {
     );
   }, (error, stack) {
     try {
-      if (platform != null && Firebase.apps.isNotEmpty) {
-        if (kIsWeb) {
-          FirebaseAnalytics.instance.logEvent(name: 'flutter-error', parameters: {'error': error.toString()});
-        } else {
-          FirebaseCrashlytics.instance.recordError(error, stack, fatal: true);
-        }
+      if (platform != null && !kIsWeb && Firebase.apps.isNotEmpty) {
+        FirebaseCrashlytics.instance.recordError(error, stack, fatal: true);
       }
     } catch (e) {
       // Skip Firebase logging
@@ -161,27 +156,13 @@ Future<void> _initializeFirebase(FirebaseOptions options) async {
     await Firebase.initializeApp(options: options).timeout(const Duration(seconds: 10));
     // Enable Crashlytics only after the app is ready, otherwise any
     // FirebaseCrashlytics call throws [core/no-app].
+    // Crashlytics has no web implementation.
     if (!kIsWeb) {
       await FirebaseCrashlytics.instance.setCrashlyticsCollectionEnabled(true);
-    }
-    FirebaseAnalytics.instance.logAppOpen();
-    PlatformDispatcher.instance.onError = (error, stack) {
-      if (kIsWeb) {
-        FirebaseAnalytics.instance.logEvent(
-          name: 'platform-error',
-          parameters: {'error': error.toString(), 'trace': stack.toString()},
-        );
-      } else {
+      PlatformDispatcher.instance.onError = (error, stack) {
         FirebaseCrashlytics.instance.recordError(error, stack, fatal: true);
-      }
-      return true;
-    };
-    if (kIsWeb) {
-      FlutterError.onError = (details) {
-        FlutterError.presentError(details);
-        FirebaseAnalytics.instance.logEvent(name: 'flutter-error', parameters: {'error': details.toString()});
+        return true;
       };
-    } else {
       FlutterError.onError = FirebaseCrashlytics.instance.recordFlutterFatalError;
     }
   } catch (error, stack) {
@@ -211,18 +192,6 @@ class MyAppState extends State<MyApp> {
     final String uuid = args?['uuid'] ?? '';
     final String search = args?['search'] ?? '';
     final int focus = args?['focus'] ?? 1;
-    if (widget.platform != null) {
-      try {
-        if (Firebase.apps.isNotEmpty) {
-          FirebaseAnalytics.instance.logScreenView(
-            screenName: route,
-            parameters: args?.cast(),
-          );
-        }
-      } catch (e) {
-        // Skip Firebase logging
-      }
-    }
 
     Widget router(String route) => switch (route) {
           AppRoute.aboutRoute => AboutPage(search: key),

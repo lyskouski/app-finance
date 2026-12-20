@@ -1,6 +1,6 @@
 ## Politique de confidentialité
 
-Date d'entrée en vigueur : 2023-08-17
+Date d'entrée en vigueur : 2026-12-20
 
 Nous vous remercions d'utiliser notre application ("Fingrom"). La présente politique de confidentialité décrit la 
 manière dont nous traitons vos données et assurons votre confidentialité lors de l'utilisation de l'application. Nous 
@@ -10,27 +10,22 @@ et de la manière dont elles sont utilisées.
 
 ### Collecte et utilisation des données
 
-L'application ne recueille pas de données d'utilisateur, d'informations personnelles ou de données sensibles. Nous ne 
-vous demandons pas de vous inscrire ou de fournir des informations personnelles pour utiliser les fonctionnalités de 
-l'application.
+L'application ne recueille aucune information personnelle ni donnée sensible. Nous ne vous demandons pas de vous
+inscrire ni de fournir des informations personnelles pour utiliser les fonctionnalités de l'application. Les seules
+informations qui quittent automatiquement votre appareil sont les rapports de plantage anonymes décrits ci-dessous.
 
+### Firebase Crashlytics
 
-### Google Analytics
+Sur iOS et Android, l'application utilise Firebase Crashlytics, un service de rapports de plantage fourni par Google,
+pour détecter et corriger les erreurs. Lorsque l'application plante ou rencontre une erreur inattendue, Crashlytics
+envoie un rapport contenant les détails de l'erreur et la trace d'appels, le modèle de l'appareil, les versions du
+système d'exploitation et de l'application, ainsi qu'un identifiant d'installation généré aléatoirement. Les rapports
+n'incluent pas vos données financières, vos comptes ni aucun autre contenu que vous saisissez dans l'application.
 
-Nous utilisons Google Analytics, un service d'analyse de site internet fourni par Google, pour analyser le trafic de 
-l'application, les schémas d'utilisation, les erreurs et les langues. Google Analytics recueille des informations 
-anonymes sur vos interactions avec l'application, telles que le type d'appareil, le système d'exploitation, les 
-paramètres de langue et les pages que vous visitez dans l'application (sans aucun détail sur la page elle-même). 
-Ces données sont utilisées uniquement à des fins statistiques pour améliorer la convivialité et les performances de 
-l'application.
-
-Google Analytics peut utiliser des cookies pour suivre vos interactions avec l'application. Les cookies sont de petits 
-fichiers texte stockés sur votre appareil. Vous pouvez gérer et supprimer les cookies par le biais des paramètres de 
-votre appareil ou des préférences de votre navigateur web.
-
-Veuillez noter que les données collectées par Google Analytics sont agrégées et ne permettent pas de vous identifier 
-personnellement ou d'identifier votre appareil.
-
+Ces rapports sont utilisés uniquement pour diagnostiquer et corriger les problèmes de l'application. L'application
+n'utilise aucun service d'analyse, de publicité ou de suivi, n'enregistre pas les écrans que vous consultez et ne
+demande pas l'accès à votre position. Les autres versions de l'application (web, macOS, Windows, Linux) n'envoient pas
+de rapports de plantage.
 
 ### Stockage des données et sécurité
 
@@ -63,9 +58,9 @@ https://github.com/lyskouski/app-finance/issues.
 
 ### Conclusion
 
-Votre vie privée est importante pour nous, et nous nous engageons à maintenir la confidentialité et la sécurité de vos 
-données lors de l'utilisation de l'application. Soyez assuré que nous ne collectons ni ne stockons aucune information 
-personnelle, et que toutes les données que nous utilisons à des fins d'analyse statistique sont anonymes et agrégées. 
-En utilisant l'application, vous acceptez les termes de cette politique de confidentialité.
+Votre vie privée est importante pour nous et nous nous engageons à préserver la confidentialité et la sécurité de vos
+données lorsque vous utilisez l'application. Nous ne collectons ni ne stockons aucune information personnelle, et les
+rapports de plantage servent uniquement à assurer la stabilité de l'application. En utilisant l'application, vous
+acceptez les conditions de la présente Politique de confidentialité.
 
-Nous vous remercions de nous confier votre vie privée lors de l'utilisation de notre application.
+Merci de nous confier votre vie privée lorsque vous utilisez notre application.

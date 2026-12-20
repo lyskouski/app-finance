@@ -37,7 +37,6 @@ dependencies:
   # Freeze encrypt
   encrypt: 5.0.1
   firebase_core: ^3.8.1
-  firebase_analytics: ^11.3.6
   firebase_crashlytics: ^4.2.0
   flutter_markdown_plus: ^1.0.7
   package_info_plus: ^10.2.2

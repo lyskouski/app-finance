@@ -1,6 +1,6 @@
 ## Informativa sulla privacy
 
-Data di entrata in vigore: 2024-07-19
+Data di entrata in vigore: 2026-12-20
 
 Grazie per aver utilizzato la nostra applicazione (“Fingrom”). La presente Informativa sulla privacy illustra il modo 
 in cui gestiamo i vostri dati e garantiamo la vostra privacy durante l'utilizzo dell'applicazione. Ci impegniamo 
@@ -8,23 +8,22 @@ a proteggere i vostri dati personali e a fornire trasparenza sui dati che raccog
 
 ### Raccolta e utilizzo dei dati
 
-L'App non raccoglie dati degli utenti, informazioni personali o dati sensibili. Non vi chiediamo di iscrivervi o di 
-fornire alcun dato personale per utilizzare le funzionalità dell'App.
+L'App non raccoglie informazioni personali o dati sensibili. Non vi chiediamo di registrarvi o di fornire dati
+personali per utilizzare le funzionalità dell'App. Le uniche informazioni che lasciano automaticamente il vostro
+dispositivo sono i rapporti anonimi sugli arresti anomali descritti di seguito.
 
-### Google Analytics
+### Firebase Crashlytics
 
-Utilizziamo Google Analytics, un servizio di analisi web fornito da Google, per analizzare il traffico dell'App, i 
-modelli di utilizzo, gli errori e le lingue. Google Analytics raccoglie informazioni anonime sulle interazioni 
-dell'utente con l'App, come il tipo di dispositivo, il sistema operativo, le impostazioni della lingua e le pagine 
-visitate all'interno dell'App (senza alcun dettaglio della pagina stessa). Questi dati vengono utilizzati esclusivamente 
-a fini statistici per migliorare l'usabilità e le prestazioni dell'App.
+Su iOS e Android, l'App utilizza Firebase Crashlytics, un servizio di segnalazione degli arresti anomali fornito da
+Google, per individuare e correggere gli errori. Quando l'App si arresta in modo anomalo o incontra un errore
+imprevisto, Crashlytics invia un rapporto contenente i dettagli dell'errore e lo stack trace, il modello del
+dispositivo, le versioni del sistema operativo e dell'App e un identificatore di installazione generato casualmente. I
+rapporti non includono i vostri dati finanziari, i vostri conti o qualsiasi altro contenuto inserito nell'App.
 
-Google Analytics può utilizzare dei cookie per tracciare le interazioni dell'utente con l'App. I cookie sono piccoli 
-file di testo che vengono memorizzati sul vostro dispositivo. È possibile gestire ed eliminare i cookie attraverso 
-le impostazioni del dispositivo o le preferenze del browser web.
-
-Si noti che i dati raccolti da Google Analytics sono aggregati e non identificano personalmente l'utente o il suo 
-dispositivo.
+Questi rapporti vengono utilizzati esclusivamente per diagnosticare e risolvere i problemi dell'App. L'App non
+utilizza servizi di analisi, pubblicità o tracciamento, non registra le schermate visitate e non richiede l'accesso
+alla vostra posizione. Le altre versioni dell'App (web, macOS, Windows, Linux) non inviano rapporti sugli arresti
+anomali.
 
 ### Archiviazione e sicurezza dei dati
 
@@ -50,9 +49,9 @@ dei dati dell'App, si prega di contattarci all'indirizzo https://github.com/lysk
 
 ### Conclusione
 
-La vostra privacy è importante per noi e ci impegniamo a mantenere la riservatezza e la sicurezza dei vostri dati 
-durante l'utilizzo dell'App. Vi assicuriamo che non raccogliamo né memorizziamo alcuna informazione personale e che 
-i dati utilizzati per le analisi statistiche sono anonimi e aggregati. Utilizzando l'App, l'utente accetta i termini 
-della presente Informativa sulla privacy.
+La vostra privacy è importante per noi e ci impegniamo a mantenere la riservatezza e la sicurezza dei vostri dati
+durante l'utilizzo dell'App. Non raccogliamo né conserviamo informazioni personali e i rapporti sugli arresti anomali
+vengono utilizzati solo per mantenere l'App stabile. Utilizzando l'App, accettate i termini della presente Informativa
+sulla privacy.
 
-Grazie per averci affidato la vostra privacy durante l'utilizzo dell'App.
+Grazie per averci affidato la vostra privacy durante l'utilizzo della nostra App.

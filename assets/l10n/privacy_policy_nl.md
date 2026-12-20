@@ -1,6 +1,6 @@
 ## Privacybeleid
 
-Ingangsdatum: 2024-10-08
+Ingangsdatum: 2026-12-20
 
 Bedankt voor het gebruik van onze applicatie (“Fingrom”). Dit privacybeleid beschrijft hoe wij omgaan met uw gegevens en 
 uw privacy waarborgen tijdens het gebruik van de App. Wij zetten ons in om uw persoonlijke informatie te beschermen en 
@@ -8,23 +8,21 @@ transparantie te bieden over de gegevens die wij verzamelen en hoe deze worden g
 
 ### Gegevensverzameling en -gebruik
 
-De App verzamelt geen gebruikersgegevens, persoonlijke informatie of gevoelige gegevens. Wij vragen u niet om u aan te 
-melden of persoonlijke gegevens te verstrekken om de functies van de App te gebruiken.
+De App verzamelt geen persoonlijke informatie of gevoelige gegevens. Wij vragen u niet om u te registreren of
+persoonlijke gegevens te verstrekken om de functies van de App te gebruiken. De enige informatie die uw apparaat
+automatisch verlaat, zijn de hieronder beschreven anonieme crashrapporten.
 
-### Google Analytics
+### Firebase Crashlytics
 
-Wij gebruiken Google Analytics, een webanalysedienst van Google, om App verkeer, gebruikspatronen, fouten en talen te 
-analyseren. Google Analytics verzamelt anonieme informatie over uw interacties met de App, zoals het type apparaat, 
-besturingssysteem, taalinstellingen en de pagina's die u binnen de App bezoekt (zonder details van de pagina zelf). 
-Deze gegevens worden uitsluitend gebruikt voor statistische doeleinden om de bruikbaarheid en prestaties van de App 
-te verbeteren.
+Op iOS en Android gebruikt de App Firebase Crashlytics, een dienst voor crashrapportage van Google, om fouten op te
+sporen en te verhelpen. Wanneer de App crasht of een onverwachte fout tegenkomt, verstuurt Crashlytics een rapport met
+de foutdetails en stacktrace, het apparaatmodel, de versies van het besturingssysteem en de App, en een willekeurig
+gegenereerde installatie-ID. Rapporten bevatten geen financiële gegevens, rekeningen of andere inhoud die u in de App
+invoert.
 
-Google Analytics kan cookies gebruiken om uw interacties met de App te volgen. Cookies zijn kleine tekstbestanden die 
-op uw apparaat worden opgeslagen. U kunt cookies beheren en verwijderen via de instellingen van uw apparaat of web 
-browser voorkeuren.
-
-Houd er rekening mee dat de door Google Analytics verzamelde gegevens worden samengevoegd en u of uw apparaat niet 
-persoonlijk kunnen worden geïdentificeerd.
+Deze rapporten worden uitsluitend gebruikt om problemen in de App te diagnosticeren en op te lossen. De App gebruikt
+geen analyse-, advertentie- of trackingdiensten, registreert niet welke schermen u bezoekt en vraagt geen toegang tot
+uw locatie. Andere versies van de App (web, macOS, Windows, Linux) versturen geen crashrapporten.
 
 ### Gegevensopslag en beveiliging
 
@@ -51,9 +49,9 @@ kunt u contact met ons opnemen via https://github.com/lyskouski/app-finance/issu
 
 ### Conclusie
 
-Uw privacy is belangrijk voor ons en we zijn toegewijd aan het handhaven van de vertrouwelijkheid en veiligheid van uw 
-gegevens tijdens het gebruik van de App. U kunt er zeker van zijn dat wij geen persoonlijke gegevens verzamelen of 
-opslaan, en alle gegevens die wij gebruiken voor statistische analyses zijn anoniem en geaggregeerd. Door de App te 
-gebruiken gaat u akkoord met de voorwaarden van dit Privacybeleid.
+Uw privacy is belangrijk voor ons en wij zetten ons in om de vertrouwelijkheid en veiligheid van uw gegevens te
+waarborgen tijdens het gebruik van de App. Wij verzamelen of bewaren geen persoonlijke informatie en crashrapporten
+worden alleen gebruikt om de App stabiel te houden. Door de App te gebruiken, gaat u akkoord met de voorwaarden van
+dit Privacybeleid.
 
-Bedankt voor het vertrouwen in uw privacy tijdens het gebruik van onze App.
+Bedankt dat u ons uw privacy toevertrouwt tijdens het gebruik van onze App.

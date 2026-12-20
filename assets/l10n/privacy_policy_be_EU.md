@@ -1,6 +1,6 @@
 ## Palityka Pryvatnaści
 
-Data Adnaŭlieńnia: 2023-08-17 
+Data Adnaŭlieńnia: 2026-12-20 
 
 D́ziakuj za vykarystańnie hetaha prykladańnia («Finhrom»). Hetaja Palityka kanfidencyjaĺnasci apisvajecca, jak my 
 apracoŭvajem vašy danyja i dazvaliajem vašu kanfidencyjaĺnasć praz vykarystannie Prykladannia. My imkniemsia 
@@ -9,25 +9,22 @@ jany karystajucca.
 
 ### Zbor i Vykarystańnie Danych 
 
-Prykladańnie nie zbiraje anijakich karystaĺnickich dad́zienych, asabistaj infarmacyi abo kanfidencyjaĺnych dad́zienych. 
-My nie patrabujem ad vas rehistracyi abo vyśviatlieńnia liubych asabistych dad́zienych d́zielia vykarystańnia funkcyj 
-prykladańnia.
+Prykladańnie nie zbiraje anijakaj asabistaj infarmacyi ci kanfidencyjnych źviestak. My nie patrabujem ad vas
+rehistracyi ci pieradačy asabistych źviestak dlia vykarystańnia funkcyj Prykladańnia. Adzinaja infarmacyja, jakaja
+aŭtamatyčna pakidaje vašuju pryladu, — heta ananimnyja spravazdačy pra zboi, apisanyja nižej.
 
-### Google Analytics 
+### Firebase Crashlytics
 
-My vykarystoŭvajem Google Analytics, servis veb-analityki, pradastaŭlieny Google, dlia analizu trafiku prykladańnia, 
-madeliaŭ vykarystańnia, pamylak i movy. Google Analytics zbiraje ananimnuju infarmacyju ab vašym uzajemad́ziejańni z 
-dadatkam, napryklad, ab typu vašaj prylady, apieracyjnaj sistemy, movy i staronki, jakija vy naviedvajecie ŭ 
-prykladańnie (biez jakich-niebudź padrabiaznasciej staronki). Hetyja dad́zienyja vykarystoŭvajucca vykliučna ŭ 
-statystyčnych metach dlia paliapšeńnia zručnasci i praducyjnasci prykladańnia. 
+Na iOS i Android Prykladańnie vykarystoŭvaje Firebase Crashlytics — servis spravazdač pra zboi ad Google — dlia
+vyjaŭlieńnia i vypraŭlieńnia pamylak. Kali Prykladańnie avaryjna zaviaršajecca ci sutykajecca z niečakanaj pamylkaj,
+Crashlytics dasylaje spravazdaču, jakaja ŭtrymlivaje apisańnie pamylki i trasiroŭku steka, madeĺ prylady, versii
+aperacyjnaj systemy i Prykladańnia, a taksama vypadkova zhieneravany identyfikatar ustaliavańnia. Spravazdačy nie
+ŭtrymlivajuć vašych finansavych zapisaŭ, rachunkaŭ ci inšaj infarmacyi, jakuju vy ŭvodzicie ŭ Prykladańni.
 
-Google Analytics moža vykarystoŭvać fajly cookie dlia adsočvańnia vašaha ŭzajemadziejańnia z dadatkam. Cookies - heta 
-nievialikija tekstavyja fajly, jakija zachoŭvajucca na vašaj pryladzie. Vy možacie kiravać fajlami cookie i vydaliać 
-ich praz nalady prylady abo braŭziera. Zviarnicie ŭvahu, što danyja, sabranyja Google Analytics, zjaŭliajucca 
-abjadnanymi i nie dazvaliajuć identyfikavać vašu asobu ci vašu pryladu. 
-
-Zviarnicie ŭvahu, što danyja, sabranyja Google Analytics, zjaŭliajucca abjadnanymi i nie dazvaliajuć identyfikavać 
-vašu asobu ci vašu pryladu.
+Hetyja spravazdačy vykarystoŭvajucca vykliučna dlia dyjahnostyki i vypraŭlieńnia prabliem u Prykladańni. Prykladańnie
+nie vykarystoŭvaje servisy analityki, rekliamy ci adsočvańnia, nie zapisvaje ekrany, jakija vy naviedvajecie, i nie
+zapytvaje dostup da vašaha miescaznachodžańnia. Inšyja versii Prykladańnia (veb, macOS, Windows, Linux) nie dasylajuć
+spravazdačy pra zboi.
 
 ### Zachoŭvańnie Danych i Biaspieka 
 
@@ -56,9 +53,9 @@ https://github.com/lyskouski/app-finance/issues
 
 ### Zakliučeńnie 
 
-Vaša pryvatnasć važna dlia nas, i my imkniemsia padtrymlivać kanfidencyjaĺnasć i biaspieku vašych dad́zienych padčas 
-vykarystańnia prykladańnia. Budźcie ŭpeŭnieny, što my nie zbirajem i nie zachoŭvajem anijakaj asabistaj infarmacyi i 
-liubych dad́zienych akramia ananimnych i ahrehavanych, što my vykarystoŭvajem dlia statystyčnaha analizu. 
-Vykarystoŭvajučy Prykladańnie, Vy zhadžajeciesia z umovami hetaj Palitycy Pryvatnaści. 
+Vaša pryvatnaść važnaja dlia nas, i my imkniemsia zachoŭvać kanfidencyjnaść i biaśpieku vašych źviestak padčas
+vykarystańnia Prykladańnia. My nie zbirajem i nie zachoŭvajem anijakaj asabistaj infarmacyi, a spravazdačy pra zboi
+vykarystoŭvajucca toĺki dlia padtrymańnia stabiĺnaj pracy Prykladańnia. Vykarystoŭvajučy Prykladańnie, vy
+pahadžajeciesia z umovami hetaj Palityki pryvatnaści.
 
-D́ziakuj, što daviarajecie nam svaju kanfidencyjaĺnasć padčas vykarystańnia našaha prykladańnia.
+Dziakuj, što daviarajecie nam svaju pryvatnaść padčas vykarystańnia našaha Prykladańnia.

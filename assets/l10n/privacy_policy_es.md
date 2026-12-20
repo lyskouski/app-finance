@@ -1,6 +1,6 @@
 ## Política de privacidad
 
-Fecha de entrada en vigor: 2024-06-27
+Fecha de entrada en vigor: 2026-12-20
 
 Gracias por utilizar nuestra aplicación ("Fingrom"). Esta Política de Privacidad describe cómo manejamos tus datos y 
 aseguramos tu privacidad mientras usas la aplicación. Nos comprometemos a proteger su información personal y a 
@@ -8,23 +8,22 @@ proporcionar transparencia sobre los datos que recopilamos y cómo se utilizan.
 
 ### Recogida y uso de datos
 
-La aplicación no recopila datos de usuario, información personal ni datos confidenciales. No le pedimos que se registre 
-ni que facilite ningún dato personal para utilizar las funciones de la App.
+La aplicación no recopila información personal ni datos confidenciales. No le pedimos que se registre ni que
+proporcione datos personales para utilizar las funciones de la aplicación. La única información que sale
+automáticamente de su dispositivo son los informes de fallos anónimos que se describen a continuación.
 
-### Google Analytics
+### Firebase Crashlytics
 
-Utilizamos Google Analytics, un servicio analítico de web prestado por Google, para analizar el tráfico de la App, los 
-patrones de uso, los errores y los idiomas. Google Analytics recopila información anónima sobre sus interacciones con 
-la App, como su tipo de dispositivo, sistema operativo, configuración de idioma y las páginas que visita dentro de la 
-App (sin ningún detalle de la página en sí). Estos datos se utilizan únicamente con fines estadísticos para mejorar la 
-usabilidad y el rendimiento de la aplicación.
+En iOS y Android, la aplicación utiliza Firebase Crashlytics, un servicio de informes de fallos proporcionado por
+Google, para detectar y corregir errores. Cuando la aplicación se cierra inesperadamente o encuentra un error
+inesperado, Crashlytics envía un informe que contiene los detalles del error y el seguimiento de la pila, el modelo
+del dispositivo, las versiones del sistema operativo y de la aplicación, y un identificador de instalación generado
+aleatoriamente. Los informes no incluyen sus registros financieros, cuentas ni ningún otro contenido que introduzca en
+la aplicación.
 
-Google Analytics puede utilizar cookies para realizar un seguimiento de sus interacciones con la aplicación. Las cookies 
-son pequeños archivos de texto que se almacenan en su dispositivo. Puede gestionar y eliminar las cookies a través de 
-la configuración de su dispositivo o de las preferencias de su navegador web.
-
-Tenga en cuenta que los datos recopilados por Google Analytics son agregados y no le identifican personalmente a usted 
-ni a su dispositivo.
+Estos informes se utilizan únicamente para diagnosticar y solucionar problemas de la aplicación. La aplicación no
+utiliza servicios de analítica, publicidad ni seguimiento, no registra las pantallas que visita y no solicita acceso a
+su ubicación. Las demás versiones de la aplicación (web, macOS, Windows, Linux) no envían informes de fallos.
 
 ### Almacenamiento de datos y seguridad
 
@@ -51,9 +50,9 @@ de la App, póngase en contacto con nosotros en https://github.com/lyskouski/app
 
 ### Conclusión
 
-Su privacidad es importante para nosotros, y nos comprometemos a mantener la confidencialidad y seguridad de sus datos 
-mientras utiliza la App. Tenga la seguridad de que no recogemos ni almacenamos ninguna información personal, y cualquier 
-dato que utilicemos para análisis estadísticos es anónimo y agregado. Al utilizar la aplicación, usted acepta los 
-términos de esta Política de Privacidad.
+Su privacidad es importante para nosotros y nos comprometemos a mantener la confidencialidad y la seguridad de sus
+datos mientras utiliza la aplicación. No recopilamos ni almacenamos información personal, y los informes de fallos
+solo se utilizan para mantener la estabilidad de la aplicación. Al utilizar la aplicación, acepta los términos de esta
+Política de privacidad.
 
 Gracias por confiarnos su privacidad mientras utiliza nuestra aplicación.

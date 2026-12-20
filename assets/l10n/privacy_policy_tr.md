@@ -1,6 +1,6 @@
 ## Gizlilik Politikası
 
-Yürürlük tarihi: 2024-07-19
+Yürürlük tarihi: 2026-12-20
 
 Uygulamamızı (“Fingrom”) kullandığınız için teşekkür ederiz. Bu Gizlilik Politikası, verilerinizi nasıl ele aldığımızı 
 ve Uygulamayı kullanırken gizliliğinizi nasıl sağladığımızı özetlemektedir. Kişisel bilgilerinizi korumayı ve 
@@ -8,23 +8,21 @@ topladığımız veriler ve bunların nasıl kullanıldığı hakkında şeffafl
 
 ### Veri Toplama ve Kullanımı
 
-Uygulama herhangi bir kullanıcı verisi, kişisel bilgi veya hassas veri toplamaz. Uygulamanın özelliklerini kullanmak 
-için kaydolmanızı veya herhangi bir kişisel bilgi vermenizi istemiyoruz.
+Uygulama herhangi bir kişisel bilgi veya hassas veri toplamaz. Uygulamanın özelliklerini kullanmak için kaydolmanızı
+veya herhangi bir kişisel bilgi vermenizi gerektirmeyiz. Cihazınızdan otomatik olarak çıkan tek bilgi, aşağıda
+açıklanan anonim çökme raporlarıdır.
 
-### Google Analytics
+### Firebase Crashlytics
 
-Uygulama trafiğini, kullanım modellerini, hataları ve dilleri analiz etmek için Google tarafından sağlanan bir web 
-analiz hizmeti olan Google Analytics'i kullanıyoruz. Google Analytics, Uygulama ile etkileşimleriniz hakkında cihaz 
-türünüz, işletim sisteminiz, dil ayarlarınız ve Uygulama içinde ziyaret ettiğiniz sayfalar gibi anonim bilgileri toplar 
-(sayfanın kendisine ilişkin herhangi bir ayrıntı olmadan). Bu veriler yalnızca Uygulamanın kullanılabilirliğini ve 
-performansını iyileştirmek için istatistiksel amaçlarla kullanılır.
+iOS ve Android'de Uygulama, hataları tespit etmek ve düzeltmek için Google tarafından sağlanan bir çökme raporlama
+hizmeti olan Firebase Crashlytics'i kullanır. Uygulama çöktüğünde veya beklenmeyen bir hatayla karşılaştığında
+Crashlytics; hata ayrıntılarını ve yığın izini, cihaz modelini, işletim sistemi ve Uygulama sürümlerini ve rastgele
+oluşturulmuş bir kurulum tanımlayıcısını içeren bir rapor gönderir. Raporlar finansal kayıtlarınızı, hesaplarınızı
+veya Uygulamaya girdiğiniz diğer herhangi bir içeriği içermez.
 
-Google Analytics, Uygulama ile etkileşimlerinizi izlemek için çerezler kullanabilir. Çerezler, cihazınızda depolanan 
-küçük metin dosyalarıdır. Çerezleri cihaz ayarlarınız veya web tarayıcısı tercihleriniz aracılığıyla yönetebilir ve 
-silebilirsiniz.
-
-Google Analytics tarafından toplanan verilerin toplu olduğunu ve sizi veya cihazınızı kişisel olarak tanımlamadığını 
-lütfen unutmayın.
+Bu raporlar yalnızca Uygulamadaki sorunları teşhis etmek ve düzeltmek için kullanılır. Uygulama analiz, reklam veya
+izleme hizmetleri kullanmaz, ziyaret ettiğiniz ekranları kaydetmez ve konumunuza erişim talep etmez. Uygulamanın diğer
+sürümleri (web, macOS, Windows, Linux) çökme raporu göndermez.
 
 ### Veri Depolama ve Güvenlik
 
@@ -51,9 +49,9 @@ varsa, lütfen https://github.com/lyskouski/app-finance/issues adresinden biziml
 
 ### Sonuç
 
-Gizliliğiniz bizim için önemlidir ve Uygulamayı kullanırken verilerinizin gizliliğini ve güvenliğini korumaya kararlıyız. 
-Herhangi bir kişisel bilgi toplamadığımızdan veya saklamadığımızdan ve istatistiksel analiz için kullandığımız 
-tüm verilerin anonim ve toplu olduğundan emin olabilirsiniz. Uygulamayı kullanarak, bu Gizlilik Politikasının 
-şartlarını kabul etmiş olursunuz.
+Gizliliğiniz bizim için önemlidir ve Uygulamayı kullanırken verilerinizin gizliliğini ve güvenliğini korumayı taahhüt
+ediyoruz. Herhangi bir kişisel bilgi toplamıyor veya saklamıyoruz; çökme raporları yalnızca Uygulamanın kararlı
+çalışmasını sağlamak için kullanılır. Uygulamayı kullanarak bu Gizlilik Politikasının şartlarını kabul etmiş
+olursunuz.
 
 Uygulamamızı kullanırken gizliliğiniz konusunda bize güvendiğiniz için teşekkür ederiz.
