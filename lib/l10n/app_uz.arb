@@ -572,6 +572,23 @@
             "type": "String"
         }
     },
+    "plaidClientId": "Client ID",
+    "plaidClientIdTooltip": "Plaid Dashboard'da ko'rsatiladi (Developers → Keys)",
+    "plaidConnectBank": "Bankni ulash",
+    "plaidCountries": "Mamlakatlar",
+    "plaidCountriesTooltip": "Banklaringiz mamlakatlarining ISO kodlari, vergul bilan ajratilgan (masalan, US, CA, GB, DE)",
+    "plaidDescription": "AQSh, Kanada, Buyuk Britaniya va Yevropa banklarining qoldiqlari va tranzaksiyalarini Plaid Dashboard'dagi o'z kalitlaringiz bilan Plaid orqali import qiling (bepul Trial tarifi 10 ta haqiqiy bank ulanishiga ruxsat beradi). Secret ushbu qurilmada qoladi. Kirish faqat o'qish uchun: to'lovlar amalga oshirilmaydi.",
+    "plaidDisconnected": "Bank ulanishi e'tiboringizni talab qiladi (masalan, qayta kirish yoki rozilikni yangilash): bankni qayta ulang",
+    "plaidEnvironment": "Muhit",
+    "plaidHeadline": "Plaid (US, CA, UK, EU)",
+    "plaidIncomplete": "Client ID, secret va mamlakatlarni to'ldiring",
+    "plaidLinkOpened": "Ochilgan Plaid sahifasida bankingizga kiring, so'ng Fingrom'ga qayting",
+    "plaidLinkPending": "Ochilgan Plaid sahifasida hali birorta bank ulanmagan: uni yakunlang yoki \"Bankni ulash\" tugmasini qayta bosing",
+    "plaidNoItems": "Hali birorta bank ulanmagan: \"Bankni ulash\" tugmasini bosing",
+    "plaidNotReady": "Plaid hali ham tranzaksiyalarni bankdan olmoqda: bir necha daqiqadan so'ng qayta urinib ko'ring",
+    "plaidSecret": "Secret",
+    "plaidSecretTooltip": "Tanlangan muhitning secret'i; shifrlangan holda saqlanadi. Saqlanganini qoldirish uchun bo'sh qoldiring",
+    "plaidSteps": "Qanday ulash:\n1. dashboard.plaid.com'da ro'yxatdan o'ting (bepul Trial tarifi uchun \"Personal use\" ni tanlang)\n2. Muhitning Client ID va secret'ini nusxalang (Developers → Keys)\n3. Ularni quyida banklaringiz mamlakatlari bilan birga to'ldiring (sandbox: test ma'lumotlari, bankka \"user_good\" va \"pass_good\" bilan kiring)\n4. \"Bankni ulash\" tugmasini bosing va ochilgan Plaid sahifasida bankingizga kiring; Fingrom'ga qaytgach, hisoblar ko'rinmasa \"Ulanish\" tugmasini bosing\n5. Hisob va byudjet toifasini tanlang, so'ng \"Tranzaksiyalarni import qilish\" tugmasini bosing",
     "pongStatus": "{uuid} tomonidan soʻrov olindi",
     "@pongStatus": {
         "uuid": {

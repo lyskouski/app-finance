@@ -572,6 +572,23 @@
             "type": "String"
         }
     },
+    "plaidClientId": "Client ID",
+    "plaidClientIdTooltip": "Exibido no Plaid Dashboard (Developers → Keys)",
+    "plaidConnectBank": "Conectar banco",
+    "plaidCountries": "Países",
+    "plaidCountriesTooltip": "Códigos ISO dos países dos seus bancos, separados por vírgulas (ex.: US, CA, GB, DE)",
+    "plaidDescription": "Importe saldos e transações de bancos dos EUA, Canadá, Reino Unido e Europa por meio do Plaid com suas próprias chaves do Plaid Dashboard (o plano gratuito Trial permite 10 conexões bancárias reais). O secret fica neste dispositivo. Acesso somente leitura: nenhum pagamento é realizado.",
+    "plaidDisconnected": "A conexão com o banco requer sua atenção (ex.: um novo login ou a renovação do consentimento): conecte o banco novamente",
+    "plaidEnvironment": "Ambiente",
+    "plaidHeadline": "Plaid (US, CA, UK, EU)",
+    "plaidIncomplete": "Preencha o Client ID, o secret e os países",
+    "plaidLinkOpened": "Faça login no seu banco na página do Plaid aberta e depois volte ao Fingrom",
+    "plaidLinkPending": "Nenhum banco foi conectado ainda na página do Plaid aberta: conclua-a ou toque em \"Conectar banco\" novamente",
+    "plaidNoItems": "Nenhum banco conectado ainda: toque em \"Conectar banco\"",
+    "plaidNotReady": "O Plaid ainda está obtendo as transações do banco: tente novamente em alguns minutos",
+    "plaidSecret": "Secret",
+    "plaidSecretTooltip": "Secret do ambiente escolhido; armazenado criptografado. Deixe vazio para manter o armazenado",
+    "plaidSteps": "Como conectar:\n1. Cadastre-se em dashboard.plaid.com (escolha \"Personal use\" para o plano gratuito Trial)\n2. Copie o Client ID e o secret do ambiente (Developers → Keys)\n3. Preencha-os abaixo com os países dos seus bancos (sandbox: dados de teste, faça login em um banco como \"user_good\" com \"pass_good\")\n4. Toque em \"Conectar banco\" e faça login no seu banco na página do Plaid aberta; de volta ao Fingrom, toque em \"Conectar\" se as contas não forem exibidas\n5. Selecione a conta e a categoria do orçamento e toque em \"Importar transações\"",
     "pongStatus": "Solicitação recebida de {uuid}",
     "@pongStatus": {
         "uuid": {

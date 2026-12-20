@@ -572,6 +572,23 @@
             "type": "String"
         }
     },
+    "plaidClientId": "Client ID",
+    "plaidClientIdTooltip": "Wyświetlany w Plaid Dashboard (Developers → Keys)",
+    "plaidConnectBank": "Połącz bank",
+    "plaidCountries": "Kraje",
+    "plaidCountriesTooltip": "Kody ISO krajów Twoich banków, oddzielone przecinkami (np. US, CA, GB, DE)",
+    "plaidDescription": "Import sald i transakcji z banków w USA, Kanadzie, Wielkiej Brytanii i Europie przez Plaid z własnymi kluczami z Plaid Dashboard (bezpłatny plan Trial pozwala na 10 rzeczywistych połączeń z bankami). Sekret pozostaje na tym urządzeniu. Dostęp tylko do odczytu: żadne płatności nie są wykonywane.",
+    "plaidDisconnected": "Połączenie z bankiem wymaga Twojej uwagi (np. ponownego logowania lub odnowienia zgody): połącz bank ponownie",
+    "plaidEnvironment": "Środowisko",
+    "plaidHeadline": "Plaid (US, CA, UK, EU)",
+    "plaidIncomplete": "Uzupełnij Client ID, sekret i kraje",
+    "plaidLinkOpened": "Zaloguj się do banku na otwartej stronie Plaid, a następnie wróć do Fingrom",
+    "plaidLinkPending": "Na otwartej stronie Plaid nie połączono jeszcze żadnego banku: dokończ lub ponownie naciśnij „Połącz bank”",
+    "plaidNoItems": "Nie połączono jeszcze żadnego banku: naciśnij „Połącz bank”",
+    "plaidNotReady": "Plaid wciąż pobiera transakcje z banku: spróbuj ponownie za kilka minut",
+    "plaidSecret": "Sekret",
+    "plaidSecretTooltip": "Sekret wybranego środowiska; przechowywany w postaci zaszyfrowanej. Pozostaw puste, aby zachować zapisany",
+    "plaidSteps": "Jak połączyć:\n1. Zarejestruj się na dashboard.plaid.com (wybierz „Personal use” dla bezpłatnego planu Trial)\n2. Skopiuj Client ID i sekret środowiska (Developers → Keys)\n3. Wpisz je poniżej wraz z krajami Twoich banków (sandbox: dane testowe, logowanie do banku jako „user_good” z hasłem „pass_good”)\n4. Naciśnij „Połącz bank” i zaloguj się do banku na otwartej stronie Plaid; po powrocie do Fingrom naciśnij „Połącz”, jeśli konta nie są widoczne\n5. Wybierz konto i kategorię budżetu, a następnie naciśnij „Importuj transakcje”",
     "pongStatus": "Odebrano żądanie od {uuid}",
     "@pongStatus": {
         "uuid": {

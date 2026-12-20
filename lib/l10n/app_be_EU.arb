@@ -572,6 +572,23 @@
             "type": "String"
         }
     },
+    "plaidClientId": "Client ID",
+    "plaidClientIdTooltip": "Pakazany ŭ Plaid Dashboard (Developers → Keys)",
+    "plaidConnectBank": "Padłučyć bank",
+    "plaidCountries": "Krainy",
+    "plaidCountriesTooltip": "ISO-kody krain vašych bankaŭ praz kosku (napryklad, US, CA, GB, DE)",
+    "plaidDescription": "Impart reštkaŭ i aperacyj bankaŭ ZŠA, Kanady, Vialikabrytanii i Jeŭropy praz Plaid z ułasnymi klučami z Plaid Dashboard (biaspłatny taryf Trial dazvalaje 10 reaĺnych padłučeńniaŭ da bankaŭ). Sakret zastajecca na hetaj pryładzie. Dostup toĺki dla čytannia: płaciažy nie vykonvajucca.",
+    "plaidDisconnected": "Padłučeńnie da banka patrabuje vašaj uvahi (napryklad, novaha ŭvachodu abo adnaŭleńnia zhody): padłučycie bank znoŭ",
+    "plaidEnvironment": "Asiaroddzie",
+    "plaidHeadline": "Plaid (US, CA, UK, EU)",
+    "plaidIncomplete": "Zapoŭnicie Client ID, sakret i krainy",
+    "plaidLinkOpened": "Uvajdzicie ŭ svoj bank na adkrytaj staroncy Plaid, potym viarnicies ŭ Fingrom",
+    "plaidLinkPending": "Na adkrytaj staroncy Plaid jašče nie padłučany nivodny bank: zaviaršycie padłučeńnie abo znoŭ naciśnicie «Padłučyć bank»",
+    "plaidNoItems": "Nivodny bank jašče nie padłučany: naciśnicie «Padłučyć bank»",
+    "plaidNotReady": "Plaid jašče atrymlivaje aperacyi z banka: pasprabujcie znoŭ praz niekaĺki chvilin",
+    "plaidSecret": "Sakret",
+    "plaidSecretTooltip": "Sakret abranaha asiaroddzia; zachoŭvajecca ŭ zašyfravanym vyhladzie. Pakińcie pustym, kab zachavać biahučy",
+    "plaidSteps": "Jak padłučyć:\n1. Zarehistrujciesia na dashboard.plaid.com (abiarycie «Personal use» dla biaspłatnaha taryfu Trial)\n2. Skapirujcie Client ID i sakret asiaroddzia (Developers → Keys)\n3. Zapoŭnicie ich nižej razam z krainami vašych bankaŭ (sandbox: testavyja danyja, uvachod u bank jak «user_good» z parolem «pass_good»)\n4. Naciśnicie «Padłučyć bank» i ŭvajdzicie ŭ bank na adkrytaj staroncy Plaid; viarnuŭšysia ŭ Fingrom, naciśnicie «Padłučycca», kali rachunki nie pakazany\n5. Abiarycie rachunak i katehoryju biudžetu, potym naciśnicie «Impartavać aperacyi»",
     "pongStatus": "Pryniaty zapyt z {uuid}",
     "@pongStatus": {
         "uuid": {

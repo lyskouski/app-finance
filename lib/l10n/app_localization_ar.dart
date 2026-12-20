@@ -1351,6 +1351,66 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
+  String get plaidClientId => 'Client ID';
+
+  @override
+  String get plaidClientIdTooltip =>
+      'يظهر في Plaid Dashboard ‏(Developers → Keys)';
+
+  @override
+  String get plaidConnectBank => 'ربط البنك';
+
+  @override
+  String get plaidCountries => 'الدول';
+
+  @override
+  String get plaidCountriesTooltip =>
+      'رموز ISO لدول بنوكك، مفصولة بفواصل (مثل US, CA, GB, DE)';
+
+  @override
+  String get plaidDescription =>
+      'استيراد الأرصدة والمعاملات من البنوك في الولايات المتحدة وكندا والمملكة المتحدة وأوروبا عبر Plaid باستخدام مفاتيحك الخاصة من Plaid Dashboard (تتيح خطة Trial المجانية 10 اتصالات بنكية حقيقية). يبقى السر على هذا الجهاز. الوصول للقراءة فقط: لا يتم تنفيذ أي مدفوعات.';
+
+  @override
+  String get plaidDisconnected =>
+      'يتطلب الاتصال بالبنك انتباهك (مثل تسجيل دخول جديد أو تجديد الموافقة): اربط البنك مرة أخرى';
+
+  @override
+  String get plaidEnvironment => 'البيئة';
+
+  @override
+  String get plaidHeadline => 'Plaid (US, CA, UK, EU)';
+
+  @override
+  String get plaidIncomplete => 'املأ Client ID والسر والدول';
+
+  @override
+  String get plaidLinkOpened =>
+      'سجّل الدخول إلى بنكك في صفحة Plaid المفتوحة، ثم عُد إلى Fingrom';
+
+  @override
+  String get plaidLinkPending =>
+      'لم يُربط أي بنك بعد في صفحة Plaid المفتوحة: أكملها أو اضغط «ربط البنك» مرة أخرى';
+
+  @override
+  String get plaidNoItems => 'لم يُربط أي بنك بعد: اضغط «ربط البنك»';
+
+  @override
+  String get plaidNotReady =>
+      'لا يزال Plaid يجلب المعاملات من البنك: حاول مرة أخرى بعد بضع دقائق';
+
+  @override
+  String get plaidSecret => 'السر (Secret)';
+
+  @override
+  String get plaidSecretTooltip =>
+      'سر البيئة المختارة؛ ويُخزَّن مشفّرًا. اتركه فارغًا للاحتفاظ بالسر المخزَّن';
+
+  @override
+  String get plaidSteps =>
+      'طريقة الربط:\n1. سجّل في dashboard.plaid.com (اختر «Personal use» لخطة Trial المجانية)\n2. انسخ Client ID وسر البيئة (Developers → Keys)\n3. املأها أدناه مع دول بنوكك (sandbox: بيانات تجريبية، سجّل الدخول إلى بنك باسم «user_good» وكلمة المرور «pass_good»)\n4. اضغط «ربط البنك» وسجّل الدخول إلى بنكك في صفحة Plaid المفتوحة؛ وعند العودة إلى Fingrom اضغط «اتصال» إذا لم تظهر الحسابات\n5. اختر الحساب وفئة الميزانية، ثم اضغط «استيراد المعاملات»';
+
+  @override
   String pongStatus(Object uuid) {
     return 'تم أخذ الطلب من $uuid';
   }

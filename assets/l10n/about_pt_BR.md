@@ -78,6 +78,7 @@ Isso permite que os usuários gerenciem suas finanças sem esforço, garantindo 
   - Financial Transaction Services (FinTS 4.1)
   - SimpleFIN Bridge (US)
   - Enable Banking (EU)
+  - Plaid (US, CA, UK, EU)
 - Integrações diretas
   - Teller (US)
   - Wise API (Global)

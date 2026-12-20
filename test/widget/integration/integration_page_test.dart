@@ -21,6 +21,7 @@ import 'package:app_finance/_classes/integration/monobank/monobank_settings.dart
 import 'package:app_finance/_classes/integration/monzo/monzo_settings.dart';
 import 'package:app_finance/_classes/integration/notification/notification_parser.dart';
 import 'package:app_finance/_classes/integration/notification/notification_settings.dart';
+import 'package:app_finance/_classes/integration/plaid/plaid_settings.dart';
 import 'package:app_finance/_classes/integration/privatbank/privatbank_client.dart';
 import 'package:app_finance/_classes/integration/privatbank/privatbank_settings.dart';
 import 'package:app_finance/_classes/integration/simplefin/simplefin_client.dart';
@@ -51,6 +52,7 @@ import 'package:app_finance/pages/integration/widgets/mcp_widget.dart';
 import 'package:app_finance/pages/integration/widgets/monobank_widget.dart';
 import 'package:app_finance/pages/integration/widgets/monzo_widget.dart';
 import 'package:app_finance/pages/integration/widgets/notification_widget.dart';
+import 'package:app_finance/pages/integration/widgets/plaid_widget.dart';
 import 'package:app_finance/pages/integration/widgets/privatbank_widget.dart';
 import 'package:app_finance/pages/integration/widgets/simplefin_widget.dart';
 import 'package:app_finance/pages/integration/widgets/starling_widget.dart';
@@ -176,13 +178,14 @@ void main() {
     expect(find.text('Financial Transaction Services (FinTS 4.1)'), findsOneWidget);
     expect(find.text('SimpleFIN Bridge (US)'), findsOneWidget);
     expect(find.text('Enable Banking (EU)'), findsOneWidget);
+    expect(find.text('Plaid (US, CA, UK, EU)'), findsOneWidget);
     expect(find.text('Notifications Parser'), findsOneWidget);
     // Protocols are separated from the APIs of single institutions
     final divider = tester.getTopLeft(find.byKey(const ValueKey('integration_divider'))).dy;
-    expect(tester.getTopLeft(find.byKey(const ValueKey('integration_enablebanking'))).dy, lessThan(divider));
+    expect(tester.getTopLeft(find.byKey(const ValueKey('integration_plaid'))).dy, lessThan(divider));
     expect(
       IntegrationPageState.getProtocols().map((e) => e.id),
-      ['fints', 'simplefin', 'enablebanking'],
+      ['fints', 'simplefin', 'enablebanking', 'plaid'],
     );
     expect(find.textContaining('Bank Code (BLZ)', findRichText: true), findsNothing);
     expect(find.textContaining('SimpleFIN Setup Token', findRichText: true), findsNothing);
@@ -1579,6 +1582,204 @@ void main() {
     expect(requests.last.method, 'DELETE');
     expect(TellerSettings.loadEnrollments(), isEmpty);
     expect(find.byKey(const ValueKey('teller_connect')), findsOneWidget);
+    await tester.pump(const Duration(seconds: 10));
+  });
+
+  testWidgets('Plaid connects a bank by Hosted Link and imports transactions', (WidgetTester tester) async {
+    await PumpMain.init(tester);
+    final memory = <String, String>{};
+    final pref = AppPreferences.pref as WrapperMockSharedPreferences;
+    pref.mockGetString = (key) => memory[key] ?? (key == AppPreferences.prefCurrency ? 'USD' : null);
+    pref.mockSetString = (key, value) async {
+      memory[key!] = value!;
+      return true;
+    };
+    pref.mockRemove = (key) async => memory.remove(key) != null;
+    final state = Provider.of<AppData>(tester.element(find.byType(Scaffold).first), listen: false);
+    final account = state.add(AccountAppData(
+      title: 'Checking',
+      type: AppAccountType.account.toString(),
+      details: 0.0,
+      hidden: false,
+    )) as AccountAppData;
+    final budget = state.add(BudgetAppData(title: 'Dining', hidden: false)) as BudgetAppData;
+    final bills = state.getList(AppDataType.bills, false).length;
+
+    const token = 'access-sandbox-abc';
+    var disconnected = false;
+    var connected = false;
+    final requests = <http.Request>[];
+    final launched = <Uri>[];
+    final client = MockClient((request) async {
+      requests.add(request);
+      if (disconnected && request.url.path != '/link/token/create' && request.url.path != '/item/remove') {
+        return http.Response(
+            jsonEncode({'error_code': 'ITEM_LOGIN_REQUIRED', 'error_message': 'the login details have changed'}), 400);
+      }
+      final body = switch (request.url.path) {
+        '/link/token/create' => {'link_token': 'link-1', 'hosted_link_url': 'https://secure.plaid.com/hl/1'},
+        '/link/token/get' => {
+            'link_sessions': [
+              {
+                'results': {
+                  'item_add_results': [
+                    if (connected)
+                      {
+                        'public_token': 'public-1',
+                        'institution': {'name': 'My Bank'},
+                      },
+                  ],
+                },
+              },
+            ],
+          },
+        '/item/public_token/exchange' => {'access_token': token, 'item_id': 'item_1'},
+        '/accounts/get' => {
+            'accounts': [
+              {
+                'account_id': 'acc_1',
+                'name': 'Checking',
+                'mask': '7857',
+                'type': 'depository',
+                'balances': {'current': 100.25, 'iso_currency_code': 'USD'},
+              },
+            ],
+          },
+        '/transactions/get' => {
+            'transactions': [
+              {
+                'transaction_id': 'txn_1',
+                'account_id': 'acc_1',
+                'amount': 4.75,
+                'iso_currency_code': 'USD',
+                'date': '2026-11-20',
+                'name': 'COFFEE 123',
+                'merchant_name': 'Coffee Shop',
+                'pending': false,
+              },
+              {
+                'transaction_id': 'txn_2',
+                'account_id': 'acc_1',
+                'amount': 1.0,
+                'date': '2026-11-21',
+                'name': 'Hold',
+                'pending': true,
+              },
+            ],
+            'total_transactions': 2,
+          },
+        _ => {'request_id': 'r'},
+      };
+      return http.Response(jsonEncode(body), 200);
+    });
+
+    Navigator.of(tester.element(find.byType(Scaffold).first)).push(MaterialPageRoute(
+      builder: (_) => Scaffold(
+        body: SingleChildScrollView(
+          child: PlaidWidget(httpClient: client, launcher: (uri) async => launched.add(uri)),
+        ),
+      ),
+    ));
+    await tester.pumpAndSettle();
+
+    // The keys are required
+    final widgetState = tester.state<PlaidWidgetState>(find.byType(PlaidWidget));
+    await tester.ensureVisible(find.byKey(const ValueKey('plaid_connect_bank')));
+    await tester.tap(find.byKey(const ValueKey('plaid_connect_bank')));
+    await pumpFrames(tester);
+    expect(find.text('Fill in the client ID, the secret and the countries'), findsOneWidget);
+    expect(launched, isEmpty);
+
+    widgetState.clientId.text = 'client_1';
+    widgetState.secret.text = 'secret_1';
+    await tester.ensureVisible(find.byKey(const ValueKey('plaid_connect_bank')));
+    await tester.tap(find.byKey(const ValueKey('plaid_connect_bank')));
+    await pumpFrames(tester);
+    expect(launched.single.toString(), 'https://secure.plaid.com/hl/1');
+    expect(PlaidSettings.load().clientId, 'client_1');
+    expect(PlaidSettings.load().linkToken, 'link-1');
+    expect(PlaidSettings.loadSecret(), 'secret_1');
+    expect(widgetState.secret.text, isEmpty);
+    final create = jsonDecode(requests.last.body) as Map<String, dynamic>;
+    expect(create['secret'], 'secret_1');
+    expect(create['country_codes'], ['US']);
+    expect(create['hosted_link'], {'completion_redirect_uri': PlaidSettings.callbackUrl});
+
+    // Returned before the bank was connected: the session stays open
+    await tester.ensureVisible(find.byKey(const ValueKey('plaid_connect')));
+    await tester.tap(find.byKey(const ValueKey('plaid_connect')));
+    await pumpFrames(tester);
+    expect(find.textContaining('No bank has been connected'), findsOneWidget);
+    expect(PlaidSettings.load().linkToken, 'link-1');
+
+    // Hosted Link returns to the application
+    connected = true;
+    DeepLinkHandler.handle(Uri.parse(PlaidSettings.callbackUrl));
+    await pumpFrames(tester);
+    await tester.pumpAndSettle();
+
+    expect(DeepLinkHandler.plaidCallback.value, isNull);
+    expect(PlaidSettings.load().linkToken, isNull);
+    expect(PlaidSettings.loadItems().single.id, 'item_1');
+    expect(find.text('My Bank — Checking …7857'), findsOneWidget);
+    expect(find.textContaining('100.25 USD'), findsOneWidget);
+
+    widgetState.accounts.single
+      ..appAccount = account.uuid
+      ..category = budget.uuid;
+    await tester.ensureVisible(find.text('Import Transactions'));
+    await tester.tap(find.text('Import Transactions'));
+    await pumpFrames(tester);
+    await tester.pumpAndSettle();
+
+    expect(find.text('Imported: 1, skipped as already present: 0, pending (not imported): 1'), findsOneWidget);
+    expect(state.getList(AppDataType.bills, false).length, bills + 1);
+    final bill = state.getList(AppDataType.bills, false).whereType<BillAppData>().last;
+    expect(bill.title, 'Coffee Shop');
+    expect(bill.details, 4.75);
+    expect(PlaidSettings.load().links, {'acc_1': account.uuid});
+
+    // A repeated import looks back for transactions posted meanwhile
+    final today = DateTime.now();
+    widgetState.accounts.single.from = DateTime(today.year, today.month, today.day);
+    await tester.ensureVisible(find.text('Import Transactions'));
+    await tester.tap(find.text('Import Transactions'));
+    await pumpFrames(tester);
+    await tester.pumpAndSettle();
+    expect(find.text('Imported: 0, skipped as already present: 1, pending (not imported): 1'), findsOneWidget);
+    final since = DateTime.parse(jsonDecode(requests.last.body)['start_date']);
+    expect(since, DateTime(today.year, today.month, today.day).subtract(PlaidWidgetState.postingDelay));
+
+    // The bank asks for a new login: Link repairs the item in update mode
+    disconnected = true;
+    await tester.ensureVisible(find.text('Import Transactions'));
+    await tester.tap(find.text('Import Transactions'));
+    await pumpFrames(tester);
+    await tester.pumpAndSettle();
+    expect(find.textContaining('connect the bank again'), findsOneWidget);
+    expect(widgetState.disconnected, 'item_1');
+    await tester.ensureVisible(find.byKey(const ValueKey('plaid_add_bank')));
+    await tester.tap(find.byKey(const ValueKey('plaid_add_bank')));
+    await pumpFrames(tester);
+    expect(jsonDecode(requests.last.body)['access_token'], token);
+    expect(PlaidSettings.load().linkItem, 'item_1');
+
+    disconnected = false;
+    connected = false;
+    DeepLinkHandler.handle(Uri.parse(PlaidSettings.callbackUrl));
+    await pumpFrames(tester);
+    await tester.pumpAndSettle();
+    expect(widgetState.disconnected, isNull);
+    expect(PlaidSettings.load().linkItem, isNull);
+    expect(PlaidSettings.loadItems().single.accessToken, token);
+
+    await tester.ensureVisible(find.byKey(const ValueKey('plaid_forget')));
+    await tester.tap(find.byKey(const ValueKey('plaid_forget')));
+    await pumpFrames(tester);
+    await tester.pumpAndSettle();
+    expect(requests.last.url.path, '/item/remove');
+    expect(PlaidSettings.loadItems(), isEmpty);
+    expect(find.byKey(const ValueKey('plaid_connect')), findsOneWidget);
     await tester.pump(const Duration(seconds: 10));
   });
 

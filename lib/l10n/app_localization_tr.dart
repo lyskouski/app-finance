@@ -1360,6 +1360,66 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
+  String get plaidClientId => 'Client ID';
+
+  @override
+  String get plaidClientIdTooltip =>
+      'Plaid Dashboard\'da gösterilir (Developers → Keys)';
+
+  @override
+  String get plaidConnectBank => 'Bankayı bağla';
+
+  @override
+  String get plaidCountries => 'Ülkeler';
+
+  @override
+  String get plaidCountriesTooltip =>
+      'Bankalarınızın ülkelerinin ISO kodları, virgülle ayrılmış (ör. US, CA, GB, DE)';
+
+  @override
+  String get plaidDescription =>
+      'ABD, Kanada, Birleşik Krallık ve Avrupa\'daki bankaların bakiyelerini ve işlemlerini Plaid Dashboard\'daki kendi anahtarlarınızla Plaid üzerinden içe aktarın (ücretsiz Trial planı 10 gerçek banka bağlantısına izin verir). Secret bu cihazda kalır. Erişim salt okunurdur: ödeme yapılmaz.';
+
+  @override
+  String get plaidDisconnected =>
+      'Banka bağlantısı ilginizi gerektiriyor (ör. yeni bir giriş veya yenilenmiş onay): bankayı yeniden bağlayın';
+
+  @override
+  String get plaidEnvironment => 'Ortam';
+
+  @override
+  String get plaidHeadline => 'Plaid (US, CA, UK, EU)';
+
+  @override
+  String get plaidIncomplete => 'Client ID\'yi, secret\'ı ve ülkeleri doldurun';
+
+  @override
+  String get plaidLinkOpened =>
+      'Açılan Plaid sayfasında bankanıza giriş yapın, ardından Fingrom\'a dönün';
+
+  @override
+  String get plaidLinkPending =>
+      'Açılan Plaid sayfasında henüz banka bağlanmadı: işlemi tamamlayın veya yeniden \"Bankayı bağla\"ya basın';
+
+  @override
+  String get plaidNoItems => 'Henüz bağlı banka yok: \"Bankayı bağla\"ya basın';
+
+  @override
+  String get plaidNotReady =>
+      'Plaid işlemleri hâlâ bankadan alıyor: birkaç dakika sonra tekrar deneyin';
+
+  @override
+  String get plaidSecret => 'Secret';
+
+  @override
+  String get plaidSecretTooltip =>
+      'Seçilen ortamın secret\'ı; şifreli olarak saklanır. Kayıtlı olanı korumak için boş bırakın';
+
+  @override
+  String get plaidSteps =>
+      'Nasıl bağlanılır:\n1. dashboard.plaid.com\'a kaydolun (ücretsiz Trial planı için \"Personal use\" seçin)\n2. Ortamın Client ID\'sini ve secret\'ını kopyalayın (Developers → Keys)\n3. Bunları bankalarınızın ülkeleriyle birlikte aşağıya girin (sandbox: test verileri, bir bankaya \"user_good\" ve \"pass_good\" ile giriş yapın)\n4. \"Bankayı bağla\"ya basın ve açılan Plaid sayfasında bankanıza giriş yapın; Fingrom\'a döndüğünüzde hesaplar görünmüyorsa \"Bağlan\"a basın\n5. Hesabı ve bütçe kategorisini seçin, ardından \"İşlemleri içe aktar\"a basın';
+
+  @override
   String pongStatus(Object uuid) {
     return '$uuid adresinden istek alındı';
   }

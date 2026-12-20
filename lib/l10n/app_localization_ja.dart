@@ -1334,6 +1334,64 @@ class AppLocalizationsJa extends AppLocalizations {
   }
 
   @override
+  String get plaidClientId => 'Client ID';
+
+  @override
+  String get plaidClientIdTooltip =>
+      'Plaid Dashboard に表示されます（Developers → Keys）';
+
+  @override
+  String get plaidConnectBank => '銀行を接続';
+
+  @override
+  String get plaidCountries => '国';
+
+  @override
+  String get plaidCountriesTooltip =>
+      '銀行がある国の ISO コード（カンマ区切り、例: US, CA, GB, DE）';
+
+  @override
+  String get plaidDescription =>
+      'Plaid Dashboard の独自のキーを使い、Plaid を通じて米国、カナダ、英国、欧州の銀行から残高と取引をインポートします（無料の Trial プランでは 10 件の実際の銀行接続が可能）。シークレットはこのデバイスに保存されます。アクセスは読み取り専用で、支払いは行われません。';
+
+  @override
+  String get plaidDisconnected =>
+      '銀行との接続に対応が必要です（新しいログインや同意の更新など）。銀行を再度接続してください';
+
+  @override
+  String get plaidEnvironment => '環境';
+
+  @override
+  String get plaidHeadline => 'Plaid (US, CA, UK, EU)';
+
+  @override
+  String get plaidIncomplete => 'Client ID、シークレット、国を入力してください';
+
+  @override
+  String get plaidLinkOpened => '開いた Plaid のページで銀行にログインし、Fingrom に戻ってください';
+
+  @override
+  String get plaidLinkPending =>
+      '開いた Plaid のページでまだ銀行が接続されていません。手続きを完了するか、もう一度「銀行を接続」を押してください';
+
+  @override
+  String get plaidNoItems => 'まだ銀行が接続されていません。「銀行を接続」を押してください';
+
+  @override
+  String get plaidNotReady => 'Plaid は銀行から取引を取得中です。数分後にもう一度お試しください';
+
+  @override
+  String get plaidSecret => 'シークレット';
+
+  @override
+  String get plaidSecretTooltip =>
+      '選択した環境のシークレット。暗号化して保存されます。保存済みのものを使う場合は空欄のままにしてください';
+
+  @override
+  String get plaidSteps =>
+      '接続方法:\n1. dashboard.plaid.com に登録します（無料の Trial プランには「Personal use」を選択）\n2. 環境の Client ID とシークレットをコピーします（Developers → Keys）\n3. 銀行がある国と一緒に下に入力します（sandbox: テストデータ。銀行には「user_good」と「pass_good」でログイン）\n4. 「銀行を接続」を押し、開いた Plaid のページで銀行にログインします。Fingrom に戻って口座が表示されない場合は「接続」を押します\n5. 口座と予算カテゴリーを選択し、「取引をインポート」を押します';
+
+  @override
   String pongStatus(Object uuid) {
     return '$uuid からのリクエストを受信';
   }

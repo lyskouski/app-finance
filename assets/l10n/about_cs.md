@@ -78,6 +78,7 @@ Která uživatelům umožní bez námahy spravovat své finance a zároveň zaji
   - Financial Transaction Services (FinTS 4.1)
   - SimpleFIN Bridge (US)
   - Enable Banking (EU)
+  - Plaid (US, CA, UK, EU)
 - Přímé integrace
   - Teller (US)
   - Wise API (Global)

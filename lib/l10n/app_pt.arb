@@ -572,6 +572,23 @@
             "type": "String"
         }
     },
+    "plaidClientId": "Client ID",
+    "plaidClientIdTooltip": "Apresentado no Plaid Dashboard (Developers → Keys)",
+    "plaidConnectBank": "Ligar banco",
+    "plaidCountries": "Países",
+    "plaidCountriesTooltip": "Códigos ISO dos países dos seus bancos, separados por vírgulas (p. ex. US, CA, GB, PT)",
+    "plaidDescription": "Importe saldos e movimentos de bancos dos EUA, Canadá, Reino Unido e Europa através do Plaid com as suas próprias chaves do Plaid Dashboard (o plano gratuito Trial permite 10 ligações bancárias reais). O segredo fica neste dispositivo. Acesso apenas de leitura: não são efetuados pagamentos.",
+    "plaidDisconnected": "A ligação ao banco requer a sua atenção (p. ex. um novo início de sessão ou a renovação do consentimento): ligue novamente o banco",
+    "plaidEnvironment": "Ambiente",
+    "plaidHeadline": "Plaid (US, CA, UK, EU)",
+    "plaidIncomplete": "Preencha o Client ID, o segredo e os países",
+    "plaidLinkOpened": "Inicie sessão no seu banco na página do Plaid aberta e depois regresse ao Fingrom",
+    "plaidLinkPending": "Ainda não foi ligado nenhum banco na página do Plaid aberta: conclua-a ou prima novamente «Ligar banco»",
+    "plaidNoItems": "Ainda não há nenhum banco ligado: prima «Ligar banco»",
+    "plaidNotReady": "O Plaid ainda está a obter os movimentos do banco: tente novamente dentro de alguns minutos",
+    "plaidSecret": "Segredo",
+    "plaidSecretTooltip": "Segredo do ambiente escolhido; guardado cifrado. Deixe vazio para manter o guardado",
+    "plaidSteps": "Como ligar:\n1. Registe-se em dashboard.plaid.com (escolha «Personal use» para o plano gratuito Trial)\n2. Copie o Client ID e o segredo do ambiente (Developers → Keys)\n3. Preencha-os abaixo com os países dos seus bancos (sandbox: dados de teste, inicie sessão num banco como «user_good» com «pass_good»)\n4. Prima «Ligar banco» e inicie sessão no seu banco na página do Plaid aberta; de volta ao Fingrom, prima «Ligar» se as contas não forem apresentadas\n5. Selecione a conta e a categoria do orçamento e prima «Importar movimentos»",
     "pongStatus": "Pedido recebido de {uuid}",
     "@pongStatus": {
         "uuid": {

@@ -572,6 +572,23 @@
             "type": "String"
         }
     },
+    "plaidClientId": "Client ID",
+    "plaidClientIdTooltip": "Plaid Dashboard-da göstərilir (Developers → Keys)",
+    "plaidConnectBank": "Bankı qoş",
+    "plaidCountries": "Ölkələr",
+    "plaidCountriesTooltip": "Banklarınızın ölkələrinin ISO kodları, vergüllə ayrılmış (məs. US, CA, GB, DE)",
+    "plaidDescription": "ABŞ, Kanada, Böyük Britaniya və Avropa banklarının qalıqlarını və əməliyyatlarını Plaid Dashboard-dan öz açarlarınızla Plaid vasitəsilə idxal edin (pulsuz Trial planı 10 real bank bağlantısına icazə verir). Secret bu cihazda qalır. Giriş yalnız oxumaq üçündür: ödənişlər edilmir.",
+    "plaidDisconnected": "Bank bağlantısı diqqətinizi tələb edir (məs. yeni giriş və ya razılığın yenilənməsi): bankı yenidən qoşun",
+    "plaidEnvironment": "Mühit",
+    "plaidHeadline": "Plaid (US, CA, UK, EU)",
+    "plaidIncomplete": "Client ID, secret və ölkələri doldurun",
+    "plaidLinkOpened": "Açılmış Plaid səhifəsində bankınıza daxil olun, sonra Fingrom-a qayıdın",
+    "plaidLinkPending": "Açılmış Plaid səhifəsində hələ heç bir bank qoşulmayıb: onu tamamlayın və ya yenidən \"Bankı qoş\" düyməsini basın",
+    "plaidNoItems": "Hələ heç bir bank qoşulmayıb: \"Bankı qoş\" düyməsini basın",
+    "plaidNotReady": "Plaid hələ də əməliyyatları bankdan alır: bir neçə dəqiqədən sonra yenidən cəhd edin",
+    "plaidSecret": "Secret",
+    "plaidSecretTooltip": "Seçilmiş mühitin secret-i; şifrələnmiş saxlanılır. Saxlanılanı saxlamaq üçün boş buraxın",
+    "plaidSteps": "Necə qoşulmalı:\n1. dashboard.plaid.com-da qeydiyyatdan keçin (pulsuz Trial planı üçün \"Personal use\" seçin)\n2. Mühitin Client ID və secret-ini kopyalayın (Developers → Keys)\n3. Onları aşağıda banklarınızın ölkələri ilə birlikdə doldurun (sandbox: test məlumatları, banka \"user_good\" və \"pass_good\" ilə daxil olun)\n4. \"Bankı qoş\" düyməsini basın və açılmış Plaid səhifəsində bankınıza daxil olun; Fingrom-a qayıdanda hesablar göstərilmirsə \"Qoşul\" düyməsini basın\n5. Hesabı və büdcə kateqoriyasını seçin, sonra \"Əməliyyatları idxal et\" düyməsini basın",
     "pongStatus": "{uuid} tərəfindən sorğu götürülüb",
     "@pongStatus": {
         "uuid": {

@@ -59,6 +59,9 @@ class AppPreferences {
   static const String prefNotification = 'notificationParser';
   static const String prefMcp = 'mcpServer';
   static const String prefMcpToken = 'mcpServerToken';
+  static const String prefPlaid = 'plaid';
+  static const String prefPlaidSecret = 'plaidSecret';
+  static const String prefPlaidItems = 'plaidItems';
 
   static const String isActive = 'true';
   static const String isInactive = 'false';

@@ -572,6 +572,23 @@
             "type": "String"
         }
     },
+    "plaidClientId": "Client ID",
+    "plaidClientIdTooltip": "Affiché dans le Plaid Dashboard (Developers → Keys)",
+    "plaidConnectBank": "Connecter la banque",
+    "plaidCountries": "Pays",
+    "plaidCountriesTooltip": "Codes ISO des pays de vos banques, séparés par des virgules (p. ex. US, CA, GB, FR)",
+    "plaidDescription": "Importez les soldes et les opérations des banques des États-Unis, du Canada, du Royaume-Uni et d'Europe via Plaid avec vos propres clés du Plaid Dashboard (l'offre gratuite Trial autorise 10 connexions bancaires réelles). Le secret reste sur cet appareil. Accès en lecture seule : aucun paiement n'est effectué.",
+    "plaidDisconnected": "La connexion bancaire requiert votre attention (p. ex. une nouvelle identification ou un consentement renouvelé) : connectez de nouveau la banque",
+    "plaidEnvironment": "Environnement",
+    "plaidHeadline": "Plaid (US, CA, UK, EU)",
+    "plaidIncomplete": "Renseignez le Client ID, le secret et les pays",
+    "plaidLinkOpened": "Identifiez-vous auprès de votre banque sur la page Plaid ouverte, puis revenez dans Fingrom",
+    "plaidLinkPending": "Aucune banque n'a encore été connectée sur la page Plaid ouverte : terminez-la ou appuyez de nouveau sur « Connecter la banque »",
+    "plaidNoItems": "Aucune banque n'est encore connectée : appuyez sur « Connecter la banque »",
+    "plaidNotReady": "Plaid récupère encore les opérations auprès de la banque : réessayez dans quelques minutes",
+    "plaidSecret": "Secret",
+    "plaidSecretTooltip": "Secret de l'environnement choisi ; stocké chiffré. Laissez vide pour conserver celui enregistré",
+    "plaidSteps": "Comment se connecter :\n1. Inscrivez-vous sur dashboard.plaid.com (choisissez « Personal use » pour l'offre gratuite Trial)\n2. Copiez le Client ID et le secret de l'environnement (Developers → Keys)\n3. Renseignez-les ci-dessous avec les pays de vos banques (sandbox : données de test, identifiez-vous auprès d'une banque avec « user_good » et « pass_good »)\n4. Appuyez sur « Connecter la banque » et identifiez-vous auprès de votre banque sur la page Plaid ouverte ; de retour dans Fingrom, appuyez sur « Se connecter » si les comptes ne s'affichent pas\n5. Sélectionnez le compte et la catégorie de budget, puis appuyez sur « Importer les opérations »",
     "pongStatus": "Demande reçue de {uuid}",
     "@pongStatus": {
         "uuid": {

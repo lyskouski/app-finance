@@ -1355,6 +1355,66 @@ class AppLocalizationsFa extends AppLocalizations {
   }
 
   @override
+  String get plaidClientId => 'Client ID';
+
+  @override
+  String get plaidClientIdTooltip =>
+      'در Plaid Dashboard نمایش داده می‌شود (Developers → Keys)';
+
+  @override
+  String get plaidConnectBank => 'اتصال بانک';
+
+  @override
+  String get plaidCountries => 'کشورها';
+
+  @override
+  String get plaidCountriesTooltip =>
+      'کدهای ISO کشورهای بانک‌های شما، جداشده با کاما (مثلاً US, CA, GB, DE)';
+
+  @override
+  String get plaidDescription =>
+      'وارد کردن موجودی‌ها و تراکنش‌های بانک‌های آمریکا، کانادا، بریتانیا و اروپا از طریق Plaid با کلیدهای شخصی شما از Plaid Dashboard (طرح رایگان Trial امکان ۱۰ اتصال واقعی بانکی را می‌دهد). رمز (Secret) روی همین دستگاه می‌ماند. دسترسی فقط خواندنی است: هیچ پرداختی انجام نمی‌شود.';
+
+  @override
+  String get plaidDisconnected =>
+      'اتصال بانک نیاز به توجه شما دارد (مثلاً ورود دوباره یا تمدید رضایت): بانک را دوباره متصل کنید';
+
+  @override
+  String get plaidEnvironment => 'محیط';
+
+  @override
+  String get plaidHeadline => 'Plaid (US, CA, UK, EU)';
+
+  @override
+  String get plaidIncomplete => 'Client ID، رمز و کشورها را وارد کنید';
+
+  @override
+  String get plaidLinkOpened =>
+      'در صفحهٔ بازشدهٔ Plaid وارد بانک خود شوید، سپس به Fingrom بازگردید';
+
+  @override
+  String get plaidLinkPending =>
+      'هنوز هیچ بانکی در صفحهٔ بازشدهٔ Plaid متصل نشده است: آن را کامل کنید یا دوباره «اتصال بانک» را بزنید';
+
+  @override
+  String get plaidNoItems => 'هنوز هیچ بانکی متصل نیست: «اتصال بانک» را بزنید';
+
+  @override
+  String get plaidNotReady =>
+      'Plaid هنوز در حال دریافت تراکنش‌ها از بانک است: چند دقیقه دیگر دوباره تلاش کنید';
+
+  @override
+  String get plaidSecret => 'رمز (Secret)';
+
+  @override
+  String get plaidSecretTooltip =>
+      'رمز محیط انتخاب‌شده؛ به‌صورت رمزگذاری‌شده ذخیره می‌شود. برای نگه‌داشتن رمز ذخیره‌شده خالی بگذارید';
+
+  @override
+  String get plaidSteps =>
+      'روش اتصال:\n1. در dashboard.plaid.com ثبت‌نام کنید (برای طرح رایگان Trial گزینهٔ «Personal use» را انتخاب کنید)\n2. Client ID و رمز محیط را کپی کنید (Developers → Keys)\n3. آن‌ها را همراه با کشورهای بانک‌هایتان در زیر وارد کنید (sandbox: داده‌های آزمایشی، ورود به بانک با «user_good» و «pass_good»)\n4. «اتصال بانک» را بزنید و در صفحهٔ بازشدهٔ Plaid وارد بانک خود شوید؛ پس از بازگشت به Fingrom، اگر حساب‌ها نمایش داده نشدند «اتصال» را بزنید\n5. حساب و دستهٔ بودجه را انتخاب کنید، سپس «وارد کردن تراکنش‌ها» را بزنید';
+
+  @override
   String pongStatus(Object uuid) {
     return 'درخواست دریافت شده از $uuid';
   }

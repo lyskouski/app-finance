@@ -1365,6 +1365,67 @@ class AppLocalizationsNl extends AppLocalizations {
   }
 
   @override
+  String get plaidClientId => 'Client ID';
+
+  @override
+  String get plaidClientIdTooltip =>
+      'Getoond in het Plaid Dashboard (Developers → Keys)';
+
+  @override
+  String get plaidConnectBank => 'Bank verbinden';
+
+  @override
+  String get plaidCountries => 'Landen';
+
+  @override
+  String get plaidCountriesTooltip =>
+      'ISO-codes van de landen van uw banken, gescheiden door komma\'s (bijv. US, CA, GB, NL)';
+
+  @override
+  String get plaidDescription =>
+      'Importeer saldi en transacties van banken in de VS, Canada, het VK en Europa via Plaid met uw eigen sleutels uit het Plaid Dashboard (het gratis Trial-abonnement staat 10 echte bankverbindingen toe). Het secret blijft op dit apparaat. Alleen-lezen toegang: er worden geen betalingen uitgevoerd.';
+
+  @override
+  String get plaidDisconnected =>
+      'De bankverbinding vereist uw aandacht (bijv. een nieuwe aanmelding of hernieuwde toestemming): verbind de bank opnieuw';
+
+  @override
+  String get plaidEnvironment => 'Omgeving';
+
+  @override
+  String get plaidHeadline => 'Plaid (US, CA, UK, EU)';
+
+  @override
+  String get plaidIncomplete => 'Vul de client ID, het secret en de landen in';
+
+  @override
+  String get plaidLinkOpened =>
+      'Meld u aan bij uw bank op de geopende Plaid-pagina en keer daarna terug naar Fingrom';
+
+  @override
+  String get plaidLinkPending =>
+      'Op de geopende Plaid-pagina is nog geen bank verbonden: rond deze af of druk opnieuw op \"Bank verbinden\"';
+
+  @override
+  String get plaidNoItems =>
+      'Er is nog geen bank verbonden: druk op \"Bank verbinden\"';
+
+  @override
+  String get plaidNotReady =>
+      'Plaid haalt de transacties nog op bij de bank: probeer het over een paar minuten opnieuw';
+
+  @override
+  String get plaidSecret => 'Secret';
+
+  @override
+  String get plaidSecretTooltip =>
+      'Secret van de gekozen omgeving; versleuteld opgeslagen. Laat leeg om het opgeslagen secret te behouden';
+
+  @override
+  String get plaidSteps =>
+      'Zo verbindt u:\n1. Registreer u op dashboard.plaid.com (kies \"Personal use\" voor het gratis Trial-abonnement)\n2. Kopieer de client ID en het secret van de omgeving (Developers → Keys)\n3. Vul ze hieronder in met de landen van uw banken (sandbox: testgegevens, meld u bij een bank aan als \"user_good\" met \"pass_good\")\n4. Druk op \"Bank verbinden\" en meld u aan bij uw bank op de geopende Plaid-pagina; terug in Fingrom drukt u op \"Verbinden\" als de rekeningen niet worden getoond\n5. Selecteer de rekening en de budgetcategorie en druk daarna op \"Transacties importeren\"';
+
+  @override
   String pongStatus(Object uuid) {
     return 'Verzoek overgenomen van $uuid';
   }

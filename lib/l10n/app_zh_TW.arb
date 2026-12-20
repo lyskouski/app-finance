@@ -572,6 +572,23 @@
             "type": "String"
         }
     },
+    "plaidClientId": "Client ID",
+    "plaidClientIdTooltip": "顯示於 Plaid Dashboard 中（Developers → Keys）",
+    "plaidConnectBank": "連結銀行",
+    "plaidCountries": "國家",
+    "plaidCountriesTooltip": "您的銀行所在國家的 ISO 代碼，以逗號分隔（例如 US, CA, GB, DE）",
+    "plaidDescription": "使用您在 Plaid Dashboard 中的金鑰，透過 Plaid 匯入美國、加拿大、英國及歐洲銀行的餘額及交易（免費 Trial 方案允許 10 個真實銀行連線）。Secret 僅儲存在此裝置上。僅限唯讀存取：不會執行任何付款。",
+    "plaidDisconnected": "銀行連線需要您處理（例如重新登入或續簽授權）：請重新連結銀行",
+    "plaidEnvironment": "環境",
+    "plaidHeadline": "Plaid (US, CA, UK, EU)",
+    "plaidIncomplete": "請填寫 Client ID、Secret 及國家",
+    "plaidLinkOpened": "請在開啟的 Plaid 頁面中登入您的銀行，然後返回 Fingrom",
+    "plaidLinkPending": "開啟的 Plaid 頁面中尚未連結任何銀行：請完成操作，或再次點選「連結銀行」",
+    "plaidNoItems": "尚未連結任何銀行：請點選「連結銀行」",
+    "plaidNotReady": "Plaid 仍在從銀行取得交易：請幾分鐘後重試",
+    "plaidSecret": "Secret",
+    "plaidSecretTooltip": "所選環境的 Secret；加密儲存。留空則保留已儲存的 Secret",
+    "plaidSteps": "連結方式：\n1. 在 dashboard.plaid.com 註冊（選擇「Personal use」以使用免費 Trial 方案）\n2. 複製該環境的 Client ID 及 Secret（Developers → Keys）\n3. 在下方填寫它們以及您銀行所在的國家（sandbox：測試資料，使用「user_good」及「pass_good」登入銀行）\n4. 點選「連結銀行」，在開啟的 Plaid 頁面中登入您的銀行；返回 Fingrom 後，如未顯示帳戶，請點選「連線」\n5. 選擇帳戶及預算類別，然後點選「匯入交易」",
     "pongStatus": "已接收來自 {uuid} 的請求",
     "@pongStatus": {
         "uuid": {

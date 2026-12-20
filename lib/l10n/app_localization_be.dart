@@ -1361,6 +1361,67 @@ class AppLocalizationsBe extends AppLocalizations {
   }
 
   @override
+  String get plaidClientId => 'Client ID';
+
+  @override
+  String get plaidClientIdTooltip =>
+      'Паказаны ў Plaid Dashboard (Developers → Keys)';
+
+  @override
+  String get plaidConnectBank => 'Падлучыць банк';
+
+  @override
+  String get plaidCountries => 'Краіны';
+
+  @override
+  String get plaidCountriesTooltip =>
+      'ISO-коды краін вашых банкаў праз коску (напрыклад, US, CA, GB, DE)';
+
+  @override
+  String get plaidDescription =>
+      'Імпарт рэшткаў і аперацый банкаў ЗША, Канады, Вялікабрытаніі і Еўропы праз Plaid з уласнымі ключамі з Plaid Dashboard (бясплатны тарыф Trial дазваляе 10 рэальных падлучэнняў да банкаў). Сакрэт застаецца на гэтай прыладзе. Доступ толькі для чытання: плацяжы не выконваюцца.';
+
+  @override
+  String get plaidDisconnected =>
+      'Падлучэнне да банка патрабуе вашай увагі (напрыклад, новага ўваходу або аднаўлення згоды): падлучыце банк зноў';
+
+  @override
+  String get plaidEnvironment => 'Асяроддзе';
+
+  @override
+  String get plaidHeadline => 'Plaid (US, CA, UK, EU)';
+
+  @override
+  String get plaidIncomplete => 'Запоўніце Client ID, сакрэт і краіны';
+
+  @override
+  String get plaidLinkOpened =>
+      'Увайдзіце ў свой банк на адкрытай старонцы Plaid, потым вярніцеся ў Fingrom';
+
+  @override
+  String get plaidLinkPending =>
+      'На адкрытай старонцы Plaid яшчэ не падлучаны ніводны банк: завяршыце падлучэнне або зноў націсніце «Падлучыць банк»';
+
+  @override
+  String get plaidNoItems =>
+      'Ніводны банк яшчэ не падлучаны: націсніце «Падлучыць банк»';
+
+  @override
+  String get plaidNotReady =>
+      'Plaid яшчэ атрымлівае аперацыі з банка: паспрабуйце зноў праз некалькі хвілін';
+
+  @override
+  String get plaidSecret => 'Сакрэт';
+
+  @override
+  String get plaidSecretTooltip =>
+      'Сакрэт абранага асяроддзя; захоўваецца ў зашыфраваным выглядзе. Пакіньце пустым, каб захаваць бягучы';
+
+  @override
+  String get plaidSteps =>
+      'Як падлучыць:\n1. Зарэгіструйцеся на dashboard.plaid.com (абярыце «Personal use» для бясплатнага тарыфу Trial)\n2. Скапіруйце Client ID і сакрэт асяроддзя (Developers → Keys)\n3. Запоўніце іх ніжэй разам з краінамі вашых банкаў (sandbox: тэставыя даныя, уваход у банк як «user_good» з паролем «pass_good»)\n4. Націсніце «Падлучыць банк» і ўвайдзіце ў банк на адкрытай старонцы Plaid; вярнуўшыся ў Fingrom, націсніце «Падлучыцца», калі рахункі не паказаны\n5. Абярыце рахунак і катэгорыю бюджэту, потым націсніце «Імпартаваць аперацыі»';
+
+  @override
   String pongStatus(Object uuid) {
     return 'Прыняты запыт з $uuid';
   }
@@ -3197,6 +3258,67 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
   String pickFile(Object value) {
     return 'Abrać .$value-fajl';
   }
+
+  @override
+  String get plaidClientId => 'Client ID';
+
+  @override
+  String get plaidClientIdTooltip =>
+      'Pakazany ŭ Plaid Dashboard (Developers → Keys)';
+
+  @override
+  String get plaidConnectBank => 'Padłučyć bank';
+
+  @override
+  String get plaidCountries => 'Krainy';
+
+  @override
+  String get plaidCountriesTooltip =>
+      'ISO-kody krain vašych bankaŭ praz kosku (napryklad, US, CA, GB, DE)';
+
+  @override
+  String get plaidDescription =>
+      'Impart reštkaŭ i aperacyj bankaŭ ZŠA, Kanady, Vialikabrytanii i Jeŭropy praz Plaid z ułasnymi klučami z Plaid Dashboard (biaspłatny taryf Trial dazvalaje 10 reaĺnych padłučeńniaŭ da bankaŭ). Sakret zastajecca na hetaj pryładzie. Dostup toĺki dla čytannia: płaciažy nie vykonvajucca.';
+
+  @override
+  String get plaidDisconnected =>
+      'Padłučeńnie da banka patrabuje vašaj uvahi (napryklad, novaha ŭvachodu abo adnaŭleńnia zhody): padłučycie bank znoŭ';
+
+  @override
+  String get plaidEnvironment => 'Asiaroddzie';
+
+  @override
+  String get plaidHeadline => 'Plaid (US, CA, UK, EU)';
+
+  @override
+  String get plaidIncomplete => 'Zapoŭnicie Client ID, sakret i krainy';
+
+  @override
+  String get plaidLinkOpened =>
+      'Uvajdzicie ŭ svoj bank na adkrytaj staroncy Plaid, potym viarnicies ŭ Fingrom';
+
+  @override
+  String get plaidLinkPending =>
+      'Na adkrytaj staroncy Plaid jašče nie padłučany nivodny bank: zaviaršycie padłučeńnie abo znoŭ naciśnicie «Padłučyć bank»';
+
+  @override
+  String get plaidNoItems =>
+      'Nivodny bank jašče nie padłučany: naciśnicie «Padłučyć bank»';
+
+  @override
+  String get plaidNotReady =>
+      'Plaid jašče atrymlivaje aperacyi z banka: pasprabujcie znoŭ praz niekaĺki chvilin';
+
+  @override
+  String get plaidSecret => 'Sakret';
+
+  @override
+  String get plaidSecretTooltip =>
+      'Sakret abranaha asiaroddzia; zachoŭvajecca ŭ zašyfravanym vyhladzie. Pakińcie pustym, kab zachavać biahučy';
+
+  @override
+  String get plaidSteps =>
+      'Jak padłučyć:\n1. Zarehistrujciesia na dashboard.plaid.com (abiarycie «Personal use» dla biaspłatnaha taryfu Trial)\n2. Skapirujcie Client ID i sakret asiaroddzia (Developers → Keys)\n3. Zapoŭnicie ich nižej razam z krainami vašych bankaŭ (sandbox: testavyja danyja, uvachod u bank jak «user_good» z parolem «pass_good»)\n4. Naciśnicie «Padłučyć bank» i ŭvajdzicie ŭ bank na adkrytaj staroncy Plaid; viarnuŭšysia ŭ Fingrom, naciśnicie «Padłučycca», kali rachunki nie pakazany\n5. Abiarycie rachunak i katehoryju biudžetu, potym naciśnicie «Impartavać aperacyi»';
 
   @override
   String pongStatus(Object uuid) {

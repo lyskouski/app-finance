@@ -1359,6 +1359,67 @@ class AppLocalizationsRu extends AppLocalizations {
   }
 
   @override
+  String get plaidClientId => 'Client ID';
+
+  @override
+  String get plaidClientIdTooltip =>
+      'Показан в Plaid Dashboard (Developers → Keys)';
+
+  @override
+  String get plaidConnectBank => 'Подключить банк';
+
+  @override
+  String get plaidCountries => 'Страны';
+
+  @override
+  String get plaidCountriesTooltip =>
+      'ISO-коды стран ваших банков через запятую (например, US, CA, GB, DE)';
+
+  @override
+  String get plaidDescription =>
+      'Импорт остатков и операций банков США, Канады, Великобритании и Европы через Plaid с собственными ключами из Plaid Dashboard (бесплатный тариф Trial допускает 10 реальных подключений к банкам). Секрет остаётся на этом устройстве. Доступ только для чтения: платежи не выполняются.';
+
+  @override
+  String get plaidDisconnected =>
+      'Подключение к банку требует вашего внимания (например, нового входа или продления согласия): подключите банк заново';
+
+  @override
+  String get plaidEnvironment => 'Среда';
+
+  @override
+  String get plaidHeadline => 'Plaid (US, CA, UK, EU)';
+
+  @override
+  String get plaidIncomplete => 'Заполните Client ID, секрет и страны';
+
+  @override
+  String get plaidLinkOpened =>
+      'Войдите в свой банк на открытой странице Plaid, затем вернитесь в Fingrom';
+
+  @override
+  String get plaidLinkPending =>
+      'На открытой странице Plaid ещё не подключён ни один банк: завершите подключение или снова нажмите «Подключить банк»';
+
+  @override
+  String get plaidNoItems =>
+      'Ни один банк ещё не подключён: нажмите «Подключить банк»';
+
+  @override
+  String get plaidNotReady =>
+      'Plaid ещё получает операции из банка: попробуйте снова через несколько минут';
+
+  @override
+  String get plaidSecret => 'Секрет';
+
+  @override
+  String get plaidSecretTooltip =>
+      'Секрет выбранной среды; хранится в зашифрованном виде. Оставьте пустым, чтобы сохранить текущий';
+
+  @override
+  String get plaidSteps =>
+      'Как подключить:\n1. Зарегистрируйтесь на dashboard.plaid.com (выберите «Personal use» для бесплатного тарифа Trial)\n2. Скопируйте Client ID и секрет среды (Developers → Keys)\n3. Заполните их ниже вместе со странами ваших банков (sandbox: тестовые данные, вход в банк как «user_good» с паролем «pass_good»)\n4. Нажмите «Подключить банк» и войдите в банк на открытой странице Plaid; вернувшись в Fingrom, нажмите «Подключиться», если счета не показаны\n5. Выберите счёт и категорию бюджета, затем нажмите «Импортировать операции»';
+
+  @override
   String pongStatus(Object uuid) {
     return 'Получен ответ от $uuid';
   }

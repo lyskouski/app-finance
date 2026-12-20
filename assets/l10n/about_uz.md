@@ -78,6 +78,7 @@ Bu foydalanuvchilarga o'z mablag'larini osonlikcha boshqarish imkoniyatini berad
   - Financial Transaction Services (FinTS 4.1)
   - SimpleFIN Bridge (US)
   - Enable Banking (EU)
+  - Plaid (US, CA, UK, EU)
 - To'g'ridan-to'g'ri integratsiyalar
   - Teller (US)
   - Wise API (Global)

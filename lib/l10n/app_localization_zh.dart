@@ -1325,6 +1325,60 @@ class AppLocalizationsZh extends AppLocalizations {
   }
 
   @override
+  String get plaidClientId => 'Client ID';
+
+  @override
+  String get plaidClientIdTooltip => '显示在 Plaid Dashboard 中（Developers → Keys）';
+
+  @override
+  String get plaidConnectBank => '连接银行';
+
+  @override
+  String get plaidCountries => '国家';
+
+  @override
+  String get plaidCountriesTooltip =>
+      '您的银行所在国家的 ISO 代码，用逗号分隔（例如 US, CA, GB, DE）';
+
+  @override
+  String get plaidDescription =>
+      '使用您在 Plaid Dashboard 中的密钥，通过 Plaid 导入美国、加拿大、英国和欧洲银行的余额与交易（免费 Trial 套餐允许 10 个真实银行连接）。Secret 仅保存在此设备上。仅限只读访问：不会执行任何付款。';
+
+  @override
+  String get plaidDisconnected => '银行连接需要您处理（例如重新登录或续签授权）：请重新连接银行';
+
+  @override
+  String get plaidEnvironment => '环境';
+
+  @override
+  String get plaidHeadline => 'Plaid (US, CA, UK, EU)';
+
+  @override
+  String get plaidIncomplete => '请填写 Client ID、Secret 和国家';
+
+  @override
+  String get plaidLinkOpened => '请在打开的 Plaid 页面中登录您的银行，然后返回 Fingrom';
+
+  @override
+  String get plaidLinkPending => '打开的 Plaid 页面中尚未连接任何银行：请完成操作，或再次点击“连接银行”';
+
+  @override
+  String get plaidNoItems => '尚未连接任何银行：请点击“连接银行”';
+
+  @override
+  String get plaidNotReady => 'Plaid 仍在从银行获取交易：请几分钟后重试';
+
+  @override
+  String get plaidSecret => 'Secret';
+
+  @override
+  String get plaidSecretTooltip => '所选环境的 Secret；加密存储。留空则保留已存储的 Secret';
+
+  @override
+  String get plaidSteps =>
+      '连接方法：\n1. 在 dashboard.plaid.com 注册（选择“Personal use”以使用免费 Trial 套餐）\n2. 复制该环境的 Client ID 和 Secret（Developers → Keys）\n3. 在下方填写它们以及您银行所在的国家（sandbox：测试数据，使用“user_good”和“pass_good”登录银行）\n4. 点击“连接银行”，在打开的 Plaid 页面中登录您的银行；返回 Fingrom 后，如未显示账户，请点击“连接”\n5. 选择账户和预算类别，然后点击“导入交易”';
+
+  @override
   String pongStatus(Object uuid) {
     return '已接收来自 $uuid 的请求';
   }
@@ -3107,6 +3161,60 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
   String pickFile(Object value) {
     return '選取 .$value 檔案';
   }
+
+  @override
+  String get plaidClientId => 'Client ID';
+
+  @override
+  String get plaidClientIdTooltip => '顯示於 Plaid Dashboard 中（Developers → Keys）';
+
+  @override
+  String get plaidConnectBank => '連結銀行';
+
+  @override
+  String get plaidCountries => '國家';
+
+  @override
+  String get plaidCountriesTooltip =>
+      '您的銀行所在國家的 ISO 代碼，以逗號分隔（例如 US, CA, GB, DE）';
+
+  @override
+  String get plaidDescription =>
+      '使用您在 Plaid Dashboard 中的金鑰，透過 Plaid 匯入美國、加拿大、英國及歐洲銀行的餘額及交易（免費 Trial 方案允許 10 個真實銀行連線）。Secret 僅儲存在此裝置上。僅限唯讀存取：不會執行任何付款。';
+
+  @override
+  String get plaidDisconnected => '銀行連線需要您處理（例如重新登入或續簽授權）：請重新連結銀行';
+
+  @override
+  String get plaidEnvironment => '環境';
+
+  @override
+  String get plaidHeadline => 'Plaid (US, CA, UK, EU)';
+
+  @override
+  String get plaidIncomplete => '請填寫 Client ID、Secret 及國家';
+
+  @override
+  String get plaidLinkOpened => '請在開啟的 Plaid 頁面中登入您的銀行，然後返回 Fingrom';
+
+  @override
+  String get plaidLinkPending => '開啟的 Plaid 頁面中尚未連結任何銀行：請完成操作，或再次點選「連結銀行」';
+
+  @override
+  String get plaidNoItems => '尚未連結任何銀行：請點選「連結銀行」';
+
+  @override
+  String get plaidNotReady => 'Plaid 仍在從銀行取得交易：請幾分鐘後重試';
+
+  @override
+  String get plaidSecret => 'Secret';
+
+  @override
+  String get plaidSecretTooltip => '所選環境的 Secret；加密儲存。留空則保留已儲存的 Secret';
+
+  @override
+  String get plaidSteps =>
+      '連結方式：\n1. 在 dashboard.plaid.com 註冊（選擇「Personal use」以使用免費 Trial 方案）\n2. 複製該環境的 Client ID 及 Secret（Developers → Keys）\n3. 在下方填寫它們以及您銀行所在的國家（sandbox：測試資料，使用「user_good」及「pass_good」登入銀行）\n4. 點選「連結銀行」，在開啟的 Plaid 頁面中登入您的銀行；返回 Fingrom 後，如未顯示帳戶，請點選「連線」\n5. 選擇帳戶及預算類別，然後點選「匯入交易」';
 
   @override
   String pongStatus(Object uuid) {

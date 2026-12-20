@@ -1368,6 +1368,68 @@ class AppLocalizationsUz extends AppLocalizations {
   }
 
   @override
+  String get plaidClientId => 'Client ID';
+
+  @override
+  String get plaidClientIdTooltip =>
+      'Plaid Dashboard\'da ko\'rsatiladi (Developers → Keys)';
+
+  @override
+  String get plaidConnectBank => 'Bankni ulash';
+
+  @override
+  String get plaidCountries => 'Mamlakatlar';
+
+  @override
+  String get plaidCountriesTooltip =>
+      'Banklaringiz mamlakatlarining ISO kodlari, vergul bilan ajratilgan (masalan, US, CA, GB, DE)';
+
+  @override
+  String get plaidDescription =>
+      'AQSh, Kanada, Buyuk Britaniya va Yevropa banklarining qoldiqlari va tranzaksiyalarini Plaid Dashboard\'dagi o\'z kalitlaringiz bilan Plaid orqali import qiling (bepul Trial tarifi 10 ta haqiqiy bank ulanishiga ruxsat beradi). Secret ushbu qurilmada qoladi. Kirish faqat o\'qish uchun: to\'lovlar amalga oshirilmaydi.';
+
+  @override
+  String get plaidDisconnected =>
+      'Bank ulanishi e\'tiboringizni talab qiladi (masalan, qayta kirish yoki rozilikni yangilash): bankni qayta ulang';
+
+  @override
+  String get plaidEnvironment => 'Muhit';
+
+  @override
+  String get plaidHeadline => 'Plaid (US, CA, UK, EU)';
+
+  @override
+  String get plaidIncomplete =>
+      'Client ID, secret va mamlakatlarni to\'ldiring';
+
+  @override
+  String get plaidLinkOpened =>
+      'Ochilgan Plaid sahifasida bankingizga kiring, so\'ng Fingrom\'ga qayting';
+
+  @override
+  String get plaidLinkPending =>
+      'Ochilgan Plaid sahifasida hali birorta bank ulanmagan: uni yakunlang yoki \"Bankni ulash\" tugmasini qayta bosing';
+
+  @override
+  String get plaidNoItems =>
+      'Hali birorta bank ulanmagan: \"Bankni ulash\" tugmasini bosing';
+
+  @override
+  String get plaidNotReady =>
+      'Plaid hali ham tranzaksiyalarni bankdan olmoqda: bir necha daqiqadan so\'ng qayta urinib ko\'ring';
+
+  @override
+  String get plaidSecret => 'Secret';
+
+  @override
+  String get plaidSecretTooltip =>
+      'Tanlangan muhitning secret\'i; shifrlangan holda saqlanadi. Saqlanganini qoldirish uchun bo\'sh qoldiring';
+
+  @override
+  String get plaidSteps =>
+      'Qanday ulash:\n1. dashboard.plaid.com\'da ro\'yxatdan o\'ting (bepul Trial tarifi uchun \"Personal use\" ni tanlang)\n2. Muhitning Client ID va secret\'ini nusxalang (Developers → Keys)\n3. Ularni quyida banklaringiz mamlakatlari bilan birga to\'ldiring (sandbox: test ma\'lumotlari, bankka \"user_good\" va \"pass_good\" bilan kiring)\n4. \"Bankni ulash\" tugmasini bosing va ochilgan Plaid sahifasida bankingizga kiring; Fingrom\'ga qaytgach, hisoblar ko\'rinmasa \"Ulanish\" tugmasini bosing\n5. Hisob va byudjet toifasini tanlang, so\'ng \"Tranzaksiyalarni import qilish\" tugmasini bosing';
+
+  @override
   String pongStatus(Object uuid) {
     return '$uuid tomonidan soʻrov olindi';
   }

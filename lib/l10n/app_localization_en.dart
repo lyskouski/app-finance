@@ -1359,6 +1359,67 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String get plaidClientId => 'Client ID';
+
+  @override
+  String get plaidClientIdTooltip =>
+      'Shown in the Plaid Dashboard (Developers → Keys)';
+
+  @override
+  String get plaidConnectBank => 'Connect Bank';
+
+  @override
+  String get plaidCountries => 'Countries';
+
+  @override
+  String get plaidCountriesTooltip =>
+      'ISO codes of the countries of your banks, separated by commas (e.g. US, CA, GB, DE)';
+
+  @override
+  String get plaidDescription =>
+      'Import balances and transactions of banks in the US, Canada, the UK and Europe through Plaid with your own keys from the Plaid Dashboard (the free Trial plan allows 10 live bank connections). The secret stays on this device. Access is read-only: no payments are made.';
+
+  @override
+  String get plaidDisconnected =>
+      'The bank connection requires your attention (e.g. a new login or a renewed consent): connect the bank again';
+
+  @override
+  String get plaidEnvironment => 'Environment';
+
+  @override
+  String get plaidHeadline => 'Plaid (US, CA, UK, EU)';
+
+  @override
+  String get plaidIncomplete =>
+      'Fill in the client ID, the secret and the countries';
+
+  @override
+  String get plaidLinkOpened =>
+      'Sign in to your bank on the opened Plaid page, then return to Fingrom';
+
+  @override
+  String get plaidLinkPending =>
+      'No bank has been connected on the opened Plaid page yet: finish it, or press \"Connect Bank\" again';
+
+  @override
+  String get plaidNoItems => 'No bank is connected yet: press \"Connect Bank\"';
+
+  @override
+  String get plaidNotReady =>
+      'Plaid is still retrieving the transactions from the bank: try again in a few minutes';
+
+  @override
+  String get plaidSecret => 'Secret';
+
+  @override
+  String get plaidSecretTooltip =>
+      'Secret of the chosen environment; stored encrypted. Leave empty to keep the stored one';
+
+  @override
+  String get plaidSteps =>
+      'How to connect:\n1. Sign up at dashboard.plaid.com (choose \"Personal use\" for the free Trial plan)\n2. Copy the client ID and the secret of the environment (Developers → Keys)\n3. Fill them in below with the countries of your banks (sandbox: test data, sign in to a bank as \"user_good\" with \"pass_good\")\n4. Press \"Connect Bank\" and sign in to your bank on the opened Plaid page; back in Fingrom, press \"Connect\" if the accounts are not shown\n5. Select the account and the budget category, then press \"Import Transactions\"';
+
+  @override
   String pongStatus(Object uuid) {
     return 'Taken request from $uuid';
   }

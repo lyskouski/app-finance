@@ -79,6 +79,7 @@ zurückgelassen wird.
   - Financial Transaction Services (FinTS 4.1)
   - SimpleFIN Bridge (US)
   - Enable Banking (EU)
+  - Plaid (US, CA, UK, EU)
 - Direkte Integrationen
   - Teller (US)
   - Wise API (Global)

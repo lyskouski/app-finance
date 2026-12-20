@@ -7,6 +7,7 @@ _Daftar lengkap pembaruan dapat dilihat melalui item navigasi "Tentang" pada tom
 
 ### 8.8.0
 - Menambahkan impor dari aplikasi lain: Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
+- Menambahkan Plaid (AS, Kanada, Inggris, UE): saldo dan impor transaksi dengan kunci Plaid Anda sendiri (paket gratis Trial mengizinkan 10 koneksi bank)
 
 ### 8.7.0
 - Menambahkan Asisten AI (MCP) di desktop: server lokal yang dilindungi token memungkinkan Claude dan asisten AI lain membaca akun, anggaran, tujuan, dan transaksi

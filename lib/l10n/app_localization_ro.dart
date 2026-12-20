@@ -1368,6 +1368,67 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
+  String get plaidClientId => 'Client ID';
+
+  @override
+  String get plaidClientIdTooltip =>
+      'Afișat în Plaid Dashboard (Developers → Keys)';
+
+  @override
+  String get plaidConnectBank => 'Conectare bancă';
+
+  @override
+  String get plaidCountries => 'Țări';
+
+  @override
+  String get plaidCountriesTooltip =>
+      'Codurile ISO ale țărilor băncilor dvs., separate prin virgulă (de ex. US, CA, GB, DE)';
+
+  @override
+  String get plaidDescription =>
+      'Importă solduri și tranzacții de la bănci din SUA, Canada, Regatul Unit și Europa prin Plaid cu propriile chei din Plaid Dashboard (planul gratuit Trial permite 10 conexiuni bancare reale). Secretul rămâne pe acest dispozitiv. Acces doar în citire: nu se efectuează plăți.';
+
+  @override
+  String get plaidDisconnected =>
+      'Conexiunea cu banca necesită atenția dvs. (de ex. o nouă autentificare sau reînnoirea consimțământului): conectați din nou banca';
+
+  @override
+  String get plaidEnvironment => 'Mediu';
+
+  @override
+  String get plaidHeadline => 'Plaid (US, CA, UK, EU)';
+
+  @override
+  String get plaidIncomplete => 'Completați Client ID, secretul și țările';
+
+  @override
+  String get plaidLinkOpened =>
+      'Autentificați-vă la bancă pe pagina Plaid deschisă, apoi reveniți în Fingrom';
+
+  @override
+  String get plaidLinkPending =>
+      'Pe pagina Plaid deschisă nu a fost conectată încă nicio bancă: finalizați-o sau apăsați din nou „Conectare bancă”';
+
+  @override
+  String get plaidNoItems =>
+      'Nicio bancă nu este conectată încă: apăsați „Conectare bancă”';
+
+  @override
+  String get plaidNotReady =>
+      'Plaid încă preia tranzacțiile de la bancă: încercați din nou peste câteva minute';
+
+  @override
+  String get plaidSecret => 'Secret';
+
+  @override
+  String get plaidSecretTooltip =>
+      'Secretul mediului ales; stocat criptat. Lăsați gol pentru a păstra secretul stocat';
+
+  @override
+  String get plaidSteps =>
+      'Cum vă conectați:\n1. Înregistrați-vă pe dashboard.plaid.com (alegeți „Personal use” pentru planul gratuit Trial)\n2. Copiați Client ID și secretul mediului (Developers → Keys)\n3. Completați-le mai jos împreună cu țările băncilor dvs. (sandbox: date de test, autentificare la o bancă cu „user_good” și „pass_good”)\n4. Apăsați „Conectare bancă” și autentificați-vă la bancă pe pagina Plaid deschisă; înapoi în Fingrom, apăsați „Conectare” dacă conturile nu sunt afișate\n5. Selectați contul și categoria de buget, apoi apăsați „Importă tranzacții”';
+
+  @override
   String pongStatus(Object uuid) {
     return 'Cerere preluată de la $uuid';
   }

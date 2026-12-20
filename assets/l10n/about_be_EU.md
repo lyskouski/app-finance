@@ -78,6 +78,7 @@ zastaniecca ŭ baku.
   - Financial Transaction Services (FinTS 4.1)
   - SimpleFIN Bridge (US)
   - Enable Banking (EU)
+  - Plaid (US, CA, UK, EU)
 - Pramyja intehracyi
   - Teller (US)
   - Wise API (Global)

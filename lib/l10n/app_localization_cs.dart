@@ -1357,6 +1357,67 @@ class AppLocalizationsCs extends AppLocalizations {
   }
 
   @override
+  String get plaidClientId => 'Client ID';
+
+  @override
+  String get plaidClientIdTooltip =>
+      'Zobrazeno v Plaid Dashboard (Developers → Keys)';
+
+  @override
+  String get plaidConnectBank => 'Připojit banku';
+
+  @override
+  String get plaidCountries => 'Země';
+
+  @override
+  String get plaidCountriesTooltip =>
+      'ISO kódy zemí vašich bank oddělené čárkami (např. US, CA, GB, DE)';
+
+  @override
+  String get plaidDescription =>
+      'Import zůstatků a transakcí bank v USA, Kanadě, Spojeném království a Evropě přes Plaid s vlastními klíči z Plaid Dashboard (bezplatný tarif Trial umožňuje 10 skutečných připojení k bankám). Secret zůstává v tomto zařízení. Přístup pouze pro čtení: neprovádějí se žádné platby.';
+
+  @override
+  String get plaidDisconnected =>
+      'Připojení k bance vyžaduje vaši pozornost (např. nové přihlášení nebo obnovení souhlasu): připojte banku znovu';
+
+  @override
+  String get plaidEnvironment => 'Prostředí';
+
+  @override
+  String get plaidHeadline => 'Plaid (US, CA, UK, EU)';
+
+  @override
+  String get plaidIncomplete => 'Vyplňte Client ID, secret a země';
+
+  @override
+  String get plaidLinkOpened =>
+      'Přihlaste se do banky na otevřené stránce Plaid a poté se vraťte do Fingrom';
+
+  @override
+  String get plaidLinkPending =>
+      'Na otevřené stránce Plaid zatím nebyla připojena žádná banka: dokončete ji, nebo znovu stiskněte „Připojit banku“';
+
+  @override
+  String get plaidNoItems =>
+      'Zatím není připojena žádná banka: stiskněte „Připojit banku“';
+
+  @override
+  String get plaidNotReady =>
+      'Plaid stále načítá transakce z banky: zkuste to znovu za několik minut';
+
+  @override
+  String get plaidSecret => 'Secret';
+
+  @override
+  String get plaidSecretTooltip =>
+      'Secret zvoleného prostředí; uložen šifrovaně. Ponechte prázdné pro zachování uloženého';
+
+  @override
+  String get plaidSteps =>
+      'Jak připojit:\n1. Zaregistrujte se na dashboard.plaid.com (pro bezplatný tarif Trial zvolte „Personal use“)\n2. Zkopírujte Client ID a secret prostředí (Developers → Keys)\n3. Vyplňte je níže spolu se zeměmi vašich bank (sandbox: testovací data, přihlášení do banky jako „user_good“ s heslem „pass_good“)\n4. Stiskněte „Připojit banku“ a přihlaste se do banky na otevřené stránce Plaid; po návratu do Fingrom stiskněte „Připojit“, pokud se účty nezobrazí\n5. Vyberte účet a kategorii rozpočtu a poté stiskněte „Importovat transakce“';
+
+  @override
   String pongStatus(Object uuid) {
     return 'Přijatý požadavek z $uuid';
   }

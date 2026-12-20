@@ -572,6 +572,23 @@
             "type": "String"
         }
     },
+    "plaidClientId": "Client ID",
+    "plaidClientIdTooltip": "Se muestra en el Plaid Dashboard (Developers → Keys)",
+    "plaidConnectBank": "Conectar banco",
+    "plaidCountries": "Países",
+    "plaidCountriesTooltip": "Códigos ISO de los países de tus bancos, separados por comas (p. ej., US, CA, GB, ES)",
+    "plaidDescription": "Importa saldos y movimientos de bancos de EE. UU., Canadá, el Reino Unido y Europa mediante Plaid con tus propias claves del Plaid Dashboard (el plan gratuito Trial permite 10 conexiones bancarias reales). El secreto se queda en este dispositivo. Acceso de solo lectura: no se realizan pagos.",
+    "plaidDisconnected": "La conexión con el banco requiere tu atención (p. ej., un nuevo inicio de sesión o renovar el consentimiento): vuelve a conectar el banco",
+    "plaidEnvironment": "Entorno",
+    "plaidHeadline": "Plaid (US, CA, UK, EU)",
+    "plaidIncomplete": "Rellena el Client ID, el secreto y los países",
+    "plaidLinkOpened": "Inicia sesión en tu banco en la página de Plaid abierta y luego vuelve a Fingrom",
+    "plaidLinkPending": "Aún no se ha conectado ningún banco en la página de Plaid abierta: termínala o vuelve a pulsar «Conectar banco»",
+    "plaidNoItems": "Aún no hay ningún banco conectado: pulsa «Conectar banco»",
+    "plaidNotReady": "Plaid aún está obteniendo los movimientos del banco: inténtalo de nuevo en unos minutos",
+    "plaidSecret": "Secreto",
+    "plaidSecretTooltip": "Secreto del entorno elegido; se guarda cifrado. Déjalo vacío para conservar el guardado",
+    "plaidSteps": "Cómo conectar:\n1. Regístrate en dashboard.plaid.com (elige «Personal use» para el plan gratuito Trial)\n2. Copia el Client ID y el secreto del entorno (Developers → Keys)\n3. Rellénalos abajo junto con los países de tus bancos (sandbox: datos de prueba, inicia sesión en un banco como «user_good» con «pass_good»)\n4. Pulsa «Conectar banco» e inicia sesión en tu banco en la página de Plaid abierta; de vuelta en Fingrom, pulsa «Conectar» si no se muestran las cuentas\n5. Selecciona la cuenta y la categoría del presupuesto y pulsa «Importar movimientos»",
     "pongStatus": "Petición tomada de {uuid}",
     "@pongStatus": {
         "uuid": {

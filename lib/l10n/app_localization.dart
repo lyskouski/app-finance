@@ -2611,6 +2611,108 @@ abstract class AppLocalizations {
   /// **'Pick .{value}-file'**
   String pickFile(Object value);
 
+  /// No description provided for @plaidClientId.
+  ///
+  /// In en, this message translates to:
+  /// **'Client ID'**
+  String get plaidClientId;
+
+  /// No description provided for @plaidClientIdTooltip.
+  ///
+  /// In en, this message translates to:
+  /// **'Shown in the Plaid Dashboard (Developers → Keys)'**
+  String get plaidClientIdTooltip;
+
+  /// No description provided for @plaidConnectBank.
+  ///
+  /// In en, this message translates to:
+  /// **'Connect Bank'**
+  String get plaidConnectBank;
+
+  /// No description provided for @plaidCountries.
+  ///
+  /// In en, this message translates to:
+  /// **'Countries'**
+  String get plaidCountries;
+
+  /// No description provided for @plaidCountriesTooltip.
+  ///
+  /// In en, this message translates to:
+  /// **'ISO codes of the countries of your banks, separated by commas (e.g. US, CA, GB, DE)'**
+  String get plaidCountriesTooltip;
+
+  /// No description provided for @plaidDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Import balances and transactions of banks in the US, Canada, the UK and Europe through Plaid with your own keys from the Plaid Dashboard (the free Trial plan allows 10 live bank connections). The secret stays on this device. Access is read-only: no payments are made.'**
+  String get plaidDescription;
+
+  /// No description provided for @plaidDisconnected.
+  ///
+  /// In en, this message translates to:
+  /// **'The bank connection requires your attention (e.g. a new login or a renewed consent): connect the bank again'**
+  String get plaidDisconnected;
+
+  /// No description provided for @plaidEnvironment.
+  ///
+  /// In en, this message translates to:
+  /// **'Environment'**
+  String get plaidEnvironment;
+
+  /// No description provided for @plaidHeadline.
+  ///
+  /// In en, this message translates to:
+  /// **'Plaid (US, CA, UK, EU)'**
+  String get plaidHeadline;
+
+  /// No description provided for @plaidIncomplete.
+  ///
+  /// In en, this message translates to:
+  /// **'Fill in the client ID, the secret and the countries'**
+  String get plaidIncomplete;
+
+  /// No description provided for @plaidLinkOpened.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in to your bank on the opened Plaid page, then return to Fingrom'**
+  String get plaidLinkOpened;
+
+  /// No description provided for @plaidLinkPending.
+  ///
+  /// In en, this message translates to:
+  /// **'No bank has been connected on the opened Plaid page yet: finish it, or press \"Connect Bank\" again'**
+  String get plaidLinkPending;
+
+  /// No description provided for @plaidNoItems.
+  ///
+  /// In en, this message translates to:
+  /// **'No bank is connected yet: press \"Connect Bank\"'**
+  String get plaidNoItems;
+
+  /// No description provided for @plaidNotReady.
+  ///
+  /// In en, this message translates to:
+  /// **'Plaid is still retrieving the transactions from the bank: try again in a few minutes'**
+  String get plaidNotReady;
+
+  /// No description provided for @plaidSecret.
+  ///
+  /// In en, this message translates to:
+  /// **'Secret'**
+  String get plaidSecret;
+
+  /// No description provided for @plaidSecretTooltip.
+  ///
+  /// In en, this message translates to:
+  /// **'Secret of the chosen environment; stored encrypted. Leave empty to keep the stored one'**
+  String get plaidSecretTooltip;
+
+  /// No description provided for @plaidSteps.
+  ///
+  /// In en, this message translates to:
+  /// **'How to connect:\n1. Sign up at dashboard.plaid.com (choose \"Personal use\" for the free Trial plan)\n2. Copy the client ID and the secret of the environment (Developers → Keys)\n3. Fill them in below with the countries of your banks (sandbox: test data, sign in to a bank as \"user_good\" with \"pass_good\")\n4. Press \"Connect Bank\" and sign in to your bank on the opened Plaid page; back in Fingrom, press \"Connect\" if the accounts are not shown\n5. Select the account and the budget category, then press \"Import Transactions\"'**
+  String get plaidSteps;
+
   /// No description provided for @pongStatus.
   ///
   /// In en, this message translates to:

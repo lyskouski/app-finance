@@ -572,6 +572,23 @@
             "type": "String"
         }
     },
+    "plaidClientId": "Client ID",
+    "plaidClientIdTooltip": "Zobrazeno v Plaid Dashboard (Developers → Keys)",
+    "plaidConnectBank": "Připojit banku",
+    "plaidCountries": "Země",
+    "plaidCountriesTooltip": "ISO kódy zemí vašich bank oddělené čárkami (např. US, CA, GB, DE)",
+    "plaidDescription": "Import zůstatků a transakcí bank v USA, Kanadě, Spojeném království a Evropě přes Plaid s vlastními klíči z Plaid Dashboard (bezplatný tarif Trial umožňuje 10 skutečných připojení k bankám). Secret zůstává v tomto zařízení. Přístup pouze pro čtení: neprovádějí se žádné platby.",
+    "plaidDisconnected": "Připojení k bance vyžaduje vaši pozornost (např. nové přihlášení nebo obnovení souhlasu): připojte banku znovu",
+    "plaidEnvironment": "Prostředí",
+    "plaidHeadline": "Plaid (US, CA, UK, EU)",
+    "plaidIncomplete": "Vyplňte Client ID, secret a země",
+    "plaidLinkOpened": "Přihlaste se do banky na otevřené stránce Plaid a poté se vraťte do Fingrom",
+    "plaidLinkPending": "Na otevřené stránce Plaid zatím nebyla připojena žádná banka: dokončete ji, nebo znovu stiskněte „Připojit banku“",
+    "plaidNoItems": "Zatím není připojena žádná banka: stiskněte „Připojit banku“",
+    "plaidNotReady": "Plaid stále načítá transakce z banky: zkuste to znovu za několik minut",
+    "plaidSecret": "Secret",
+    "plaidSecretTooltip": "Secret zvoleného prostředí; uložen šifrovaně. Ponechte prázdné pro zachování uloženého",
+    "plaidSteps": "Jak připojit:\n1. Zaregistrujte se na dashboard.plaid.com (pro bezplatný tarif Trial zvolte „Personal use“)\n2. Zkopírujte Client ID a secret prostředí (Developers → Keys)\n3. Vyplňte je níže spolu se zeměmi vašich bank (sandbox: testovací data, přihlášení do banky jako „user_good“ s heslem „pass_good“)\n4. Stiskněte „Připojit banku“ a přihlaste se do banky na otevřené stránce Plaid; po návratu do Fingrom stiskněte „Připojit“, pokud se účty nezobrazí\n5. Vyberte účet a kategorii rozpočtu a poté stiskněte „Importovat transakce“",
     "pongStatus": "Přijatý požadavek z {uuid}",
     "@pongStatus": {
         "uuid": {

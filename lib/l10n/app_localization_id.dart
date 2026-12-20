@@ -1362,6 +1362,67 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
+  String get plaidClientId => 'Client ID';
+
+  @override
+  String get plaidClientIdTooltip =>
+      'Ditampilkan di Plaid Dashboard (Developers → Keys)';
+
+  @override
+  String get plaidConnectBank => 'Hubungkan bank';
+
+  @override
+  String get plaidCountries => 'Negara';
+
+  @override
+  String get plaidCountriesTooltip =>
+      'Kode ISO negara bank Anda, dipisahkan koma (mis. US, CA, GB, DE)';
+
+  @override
+  String get plaidDescription =>
+      'Impor saldo dan transaksi bank di AS, Kanada, Inggris, dan Eropa melalui Plaid dengan kunci Anda sendiri dari Plaid Dashboard (paket gratis Trial mengizinkan 10 koneksi bank nyata). Secret tetap di perangkat ini. Akses hanya baca: tidak ada pembayaran yang dilakukan.';
+
+  @override
+  String get plaidDisconnected =>
+      'Koneksi bank memerlukan perhatian Anda (mis. login baru atau pembaruan persetujuan): hubungkan bank lagi';
+
+  @override
+  String get plaidEnvironment => 'Lingkungan';
+
+  @override
+  String get plaidHeadline => 'Plaid (US, CA, UK, EU)';
+
+  @override
+  String get plaidIncomplete => 'Isi Client ID, secret, dan negara';
+
+  @override
+  String get plaidLinkOpened =>
+      'Masuk ke bank Anda di halaman Plaid yang dibuka, lalu kembali ke Fingrom';
+
+  @override
+  String get plaidLinkPending =>
+      'Belum ada bank yang terhubung di halaman Plaid yang dibuka: selesaikan, atau tekan \"Hubungkan bank\" lagi';
+
+  @override
+  String get plaidNoItems =>
+      'Belum ada bank yang terhubung: tekan \"Hubungkan bank\"';
+
+  @override
+  String get plaidNotReady =>
+      'Plaid masih mengambil transaksi dari bank: coba lagi dalam beberapa menit';
+
+  @override
+  String get plaidSecret => 'Secret';
+
+  @override
+  String get plaidSecretTooltip =>
+      'Secret dari lingkungan yang dipilih; disimpan terenkripsi. Biarkan kosong untuk mempertahankan yang tersimpan';
+
+  @override
+  String get plaidSteps =>
+      'Cara menghubungkan:\n1. Daftar di dashboard.plaid.com (pilih \"Personal use\" untuk paket gratis Trial)\n2. Salin Client ID dan secret lingkungan (Developers → Keys)\n3. Isi di bawah bersama negara bank Anda (sandbox: data uji, masuk ke bank sebagai \"user_good\" dengan \"pass_good\")\n4. Tekan \"Hubungkan bank\" dan masuk ke bank Anda di halaman Plaid yang dibuka; kembali di Fingrom, tekan \"Hubungkan\" jika akun tidak ditampilkan\n5. Pilih akun dan kategori anggaran, lalu tekan \"Impor transaksi\"';
+
+  @override
   String pongStatus(Object uuid) {
     return 'Permintaan diterima dari $uuid';
   }

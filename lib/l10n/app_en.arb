@@ -572,6 +572,23 @@
             "type": "String"
         }
     },
+    "plaidClientId": "Client ID",
+    "plaidClientIdTooltip": "Shown in the Plaid Dashboard (Developers → Keys)",
+    "plaidConnectBank": "Connect Bank",
+    "plaidCountries": "Countries",
+    "plaidCountriesTooltip": "ISO codes of the countries of your banks, separated by commas (e.g. US, CA, GB, DE)",
+    "plaidDescription": "Import balances and transactions of banks in the US, Canada, the UK and Europe through Plaid with your own keys from the Plaid Dashboard (the free Trial plan allows 10 live bank connections). The secret stays on this device. Access is read-only: no payments are made.",
+    "plaidDisconnected": "The bank connection requires your attention (e.g. a new login or a renewed consent): connect the bank again",
+    "plaidEnvironment": "Environment",
+    "plaidHeadline": "Plaid (US, CA, UK, EU)",
+    "plaidIncomplete": "Fill in the client ID, the secret and the countries",
+    "plaidLinkOpened": "Sign in to your bank on the opened Plaid page, then return to Fingrom",
+    "plaidLinkPending": "No bank has been connected on the opened Plaid page yet: finish it, or press \"Connect Bank\" again",
+    "plaidNoItems": "No bank is connected yet: press \"Connect Bank\"",
+    "plaidNotReady": "Plaid is still retrieving the transactions from the bank: try again in a few minutes",
+    "plaidSecret": "Secret",
+    "plaidSecretTooltip": "Secret of the chosen environment; stored encrypted. Leave empty to keep the stored one",
+    "plaidSteps": "How to connect:\n1. Sign up at dashboard.plaid.com (choose \"Personal use\" for the free Trial plan)\n2. Copy the client ID and the secret of the environment (Developers → Keys)\n3. Fill them in below with the countries of your banks (sandbox: test data, sign in to a bank as \"user_good\" with \"pass_good\")\n4. Press \"Connect Bank\" and sign in to your bank on the opened Plaid page; back in Fingrom, press \"Connect\" if the accounts are not shown\n5. Select the account and the budget category, then press \"Import Transactions\"",
     "pongStatus": "Taken request from {uuid}",
     "@pongStatus": {
         "uuid": {

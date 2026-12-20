@@ -16,6 +16,7 @@ import 'package:app_finance/pages/integration/widgets/mcp_widget.dart';
 import 'package:app_finance/pages/integration/widgets/monobank_widget.dart';
 import 'package:app_finance/pages/integration/widgets/monzo_widget.dart';
 import 'package:app_finance/pages/integration/widgets/notification_widget.dart';
+import 'package:app_finance/pages/integration/widgets/plaid_widget.dart';
 import 'package:app_finance/pages/integration/widgets/privatbank_widget.dart';
 import 'package:app_finance/pages/integration/widgets/simplefin_widget.dart';
 import 'package:app_finance/pages/integration/widgets/starling_widget.dart';
@@ -54,6 +55,13 @@ class IntegrationPageState extends AbstractPageState<IntegrationPage> {
           icon: Icons.euro,
           builder: (_) => const EnableBankingWidget(),
         ),
+        if (!kIsWeb)
+          (
+            id: 'plaid',
+            title: AppLocale.labels.plaidHeadline,
+            icon: Icons.link,
+            builder: (_) => const PlaidWidget(),
+          ),
       ];
 
   static List<IntegrationItem> getServices() => [
@@ -131,6 +139,7 @@ class IntegrationPageState extends AbstractPageState<IntegrationPage> {
           'enablebanking' => DeepLinkHandler.enableBankingCallback.value != null,
           'teller' => DeepLinkHandler.tellerCallback.value != null,
           'monzo' => DeepLinkHandler.monzoCallback.value != null,
+          'plaid' => DeepLinkHandler.plaidCallback.value != null,
           _ => false,
         },
         childrenPadding: EdgeInsets.fromLTRB(indent * 2, 0, indent * 2, indent * 2),

@@ -1364,6 +1364,68 @@ class AppLocalizationsKa extends AppLocalizations {
   }
 
   @override
+  String get plaidClientId => 'Client ID';
+
+  @override
+  String get plaidClientIdTooltip =>
+      'ნაჩვენებია Plaid Dashboard-ში (Developers → Keys)';
+
+  @override
+  String get plaidConnectBank => 'ბანკის დაკავშირება';
+
+  @override
+  String get plaidCountries => 'ქვეყნები';
+
+  @override
+  String get plaidCountriesTooltip =>
+      'თქვენი ბანკების ქვეყნების ISO კოდები, მძიმით გამოყოფილი (მაგ. US, CA, GB, DE)';
+
+  @override
+  String get plaidDescription =>
+      'აშშ-ის, კანადის, დიდი ბრიტანეთისა და ევროპის ბანკების ნაშთებისა და ტრანზაქციების იმპორტი Plaid-ის მეშვეობით Plaid Dashboard-ის საკუთარი გასაღებებით (უფასო Trial გეგმა იძლევა 10 რეალურ საბანკო კავშირს). საიდუმლო გასაღები ამ მოწყობილობაზე რჩება. წვდომა მხოლოდ წაკითხვისთვისაა: გადახდები არ სრულდება.';
+
+  @override
+  String get plaidDisconnected =>
+      'ბანკთან კავშირი თქვენს ყურადღებას საჭიროებს (მაგ. ხელახალი შესვლა ან თანხმობის განახლება): დააკავშირეთ ბანკი ხელახლა';
+
+  @override
+  String get plaidEnvironment => 'გარემო';
+
+  @override
+  String get plaidHeadline => 'Plaid (US, CA, UK, EU)';
+
+  @override
+  String get plaidIncomplete =>
+      'შეავსეთ Client ID, საიდუმლო გასაღები და ქვეყნები';
+
+  @override
+  String get plaidLinkOpened =>
+      'შედით თქვენს ბანკში გახსნილ Plaid-ის გვერდზე, შემდეგ დაბრუნდით Fingrom-ში';
+
+  @override
+  String get plaidLinkPending =>
+      'გახსნილ Plaid-ის გვერდზე ჯერ არცერთი ბანკი არ არის დაკავშირებული: დაასრულეთ ან ხელახლა დააჭირეთ „ბანკის დაკავშირება“';
+
+  @override
+  String get plaidNoItems =>
+      'ჯერ არცერთი ბანკი არ არის დაკავშირებული: დააჭირეთ „ბანკის დაკავშირება“';
+
+  @override
+  String get plaidNotReady =>
+      'Plaid ჯერ კიდევ იღებს ტრანზაქციებს ბანკიდან: სცადეთ ხელახლა რამდენიმე წუთში';
+
+  @override
+  String get plaidSecret => 'საიდუმლო გასაღები (Secret)';
+
+  @override
+  String get plaidSecretTooltip =>
+      'არჩეული გარემოს საიდუმლო გასაღები; ინახება დაშიფრული სახით. დატოვეთ ცარიელი შენახულის შესანარჩუნებლად';
+
+  @override
+  String get plaidSteps =>
+      'როგორ დავაკავშიროთ:\n1. დარეგისტრირდით dashboard.plaid.com-ზე (უფასო Trial გეგმისთვის აირჩიეთ „Personal use“)\n2. დააკოპირეთ გარემოს Client ID და საიდუმლო გასაღები (Developers → Keys)\n3. შეავსეთ ისინი ქვემოთ თქვენი ბანკების ქვეყნებთან ერთად (sandbox: სატესტო მონაცემები, შედით ბანკში როგორც „user_good“ პაროლით „pass_good“)\n4. დააჭირეთ „ბანკის დაკავშირება“ და შედით ბანკში გახსნილ Plaid-ის გვერდზე; Fingrom-ში დაბრუნებისას დააჭირეთ „დაკავშირება“, თუ ანგარიშები არ ჩანს\n5. აირჩიეთ ანგარიში და ბიუჯეტის კატეგორია, შემდეგ დააჭირეთ „ტრანზაქციების იმპორტი“';
+
+  @override
   String pongStatus(Object uuid) {
     return 'მოთხოვნა მიღებულია $uuid-დან';
   }

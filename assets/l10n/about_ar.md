@@ -78,6 +78,7 @@
   - Financial Transaction Services (FinTS 4.1)
   - SimpleFIN Bridge (US)
   - Enable Banking (EU)
+  - Plaid (US, CA, UK, EU)
 - التكاملات المباشرة
   - Teller (US)
   - Wise API (Global)

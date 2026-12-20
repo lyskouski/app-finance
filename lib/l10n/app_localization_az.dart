@@ -1363,6 +1363,67 @@ class AppLocalizationsAz extends AppLocalizations {
   }
 
   @override
+  String get plaidClientId => 'Client ID';
+
+  @override
+  String get plaidClientIdTooltip =>
+      'Plaid Dashboard-da göstərilir (Developers → Keys)';
+
+  @override
+  String get plaidConnectBank => 'Bankı qoş';
+
+  @override
+  String get plaidCountries => 'Ölkələr';
+
+  @override
+  String get plaidCountriesTooltip =>
+      'Banklarınızın ölkələrinin ISO kodları, vergüllə ayrılmış (məs. US, CA, GB, DE)';
+
+  @override
+  String get plaidDescription =>
+      'ABŞ, Kanada, Böyük Britaniya və Avropa banklarının qalıqlarını və əməliyyatlarını Plaid Dashboard-dan öz açarlarınızla Plaid vasitəsilə idxal edin (pulsuz Trial planı 10 real bank bağlantısına icazə verir). Secret bu cihazda qalır. Giriş yalnız oxumaq üçündür: ödənişlər edilmir.';
+
+  @override
+  String get plaidDisconnected =>
+      'Bank bağlantısı diqqətinizi tələb edir (məs. yeni giriş və ya razılığın yenilənməsi): bankı yenidən qoşun';
+
+  @override
+  String get plaidEnvironment => 'Mühit';
+
+  @override
+  String get plaidHeadline => 'Plaid (US, CA, UK, EU)';
+
+  @override
+  String get plaidIncomplete => 'Client ID, secret və ölkələri doldurun';
+
+  @override
+  String get plaidLinkOpened =>
+      'Açılmış Plaid səhifəsində bankınıza daxil olun, sonra Fingrom-a qayıdın';
+
+  @override
+  String get plaidLinkPending =>
+      'Açılmış Plaid səhifəsində hələ heç bir bank qoşulmayıb: onu tamamlayın və ya yenidən \"Bankı qoş\" düyməsini basın';
+
+  @override
+  String get plaidNoItems =>
+      'Hələ heç bir bank qoşulmayıb: \"Bankı qoş\" düyməsini basın';
+
+  @override
+  String get plaidNotReady =>
+      'Plaid hələ də əməliyyatları bankdan alır: bir neçə dəqiqədən sonra yenidən cəhd edin';
+
+  @override
+  String get plaidSecret => 'Secret';
+
+  @override
+  String get plaidSecretTooltip =>
+      'Seçilmiş mühitin secret-i; şifrələnmiş saxlanılır. Saxlanılanı saxlamaq üçün boş buraxın';
+
+  @override
+  String get plaidSteps =>
+      'Necə qoşulmalı:\n1. dashboard.plaid.com-da qeydiyyatdan keçin (pulsuz Trial planı üçün \"Personal use\" seçin)\n2. Mühitin Client ID və secret-ini kopyalayın (Developers → Keys)\n3. Onları aşağıda banklarınızın ölkələri ilə birlikdə doldurun (sandbox: test məlumatları, banka \"user_good\" və \"pass_good\" ilə daxil olun)\n4. \"Bankı qoş\" düyməsini basın və açılmış Plaid səhifəsində bankınıza daxil olun; Fingrom-a qayıdanda hesablar göstərilmirsə \"Qoşul\" düyməsini basın\n5. Hesabı və büdcə kateqoriyasını seçin, sonra \"Əməliyyatları idxal et\" düyməsini basın';
+
+  @override
   String pongStatus(Object uuid) {
     return '$uuid tərəfindən sorğu götürülüb';
   }
