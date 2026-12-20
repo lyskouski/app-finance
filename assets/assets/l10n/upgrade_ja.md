@@ -8,6 +8,7 @@ _更新の完全なリストは、「ヒント」ボタンの「バージョン�
 ### 8.8.0
 - 他のアプリからのインポートを追加: Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
 - Plaid を追加（米国、カナダ、英国、EU）: 独自の Plaid キーによる残高と取引のインポート（無料の Trial プランでは 10 件の銀行接続が可能）
+- 口座の指標にフローチャートを追加: 前月と今月の収入と、そのカテゴリー別の支出
 
 ### 8.7.0
 - デスクトップに AI アシスタント (MCP) を追加：トークンで保護されたローカルサーバーにより、Claude などの AI アシスタントが口座・予算・目標・取引を読み取り可能

@@ -63,6 +63,7 @@ Dzięki temu użytkownicy mogą bez wysiłku zarządzać swoimi finansami, jedno
     - Limit budżetu i wydatki na miesiąc
   - Konto:
     - Wykres świecowy (OHLC)
+    - Wykres przepływów: przychody i wydatki według kategorii
     - Radar zdrowia dochodów
     - Rozkład walut
   - Rachunki:

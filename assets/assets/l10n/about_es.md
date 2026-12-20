@@ -63,6 +63,7 @@ Que permita a los usuarios gestionar sus finanzas sin esfuerzo, garantizando al 
     - Límite presupuestario y gastos por mes
   - Cuenta:
     - Gráfico de velas (OHLC)
+    - Diagrama de flujo: ingresos y gastos por categorías
     - Radar de salud de ingresos
     - Distribución de divisas
   - Facturas

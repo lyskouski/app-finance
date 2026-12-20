@@ -37,7 +37,7 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-12-20 12:39:08</td>
+            <td class="headerValue">2026-12-20 14:13:36</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">-</td>
@@ -64,7 +64,7 @@
 <span id="L2"><span class="lineNum">       2</span>              : // Use of this source code is governed by a CC BY-NC-ND 4.0 license that can be found in the LICENSE file.</span>
 <span id="L3"><span class="lineNum">       3</span>              : </span>
 <span id="L4"><span class="lineNum">       4</span>              : import 'package:app_finance/_classes/herald/app_locale.dart';</span>
-<span id="L5"><span class="lineNum">       5</span>              : import 'package:app_finance/components/widgets/account_flow_chart.dart';</span>
+<span id="L5"><span class="lineNum">       5</span>              : import 'package:app_finance/components/widgets/candlestick_chart.dart';</span>
 <span id="L6"><span class="lineNum">       6</span>              : import 'package:app_finance/components/widgets/account_health_chart.dart';</span>
 <span id="L7"><span class="lineNum">       7</span>              : import 'package:app_finance/components/widgets/bill_ytd_chart.dart';</span>
 <span id="L8"><span class="lineNum">       8</span>              : import 'package:app_finance/components/widgets/budget_forecast_chart.dart';</span>
@@ -96,7 +96,7 @@
 <span id="L34"><span class="lineNum">      34</span> <span class="tlaUNC">           0 :     return Container(</span></span>
 <span id="L35"><span class="lineNum">      35</span> <span class="tlaUNC">           0 :       padding: EdgeInsets.all(ThemeHelper.getIndent()),</span></span>
 <span id="L36"><span class="lineNum">      36</span>              :       child: switch (widgetType) {</span>
-<span id="L37"><span class="lineNum">      37</span> <span class="tlaUNC">           0 :         ComponentChartType.accountFlow =&gt; const AccountFlowChart(),</span></span>
+<span id="L37"><span class="lineNum">      37</span> <span class="tlaUNC">           0 :         ComponentChartType.accountFlow =&gt; const CandlestickChart(),</span></span>
 <span id="L38"><span class="lineNum">      38</span> <span class="tlaUNC">           0 :         ComponentChartType.accountHealth =&gt; const AccountHealthChart(),</span></span>
 <span id="L39"><span class="lineNum">      39</span> <span class="tlaUNC">           0 :         ComponentChartType.billYtd =&gt; const BillYtdChart(),</span></span>
 <span id="L40"><span class="lineNum">      40</span> <span class="tlaUNC">           0 :         ComponentChartType.budgetForecast =&gt; const BudgetForecastChart(),</span></span>

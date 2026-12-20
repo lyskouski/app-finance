@@ -18,3 +18,13 @@ periode van een week met de volgende statussen:
 
 Een positieve candlestick (in blauw) geeft een stijging weer, terwijl een negatieve candlestick (in rood) een daling 
 van de geldstroom in de periode weergeeft.
+
+### Stroomdiagram: inkomsten en uitgaven per categorie
+
+Een stroomdiagram toont waar de inkomsten van de vorige en de huidige maand naartoe zijn gegaan:
+- **Eerste blauwe balk**: inkomsten van de vorige maand, met banden naar de categorieën waaraan ze zijn uitgegeven.
+- **Tweede blauwe balk**: inkomsten van de huidige maand, met de uitgaven per categorie.
+- **Niet uitgegeven** (lichtblauw): geld dat in een maand over is; het wordt overgedragen naar de volgende maand.
+- **Overschreden** (rood): uitgaven boven het in een maand beschikbare geld.
+
+De kleinste categorieën worden samengevoegd als "Overig".

@@ -63,6 +63,7 @@ Care permite utilizatorilor să își gestioneze finanțele fără efort, asigur
     - Limita bugetară și cheltuielile pe lună
   - Cont:
     - Diagrama lumânărilor (OHLC)
+    - Diagramă de flux: venituri și cheltuieli pe categorii
     - Radarul sănătății veniturilor
     - Distribuția monedei
   - Facturi:

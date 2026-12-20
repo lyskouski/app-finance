@@ -20,3 +20,13 @@ graphique représente une période d'une semaine avec les états suivants :
 
 Un chandelier positif (en bleu) indique une augmentation, tandis qu'un chandelier négatif (en rouge) indique une 
 diminution du flux monétaire de la période.
+
+### Diagramme de flux : revenus et dépenses par catégorie
+
+Un diagramme de flux montre où sont passés les revenus du mois précédent et du mois en cours :
+- **Première barre bleue** : revenus du mois précédent, avec des bandes menant aux catégories où ils ont été dépensés.
+- **Deuxième barre bleue** : revenus du mois en cours, avec leurs dépenses par catégorie.
+- **Non dépensé** (bleu clair) : argent restant dans un mois ; il est reporté sur le mois suivant.
+- **Dépassement** (rouge) : dépenses au-delà de l'argent disponible dans un mois.
+
+Les plus petites catégories sont regroupées sous « Autres ».

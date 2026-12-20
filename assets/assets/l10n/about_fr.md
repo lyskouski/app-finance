@@ -63,6 +63,7 @@ Elle permet aux utilisateurs de gérer leurs finances sans effort, tout en veill
     - Limite budgétaire et dépenses par mois
   - Compte :
     - Graphique en chandelier (OHLC)
+    - Diagramme de flux : revenus et dépenses par catégorie
     - Radar de santé des revenus
     - Distribution des devises
   - Factures :

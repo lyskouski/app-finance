@@ -16,3 +16,13 @@ təmsil edir:
 - **Bağla (C)**: Son məbləğ (qutunun alt hissəsi).
 
 Müsbət Şamdan (mavi rəngdə) şamdan artımı, Mənfi (qırmızı rəngdə) isə dövrün pul axınında azalma göstərir.
+
+### Axın diaqramı: kateqoriyalar üzrə gəlir və xərclər
+
+Axın diaqramı əvvəlki və cari ayın gəlirinin hara getdiyini göstərir:
+- **Birinci mavi sütun**: əvvəlki ayın gəliri, xərcləndiyi kateqoriyalara aparan zolaqlarla.
+- **İkinci mavi sütun**: cari ayın gəliri və onun kateqoriyalar üzrə xərcləri.
+- **Xərclənməyən** (açıq mavi): ayda qalan pul; növbəti aya köçürülür.
+- **Artıq xərc** (qırmızı): ayda mövcud puldan artıq xərclər.
+
+Ən kiçik kateqoriyalar "Digər" kimi cəmlənir.

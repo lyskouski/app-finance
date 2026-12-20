@@ -63,6 +63,7 @@ Dat stelt gebruikers in staat om moeiteloos hun financiën te beheren en zorgt e
     - Budgetlimiet en uitgaven per maand
   - Rekening:
     - Kandelaar (OHLC) Grafiek
+    - Stroomdiagram: inkomsten en uitgaven per categorie
     - Inkomensradar
     - Valutaverdeling
   - Rekeningen:

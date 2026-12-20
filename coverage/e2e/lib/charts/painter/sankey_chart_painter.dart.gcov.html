@@ -1,0 +1,236 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+<html lang="en">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>LCOV - lcov.info - lib/charts/painter/sankey_chart_painter.dart</title>
+  <link rel="stylesheet" type="text/css" href="../../../gcov.css">
+</head>
+
+<body>
+
+          <table width="100%" border=0 cellspacing=0 cellpadding=0>
+            <tr><td class="title">LCOV - code coverage report</td></tr>
+            <tr><td class="ruler"><img src="../../../glass.png" width=3 height=3 alt=""></td></tr>
+
+            <tr>
+              <td width="100%">
+                <table cellpadding=1 border=0 width="100%">
+          <tr>
+            <td width="10%" class="headerItem">Current view:</td>
+            <td width="10%" class="headerValue"><a href="../../../index.html" title="Click to go to top-level">top level</a> - <a href="index.html" title="Click to go to directory lib/charts/painter">lib/charts/painter</a> - sankey_chart_painter.dart</td>
+            <td width="5%"></td>
+            <td width="5%"></td>
+            <td width="5%" class="headerCovTableHead">Coverage</td>
+            <td width="5%" class="headerCovTableHead" title="Covered + Uncovered code">Total</td>
+            <td width="5%" class="headerCovTableHead" title="Exercised code only">Hit</td>
+          </tr>
+          <tr>
+            <td class="headerItem">Test:</td>
+            <td class="headerValue">lcov.info</td>
+            <td></td>
+            <td class="headerItem">Lines:</td>
+            <td class="headerCovTableEntryLo">0.0&nbsp;%</td>
+            <td class="headerCovTableEntry">92</td>
+            <td class="headerCovTableEntry">0</td>
+          </tr>
+          <tr>
+            <td class="headerItem">Test Date:</td>
+            <td class="headerValue">2026-12-20 14:13:36</td>
+            <td></td>
+            <td class="headerItem">Functions:</td>
+            <td class="headerCovTableEntryHi">-</td>
+            <td class="headerCovTableEntry">0</td>
+            <td class="headerCovTableEntry">0</td>
+          </tr>
+                  <tr><td><img src="../../../glass.png" width=3 height=3 alt=""></td></tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr><td class="ruler"><img src="../../../glass.png" width=3 height=3 alt=""></td></tr>
+          </table>
+
+          <table cellpadding=0 cellspacing=0 border=0>
+            <tr>
+              <td><br></td>
+            </tr>
+            <tr>
+              <td>
+<pre class="sourceHeading">            Line data    Source code</pre>
+<pre class="source">
+<span id="L1"><span class="lineNum">       1</span>              : // Copyright 2026 The terCAD team. All rights reserved.</span>
+<span id="L2"><span class="lineNum">       2</span>              : // Use of this source code is governed by a CC BY-NC-ND 4.0 license that can be found in the LICENSE file.</span>
+<span id="L3"><span class="lineNum">       3</span>              : </span>
+<span id="L4"><span class="lineNum">       4</span>              : import 'dart:math';</span>
+<span id="L5"><span class="lineNum">       5</span>              : </span>
+<span id="L6"><span class="lineNum">       6</span>              : import 'package:app_finance/charts/interface/sankey_data.dart';</span>
+<span id="L7"><span class="lineNum">       7</span>              : import 'package:material_ui/material_ui.dart';</span>
+<span id="L8"><span class="lineNum">       8</span>              : </span>
+<span id="L9"><span class="lineNum">       9</span>              : class SankeyChartPainter extends CustomPainter {</span>
+<span id="L10"><span class="lineNum">      10</span>              :   static const nodeWidth = 8.0;</span>
+<span id="L11"><span class="lineNum">      11</span>              :   static const gap = 8.0;</span>
+<span id="L12"><span class="lineNum">      12</span>              :   static const labelIndent = 4.0;</span>
+<span id="L13"><span class="lineNum">      13</span>              : </span>
+<span id="L14"><span class="lineNum">      14</span>              :   final List&lt;SankeyNode&gt; nodes;</span>
+<span id="L15"><span class="lineNum">      15</span>              :   final List&lt;SankeyLink&gt; links;</span>
+<span id="L16"><span class="lineNum">      16</span>              :   final Color textColor;</span>
+<span id="L17"><span class="lineNum">      17</span>              :   final Color background;</span>
+<span id="L18"><span class="lineNum">      18</span>              :   final String Function(double value) format;</span>
+<span id="L19"><span class="lineNum">      19</span>              :   final TextStyle? textStyle;</span>
+<span id="L20"><span class="lineNum">      20</span>              : </span>
+<span id="L21"><span class="lineNum">      21</span> <span class="tlaUNC">           0 :   SankeyChartPainter({</span></span>
+<span id="L22"><span class="lineNum">      22</span>              :     required this.nodes,</span>
+<span id="L23"><span class="lineNum">      23</span>              :     required this.links,</span>
+<span id="L24"><span class="lineNum">      24</span>              :     required this.textColor,</span>
+<span id="L25"><span class="lineNum">      25</span>              :     required this.background,</span>
+<span id="L26"><span class="lineNum">      26</span>              :     required this.format,</span>
+<span id="L27"><span class="lineNum">      27</span>              :     this.textStyle,</span>
+<span id="L28"><span class="lineNum">      28</span>              :   });</span>
+<span id="L29"><span class="lineNum">      29</span>              : </span>
+<span id="L30"><span class="lineNum">      30</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L31"><span class="lineNum">      31</span>              :   bool shouldRepaint(covariant SankeyChartPainter oldDelegate) =&gt;</span>
+<span id="L32"><span class="lineNum">      32</span> <span class="tlaUNC">           0 :       oldDelegate.nodes != nodes || oldDelegate.links != links || oldDelegate.textColor != textColor;</span></span>
+<span id="L33"><span class="lineNum">      33</span>              : </span>
+<span id="L34"><span class="lineNum">      34</span> <span class="tlaUNC">           0 :   Map&lt;String, Rect&gt; layout(Size size) {</span></span>
+<span id="L35"><span class="lineNum">      35</span> <span class="tlaUNC">           0 :     final columns = &lt;int, List&lt;SankeyNode&gt;&gt;{};</span></span>
+<span id="L36"><span class="lineNum">      36</span> <span class="tlaUNC">           0 :     for (final node in nodes.where((e) =&gt; e.value &gt; SankeyLink.epsilon)) {</span></span>
+<span id="L37"><span class="lineNum">      37</span> <span class="tlaUNC">           0 :       columns.putIfAbsent(node.column, () =&gt; []).add(node);</span></span>
+<span id="L38"><span class="lineNum">      38</span>              :     }</span>
+<span id="L39"><span class="lineNum">      39</span> <span class="tlaUNC">           0 :     if (columns.isEmpty) {</span></span>
+<span id="L40"><span class="lineNum">      40</span> <span class="tlaUNC">           0 :       return {};</span></span>
+<span id="L41"><span class="lineNum">      41</span>              :     }</span>
+<span id="L42"><span class="lineNum">      42</span> <span class="tlaUNC">           0 :     final count = columns.keys.reduce(max) + 1;</span></span>
+<span id="L43"><span class="lineNum">      43</span>              :     var scale = double.infinity;</span>
+<span id="L44"><span class="lineNum">      44</span> <span class="tlaUNC">           0 :     for (final column in columns.values) {</span></span>
+<span id="L45"><span class="lineNum">      45</span> <span class="tlaUNC">           0 :       final total = column.fold(0.0, (v, e) =&gt; v + e.value);</span></span>
+<span id="L46"><span class="lineNum">      46</span> <span class="tlaUNC">           0 :       scale = min(scale, max(0.0, size.height - gap * (column.length - 1)) / total);</span></span>
+<span id="L47"><span class="lineNum">      47</span>              :     }</span>
+<span id="L48"><span class="lineNum">      48</span> <span class="tlaUNC">           0 :     final step = count &gt; 1 ? (size.width - nodeWidth) / (count - 1) : 0.0;</span></span>
+<span id="L49"><span class="lineNum">      49</span> <span class="tlaUNC">           0 :     final result = &lt;String, Rect&gt;{};</span></span>
+<span id="L50"><span class="lineNum">      50</span> <span class="tlaUNC">           0 :     for (final MapEntry(key: index, value: column) in columns.entries) {</span></span>
+<span id="L51"><span class="lineNum">      51</span>              :       var y = 0.0;</span>
+<span id="L52"><span class="lineNum">      52</span> <span class="tlaUNC">           0 :       for (final node in column) {</span></span>
+<span id="L53"><span class="lineNum">      53</span> <span class="tlaUNC">           0 :         final height = node.value * scale;</span></span>
+<span id="L54"><span class="lineNum">      54</span> <span class="tlaUNC">           0 :         result[node.id] = Rect.fromLTWH(index * step, y, nodeWidth, height);</span></span>
+<span id="L55"><span class="lineNum">      55</span> <span class="tlaUNC">           0 :         y += height + gap;</span></span>
+<span id="L56"><span class="lineNum">      56</span>              :       }</span>
+<span id="L57"><span class="lineNum">      57</span>              :     }</span>
+<span id="L58"><span class="lineNum">      58</span>              :     return result;</span>
+<span id="L59"><span class="lineNum">      59</span>              :   }</span>
+<span id="L60"><span class="lineNum">      60</span>              : </span>
+<span id="L61"><span class="lineNum">      61</span> <span class="tlaUNC">           0 :   TextStyle get _style =&gt; (textStyle ?? const TextStyle(fontSize: 11)).copyWith(color: textColor);</span></span>
+<span id="L62"><span class="lineNum">      62</span>              : </span>
+<span id="L63"><span class="lineNum">      63</span> <span class="tlaUNC">           0 :   TextPainter _label(SankeyNode node, double maxWidth) =&gt; TextPainter(</span></span>
+<span id="L64"><span class="lineNum">      64</span> <span class="tlaUNC">           0 :         text: TextSpan(text: '${node.label}: ${format(node.value)}', style: _style),</span></span>
+<span id="L65"><span class="lineNum">      65</span>              :         textDirection: TextDirection.ltr,</span>
+<span id="L66"><span class="lineNum">      66</span>              :         maxLines: 1,</span>
+<span id="L67"><span class="lineNum">      67</span>              :         ellipsis: '…',</span>
+<span id="L68"><span class="lineNum">      68</span> <span class="tlaUNC">           0 :       )..layout(maxWidth: max(0.0, maxWidth));</span></span>
+<span id="L69"><span class="lineNum">      69</span>              : </span>
+<span id="L70"><span class="lineNum">      70</span> <span class="tlaUNC">           0 :   double reserved(Size size) {</span></span>
+<span id="L71"><span class="lineNum">      71</span> <span class="tlaUNC">           0 :     final visible = nodes.where((e) =&gt; e.value &gt; SankeyLink.epsilon);</span></span>
+<span id="L72"><span class="lineNum">      72</span> <span class="tlaUNC">           0 :     if (visible.isEmpty) {</span></span>
+<span id="L73"><span class="lineNum">      73</span>              :       return 0.0;</span>
+<span id="L74"><span class="lineNum">      74</span>              :     }</span>
+<span id="L75"><span class="lineNum">      75</span> <span class="tlaUNC">           0 :     final last = visible.map((e) =&gt; e.column).reduce(max);</span></span>
+<span id="L76"><span class="lineNum">      76</span> <span class="tlaUNC">           0 :     final limit = size.width / 4;</span></span>
+<span id="L77"><span class="lineNum">      77</span> <span class="tlaUNC">           0 :     final widest = visible.where((e) =&gt; e.column == last).map((e) =&gt; _label(e, limit).width).fold(0.0, max);</span></span>
+<span id="L78"><span class="lineNum">      78</span> <span class="tlaUNC">           0 :     return widest + labelIndent;</span></span>
+<span id="L79"><span class="lineNum">      79</span>              :   }</span>
+<span id="L80"><span class="lineNum">      80</span>              : </span>
+<span id="L81"><span class="lineNum">      81</span> <span class="tlaUNC">           0 :   @override</span></span>
+<span id="L82"><span class="lineNum">      82</span>              :   void paint(Canvas canvas, Size size) {</span>
+<span id="L83"><span class="lineNum">      83</span> <span class="tlaUNC">           0 :     final area = Size(max(0.0, size.width - reserved(size)), size.height);</span></span>
+<span id="L84"><span class="lineNum">      84</span> <span class="tlaUNC">           0 :     final rects = layout(area);</span></span>
+<span id="L85"><span class="lineNum">      85</span> <span class="tlaUNC">           0 :     if (rects.isEmpty) {</span></span>
+<span id="L86"><span class="lineNum">      86</span>              :       return;</span>
+<span id="L87"><span class="lineNum">      87</span>              :     }</span>
+<span id="L88"><span class="lineNum">      88</span> <span class="tlaUNC">           0 :     final scale = _scale(rects);</span></span>
+<span id="L89"><span class="lineNum">      89</span> <span class="tlaUNC">           0 :     _drawLinks(canvas, rects, scale);</span></span>
+<span id="L90"><span class="lineNum">      90</span> <span class="tlaUNC">           0 :     final byId = {for (final node in nodes) node.id: node};</span></span>
+<span id="L91"><span class="lineNum">      91</span> <span class="tlaUNC">           0 :     for (final MapEntry(:key, :value) in rects.entries) {</span></span>
+<span id="L92"><span class="lineNum">      92</span> <span class="tlaUNC">           0 :       canvas.drawRect(value, Paint()..color = byId[key]!.color);</span></span>
+<span id="L93"><span class="lineNum">      93</span>              :     }</span>
+<span id="L94"><span class="lineNum">      94</span> <span class="tlaUNC">           0 :     _drawLabels(canvas, size, rects, byId);</span></span>
+<span id="L95"><span class="lineNum">      95</span>              :   }</span>
+<span id="L96"><span class="lineNum">      96</span>              : </span>
+<span id="L97"><span class="lineNum">      97</span> <span class="tlaUNC">           0 :   double _scale(Map&lt;String, Rect&gt; rects) {</span></span>
+<span id="L98"><span class="lineNum">      98</span> <span class="tlaUNC">           0 :     final node = nodes.firstWhere((e) =&gt; rects.containsKey(e.id));</span></span>
+<span id="L99"><span class="lineNum">      99</span> <span class="tlaUNC">           0 :     return rects[node.id]!.height / node.value;</span></span>
+<span id="L100"><span class="lineNum">     100</span>              :   }</span>
+<span id="L101"><span class="lineNum">     101</span>              : </span>
+<span id="L102"><span class="lineNum">     102</span> <span class="tlaUNC">           0 :   void _drawLinks(Canvas canvas, Map&lt;String, Rect&gt; rects, double scale) {</span></span>
+<span id="L103"><span class="lineNum">     103</span> <span class="tlaUNC">           0 :     final visible = links.where((e) =&gt; rects.containsKey(e.from) &amp;&amp; rects.containsKey(e.to)).toList();</span></span>
+<span id="L104"><span class="lineNum">     104</span> <span class="tlaUNC">           0 :     final outgoing = &lt;SankeyLink, double&gt;{};</span></span>
+<span id="L105"><span class="lineNum">     105</span> <span class="tlaUNC">           0 :     final incoming = &lt;SankeyLink, double&gt;{};</span></span>
+<span id="L106"><span class="lineNum">     106</span> <span class="tlaUNC">           0 :     final outOffset = &lt;String, double&gt;{};</span></span>
+<span id="L107"><span class="lineNum">     107</span> <span class="tlaUNC">           0 :     final inOffset = &lt;String, double&gt;{};</span></span>
+<span id="L108"><span class="lineNum">     108</span> <span class="tlaUNC">           0 :     for (final link in [...visible]..sort((a, b) =&gt; rects[a.to]!.top.compareTo(rects[b.to]!.top))) {</span></span>
+<span id="L109"><span class="lineNum">     109</span> <span class="tlaUNC">           0 :       outgoing[link] = outOffset[link.from] ?? 0.0;</span></span>
+<span id="L110"><span class="lineNum">     110</span> <span class="tlaUNC">           0 :       outOffset[link.from] = outgoing[link]! + link.value * scale;</span></span>
+<span id="L111"><span class="lineNum">     111</span>              :     }</span>
+<span id="L112"><span class="lineNum">     112</span> <span class="tlaUNC">           0 :     for (final link in [...visible]..sort((a, b) =&gt; rects[a.from]!.top.compareTo(rects[b.from]!.top))) {</span></span>
+<span id="L113"><span class="lineNum">     113</span> <span class="tlaUNC">           0 :       incoming[link] = inOffset[link.to] ?? 0.0;</span></span>
+<span id="L114"><span class="lineNum">     114</span> <span class="tlaUNC">           0 :       inOffset[link.to] = incoming[link]! + link.value * scale;</span></span>
+<span id="L115"><span class="lineNum">     115</span>              :     }</span>
+<span id="L116"><span class="lineNum">     116</span> <span class="tlaUNC">           0 :     final colors = {for (final node in nodes) node.id: node.color};</span></span>
+<span id="L117"><span class="lineNum">     117</span> <span class="tlaUNC">           0 :     for (final link in visible) {</span></span>
+<span id="L118"><span class="lineNum">     118</span> <span class="tlaUNC">           0 :       final from = rects[link.from]!;</span></span>
+<span id="L119"><span class="lineNum">     119</span> <span class="tlaUNC">           0 :       final to = rects[link.to]!;</span></span>
+<span id="L120"><span class="lineNum">     120</span> <span class="tlaUNC">           0 :       final height = link.value * scale;</span></span>
+<span id="L121"><span class="lineNum">     121</span> <span class="tlaUNC">           0 :       final x0 = from.right;</span></span>
+<span id="L122"><span class="lineNum">     122</span> <span class="tlaUNC">           0 :       final x1 = to.left;</span></span>
+<span id="L123"><span class="lineNum">     123</span> <span class="tlaUNC">           0 :       final y0 = from.top + outgoing[link]!;</span></span>
+<span id="L124"><span class="lineNum">     124</span> <span class="tlaUNC">           0 :       final y1 = to.top + incoming[link]!;</span></span>
+<span id="L125"><span class="lineNum">     125</span> <span class="tlaUNC">           0 :       final mid = (x0 + x1) / 2;</span></span>
+<span id="L126"><span class="lineNum">     126</span> <span class="tlaUNC">           0 :       final path = Path()</span></span>
+<span id="L127"><span class="lineNum">     127</span> <span class="tlaUNC">           0 :         ..moveTo(x0, y0)</span></span>
+<span id="L128"><span class="lineNum">     128</span> <span class="tlaUNC">           0 :         ..cubicTo(mid, y0, mid, y1, x1, y1)</span></span>
+<span id="L129"><span class="lineNum">     129</span> <span class="tlaUNC">           0 :         ..lineTo(x1, y1 + height)</span></span>
+<span id="L130"><span class="lineNum">     130</span> <span class="tlaUNC">           0 :         ..cubicTo(mid, y1 + height, mid, y0 + height, x0, y0 + height)</span></span>
+<span id="L131"><span class="lineNum">     131</span> <span class="tlaUNC">           0 :         ..close();</span></span>
+<span id="L132"><span class="lineNum">     132</span> <span class="tlaUNC">           0 :       canvas.drawPath(path, Paint()..color = colors[link.to]!.withValues(alpha: 0.35));</span></span>
+<span id="L133"><span class="lineNum">     133</span>              :     }</span>
+<span id="L134"><span class="lineNum">     134</span>              :   }</span>
+<span id="L135"><span class="lineNum">     135</span>              : </span>
+<span id="L136"><span class="lineNum">     136</span> <span class="tlaUNC">           0 :   void _drawLabels(Canvas canvas, Size size, Map&lt;String, Rect&gt; rects, Map&lt;String, SankeyNode&gt; byId) {</span></span>
+<span id="L137"><span class="lineNum">     137</span> <span class="tlaUNC">           0 :     final columns = byId.values.where((e) =&gt; rects.containsKey(e.id)).map((e) =&gt; e.column).toSet();</span></span>
+<span id="L138"><span class="lineNum">     138</span> <span class="tlaUNC">           0 :     final last = columns.reduce(max);</span></span>
+<span id="L139"><span class="lineNum">     139</span> <span class="tlaUNC">           0 :     final lefts = {for (final MapEntry(:key, :value) in rects.entries) byId[key]!.column: value.left};</span></span>
+<span id="L140"><span class="lineNum">     140</span> <span class="tlaUNC">           0 :     final bottom = &lt;int, double&gt;{};</span></span>
+<span id="L141"><span class="lineNum">     141</span> <span class="tlaUNC">           0 :     for (final MapEntry(:key, value: rect) in rects.entries) {</span></span>
+<span id="L142"><span class="lineNum">     142</span> <span class="tlaUNC">           0 :       final node = byId[key]!;</span></span>
+<span id="L143"><span class="lineNum">     143</span> <span class="tlaUNC">           0 :       final next = lefts[node.column + 1];</span></span>
+<span id="L144"><span class="lineNum">     144</span> <span class="tlaUNC">           0 :       final limit = node.column == last ? size.width / 4 : (next ?? size.width) - rect.right - labelIndent * 2;</span></span>
+<span id="L145"><span class="lineNum">     145</span> <span class="tlaUNC">           0 :       final text = _label(node, limit);</span></span>
+<span id="L146"><span class="lineNum">     146</span> <span class="tlaUNC">           0 :       final top = (rect.center.dy - text.height / 2).clamp(0.0, max(0.0, size.height - text.height)).toDouble();</span></span>
+<span id="L147"><span class="lineNum">     147</span> <span class="tlaUNC">           0 :       if (top &lt; (bottom[node.column] ?? -1)) {</span></span>
+<span id="L148"><span class="lineNum">     148</span>              :         continue;</span>
+<span id="L149"><span class="lineNum">     149</span>              :       }</span>
+<span id="L150"><span class="lineNum">     150</span> <span class="tlaUNC">           0 :       bottom[node.column] = top + text.height;</span></span>
+<span id="L151"><span class="lineNum">     151</span> <span class="tlaUNC">           0 :       final left = rect.right + labelIndent;</span></span>
+<span id="L152"><span class="lineNum">     152</span> <span class="tlaUNC">           0 :       final box = Rect.fromLTWH(left - 2, top, text.width + 4, text.height);</span></span>
+<span id="L153"><span class="lineNum">     153</span> <span class="tlaUNC">           0 :       canvas.drawRRect(</span></span>
+<span id="L154"><span class="lineNum">     154</span> <span class="tlaUNC">           0 :         RRect.fromRectAndRadius(box, const Radius.circular(2)),</span></span>
+<span id="L155"><span class="lineNum">     155</span> <span class="tlaUNC">           0 :         Paint()..color = background.withValues(alpha: 0.7),</span></span>
+<span id="L156"><span class="lineNum">     156</span>              :       );</span>
+<span id="L157"><span class="lineNum">     157</span> <span class="tlaUNC">           0 :       text.paint(canvas, Offset(left, top));</span></span>
+<span id="L158"><span class="lineNum">     158</span>              :     }</span>
+<span id="L159"><span class="lineNum">     159</span>              :   }</span>
+<span id="L160"><span class="lineNum">     160</span>              : }</span>
+        </pre>
+              </td>
+            </tr>
+          </table>
+          <br>
+
+          <table width="100%" border=0 cellspacing=0 cellpadding=0>
+            <tr><td class="ruler"><img src="../../../glass.png" width=3 height=3 alt=""></td></tr>
+            <tr><td class="versionInfo">Generated by: <a href="https://github.com//linux-test-project/lcov" target="_parent">LCOV version 2.0-1</a></td></tr>
+          </table>
+          <br>
+
+</body>
+</html>

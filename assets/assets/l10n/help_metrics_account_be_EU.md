@@ -17,3 +17,13 @@ tyd́zień z nastupnymi stanami:
 
 Stanoŭčy padsviečnik (sini) pakazvaje pavieličeńnie, a admoŭny (čyrvony) -- pamiańšeńnie hrašovaha 
 patoku na pieryjad.
+
+### Dyjahrama patokaŭ: dachody i vydatki pa katehoryjach
+
+Dyjahrama patokaŭ pakazvaje, kudy pajšli dachody papiaredniaha i biahučaha miesiaca:
+- **Pieršy sini słupok**: dachody papiaredniaha miesiaca z pałosami da katehoryj, na jakija ich vydatkavana.
+- **Druhi sini słupok**: dachody biahučaha miesiaca z vydatkami pa katehoryjach.
+- **Nie vydatkavana** (błakitny): hrošy, što zastalisia za miesiac; jany pieranosiacca na nastupny miesiac.
+- **Pieravydatak** (čyrvony): vydatki zvyš dastupnych za miesiac hrošaj.
+
+Najmienšyja katehoryi abjadnoŭvajucca ŭ «Inšaje».

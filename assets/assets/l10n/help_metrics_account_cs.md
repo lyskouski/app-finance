@@ -16,3 +16,13 @@ Svíčkový graf vizualizuje pohyby peněz v čase. Každá svíčka v grafu př
 - **Zavřít (C)**: Konečná částka (spodní část pole).
 
 Kladná svíčka (modrá) ukazuje nárůst, zatímco záporná (červená) ukazuje pokles toku peněz v daném období.
+
+### Tokový graf: příjmy a výdaje podle kategorií
+
+Tokový graf ukazuje, kam odešly příjmy předchozího a aktuálního měsíce:
+- **První modrý sloupec**: příjmy předchozího měsíce s pásy vedoucími ke kategoriím, za které byly utraceny.
+- **Druhý modrý sloupec**: příjmy aktuálního měsíce s výdaji podle kategorií.
+- **Neutraceno** (světle modrá): peníze, které v měsíci zbyly; převádějí se do dalšího měsíce.
+- **Překročení** (červená): výdaje nad peníze dostupné v měsíci.
+
+Nejmenší kategorie se sčítají jako „Ostatní“.

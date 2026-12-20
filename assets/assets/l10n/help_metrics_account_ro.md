@@ -18,3 +18,13 @@ săptămână, cu următoarele stări:
 
 Sfeșnicul pozitiv (în albastru) arată o creștere, în timp ce cel negativ (în roșu) arată o scădere a fluxului de bani 
 al perioadei.
+
+### Diagramă de flux: venituri și cheltuieli pe categorii
+
+O diagramă de flux arată unde s-au dus veniturile lunii precedente și ale lunii curente:
+- **Prima bară albastră**: veniturile lunii precedente, cu benzi către categoriile pe care au fost cheltuite.
+- **A doua bară albastră**: veniturile lunii curente, cu cheltuielile lor pe categorii.
+- **Necheltuit** (albastru deschis): bani rămași într-o lună; sunt reportați în luna următoare.
+- **Depășire** (roșu): cheltuieli peste banii disponibili într-o lună.
+
+Cele mai mici categorii sunt însumate ca „Altele”.

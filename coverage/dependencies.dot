@@ -14,7 +14,7 @@ digraph G {
   }
   {
     rank = same; "components";
-    widgets [label="<0>WIDGETS|<account_health_chart>account_health_chart|<payment_list_widget>payment_list_widget|<account_widget>account_widget|<budget_ytd_chart>budget_ytd_chart|<payment_widget>payment_widget|<bill_widget>bill_widget|<budget_widget>budget_widget|<budget_forecast_chart>budget_forecast_chart|<account_flow_chart>account_flow_chart|<bill_ytd_chart>bill_ytd_chart",fillcolor="silver:white", gradientangle=240, style="filled"];
+    widgets [label="<0>WIDGETS|<account_health_chart>account_health_chart|<payment_list_widget>payment_list_widget|<account_widget>account_widget|<budget_ytd_chart>budget_ytd_chart|<payment_widget>payment_widget|<candlestick_chart>candlestick_chart|<bill_widget>bill_widget|<budget_widget>budget_widget|<budget_forecast_chart>budget_forecast_chart|<account_flow_chart>account_flow_chart|<bill_ytd_chart>bill_ytd_chart",fillcolor="silver:white", gradientangle=240, style="filled"];
   }
   {
     rank = same; "components";
@@ -130,15 +130,15 @@ digraph G {
   }
   {
     rank = same; "charts";
-    interface [label="<0>INTERFACE|<ohlc_data>ohlc_data|<chart_value>chart_value|<data_scope>data_scope|<chart_data>chart_data",fillcolor="silver:white", gradientangle=240, style="filled"];
+    interface [label="<0>INTERFACE|<ohlc_data>ohlc_data|<sankey_data>sankey_data|<chart_value>chart_value|<data_scope>data_scope|<chart_data>chart_data",fillcolor="silver:white", gradientangle=240, style="filled"];
   }
   {
     rank = same; "charts";
-    painter [label="<0>PAINTER|<forecast_chart_painter>forecast_chart_painter|<gauge_painter>gauge_painter|<line_chart_painter>line_chart_painter|<column_chart_painter>column_chart_painter|<abstract_painter>abstract_painter|<pie_radius_painter>pie_radius_painter|<foreground_chart_painter>foreground_chart_painter|<gauge_linear_painter>gauge_linear_painter|<bar_chart_painter>bar_chart_painter|<ohlc_chart_painter>ohlc_chart_painter",fillcolor="silver:white", gradientangle=240, style="filled"];
+    painter [label="<0>PAINTER|<forecast_chart_painter>forecast_chart_painter|<gauge_painter>gauge_painter|<line_chart_painter>line_chart_painter|<column_chart_painter>column_chart_painter|<sankey_chart_painter>sankey_chart_painter|<abstract_painter>abstract_painter|<pie_radius_painter>pie_radius_painter|<foreground_chart_painter>foreground_chart_painter|<gauge_linear_painter>gauge_linear_painter|<bar_chart_painter>bar_chart_painter|<ohlc_chart_painter>ohlc_chart_painter",fillcolor="silver:white", gradientangle=240, style="filled"];
   }
   {
     rank = same; "charts";
-    charts_ [label="<0>CHARTS_|<bar_vertical_single>bar_vertical_single|<gauge_linear_chart>gauge_linear_chart|<forecast_chart>forecast_chart|<bar_horizontal_single>bar_horizontal_single|<trade_chart>trade_chart|<ohlc_chart>ohlc_chart|<gauge_chart>gauge_chart|<pie_radius_chart>pie_radius_chart|<column_chart>column_chart|<radial_bar_chart>radial_bar_chart|<bar_vertical_group>bar_vertical_group|<bar_race_chart>bar_race_chart",fillcolor="silver:white", gradientangle=240, style="filled"];
+    charts_ [label="<0>CHARTS_|<sankey_chart>sankey_chart|<bar_vertical_single>bar_vertical_single|<gauge_linear_chart>gauge_linear_chart|<forecast_chart>forecast_chart|<bar_horizontal_single>bar_horizontal_single|<trade_chart>trade_chart|<ohlc_chart>ohlc_chart|<gauge_chart>gauge_chart|<pie_radius_chart>pie_radius_chart|<column_chart>column_chart|<radial_bar_chart>radial_bar_chart|<bar_vertical_group>bar_vertical_group|<bar_race_chart>bar_race_chart",fillcolor="silver:white", gradientangle=240, style="filled"];
   }
   {
     rank = same; "charts";
@@ -375,6 +375,16 @@ digraph G {
   widgets -> _ext_ [color="#FF00FF50"];
   widgets -> widgets [color="#FF00FF50"];
   widgets -> generic [color="#FF00FF50"];
+  widgets -> herald [color="#FF00FF50"];
+  widgets -> storage [color="#FF00FF50"];
+  widgets -> structure [color="#FF00FF50"];
+  widgets -> structure_currency [color="#FF00FF50"];
+  widgets -> _configs_ [color="#FF00FF50"];
+  widgets -> _ext_ [color="#FF00FF50"];
+  widgets -> data [color="#FF00FF50"];
+  widgets -> interface [color="#FF00FF50"];
+  widgets -> charts_ [color="#FF00FF50"];
+  widgets -> wrapper [color="#FF00FF50"];
   widgets -> structure_navigation [color="#FF00FF50"];
   widgets -> generic [color="#FF00FF50"];
   widgets -> structure_navigation [color="#FF00FF50"];
@@ -399,7 +409,6 @@ digraph G {
   widgets -> structure_currency [color="#FF00FF50"];
   widgets -> _configs_ [color="#FF00FF50"];
   widgets -> _ext_ [color="#FF00FF50"];
-  widgets -> data [color="#FF00FF50"];
   widgets -> interface [color="#FF00FF50"];
   widgets -> charts_ [color="#FF00FF50"];
   widgets -> wrapper [color="#FF00FF50"];
@@ -740,6 +749,7 @@ digraph G {
   controller -> structure [color="green"];
 
 
+
   interface -> interface [color="red"];
 
   painter -> data [color="red"];
@@ -750,6 +760,7 @@ digraph G {
   painter -> painter [color="red"];
   painter -> interface [color="red"];
   painter -> painter [color="red"];
+  painter -> interface [color="red"];
   painter -> painter [color="red"];
   painter -> interface [color="red"];
   painter -> painter [color="red"];
@@ -760,6 +771,11 @@ digraph G {
   painter -> painter [color="red"];
   painter -> interface [color="red"];
   painter -> painter [color="red"];
+  charts_ -> herald [color="red"];
+  charts_ -> _ext_ [color="red"];
+  charts_ -> interface [color="red"];
+  charts_ -> painter [color="red"];
+  charts_ -> generic [color="red"];
   charts_ -> charts_ [color="red"];
   charts_ -> _ext_ [color="red"];
   charts_ -> charts_ [color="red"];

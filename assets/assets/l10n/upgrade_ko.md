@@ -8,6 +8,7 @@ _전체 업데이트 목록은 '힌트' 버튼의 '정보' 탐색 항목을 통�
 ### 8.8.0
 - 다른 앱에서 가져오기 추가: Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget
 - Plaid 추가(미국, 캐나다, 영국, EU): 자체 Plaid 키로 잔액 및 거래 내역 가져오기(무료 Trial 요금제는 은행 연결 10개 허용)
+- 계좌 지표에 흐름 차트 추가: 지난달과 이번 달의 수입과 카테고리별 지출
 
 ### 8.7.0
 - 데스크톱에 AI 어시스턴트 (MCP) 추가: 토큰으로 보호되는 로컬 서버로 Claude 등 AI 어시스턴트가 계좌, 예산, 목표, 거래를 읽을 수 있음

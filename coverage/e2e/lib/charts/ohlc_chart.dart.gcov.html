@@ -32,12 +32,12 @@
             <td></td>
             <td class="headerItem">Lines:</td>
             <td class="headerCovTableEntryLo">0.0&nbsp;%</td>
-            <td class="headerCovTableEntry">29</td>
+            <td class="headerCovTableEntry">30</td>
             <td class="headerCovTableEntry">0</td>
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-12-20 12:39:08</td>
+            <td class="headerValue">2026-12-20 14:13:36</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">-</td>
@@ -123,27 +123,28 @@
 <span id="L61"><span class="lineNum">      61</span> <span class="tlaUNC">           0 :     return SizedBox(</span></span>
 <span id="L62"><span class="lineNum">      62</span> <span class="tlaUNC">           0 :       height: size.height,</span></span>
 <span id="L63"><span class="lineNum">      63</span> <span class="tlaUNC">           0 :       width: size.width,</span></span>
-<span id="L64"><span class="lineNum">      64</span> <span class="tlaUNC">           0 :       child: CustomPaint(</span></span>
-<span id="L65"><span class="lineNum">      65</span>              :         size: size,</span>
-<span id="L66"><span class="lineNum">      66</span> <span class="tlaUNC">           0 :         painter: OhlcChartPainter(</span></span>
-<span id="L67"><span class="lineNum">      67</span> <span class="tlaUNC">           0 :           indent: bg.shift,</span></span>
-<span id="L68"><span class="lineNum">      68</span>              :           color: bgColor,</span>
-<span id="L69"><span class="lineNum">      69</span>              :           size: size,</span>
-<span id="L70"><span class="lineNum">      70</span> <span class="tlaUNC">           0 :           data: data,</span></span>
-<span id="L71"><span class="lineNum">      71</span>              :           yMax: yMax,</span>
-<span id="L72"><span class="lineNum">      72</span> <span class="tlaUNC">           0 :           xMin: xMin.millisecondsSinceEpoch.toDouble(),</span></span>
-<span id="L73"><span class="lineNum">      73</span> <span class="tlaUNC">           0 :           xMax: xMax.millisecondsSinceEpoch.toDouble(),</span></span>
-<span id="L74"><span class="lineNum">      74</span>              :         ),</span>
-<span id="L75"><span class="lineNum">      75</span>              :         foregroundPainter: bg,</span>
-<span id="L76"><span class="lineNum">      76</span>              :         willChange: false,</span>
-<span id="L77"><span class="lineNum">      77</span> <span class="tlaUNC">           0 :         child: Padding(</span></span>
-<span id="L78"><span class="lineNum">      78</span> <span class="tlaUNC">           0 :           padding: EdgeInsets.only(top: indent / 4),</span></span>
-<span id="L79"><span class="lineNum">      79</span> <span class="tlaUNC">           0 :           child: Text(tooltip),</span></span>
-<span id="L80"><span class="lineNum">      80</span>              :         ),</span>
-<span id="L81"><span class="lineNum">      81</span>              :       ),</span>
-<span id="L82"><span class="lineNum">      82</span>              :     );</span>
-<span id="L83"><span class="lineNum">      83</span>              :   }</span>
-<span id="L84"><span class="lineNum">      84</span>              : }</span>
+<span id="L64"><span class="lineNum">      64</span> <span class="tlaUNC">           0 :       child: RepaintBoundary(</span></span>
+<span id="L65"><span class="lineNum">      65</span> <span class="tlaUNC">           0 :           child: CustomPaint(</span></span>
+<span id="L66"><span class="lineNum">      66</span>              :         size: size,</span>
+<span id="L67"><span class="lineNum">      67</span> <span class="tlaUNC">           0 :         painter: OhlcChartPainter(</span></span>
+<span id="L68"><span class="lineNum">      68</span> <span class="tlaUNC">           0 :           indent: bg.shift,</span></span>
+<span id="L69"><span class="lineNum">      69</span>              :           color: bgColor,</span>
+<span id="L70"><span class="lineNum">      70</span>              :           size: size,</span>
+<span id="L71"><span class="lineNum">      71</span> <span class="tlaUNC">           0 :           data: data,</span></span>
+<span id="L72"><span class="lineNum">      72</span>              :           yMax: yMax,</span>
+<span id="L73"><span class="lineNum">      73</span> <span class="tlaUNC">           0 :           xMin: xMin.millisecondsSinceEpoch.toDouble(),</span></span>
+<span id="L74"><span class="lineNum">      74</span> <span class="tlaUNC">           0 :           xMax: xMax.millisecondsSinceEpoch.toDouble(),</span></span>
+<span id="L75"><span class="lineNum">      75</span>              :         ),</span>
+<span id="L76"><span class="lineNum">      76</span>              :         foregroundPainter: bg,</span>
+<span id="L77"><span class="lineNum">      77</span>              :         willChange: false,</span>
+<span id="L78"><span class="lineNum">      78</span> <span class="tlaUNC">           0 :         child: Padding(</span></span>
+<span id="L79"><span class="lineNum">      79</span> <span class="tlaUNC">           0 :           padding: EdgeInsets.only(top: indent / 4),</span></span>
+<span id="L80"><span class="lineNum">      80</span> <span class="tlaUNC">           0 :           child: Text(tooltip),</span></span>
+<span id="L81"><span class="lineNum">      81</span>              :         ),</span>
+<span id="L82"><span class="lineNum">      82</span>              :       )),</span>
+<span id="L83"><span class="lineNum">      83</span>              :     );</span>
+<span id="L84"><span class="lineNum">      84</span>              :   }</span>
+<span id="L85"><span class="lineNum">      85</span>              : }</span>
         </pre>
               </td>
             </tr>

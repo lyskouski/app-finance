@@ -63,6 +63,7 @@ Yang memberdayakan pengguna untuk mengelola keuangan mereka dengan mudah sambil 
     - Batas anggaran dan pengeluaran per bulan
   - Akun:
     - Grafik Candlestick (OHLC)
+    - Diagram alir: pemasukan dan pengeluaran per kategori
     - Radar Kesehatan Pendapatan
     - Distribusi Mata Uang
   - Tagihan:

@@ -63,6 +63,7 @@ Bu, kullanıcıların mali durumlarını zahmetsizce yönetmelerini sağlarken k
     - Bütçe limiti ve aylık harcamalar
   - Hesap
     - Mum Çubuğu (OHLC) Grafiği
+    - Akış grafiği: kategorilere göre gelir ve giderler
     - Gelir Sağlığı Radarı
     - Para Birimi Dağılımı
   - Faturalar:
