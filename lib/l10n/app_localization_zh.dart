@@ -1528,9 +1528,6 @@ class AppLocalizationsZh extends AppLocalizations {
   String get subscriptionCoffee => '购买咖啡';
 
   @override
-  String get subscriptionDinner => '请客吃饭';
-
-  @override
   String get subscriptionDonorbox => '通过 Donorbox 订阅';
 
   @override
@@ -1540,16 +1537,10 @@ class AppLocalizationsZh extends AppLocalizations {
   String get subscriptionHeadline => '赞助';
 
   @override
-  String get subscriptionInactive => '购买服务不可用';
-
-  @override
   String get subscriptionPatreon => '通过 Patreon 订阅';
 
   @override
   String get subscriptionPaypal => '购买咖啡 (PayPal)';
-
-  @override
-  String get subscriptionTiny => '赠送幸运币';
 
   @override
   String get subscriptionTooltip => '支持（赞助）';
@@ -3296,9 +3287,6 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
   String get subscriptionCoffee => '購買咖啡';
 
   @override
-  String get subscriptionDinner => '款待晚餐';
-
-  @override
   String get subscriptionDonorbox => '透過 Donorbox 訂閱';
 
   @override
@@ -3308,16 +3296,10 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
   String get subscriptionHeadline => '贊助';
 
   @override
-  String get subscriptionInactive => '購買服務不可用';
-
-  @override
   String get subscriptionPatreon => '透過 Patreon 訂閱';
 
   @override
   String get subscriptionPaypal => '購買咖啡 (PayPal)';
-
-  @override
-  String get subscriptionTiny => '贈送幸運硬幣';
 
   @override
   String get subscriptionTooltip => '支持 (贊助)';

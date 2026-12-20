@@ -5,13 +5,10 @@ import 'package:app_finance/_classes/herald/app_locale.dart';
 import 'package:app_finance/_classes/structure/navigation/app_route.dart';
 import 'package:app_finance/_configs/theme_helper.dart';
 import 'package:app_finance/pages/_interfaces/abstract_page_state.dart';
-import 'package:app_finance/pages/subscription/widgets/apple_widget.dart';
-import 'package:app_finance/pages/subscription/widgets/google_widget.dart';
 import 'package:app_finance/pages/subscription/widgets/other_widget.dart';
 import 'package:app_finance/design/wrapper/row_widget.dart';
 import 'package:app_finance/design/wrapper/text_wrapper.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:flutter/foundation.dart';
 
 class SubscriptionPage extends StatefulWidget {
   const SubscriptionPage({super.key});
@@ -64,13 +61,7 @@ class SubscriptionPageState extends AbstractPageState<SubscriptionPage> {
             ],
           ),
           const Divider(),
-          Expanded(
-            child: switch (defaultTargetPlatform) {
-              TargetPlatform.iOS || TargetPlatform.macOS => const AppleWidget(),
-              TargetPlatform.android => const GoogleWidget(),
-              _ => const OtherWidget(),
-            },
-          ),
+          const Expanded(child: OtherWidget()),
           ThemeHelper.hIndent,
         ],
       ),

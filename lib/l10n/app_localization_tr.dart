@@ -1568,9 +1568,6 @@ class AppLocalizationsTr extends AppLocalizations {
   String get subscriptionCoffee => 'Bir Kahve Satın Alın';
 
   @override
-  String get subscriptionDinner => 'Akşam Yemeğinde İkram';
-
-  @override
   String get subscriptionDonorbox => 'Donorbox üzerinden abone olun';
 
   @override
@@ -1580,16 +1577,10 @@ class AppLocalizationsTr extends AppLocalizations {
   String get subscriptionHeadline => 'Sponsorluk';
 
   @override
-  String get subscriptionInactive => 'Satın Alma Hizmeti Kullanılamıyor';
-
-  @override
   String get subscriptionPatreon => 'Patreon aracılığıyla abone olun';
 
   @override
   String get subscriptionPaypal => 'Kahve Satın Alın (PayPal)';
-
-  @override
-  String get subscriptionTiny => 'Şanslı bir madeni para verin';
 
   @override
   String get subscriptionTooltip => 'Destek (Sponsorluk)';

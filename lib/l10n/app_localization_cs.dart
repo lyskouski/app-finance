@@ -1563,9 +1563,6 @@ class AppLocalizationsCs extends AppLocalizations {
   String get subscriptionCoffee => 'Koupit kávu';
 
   @override
-  String get subscriptionDinner => 'Dopřejte si večeři';
-
-  @override
   String get subscriptionDonorbox => 'Předplatné prostřednictvím Donorboxu';
 
   @override
@@ -1575,16 +1572,10 @@ class AppLocalizationsCs extends AppLocalizations {
   String get subscriptionHeadline => 'Sponzorství';
 
   @override
-  String get subscriptionInactive => 'Nákupní služba nedostupná';
-
-  @override
   String get subscriptionPatreon => 'Přihlásit se přes Patreon';
 
   @override
   String get subscriptionPaypal => 'Koupit kávu (PayPal)';
-
-  @override
-  String get subscriptionTiny => 'Darujte minci pro štěstí';
 
   @override
   String get subscriptionTooltip => 'Podpořte (sponzorství)';

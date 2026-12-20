@@ -1571,9 +1571,6 @@ class AppLocalizationsNl extends AppLocalizations {
   String get subscriptionCoffee => 'Koffie kopen';
 
   @override
-  String get subscriptionDinner => 'Trakteer op een etentje';
-
-  @override
   String get subscriptionDonorbox => 'Abonneer je via Donorbox';
 
   @override
@@ -1583,16 +1580,10 @@ class AppLocalizationsNl extends AppLocalizations {
   String get subscriptionHeadline => 'Sponsoring';
 
   @override
-  String get subscriptionInactive => 'Aankoopdienst niet beschikbaar';
-
-  @override
   String get subscriptionPatreon => 'Abonneer je via Patreon';
 
   @override
   String get subscriptionPaypal => 'Koop een koffie (PayPal)';
-
-  @override
-  String get subscriptionTiny => 'Geef een geluksmunt';
 
   @override
   String get subscriptionTooltip => 'Steun (Sponsoring)';

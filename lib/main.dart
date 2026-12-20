@@ -9,7 +9,6 @@ import 'package:app_finance/_classes/herald/app_budget_positive.dart';
 import 'package:app_finance/_classes/herald/app_design.dart';
 import 'package:app_finance/_classes/herald/app_locale.dart';
 import 'package:app_finance/_classes/herald/app_palette.dart';
-import 'package:app_finance/_classes/herald/app_purchase.dart';
 import 'package:app_finance/_classes/herald/app_sorting.dart';
 import 'package:app_finance/_classes/herald/app_start_of_month.dart';
 import 'package:app_finance/_classes/herald/app_sync.dart';
@@ -123,9 +122,6 @@ void main() async {
           ),
           ChangeNotifierProvider<AppPalette>(
             create: (_) => AppPalette(),
-          ),
-          ChangeNotifierProvider<AppPurchase>(
-            create: (_) => AppPurchase(),
           ),
           ChangeNotifierProvider<AppStartOfWeek>(
             create: (_) => AppStartOfWeek(),

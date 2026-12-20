@@ -1561,9 +1561,6 @@ class AppLocalizationsFa extends AppLocalizations {
   String get subscriptionCoffee => 'یک قهوه بخر';
 
   @override
-  String get subscriptionDinner => 'پذیرایی برای شام';
-
-  @override
   String get subscriptionDonorbox => 'از طریق Donorbox مشترک شوید';
 
   @override
@@ -1573,16 +1570,10 @@ class AppLocalizationsFa extends AppLocalizations {
   String get subscriptionHeadline => 'حمایت';
 
   @override
-  String get subscriptionInactive => 'خدمات خرید در دسترس نیست';
-
-  @override
   String get subscriptionPatreon => 'از طریق Patreon مشترک شوید';
 
   @override
   String get subscriptionPaypal => 'خرید قهوه (پی پال)';
-
-  @override
-  String get subscriptionTiny => 'یک سکه شانس بدهید';
 
   @override
   String get subscriptionTooltip => 'پشتیبانی (حمایت مالی)';

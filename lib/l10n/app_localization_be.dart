@@ -1568,9 +1568,6 @@ class AppLocalizationsBe extends AppLocalizations {
   String get subscriptionCoffee => 'Купіць кавы';
 
   @override
-  String get subscriptionDinner => 'Пачастуйце вячэрай';
-
-  @override
   String get subscriptionDonorbox => 'Падпісацца праз Donorbox';
 
   @override
@@ -1580,16 +1577,10 @@ class AppLocalizationsBe extends AppLocalizations {
   String get subscriptionHeadline => 'Спонсарства';
 
   @override
-  String get subscriptionInactive => 'Паслуга куплі недаступная';
-
-  @override
   String get subscriptionPatreon => 'Падпісацца праз Patreon';
 
   @override
   String get subscriptionPaypal => 'Купіць кавы (PayPal)';
-
-  @override
-  String get subscriptionTiny => 'Падарыць шчаслівую манету';
 
   @override
   String get subscriptionTooltip => 'Падтрымка (спонсарства)';
@@ -3388,9 +3379,6 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
   String get subscriptionCoffee => 'Kupić Kavy';
 
   @override
-  String get subscriptionDinner => 'Pačastujcie Viačeraj';
-
-  @override
   String get subscriptionDonorbox => 'Padpisacca praz Donorbox';
 
   @override
@@ -3400,16 +3388,10 @@ class AppLocalizationsBeEu extends AppLocalizationsBe {
   String get subscriptionHeadline => 'Sponsarstva';
 
   @override
-  String get subscriptionInactive => 'Pasluha Kupli Niedastupnaja';
-
-  @override
   String get subscriptionPatreon => 'Padpisacca praz Patreon';
 
   @override
   String get subscriptionPaypal => 'Kupić kavy (PayPal)';
-
-  @override
-  String get subscriptionTiny => 'Padaryć Ščaslivuju Manietu';
 
   @override
   String get subscriptionTooltip => 'Padtrymka (Sponsarstva)';

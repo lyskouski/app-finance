@@ -1567,9 +1567,6 @@ class AppLocalizationsUk extends AppLocalizations {
   String get subscriptionCoffee => 'Купити каву';
 
   @override
-  String get subscriptionDinner => 'Пригостіть вечерею';
-
-  @override
   String get subscriptionDonorbox => 'Підписатися через Donorbox';
 
   @override
@@ -1579,16 +1576,10 @@ class AppLocalizationsUk extends AppLocalizations {
   String get subscriptionHeadline => 'Підтримка';
 
   @override
-  String get subscriptionInactive => 'Послуга покупки недоступна';
-
-  @override
   String get subscriptionPatreon => 'Підписатися через Patreon';
 
   @override
   String get subscriptionPaypal => 'Купити каву (PayPal)';
-
-  @override
-  String get subscriptionTiny => 'Початкове спонсорство';
 
   @override
   String get subscriptionTooltip => 'Підтримка (спонсорство)';

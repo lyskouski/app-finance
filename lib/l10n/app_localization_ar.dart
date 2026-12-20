@@ -1557,9 +1557,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get subscriptionCoffee => 'اشترِ قهوة';
 
   @override
-  String get subscriptionDinner => 'عشاء على العشاء';
-
-  @override
   String get subscriptionDonorbox => 'اشترك عبر صندوق التبرع';
 
   @override
@@ -1569,16 +1566,10 @@ class AppLocalizationsAr extends AppLocalizations {
   String get subscriptionHeadline => 'الرعاية';
 
   @override
-  String get subscriptionInactive => 'خدمة الشراء غير متوفرة';
-
-  @override
   String get subscriptionPatreon => 'اشترك عبر Patreon';
 
   @override
   String get subscriptionPaypal => 'اشترِ قهوة (PayPal)';
-
-  @override
-  String get subscriptionTiny => 'تبرع بعملة محظوظة';
 
   @override
   String get subscriptionTooltip => 'الدعم (رعاية)';

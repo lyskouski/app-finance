@@ -1576,9 +1576,6 @@ class AppLocalizationsUz extends AppLocalizations {
   String get subscriptionCoffee => 'Kofe sotib oling';
 
   @override
-  String get subscriptionDinner => 'Kechki ovqat uchun';
-
-  @override
   String get subscriptionDonorbox => 'Donorbox orqali obuna bo\'ling';
 
   @override
@@ -1588,16 +1585,10 @@ class AppLocalizationsUz extends AppLocalizations {
   String get subscriptionHeadline => 'Homiylik';
 
   @override
-  String get subscriptionInactive => 'Sotib olish xizmati mavjud emas';
-
-  @override
   String get subscriptionPatreon => 'Patreon orqali obuna bo\'ling';
 
   @override
   String get subscriptionPaypal => 'Qahva sotib oling (PayPal)';
-
-  @override
-  String get subscriptionTiny => 'Baxtli tanga bering';
 
   @override
   String get subscriptionTooltip => 'Yordam (homiylik)';

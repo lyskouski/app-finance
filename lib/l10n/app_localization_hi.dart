@@ -1564,9 +1564,6 @@ class AppLocalizationsHi extends AppLocalizations {
   String get subscriptionCoffee => 'एक कॉफ़ी खरीदें';
 
   @override
-  String get subscriptionDinner => 'रात के खाने का इलाज करें';
-
-  @override
   String get subscriptionDonorbox => 'डोनरबॉक्स के माध्यम से सदस्यता लें';
 
   @override
@@ -1576,16 +1573,10 @@ class AppLocalizationsHi extends AppLocalizations {
   String get subscriptionHeadline => 'प्रायोजन';
 
   @override
-  String get subscriptionInactive => 'क्रय सेवा अनुपलब्ध';
-
-  @override
   String get subscriptionPatreon => 'पैट्रियन के माध्यम से सदस्यता लें';
 
   @override
   String get subscriptionPaypal => 'कॉफ़ी खरीदें (PayPal)';
-
-  @override
-  String get subscriptionTiny => 'एक भाग्यशाली सिक्का दें';
 
   @override
   String get subscriptionTooltip => 'समर्थन (प्रायोजन)';

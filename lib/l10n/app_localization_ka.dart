@@ -1571,9 +1571,6 @@ class AppLocalizationsKa extends AppLocalizations {
   String get subscriptionCoffee => 'ყავის ყიდვა';
 
   @override
-  String get subscriptionDinner => 'ვახშამზე დაპატიჟება';
-
-  @override
   String get subscriptionDonorbox => 'გამოწერა Donorbox-ით';
 
   @override
@@ -1583,16 +1580,10 @@ class AppLocalizationsKa extends AppLocalizations {
   String get subscriptionHeadline => 'სპონსორობა';
 
   @override
-  String get subscriptionInactive => 'შეძენის სერვისი მიუწვდომელია';
-
-  @override
   String get subscriptionPatreon => 'გამოწერა Patreon-ით';
 
   @override
   String get subscriptionPaypal => 'ყავის ყიდვა (PayPal)';
-
-  @override
-  String get subscriptionTiny => 'იღბლიანი მონეტის გაჩუქება';
 
   @override
   String get subscriptionTooltip => 'მხარდაჭერა (სპონსორობა)';

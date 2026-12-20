@@ -1575,9 +1575,6 @@ class AppLocalizationsRo extends AppLocalizations {
   String get subscriptionCoffee => 'Cumpărați o cafea';
 
   @override
-  String get subscriptionDinner => 'Cumpărați o cină';
-
-  @override
   String get subscriptionDonorbox => 'Abonați-vă prin Donorbox';
 
   @override
@@ -1587,16 +1584,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get subscriptionHeadline => 'Sponsorizare';
 
   @override
-  String get subscriptionInactive => 'Serviciul de cumpărare indisponibil';
-
-  @override
   String get subscriptionPatreon => 'Abonare prin Patreon';
 
   @override
   String get subscriptionPaypal => 'Cumpărați o cafea (PayPal)';
-
-  @override
-  String get subscriptionTiny => 'Dați o monedă norocoasă';
 
   @override
   String get subscriptionTooltip => 'Susțineți (sponsorizare)';

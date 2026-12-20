@@ -1538,9 +1538,6 @@ class AppLocalizationsJa extends AppLocalizations {
   String get subscriptionCoffee => 'コーヒーを買う';
 
   @override
-  String get subscriptionDinner => '夕食をご馳走する';
-
-  @override
   String get subscriptionDonorbox => 'Donorbox 経由で購読する';
 
   @override
@@ -1550,16 +1547,10 @@ class AppLocalizationsJa extends AppLocalizations {
   String get subscriptionHeadline => 'スポンサーシップ';
 
   @override
-  String get subscriptionInactive => '購入サービス利用不可';
-
-  @override
   String get subscriptionPatreon => 'Patreon 経由で購読する';
 
   @override
   String get subscriptionPaypal => 'コーヒーを買う (PayPal)';
-
-  @override
-  String get subscriptionTiny => '幸運のコインを贈る';
 
   @override
   String get subscriptionTooltip => 'サポート（スポンサーシップ）';

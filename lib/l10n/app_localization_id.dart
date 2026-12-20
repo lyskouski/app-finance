@@ -1568,9 +1568,6 @@ class AppLocalizationsId extends AppLocalizations {
   String get subscriptionCoffee => 'Belikan Kopi';
 
   @override
-  String get subscriptionDinner => 'Traktir Makan Malam';
-
-  @override
   String get subscriptionDonorbox => 'Berlangganan melalui Donorbox';
 
   @override
@@ -1580,16 +1577,10 @@ class AppLocalizationsId extends AppLocalizations {
   String get subscriptionHeadline => 'Sponsor';
 
   @override
-  String get subscriptionInactive => 'Layanan Pembelian Tidak Tersedia';
-
-  @override
   String get subscriptionPatreon => 'Berlangganan melalui Patreon';
 
   @override
   String get subscriptionPaypal => 'Belikan Kopi (PayPal)';
-
-  @override
-  String get subscriptionTiny => 'Beri Koin Keberuntungan';
 
   @override
   String get subscriptionTooltip => 'Dukungan (Sponsor)';

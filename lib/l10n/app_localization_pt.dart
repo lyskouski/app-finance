@@ -1574,9 +1574,6 @@ class AppLocalizationsPt extends AppLocalizations {
   String get subscriptionCoffee => 'Comprar um café';
 
   @override
-  String get subscriptionDinner => 'Oferecer um jantar';
-
-  @override
   String get subscriptionDonorbox => 'Subscrever através da Donorbox';
 
   @override
@@ -1586,16 +1583,10 @@ class AppLocalizationsPt extends AppLocalizations {
   String get subscriptionHeadline => 'Patrocínio';
 
   @override
-  String get subscriptionInactive => 'Serviço de compra indisponível';
-
-  @override
   String get subscriptionPatreon => 'Subscrever através do Patreon';
 
   @override
   String get subscriptionPaypal => 'Comprar um café (PayPal)';
-
-  @override
-  String get subscriptionTiny => 'Oferecer uma moeda da sorte';
 
   @override
   String get subscriptionTooltip => 'Apoio (Patrocínio)';
@@ -3399,9 +3390,6 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
   String get subscriptionCoffee => 'Comprar um café';
 
   @override
-  String get subscriptionDinner => 'Ofereça um jantar';
-
-  @override
   String get subscriptionDonorbox => 'Assine via Donorbox';
 
   @override
@@ -3411,16 +3399,10 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
   String get subscriptionHeadline => 'Patrocínio';
 
   @override
-  String get subscriptionInactive => 'Serviço de compra indisponível';
-
-  @override
   String get subscriptionPatreon => 'Assinar via Patreon';
 
   @override
   String get subscriptionPaypal => 'Comprar um café (PayPal)';
-
-  @override
-  String get subscriptionTiny => 'Dê uma moeda da sorte';
 
   @override
   String get subscriptionTooltip => 'Suporte (patrocínio)';

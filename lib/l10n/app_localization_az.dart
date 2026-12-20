@@ -1571,9 +1571,6 @@ class AppLocalizationsAz extends AppLocalizations {
   String get subscriptionCoffee => 'Qəhvə al';
 
   @override
-  String get subscriptionDinner => 'Axşam yeməyinə dəvət edin';
-
-  @override
   String get subscriptionDonorbox => 'Donorbox vasitəsilə abunə olun';
 
   @override
@@ -1583,16 +1580,10 @@ class AppLocalizationsAz extends AppLocalizations {
   String get subscriptionHeadline => 'Sponsorluq';
 
   @override
-  String get subscriptionInactive => 'Satınalma xidməti əlçatan deyil';
-
-  @override
   String get subscriptionPatreon => 'Patreon vasitəsilə abunə olun';
 
   @override
   String get subscriptionPaypal => 'Qəhvə alın (PayPal)';
-
-  @override
-  String get subscriptionTiny => 'Şanslı bir sikkə verin';
 
   @override
   String get subscriptionTooltip => 'Dəstək (Sponsorluq)';

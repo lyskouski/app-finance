@@ -2989,12 +2989,6 @@ abstract class AppLocalizations {
   /// **'Buy a Coffee'**
   String get subscriptionCoffee;
 
-  /// No description provided for @subscriptionDinner.
-  ///
-  /// In en, this message translates to:
-  /// **'Treat to Dinner'**
-  String get subscriptionDinner;
-
   /// No description provided for @subscriptionDonorbox.
   ///
   /// In en, this message translates to:
@@ -3013,12 +3007,6 @@ abstract class AppLocalizations {
   /// **'Sponsorship'**
   String get subscriptionHeadline;
 
-  /// No description provided for @subscriptionInactive.
-  ///
-  /// In en, this message translates to:
-  /// **'Purchase Service Unavailable'**
-  String get subscriptionInactive;
-
   /// No description provided for @subscriptionPatreon.
   ///
   /// In en, this message translates to:
@@ -3030,12 +3018,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Buy a Coffee (PayPal)'**
   String get subscriptionPaypal;
-
-  /// No description provided for @subscriptionTiny.
-  ///
-  /// In en, this message translates to:
-  /// **'Give a lucky Coin'**
-  String get subscriptionTiny;
 
   /// No description provided for @subscriptionTooltip.
   ///

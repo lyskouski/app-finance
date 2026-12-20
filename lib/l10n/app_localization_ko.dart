@@ -1541,9 +1541,6 @@ class AppLocalizationsKo extends AppLocalizations {
   String get subscriptionCoffee => '커피 구매';
 
   @override
-  String get subscriptionDinner => '저녁 식사';
-
-  @override
   String get subscriptionDonorbox => '도너박스를 통해 구독하기';
 
   @override
@@ -1553,16 +1550,10 @@ class AppLocalizationsKo extends AppLocalizations {
   String get subscriptionHeadline => '후원하기';
 
   @override
-  String get subscriptionInactive => '구매 서비스 이용 불가';
-
-  @override
   String get subscriptionPatreon => 'Patreon을 통해 구독';
 
   @override
   String get subscriptionPaypal => '커피 구매(PayPal)';
-
-  @override
-  String get subscriptionTiny => '행운의 코인 선물하기';
 
   @override
   String get subscriptionTooltip => '지원(스폰서십)';
